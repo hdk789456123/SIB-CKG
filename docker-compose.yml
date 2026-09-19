@@ -1,0 +1,123 @@
+# 本文件描述当前稳定化后的本地联调编排：
+# - backend: FastAPI + LangGraph research runtime，暴露 8000，并提供 /health
+# - frontend: Next.js 16 生产构建，暴露 3000，并通过 BACKEND_URL 连接 backend
+# - PDF audit: 运行在 backend 镜像内，读取 ./data/raw 并写入 ./data/processed 报告
+# - MinerU: MINERU_API_TOKEN 只通过 backend 的 .env 读取，不传给前端；ZIP 下载受 MINERU_MAX_ZIP_DOWNLOAD_BYTES 限制
+# - Evidence policy: backend 按 NO_EVIDENCE_POLICY 控制“本地证据不足 → MCP 前置兜底 → 无证据拒答”
+# - Zhipu Web Search MCP: 默认配置在 mcp_servers.json；只由 backend 从 .env 读取 ZHIPU_API_KEY，前端容器不要接收该密钥
+# - milvus: 通过 `--profile milvus` 启动完整 standalone 依赖（etcd + minio + milvus-standalone），默认不启用
+# MySQL 不在 compose 中内置；memory / checkpoint 默认连接外部实例或走降级路径。
+
+services:
+  sib_ckg_backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: sib-ckg-backend
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      - ./data:/workspace/sib_ckg/data
+      - ./vector_store:/workspace/sib_ckg/vector_store
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+  sib_ckg_frontend:
+    image: node:22-slim
+    container_name: sib-ckg-frontend
+    working_dir: /app
+    command: sh -c "npm ci && npm run build && npm start"
+    ports:
+      - "3000:3000"
+    environment:
+      NEXT_PUBLIC_API_BASE_URL: /api
+      BACKEND_URL: http://sib_ckg_backend:8000
+      # 只转发后端 API Bearer token；不要把 OPENAI_API_KEY / MINERU_API_TOKEN / ZHIPU_API_KEY 暴露给前端容器。
+      BACKEND_API_AUTH_TOKEN: ${API_AUTH_TOKEN:-}
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    depends_on:
+      sib_ckg_backend:
+        condition: service_healthy
+    restart: unless-stopped
+
+  milvus-etcd:
+    image: quay.io/coreos/etcd:v3.5.18
+    container_name: sib-milvus-etcd
+    profiles: ["milvus"]
+    environment:
+      ETCD_AUTO_COMPACTION_MODE: revision
+      ETCD_AUTO_COMPACTION_RETENTION: "1000"
+      ETCD_QUOTA_BACKEND_BYTES: "4294967296"
+      ETCD_SNAPSHOT_COUNT: "50000"
+    command: >
+      etcd
+      --advertise-client-urls=http://127.0.0.1:2379
+      --listen-client-urls=http://0.0.0.0:2379
+      --data-dir=/etcd
+    volumes:
+      - milvus_etcd:/etcd
+    healthcheck:
+      test: ["CMD", "etcdctl", "endpoint", "health"]
+      interval: 30s
+      timeout: 20s
+      retries: 3
+    restart: unless-stopped
+
+  milvus-minio:
+    image: minio/minio:RELEASE.2024-05-28T17-19-04Z
+    container_name: sib-milvus-minio
+    profiles: ["milvus"]
+    environment:
+      MINIO_ROOT_USER: ${MILVUS_MINIO_ROOT_USER:-minioadmin}
+      MINIO_ROOT_PASSWORD: ${MILVUS_MINIO_ROOT_PASSWORD:-minioadmin}
+    command: minio server /minio_data --console-address ":9001"
+    volumes:
+      - milvus_minio:/minio_data
+    healthcheck:
+      test: ["CMD", "mc", "ready", "local"]
+      interval: 30s
+      timeout: 20s
+      retries: 3
+    restart: unless-stopped
+
+  milvus-standalone:
+    image: ${MILVUS_IMAGE:-milvusdb/milvus:v2.6.0}
+    container_name: sib-milvus-standalone
+    profiles: ["milvus"]
+    command: ["milvus", "run", "standalone"]
+    security_opt:
+      - seccomp:unconfined
+    environment:
+      ETCD_ENDPOINTS: milvus-etcd:2379
+      MINIO_ADDRESS: milvus-minio:9000
+    volumes:
+      - milvus_data:/var/lib/milvus
+    ports:
+      - "19530:19530"
+      - "9091:9091"
+    depends_on:
+      milvus-etcd:
+        condition: service_healthy
+      milvus-minio:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:9091/healthz"]
+      interval: 30s
+      timeout: 20s
+      retries: 5
+      start_period: 90s
+    restart: unless-stopped
+
+volumes:
+  milvus_etcd:
+  milvus_minio:
+  milvus_data:

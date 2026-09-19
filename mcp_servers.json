@@ -1,0 +1,54 @@
+{
+  "_comment": "MCP Server 配置文件。每个 key 是服务名；默认使用 Zhipu Web Search 作为回答前外部证据兜底。",
+  "_fields": {
+    "transport": "stdio（子进程）、sse（HTTP SSE 远端）或 streamable_http（HTTP MCP 远端）",
+    "enabled": "是否启用该 Server",
+    "command/args": "transport=stdio 时启动子进程的命令和参数",
+    "url": "transport=sse/streamable_http 时的服务地址",
+    "headers": "远程 MCP 请求头，可用 ${ENV_NAME} 占位符引用 .env 或系统环境变量"
+  },
+
+  "zhipu-web-search": {
+    "transport": "streamable_http",
+    "enabled": true,
+    "url": "https://api.z.ai/api/mcp/web_search_prime/mcp",
+    "headers": {
+      "Authorization": "Bearer ${ZHIPU_API_KEY}"
+    },
+    "_comment": "智谱官方 Web Search MCP。需要在 .env 中设置 ZHIPU_API_KEY；默认只在本地证据不足且 NO_EVIDENCE_POLICY=external_fallback 时作为回答前兜底。"
+  },
+
+  "brave-search": {
+    "transport": "stdio",
+    "enabled": false,
+    "command": "npx",
+    "args": ["-y", "@modelcontextprotocol/server-brave-search"],
+    "env": {
+      "BRAVE_API_KEY": "${BRAVE_API_KEY}"
+    },
+    "_comment": "旧的 Brave Search MCP 配置，已默认关闭。若要回退，需要设置 BRAVE_API_KEY 并将 enabled 改为 true，同时关闭 zhipu-web-search。"
+  },
+
+  "filesystem": {
+    "transport": "stdio",
+    "enabled": false,
+    "command": "npx",
+    "args": ["-y", "@modelcontextprotocol/server-filesystem", "${MCP_FS_ROOT}"],
+    "_comment": "允许 Agent 读写 MCP_FS_ROOT 目录（默认 data/），用于加载外部数据或导出报告。默认关闭；开启前请确认数据目录权限边界。"
+  },
+
+  "mysql": {
+    "transport": "stdio",
+    "enabled": false,
+    "command": "npx",
+    "args": ["-y", "@benborla29/mcp-server-mysql"],
+    "env": {
+      "MYSQL_HOST": "${MYSQL_HOST}",
+      "MYSQL_PORT": "${MYSQL_PORT}",
+      "MYSQL_USER": "${MYSQL_USER}",
+      "MYSQL_PASS": "${MYSQL_PASS}",
+      "MYSQL_DB":   "${MYSQL_DB}"
+    },
+    "_comment": "连接 MySQL 数据库，用于查询钠离子电池实验记录等结构化数据。需要 Node.js 18+，并在 .env 中配置 MYSQL_* 变量。"
+  }
+}

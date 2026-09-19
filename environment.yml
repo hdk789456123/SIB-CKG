@@ -1,0 +1,11 @@
+name: sib-ckg-py311
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - setuptools>=72,<82
+  - wheel
+  - pip:
+      # Runtime + dev dependencies come from pyproject.toml, including pypdf/pdfplumber/ragas.
+      - -e ".[dev]"

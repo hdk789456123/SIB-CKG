@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@theme {
+  --brand-600: #2563eb;
+  --brand-500: #3b82f6;
+  --brand-100: #dbeafe;
+
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #64748b;
+
+  --surface-base: #ffffff;
+  --surface-muted: #f1f5f9;
+  --surface-soft: #f8fafc;
+
+  --app-bg: #f5f7fb;
+
+  --border-subtle: #dbe3ef;
+  --border-strong: #cbd5e1;
+
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+}
+
+:root {
+  color-scheme: light;
+  --workspace-shell-bg: #f4f7fb;
+  --workspace-panel: #ffffff;
+  --workspace-panel-muted: #f8fbff;
+  --workspace-border: #dbe4f0;
+  --workspace-border-strong: #c7d6ea;
+  --workspace-shadow-lg: 0 24px 80px rgba(15, 23, 42, 0.16);
+  --workspace-shadow-md: 0 12px 36px rgba(15, 23, 42, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at top left, rgba(59, 130, 246, 0.10), transparent 28%),
+    linear-gradient(180deg, #f8fbff 0%, #f3f7fc 100%);
+  color: var(--text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei',
+    'Noto Sans SC', sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+::selection {
+  background: var(--brand-100);
+  color: var(--text-primary);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #b8c4d9;
+}
+
+.workspace-shell {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 18% 0%, rgba(255, 255, 255, 0.92) 0%, var(--workspace-shell-bg) 58%),
+    linear-gradient(180deg, #f8fbff 0%, #f3f7fc 100%);
+}
