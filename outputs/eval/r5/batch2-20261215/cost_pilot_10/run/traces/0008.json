@@ -1,0 +1,272 @@
+{
+  "question_sha256": "c277478d13b98df327f19d37b5dfd23f592bfe86cc9f2c691f3f6499b10658a5",
+  "status": "operational_error",
+  "raw_answer_not_yet_scored": "## Direct answer: not supported by the corpus\n\n**No entry for Na₃Au₂(PO₄)₃ exists in the retrieved evidence**, and no gold‑based NASICON cathode is reported in any of the parsed tables. A specific capacity at 0.1 C in 1.5–4.5 V therefore **cannot be verified** for this formula. The formula is most likely a transcription error for a vanadium NASICON (Na₃V₂(PO₄)₃) or a substituted/high‑entropy derivative — \"Au\" (gold) is not an electrochemically plausible redox center in this framework and appears nowhere in the corpus.\n\n## Closest evidence matching the stated test conditions (1.5–4.5 V, 0.1 C)\n\n| Family | Material | Window | Capacity @ rate | Trace |\n|---|---|---|---|---|\n| High‑entropy NASICON (polyanionic phosphate) | Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃ | **1.5–4.5 V** | **178.3 mAh g⁻¹ @ 0.1 C**; 69.48% retention after 5000 cycles @ 5 C | \"Optimization Strategies of Na₃V₂(PO₄)₃ Cathode Materials for Sodium‑Ion Batteries,\" p. 33, comparison table (cites ref. [126] therein) [[paper:P2289]] |\n\nThis is the **only** row in the retrieved evidence that simultaneously matches both the 1.5–4.5 V window and the 0.1 C rate — but it is a Fe/V/Cr/Ti high‑entropy phase, **not** Na₃Au₂(PO₄)₃.\n\n## Near-window comparators (do not match 4.5 V upper cutoff)\n\n- **Na₃MnTi(PO₄)₃** (Mn‑based NASICON): 170 mAh g⁻¹ @ 0.1 C, **1.5–4.3 V**, Mn⁴⁺/³⁺/²⁺ + Ti⁴⁺/³⁺; D_Na⁺ = 2.44×10⁻¹⁰ cm² s⁻¹ (CV) — \"Manganese‑based polyanionic cathodes for sodium‑ion batteries,\" p. 5, table, ref. [42] [[paper:P068]].\n- **Na₃Mn₀.₉₅V₀.₀₅Ti(PO₄)₃**: 133.6 mAh g⁻¹ @ 0.1 C, 1.5–4.3 V, same table, ref. [43] [[paper:P068]].\n- **Na₃.₂MnTi₀.₈V₀.₂(PO₄)₃**: 172.5 mAh g⁻¹ at 50 mA g⁻¹ (not a C‑rate), 1.5–4.4 V; 84.1% after 100 cycles @ 100 mA g⁻¹ — p. 33 table, ref. [125] [[paper:P2289]].\n\n## Evidence quality caveats\n\n- All values above come from **review summary tables (modality = table)**, not from primary charge–discharge curves. The tables do not label the numbers as charge vs. discharge or first‑cycle vs. average; by convention in these compilations they are initial discharge capacities, but this is **unconfirmed** here.\n- No figure/panel evidence in the retrieved set is relevant: the only figure‑channel hits are thermal‑stability captions (\"Na₄VMn(PO₄)₃‑4.5 V\", \"Na₃V₂(PO₄)₃‑3.8 V\") [[paper:P072]], which report desodiation states for thermal analysis, not cycling capacity.\n\n## Recommended next step\n\nConfirm the intended formula. If you meant **Na₃V₂(PO₄)₃** or a specific substituted variant, re‑query with that formula; the corpus contains dedicated Na₃V₂(PO₄)₃ optimization tables [[paper:P2289]] [[paper:P2305]] that can be searched for a 1.5–4.5 V / 0.1 C entry. As written, **Na₃Au₂(PO₄)₃ should be flagged as an unverified/likely erroneous formula** rather than assigned a capacity value.",
+  "error_type": "SystemOperationalError",
+  "failure_code": "required_component_degraded",
+  "elapsed_seconds": 107.7658485409338,
+  "degradations": [
+    {
+      "component": "judge",
+      "code": "unparseable_response",
+      "error_type": null
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "c277478d13b98df327f19d37b5dfd23f592bfe86cc9f2c691f3f6499b10658a5",
+      "documents": [
+        {
+          "chunk_id": "retrieval:97ed05edf8c3efd2eefe866ce42e624084c182c5be24e652482d4d570aed76fa",
+          "paper_id": "P0659",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.8003
+        },
+        {
+          "chunk_id": "retrieval:20ec2573a5ed42613e52067c56114b4e8440348f8cebf3ffb38e549dc5ae90d6",
+          "paper_id": "P068",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.7174
+        },
+        {
+          "chunk_id": "retrieval:a518373ec534dcddea1b916c956c1cc1adb20a49b77e188bed2ecf2e20460965",
+          "paper_id": "P2305",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.652
+        },
+        {
+          "chunk_id": "retrieval:cd8228226cd8cd11364a515ee51908757119d1ed81f892909c70d52fb4e5532b",
+          "paper_id": "P2289",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.5778
+        },
+        {
+          "chunk_id": "retrieval:a7dce0af14144e892b3d569484568f3e32537ded9b6420b13f0e2a98a2e3f72e",
+          "paper_id": "P1782",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.3831
+        },
+        {
+          "chunk_id": "retrieval:d2fb65ff35e6a9c3d9f9a6d4f33b3917db9d22323a080e86f055d7c7033abe94",
+          "paper_id": "P072",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.0375
+        },
+        {
+          "chunk_id": "retrieval:81c0715cef42bdc874f9eaf3f54b16b91144801f6836e53a3099134ea1aa001e",
+          "paper_id": "P072",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.0262
+        },
+        {
+          "chunk_id": "retrieval:af39f7ecf1316093e7d8953e91878a586606b8710acec1ce481539358e1c96a3",
+          "paper_id": "P0229",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.0007
+        }
+      ],
+      "graph_evidence": []
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "dd42c6d84403b16f33152df799af25b9ebe43378a5d310acceaa63b431c4c41f",
+      "allowed_papers": [
+        "P0229",
+        "P0659",
+        "P068",
+        "P072",
+        "P1782",
+        "P2289",
+        "P2305"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P0659]]",
+          "source_name": "Emerging high-entropy strategy: A booster to the development of",
+          "content_sha256": "fed1ceb021bbfc2309d6428aad889705da25b333d6d566cd4c5effd67456f57c"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P068]]",
+          "source_name": "Manganese‐based polyanionic cathodes for sodium‐ion batteries",
+          "content_sha256": "958cccef3d1eae8456fdd048204aadd269a4a6eb026a687d25917e61135efa28"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P2305]]",
+          "source_name": "The recent advances of NASICON-Na3V2(PO4)3 cathode materials for sodium-ion batteries",
+          "content_sha256": "c294607a30ea927030c37c5c1dacc891359adf2cd3e9fb940dae973a58f495cf"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P2289]]",
+          "source_name": "Optimization Strategies of Na3V2(PO4)3 Cathode Materials for Sodium-Ion Batteries",
+          "content_sha256": "34fe6d000c3ba91ab43848bde80818433d60db978ff996829856f961c5660122"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P1782]]",
+          "source_name": "Symmetric sodium-ion batteries-materials, mechanisms, and prospects",
+          "content_sha256": "22613a30635f35803b74db3cba54b24b93a1d8676f185f2198d0d61ccd0f09f1"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P072]]",
+          "source_name": "Thermal Stability of NASICON-Type Na3V2(PO4)3 and Na4VMn(PO4)3 as Cathode Materials for Sodium-ion Batteries",
+          "content_sha256": "38a0de56305a977b472e881325c06279f8f93298813e3b193eaf1c5c05a4323e"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P072]]",
+          "source_name": "Thermal Stability of NASICON-Type Na3V2(PO4)3 and Na4VMn(PO4)3 as Cathode Materials for Sodium-ion Batteries",
+          "content_sha256": "5b63f8ce60988502e4797ea51996f905eb3fa306cd4593ba826732f3f7e279f7"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 8,
+          "publication_marker": "[[paper:P0229]]",
+          "source_name": "Acid-Assisted Surface Modification of O3-type Sodium Layered Oxides for Long-Life and Safe Sodium-Ion Batteries",
+          "content_sha256": "bb8109de3252163e93e910c4c91fd8ad820cd975bf92fb8e9e8c7ec94b9aab3f"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797337628.365581,
+      "messages_sha256": "56b8f0e43fdd8ce72502b2666ca3817614672bd94b75242b518a229ffb4495c0",
+      "input_tokens": 287,
+      "output_tokens": 2353,
+      "total_tokens": 2640,
+      "monetary_cost": null,
+      "finished_unix": 1797337650.424356,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "text2cypher",
+      "model": "qwen4-max",
+      "transport": "openai_async_create_sdk_retries_disabled",
+      "status": "failed",
+      "started_unix": 1797337666.837492,
+      "messages_sha256": "dc1d4c6cdec350fa14bc06cb7c2106d27665a5b7d4ecfcf6f8711235d96ce662",
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "monetary_cost": null,
+      "finished_unix": 1797337666.8406668,
+      "error_type": "APIConnectionError"
+    },
+    {
+      "position": 3,
+      "component": "text2cypher",
+      "model": "qwen4-max",
+      "transport": "openai_async_create_sdk_retries_disabled",
+      "status": "returned",
+      "started_unix": 1797337668.858016,
+      "messages_sha256": "dc1d4c6cdec350fa14bc06cb7c2106d27665a5b7d4ecfcf6f8711235d96ce662",
+      "input_tokens": 1719,
+      "output_tokens": 258,
+      "total_tokens": 1977,
+      "monetary_cost": null,
+      "finished_unix": 1797337673.131348,
+      "error_type": null
+    },
+    {
+      "position": 4,
+      "component": "text2cypher",
+      "model": "qwen4-max",
+      "transport": "openai_async_create_sdk_retries_disabled",
+      "status": "returned",
+      "started_unix": 1797337673.139061,
+      "messages_sha256": "e8cc6aacec05748d1d1517493ab362da5e1aa89c44c85f4626eb843c6cdc2ea2",
+      "input_tokens": 1995,
+      "output_tokens": 258,
+      "total_tokens": 2253,
+      "monetary_cost": null,
+      "finished_unix": 1797337676.1648,
+      "error_type": null
+    },
+    {
+      "position": 5,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797337676.176746,
+      "messages_sha256": "ec8c062ed9e8fbe27b5dea39fb115aac9b990e45808117fef0b63932b1d8def8",
+      "input_tokens": 5075,
+      "output_tokens": 1605,
+      "total_tokens": 6680,
+      "monetary_cost": null,
+      "finished_unix": 1797337693.9192162,
+      "error_type": null
+    },
+    {
+      "position": 6,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797337693.936683,
+      "messages_sha256": "059b6d4c57da5006ea56a93ce6fa3a88be33296231b4e02134f697600b52d3b2",
+      "input_tokens": 3755,
+      "output_tokens": 8192,
+      "total_tokens": 11947,
+      "monetary_cost": null,
+      "finished_unix": 1797337736.08725,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 6,
+    "blocked_before_invoke": 0,
+    "returned": 5,
+    "failed_or_pending": 1,
+    "known_usage_n": 5,
+    "unknown_usage_n": 1,
+    "known_total_tokens": 25497,
+    "total_tokens": null,
+    "all_returned_usage_observed": false,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": null,
+  "graph_query_rows": [
+    {
+      "question_sha256": "c277478d13b98df327f19d37b5dfd23f592bfe86cc9f2c691f3f6499b10658a5",
+      "status": "verified",
+      "method": "template:unsupported",
+      "rows": 0,
+      "unique_measurements": 0,
+      "all_returned_rows_bound": true,
+      "source_semantics_certified": false
+    }
+  ],
+  "monetary_cost": null
+}

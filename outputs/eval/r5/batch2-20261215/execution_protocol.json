@@ -1,0 +1,145 @@
+{
+  "schema": "r5_batch2_execution_protocol_v1",
+  "benchmark": "/Users/houdengke/Downloads/develop/sib_ckg/data/benchmark/v2/test.jsonl",
+  "benchmark_sha256": "a1394c02fac143f992a260f618e28b40cc1b39f5944f7fe8af8aa8c10055ae49",
+  "selected_split": "test",
+  "selected_items": 95,
+  "dev_items": 29,
+  "systems": [
+    {
+      "name": "s0_plan",
+      "kind": "simple",
+      "protocol": "simple.json",
+      "option": "--system"
+    },
+    {
+      "name": "s0_common",
+      "kind": "simple",
+      "protocol": "simple.json",
+      "option": "--system"
+    },
+    {
+      "name": "s1",
+      "kind": "simple",
+      "protocol": "simple.json",
+      "option": "--system"
+    },
+    {
+      "name": "s2",
+      "kind": "historical",
+      "protocol": "s2.json",
+      "option": null
+    },
+    {
+      "name": "s3",
+      "kind": "workflow",
+      "protocol": "common.json",
+      "option": "--recipe"
+    },
+    {
+      "name": "s4",
+      "kind": "workflow",
+      "protocol": "common.json",
+      "option": "--recipe"
+    },
+    {
+      "name": "no_judge",
+      "kind": "workflow",
+      "protocol": "common.json",
+      "option": "--recipe"
+    },
+    {
+      "name": "no_rerank",
+      "kind": "workflow",
+      "protocol": "common.json",
+      "option": "--recipe"
+    },
+    {
+      "name": "hyde_on",
+      "kind": "workflow",
+      "protocol": "common.json",
+      "option": "--recipe"
+    },
+    {
+      "name": "no_sparse",
+      "kind": "workflow",
+      "protocol": "common.json",
+      "option": "--recipe"
+    },
+    {
+      "name": "no_rewrite",
+      "kind": "workflow",
+      "protocol": "common.json",
+      "option": "--recipe"
+    },
+    {
+      "name": "no_entity_linking",
+      "kind": "workflow",
+      "protocol": "unlinked.json",
+      "option": "--recipe"
+    },
+    {
+      "name": "regex_data",
+      "kind": "workflow",
+      "protocol": "regex.json",
+      "option": "--recipe"
+    }
+  ],
+  "main_comparisons": [
+    "s0_plan",
+    "s1",
+    "s2",
+    "s3",
+    "s4"
+  ],
+  "supplementary_control": [
+    "s0_common"
+  ],
+  "ablations": [
+    "no_judge",
+    "no_rerank",
+    "no_entity_linking",
+    "regex_data",
+    "hyde_on",
+    "no_sparse",
+    "no_rewrite"
+  ],
+  "hyde_off_reuses_s4_because_identical_recipe": true,
+  "one_generation_per_system_item": true,
+  "no_retry_to_select_better_answers": true,
+  "historical_R2_test_runs": 0,
+  "sensitivity_scopes": [
+    "all_95",
+    "exclude_17_R0_ambiguity_linked_78"
+  ],
+  "sensitivity_reuses_same_outputs": true,
+  "scientific_holdout": "First execution of newly frozen R5 questions; same literature corpus and already-reviewed R0 papers; not new independent literature blind test",
+  "mechanism_keyword_proxy_main_metric": false,
+  "mechanism_semantic_review": "AI-assisted separate disclosure; not human-calibrated judge",
+  "planned_tables": [
+    "main_results.csv",
+    "ablation_results.csv",
+    "cost_latency.csv"
+  ],
+  "budget_cap_total_CNY": 800,
+  "historical_vendor_billed_total_CNY": null,
+  "generation_status": "ten_dev_question_cost_pilot_authorized; full_test_and_ablation_require_user_confirmation",
+  "protocol_sha256": {
+    "outputs/eval/r5/batch2-20261215/protocols/common.json": "5c04c9ab93e1d76c4c444289785053878d79a2df2c5da0d2e3f1834212bd7c50",
+    "outputs/eval/r5/batch2-20261215/protocols/regex.json": "b81f1cf6094435e34b18a1d05c342d03dc219abe784ba355f4f51c8b65828257",
+    "outputs/eval/r5/batch2-20261215/protocols/s2.json": "b31479e7f092c281d1457fa4af67bd4623048a0f2b9e2c8268de499d51f6b3d0",
+    "outputs/eval/r5/batch2-20261215/protocols/simple.json": "52e751c05030ed00f2798ec069216a9a7dd1eea376767ad5945c02d527cff403",
+    "outputs/eval/r5/batch2-20261215/protocols/unlinked.json": "cdec538abce49525c240b95a01f265b45dace124abee211898db6353e09da770"
+  },
+  "benchmark_freeze_manifest_sha256": "20f2acf172bbd100584157dfc05d57f037db7a648b59fed7279d0ebbe64a3dc5",
+  "full_run_authorized": false,
+  "pilot_only": {
+    "items": 10,
+    "split": "dev",
+    "system": "S4",
+    "transport_max_tokens": 8192,
+    "transport_timeout_seconds": 180,
+    "sdk_max_retries": 0,
+    "stream_usage": true
+  }
+}

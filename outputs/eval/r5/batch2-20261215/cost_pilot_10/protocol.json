@@ -1,0 +1,27 @@
+{
+  "user_authorization": "10 dev questions cost calibration only; full run requires confirmation",
+  "source_dev_sha256": "35ac088890c0f09c7670b1eda0e0c643cac9e0d6039b68318a3197a9637f67eb",
+  "benchmark_sha256": "df833b4e650acff62e57aa3f9d83469232dbb1066887e07e43721e7f6c532b79",
+  "selected_ids": [
+    "A007",
+    "A013",
+    "B004",
+    "B013",
+    "C001",
+    "C002",
+    "D001",
+    "D002",
+    "E012",
+    "E013"
+  ],
+  "selection": "first two sorted IDs per category, selected before outputs",
+  "system": "s4",
+  "full_test_generation_authorized": false,
+  "transport": {
+    "max_tokens": 8192,
+    "timeout_seconds": 180,
+    "max_retries": 0,
+    "stream_usage": true
+  },
+  "scope": "all nested planner/answer/judge/reflection calls observed; no data or prompt edits from pilot results"
+}

@@ -162,3 +162,7 @@
 ## AI-R5-001 R5题库来源核对
 
 原131候选逐条三态裁决见data/benchmark/v2/candidate_decisions.csv；6条既有机理模板按本文来源核对并补AI辅助rubric。实际冻结124题，不凑200；逐题来源与方法见item_sources.json及各split.review.json。审核为AI辅助审核，非真人、非盲评；107科学歧义按用户冻结决定双口径报告。
+
+## AI-R5-002 R5费用标定与只读用量汇总
+
+outputs/eval/r5/batch2-20261215/cost_pilot_10/保存10道dev题的52次逻辑调用、原始轨迹、SDK异常用量恢复及逐题/逐调用费用估算；3次原始异常含usage，恢复后仍有9次用量未知。汇总脚本scripts/summarize_r5_cost_pilot.py由AI辅助修改，原始模型调用记录和题库未修改。假设填补场景不当作实测、账单或正常质量认证。8题运行降级，正式评测未运行；没有人工标注/人工验收声明。论文数字仅记计数和带标签的费用，运行细项留在上述目录。
