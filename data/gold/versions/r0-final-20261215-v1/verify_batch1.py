@@ -21,7 +21,7 @@ from scripts.validate_gold_drafts import check_row  # noqa: E402
 REVIEW = ROOT / "outputs/audit/20261215-r0-full-source-review"
 MATERIAL = ROOT / "outputs/audit/20261215-r0-material-source-followup"
 PRIOR = ROOT / "data/gold/versions/ai-assisted-20261215-working-v1"
-FIELDS = ["record_id", "原值", "结论", "依据类型(PDF原文/规范/无据)", "依据位置", "审核方式"]
+FIELDS = ["record_id", "原值", "结论", "依据类型(PDF原文/规范/无据)", "依据位置", "审核方式", "依据摘要"]
 ADOPTED = {"P0114-G0008", "P053-G0259", "P064-G0348", "P083-G0470", "P083-G0473", "P093-G0530", "P096-G0537"}
 
 
@@ -71,6 +71,10 @@ def main():
         assert decision["审核方式"] == "AI辅助" and all(v.strip() for v in decision.values())
         assert decision[FIELDS[3]] in {"PDF原文", "规范", "无据"}
         assert "理由：" in decision["依据位置"] and "物理页" in decision["依据位置"]
+        assert 0 < len(decision["依据摘要"]) <= 40
+        if decision["结论"] == "排除":
+            assert decision[FIELDS[3]] == "PDF原文" and "原审核JSON" not in decision["依据位置"]
+            assert "文件：" in decision["依据位置"] and "原文片段：『" in decision["依据位置"]
     by_decision = {d["record_id"]: d for d in decisions}
     assert {rid for rid, d in by_decision.items() if d["结论"] == "采纳"} == ADOPTED
     excluded_ids = exclusions.keys() | {"P082-G0451"}
@@ -167,7 +171,7 @@ def main():
     assert len(re.findall(r"^类别：.+；结论：(采纳|保留原值|排除)。$", questions, re.M)) == 119
     freeze = (HERE / "R0-FREEZE.md").read_text()
     assert re.findall(r"^([1-6])\. ", freeze, re.M) == list("123456")
-    assert "能否用于正式报告：no；" in freeze
+    assert "能否用于正式报告：no（作为已认证科学金标）" in freeze
     assert manifest["formal_report_eligible"] is False and manifest["human_review_completed"] is False
     assert manifest["test_split_rerun"] is False and manifest["gpu_training_started"] is False
 
@@ -180,6 +184,19 @@ def main():
             assert source["text_sha256"] == ref["source_text_sha256"]
             assert source["text"][ref["start"]:ref["end"]] == ref["quote"]
             anchors += 1
+    exclusion_anchors = read(HERE / "exclusion_source_anchors.json")
+    assert len({a["record_id"] for a in exclusion_anchors}) == 34
+    for anchor in exclusion_anchors:
+        decision = by_decision[anchor["record_id"]]
+        pid = json.loads(decision["原值"])["paper_id"]
+        source = next(s for s in inputs[pid]["sources"] if s["source_id"] == f"pdf:{anchor['physical_page']}")
+        assert anchor["file"] == inputs[pid]["pdf_path"]
+        assert len(anchor["quote"]) >= 20 and anchor["quote"] in decision["依据位置"]
+        assert source["text"][anchor["start"]:anchor["end"]] == anchor["quote"]
+    membership = rows(HERE / "sensitivity_membership.csv")
+    assert len(membership) == 107 and sum(int(r["in_frozen_measurements"]) for r in membership) == 92
+    assert {r["record_id"] for r in membership} == measurement_qids
+    assert "不得只报有利的一套" in freeze
     print(f"decisions={len(decisions)}; cohort_coverage=100+19+14; 采纳=7; 保留原值=92; 排除=34; fourth_state=0")
     print(f"measurements={len(measurements)}; dev={counts['dev']}; test={counts['test']}; source_anchor_occurrences={anchors}; numeric_duplicate_groups={duplicate_groups}")
     print(f"old_retained={retained}; old_excluded={removed}; new_rows={added}; substantive_changes={substantive}; notes_only={retained - substantive}; kept_original_nonnotes=92")

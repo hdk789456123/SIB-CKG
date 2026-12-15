@@ -761,3 +761,9 @@ Fixed family statistics now retain complete measurement membership and separate 
 
 
 AI辅助审核（2026-12-15）：三类受控QA入口接受显式AI审核声明，记录审核方法、逐题覆盖、来源SHA及中央登记，不将AI结果写成人工签字。统一位置表：`docs/thesis_planning/2026-12-15-ai-assisted-review-register.md`；协议：`docs/thesis_planning/2026-12-15-ai-assisted-review-contract.md`。R0第一轮70字段意见与分歧已保存，尚未改gold或冻结题库。
+# R0 冻结与敏感性报告口径（2026-12-15）
+
+当前金标版本固定为 data/gold/versions/r0-final-20261215-v1/，616条测量、112条具体材料/电极配方；审核为AI辅助审核，登记AI-R0-008/009。用户决定107条科学来源歧义（93样品归属、14来源口径）带病冻结，不再逐条收口；保留不等于科学认证，12项材料问题与全篇漏标召回限制也未消失。
+
+论文报数必须同时给“含107条歧义集合”和“排除107条歧义集合”两套，作为敏感性区间，不得只报有利的一套。107是问题ID数，其中92条在当前表内，另15条本已排除；故测量分母为616/524，不能误算成616−107。各实验须按来源ID绑定报告实际命中行数或题数；剔除会缩小分母，指标偏差方向不确定。详见版本内 R0-FREEZE.md、sensitivity_membership.csv 和 decisions.csv。
+
