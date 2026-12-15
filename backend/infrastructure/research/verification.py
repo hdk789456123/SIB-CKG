@@ -36,7 +36,10 @@ _JUDGE_SYSTEM_PROMPT = """Judge the complete answer against the supplied evidenc
 Output ONE short JSON object, no analysis, Markdown or claim-by-claim list:
 {"score": 1, "reason": "one sentence, at most 80 characters", "evidence_ids": [1], "failure_type": null}
 score is 1 only when all material claims are supported, 0.5 for partial support, or 0 for no support.
-reason MUST be at most 80 characters. Cite only 1-based IDs in the supplied Evidence list (at most 6).
+reason MUST be simplified Chinese, at most 30 Chinese characters (hard limit 80 characters).
+Never repeat the question, material name, conditions or a full claim in reason.
+Cite only numeric 1-based IDs in the supplied Evidence list (at most 6).
+Example: {"score":0,"reason":"引文未给出该条件下的测量值","evidence_ids":[1],"failure_type":"evidence_insufficient"}
 For partial/no support, failure_type may be one of:
 answer_correctable (the same cited evidence directly resolves an omission, misquotation, or attribution error),
 evidence_insufficient (the cited source does not establish the claim),
@@ -264,7 +267,9 @@ class RegistryJudgeAdapter:
             return 0.0, []
 
         try:
-            model = self._chat_models.get(ChatRole.JUDGE, max_tokens=1200, disable_thinking=True)
+            model = self._chat_models.get(
+                ChatRole.JUDGE, max_tokens=1200, disable_thinking=True, json_output=True
+            )
             response = invoke_observed(
                 model,
                 [
@@ -305,7 +310,13 @@ class RegistryJudgeAdapter:
             )
         except ValueError as error:
             report_degradation("judge", "invalid_compact_response", error)
-            logger.warning("LLM judge response violates the compact schema.")
+            from pydantic import ValidationError
+
+            details = (
+                [{"field": list(e["loc"]), "type": e["type"]} for e in error.errors()]
+                if isinstance(error, ValidationError) else [{"field": [], "type": "evidence_id_contract"}]
+            )
+            logger.warning("LLM judge compact schema errors: %s", details)
             return 0.0, []
 
 

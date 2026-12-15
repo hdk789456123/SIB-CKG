@@ -92,6 +92,8 @@ def test_compact_calls_send_limits_and_no_thinking_without_retries(
         assert len(bodies) == 1
         assert bodies[0].get("max_completion_tokens", bodies[0].get("max_tokens")) == limit
         assert bodies[0]["enable_thinking"] is False
+        if component == "judge":
+            assert bodies[0]["response_format"] == {"type": "json_object"}
         assert ledger.calls[0]["output_text_chars"] == len(json.dumps(payload))
         assert ledger.calls[0]["finish_reason"] == "stop"
         assert ledger.summary()["total_tokens"] == 50

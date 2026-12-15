@@ -9,7 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 BASE = ROOT / 'outputs/eval/r5/batch2-20261215'
-OUT = BASE / 'cost_retest_10'
+OUT = BASE / 'cost_retest_10_final'
 os.environ.update(HF_HUB_OFFLINE='1', TRANSFORMERS_OFFLINE='1', TOKENIZERS_PARALLELISM='false', OMP_NUM_THREADS='4', MKL_NUM_THREADS='4')
 
 from backend.infrastructure.ai import chat_models  # noqa: E402
@@ -46,19 +46,33 @@ def main():
         'design_protocol': 'execution_protocol_v2.json',
         'design_protocol_sha256': sha(BASE / 'execution_protocol_v2.json'),
         'planner': {'max_tokens': 1500, 'disable_thinking': True, 'schema': 'PlanSchema', 'max_subtasks': 3},
-        'judge': {'max_tokens': 1200, 'disable_thinking': True, 'schema': 'score, reason <=80 chars, evidence_ids, optional failure_type'},
+        'judge': {'max_tokens': 1200, 'disable_thinking': True, 'json_mode': True, 'schema': 'score, Chinese reason <=30 chars (hard limit80), evidence_ids, optional failure_type'},
         'other_chat': {'max_tokens': 8192, 'timeout': 180, 'stream_usage': True, 'sdk_max_retries': 0},
         'text2cypher': {'client_lifetime': 'one request, same loop for open and close', 'timeout': 120, 'max_tokens': 4096, 'sdk_max_retries': 0},
         'quality_reporting': 'mechanism qualitative only; no mechanism rate or inclusion in total quality rates',
         'no_additional_retest_or_full_run': True,
     }
     (OUT / 'protocol.json').write_text(json.dumps(protocol, ensure_ascii=False, indent=2) + chr(10))
+    from langchain_core.callbacks import BaseCallbackHandler
+    class JudgeResponseRecorder(BaseCallbackHandler):
+        raise_error = True
+        def __init__(self):
+            self.position = 0
+        def on_llm_end(self, response, **kwargs):
+            self.position += 1
+            directory = OUT / 'judge_responses'
+            directory.mkdir(exist_ok=True)
+            payload = [g.text for group in response.generations for g in group]
+            (directory / f'{self.position:04d}.json').write_text(json.dumps(payload, ensure_ascii=False, indent=2) + chr(10))
+    recorder = JudgeResponseRecorder()
     original = chat_models.init_chat_model
     def bounded_model(*args, **kwargs):
         kwargs.setdefault('max_tokens', 8192)
         kwargs.setdefault('timeout', 180)
         kwargs.setdefault('stream_usage', True)
         kwargs.setdefault('max_retries', 0)
+        if kwargs.get('max_tokens') == 1200:
+            kwargs['callbacks'] = [recorder]
         return original(*args, **kwargs)
     chat_models.init_chat_model = bounded_model
     auth = dict(line.split('=', 1) for line in (ROOT / 'outputs/audit/20261215-neo4j-live/local-auth.env').read_text().splitlines())

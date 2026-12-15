@@ -1,4 +1,5 @@
 """Reconcile the same-ten retest, preserving unknown usage and real failure states."""
+import argparse
 import csv
 import io
 import json
@@ -14,7 +15,7 @@ sys.path.insert(0, str(ROOT))
 from backend.infrastructure.eval.usage_io import reconcile_usage_directory  # noqa: E402
 
 BASE = ROOT / 'outputs/eval/r5/batch2-20261215'
-OUT = BASE / 'cost_retest_10'
+OUT = BASE / 'cost_retest_10_final'
 
 
 def write_csv(path, rows):
@@ -30,6 +31,10 @@ def mean_or_unknown(values):
 
 
 def main():
+    global OUT
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--run-dir", type=Path, default=OUT)
+    OUT = parser.parse_args().run_dir.resolve()
     run = OUT / 'run'
     manifest = json.loads((run / 'run_manifest.json').read_text())
     assert manifest['status'] in {'completed', 'completed_with_operational_errors'}

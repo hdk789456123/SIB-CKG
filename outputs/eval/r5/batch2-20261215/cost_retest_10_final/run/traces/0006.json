@@ -1,0 +1,46 @@
+{
+  "question_sha256": "acda8aaf7c9c00c5accff4c7dd7bad16ed3a0e6ab167ab4dcd0521791a13f6f6",
+  "status": "running",
+  "elapsed_seconds": 12.755250041023828,
+  "degradations": [],
+  "retrievals": [],
+  "generations": [],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797341157.539649,
+      "messages_sha256": "dbdef71d04c7cccdd23f2310677210f60de58c9df73da921420ae3e69fb4dd52",
+      "input_tokens": 327,
+      "output_tokens": 168,
+      "total_tokens": 495,
+      "monetary_cost": null,
+      "output_text_chars": 542,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797341159.526516,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 495,
+    "total_tokens": 495,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": 495,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}
