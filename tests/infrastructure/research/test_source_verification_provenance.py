@@ -66,6 +66,10 @@ def test_model_adapter_gets_separate_source_records_and_explicit_review_limits(a
         RegistrySelfRAGAdapter(Registry()).reflect(query="Compare samples", answer="unchanged", documents=docs)
     assert len(calls) == 1
     system, prompt = (message.content for message in calls[0])
+    if adapter == "judge":
+        payload = json.loads(prompt)
+        assert payload["answer"] == "unchanged"
+        prompt = payload["evidence"]
     assert "provenance only" in system
     assert "not_assessed" in system
     assert "range endpoints" in system

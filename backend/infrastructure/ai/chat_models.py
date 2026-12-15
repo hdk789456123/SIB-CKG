@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import json
 from dataclasses import dataclass
 from enum import StrEnum
 from typing import Any
@@ -44,7 +45,7 @@ PROFILE_DEFAULTS: dict[str, dict[ChatRole, tuple[str, str]]] = {
 class ChatModelRegistry:
     def __init__(self, settings: AppSettings) -> None:
         self._settings = settings
-        self._models: dict[tuple[ChatRole, int | None, bool, bool], Any] = {}
+        self._models: dict[tuple[ChatRole, int | None, bool, bool, str], Any] = {}
 
     def is_configured(self, role: ChatRole) -> bool:
         resolved = self._resolve(role)
@@ -55,11 +56,13 @@ class ChatModelRegistry:
     def get(
         self, role: ChatRole, *, max_tokens: int | None = None, disable_thinking: bool = False,
         json_output: bool = False,
+        output_schema: dict[str, Any] | None = None,
     ) -> Any:
         """Keep compact task limits separate from the ordinary role's model."""
         if max_tokens is not None and (type(max_tokens) is not int or max_tokens <= 0):
             raise ValueError("max_tokens must be a positive integer")
-        key = (role, max_tokens, disable_thinking, json_output)
+        schema_key = json.dumps(output_schema, sort_keys=True) if output_schema is not None else ""
+        key = (role, max_tokens, disable_thinking, json_output, schema_key)
         if key not in self._models:
             resolved = self._resolve(role)
             kwargs = dict(resolved.kwargs)
@@ -67,6 +70,10 @@ class ChatModelRegistry:
                 kwargs["max_tokens"] = max_tokens
             if json_output and resolved.provider == "openai":
                 kwargs["model_kwargs"] = {"response_format": {"type": "json_object"}}
+            if output_schema is not None and resolved.provider == "openai":
+                kwargs["model_kwargs"] = {"response_format": {"type": "json_schema", "json_schema": {
+                    "name": "compact_judge", "strict": True, "schema": output_schema,
+                }}}
             if disable_thinking and resolved.provider == "openai" and resolved.model.lower().startswith(("qwen", "deepseek")):
                 kwargs["extra_body"] = {"enable_thinking": False}
             self._models[key] = init_chat_model(

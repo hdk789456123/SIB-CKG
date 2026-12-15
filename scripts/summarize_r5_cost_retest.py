@@ -15,7 +15,7 @@ sys.path.insert(0, str(ROOT))
 from backend.infrastructure.eval.usage_io import reconcile_usage_directory  # noqa: E402
 
 BASE = ROOT / 'outputs/eval/r5/batch2-20261215'
-OUT = BASE / 'cost_retest_10_final'
+OUT = BASE / 'cost_retest_10_schema'
 
 
 def write_csv(path, rows):
@@ -84,6 +84,12 @@ def main():
     judges = [c for c in calls if c['component'] == 'independent_judge']
     planners = [c for c in calls if c['component'] == 'planner']
     text2cypher = [c for c in calls if c['component'] == 'text2cypher']
+    raw_judges = []
+    for path in sorted((OUT / 'judge_responses').glob('*.json')):
+        response = json.loads(path.read_text())
+        assert len(response) == 1
+        raw_judges.append(json.loads(response[0]))
+    reasons = [len(r['reason']) for r in raw_judges if isinstance(r.get('reason'), str)]
     projections = {}
     for split in ['dev', 'test']:
         target = [json.loads(line) for line in (ROOT / f'data/benchmark/v2/{split}.jsonl').read_text().splitlines()]
@@ -99,6 +105,9 @@ def main():
         'judge_calls': len(judges), 'judge_mean_output_tokens': mean_or_unknown([c['output_tokens'] for c in judges]),
         'judge_mean_output_text_chars': mean_or_unknown([c['output_text_chars'] for c in judges]),
         'judge_max_output_tokens': max((c['output_tokens'] for c in judges if c['output_tokens'] is not None), default=None),
+        'judge_mean_reason_chars': statistics.mean(reasons) if len(reasons) == len(judges) else None,
+        'judge_max_reason_chars': max(reasons) if len(reasons) == len(judges) and reasons else None,
+        'judge_raw_responses': len(raw_judges),
         'judge_length_finishes': sum(c['finish_reason'] == 'length' for c in judges),
         'planner_calls': len(planners), 'planner_mean_output_tokens': mean_or_unknown([c['output_tokens'] for c in planners]),
         'planner_length_finishes': sum(c['finish_reason'] == 'length' for c in planners),
@@ -121,6 +130,7 @@ def main():
     print(f"retest_questions=10; model_calls={len(calls)}; unknown_usage={summary['usage']['unknown_usage_n']}; operational_errors={summary['operational_error_questions']}")
     print(f"mean_input_tokens={summary['mean_input_tokens']}; mean_output_tokens={summary['mean_output_tokens']}; mean_total_tokens={summary['per_question_mean_tokens']}")
     print(f"judge_calls={len(judges)}; judge_mean_output_tokens={summary['judge_mean_output_tokens']}; judge_mean_output_chars={summary['judge_mean_output_text_chars']}; judge_length_finishes={summary['judge_length_finishes']}")
+    print(f"judge_mean_reason_chars={summary['judge_mean_reason_chars']}; judge_max_reason_chars={summary['judge_max_reason_chars']}; raw_judge_responses={len(raw_judges)}")
     print(f"planner_calls={len(planners)}; planner_length_finishes={summary['planner_length_finishes']}; text2cypher_calls={len(text2cypher)}; text2cypher_failures={summary['text2cypher_failures']}")
     print(f"known_public_list_cost_CNY={summary['known_public_list_subtotal_CNY']}; mean_question_cost_CNY={summary['per_question_mean_public_list_cost_CNY']}; vendor_invoice=unknown")
     print(f"planned_executions=736; S4_proxy_CNY={projected_total}; with_50pct_reserve_CNY={summary['planned_736_executions_with_50pct_reserve_CNY']}; full_run_authorized=false")

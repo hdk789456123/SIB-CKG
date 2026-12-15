@@ -1,0 +1,76 @@
+retest_selected=A007,A013,B004,B013,C001,C002,D001,D002,E012,E013
+planner_max_tokens=1500; judge_max_tokens=1200; thinking=false; full_run_authorized=false
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 60902.14it/s]
+Loading weights:   0%|          | 0/393 [00:00<?, ?it/s]Loading weights: 100%|██████████| 393/393 [00:00<00:00, 25639.47it/s]
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 56599.58it/s]
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 26686.27it/s]
+LLM judge compact schema errors: [{'field': ['score'], 'type': 'missing'}, {'field': ['reason'], 'type': 'missing'}, {'field': ['evidence_ids'], 'type': 'missing'}, {'field': ['record'], 'type': 'extra_forbidden'}]
+{"status": "running", "out_dir": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/eval/r5/batch2-20261215/cost_retest_10_final/run"}
+Traceback (most recent call last):
+  File "/Users/houdengke/Downloads/develop/sib_ckg/scripts/run_r5_cost_retest.py", line 89, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/houdengke/Downloads/develop/sib_ckg/scripts/run_r5_cost_retest.py", line 83, in main
+    return run_workflow(['--protocol', str(BASE / 'protocols/common.json'), '--recipe', 's4',
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/houdengke/Downloads/develop/sib_ckg/scripts/run_controlled_qa.py", line 190, in main
+    results = run_benchmark(items, system)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/houdengke/Downloads/develop/sib_ckg/backend/infrastructure/eval/qa_runner.py", line 272, in run_benchmark
+    response = system.answer(prompt)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/houdengke/Downloads/develop/sib_ckg/backend/infrastructure/eval/controlled_workflow.py", line 456, in answer
+    state = self._workflow.invoke_state(ResearchChatRequest(query=question))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/houdengke/Downloads/develop/sib_ckg/backend/workflows/research/graph.py", line 500, in invoke_state
+    state = self._graph.invoke(
+            ^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/sib-rag-py311/lib/python3.11/site-packages/langgraph/pregel/main.py", line 3365, in invoke
+    for chunk in self.stream(
+  File "/opt/anaconda3/envs/sib-rag-py311/lib/python3.11/site-packages/langgraph/pregel/main.py", line 2759, in stream
+    for _ in runner.tick(
+  File "/opt/anaconda3/envs/sib-rag-py311/lib/python3.11/site-packages/langgraph/pregel/_runner.py", line 167, in tick
+    run_with_retry(
+  File "/opt/anaconda3/envs/sib-rag-py311/lib/python3.11/site-packages/langgraph/pregel/_retry.py", line 126, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/sib-rag-py311/lib/python3.11/site-packages/langgraph/_internal/_runnable.py", line 656, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/sib-rag-py311/lib/python3.11/site-packages/langgraph/_internal/_runnable.py", line 400, in invoke
+    ret = self.func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/houdengke/Downloads/develop/sib_ckg/backend/workflows/research/nodes/retrieve.py", line 15, in retrieve
+    retrieved = retrieval_service.retrieve(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/houdengke/Downloads/develop/sib_ckg/backend/infrastructure/eval/controlled_workflow.py", line 196, in retrieve
+    result = self.delegate.retrieve(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/houdengke/Downloads/develop/sib_ckg/backend/infrastructure/research/retrieval.py", line 246, in retrieve
+    retrieved_by_tool = self._search(query=query, mode=mode)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/houdengke/Downloads/develop/sib_ckg/backend/infrastructure/research/retrieval.py", line 175, in _search
+    "figure": search_figure_documents(query, runtime, top_k=4, mode=mode),
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/houdengke/Downloads/develop/sib_ckg/backend/infrastructure/retrieval/search.py", line 87, in search_figure_documents
+    docs = _candidate_pool(query=query, runtime=runtime, top_k=top_k, mode=mode)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/houdengke/Downloads/develop/sib_ckg/backend/infrastructure/retrieval/search.py", line 50, in _candidate_pool
+    return search_hybrid_candidates(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/houdengke/Downloads/develop/sib_ckg/backend/infrastructure/retrieval/hybrid.py", line 27, in search_hybrid_candidates
+    dense_docs = search_dense_candidates(dense_query, runtime, top_k=top_k * 2)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/houdengke/Downloads/develop/sib_ckg/backend/infrastructure/retrieval/dense.py", line 20, in search_dense_candidates
+    return runtime_index(runtime).search(query, top_k=max(top_k, runtime.top_k), channel="dense")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/houdengke/Downloads/develop/sib_ckg/backend/infrastructure/retrieval/bound_index_store.py", line 332, in search
+    result = self._collection.query(query_embeddings=output["dense"], n_results=min(top_k, self.manifest["rows"]), include=["metadatas", "distances"])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/sib-rag-py311/lib/python3.11/site-packages/chromadb/api/models/Collection.py", line 265, in query
+    query_results = self._client._query(
+                    ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/sib-rag-py311/lib/python3.11/site-packages/chromadb/api/rust.py", line 582, in _query
+    rust_response = self.bindings.query(
+                    ^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

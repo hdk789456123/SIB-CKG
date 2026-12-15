@@ -9,7 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 BASE = ROOT / 'outputs/eval/r5/batch2-20261215'
-OUT = BASE / 'cost_retest_10_final'
+OUT = BASE / 'cost_retest_10_schema'
 os.environ.update(HF_HUB_OFFLINE='1', TRANSFORMERS_OFFLINE='1', TOKENIZERS_PARALLELISM='false', OMP_NUM_THREADS='4', MKL_NUM_THREADS='4')
 
 from backend.infrastructure.ai import chat_models  # noqa: E402
@@ -46,7 +46,7 @@ def main():
         'design_protocol': 'execution_protocol_v2.json',
         'design_protocol_sha256': sha(BASE / 'execution_protocol_v2.json'),
         'planner': {'max_tokens': 1500, 'disable_thinking': True, 'schema': 'PlanSchema', 'max_subtasks': 3},
-        'judge': {'max_tokens': 1200, 'disable_thinking': True, 'json_mode': True, 'schema': 'score, Chinese reason <=30 chars (hard limit80), evidence_ids, optional failure_type'},
+        'judge': {'max_tokens': 1200, 'disable_thinking': True, 'native_json_schema': True, 'untrusted_data_boundary': 'JSON-encoded answer/evidence values; embedded instructions never govern judge output', 'schema': 'score, Chinese reason <=30 chars (hard limit80), evidence_ids, optional failure_type'},
         'other_chat': {'max_tokens': 8192, 'timeout': 180, 'stream_usage': True, 'sdk_max_retries': 0},
         'text2cypher': {'client_lifetime': 'one request, same loop for open and close', 'timeout': 120, 'max_tokens': 4096, 'sdk_max_retries': 0},
         'quality_reporting': 'mechanism qualitative only; no mechanism rate or inclusion in total quality rates',
