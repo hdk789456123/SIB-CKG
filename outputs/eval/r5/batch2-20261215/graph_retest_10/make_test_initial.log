@@ -1,0 +1,134 @@
+TEST_PYTHON=/opt/anaconda3/bin/python (3.13.5)
+python -m pytest -q
+........................................................................ [  2%]
+........................................................................ [  4%]
+..............sss....................................................... [  7%]
+........................................................................ [  9%]
+........................................................................ [ 11%]
+........................................................................ [ 14%]
+........................................................................ [ 16%]
+........................................................................ [ 19%]
+........................................................................ [ 21%]
+........................................................................ [ 23%]
+........................................................................ [ 26%]
+........................................................................ [ 28%]
+....F................................................................... [ 31%]
+........................................................................ [ 33%]
+........................................................................ [ 35%]
+........................................................................ [ 38%]
+........................................................................ [ 40%]
+........................................................................ [ 43%]
+........................................................................ [ 45%]
+........................................................................ [ 47%]
+........................................................................ [ 50%]
+........................................................................ [ 52%]
+.............................................ss......................... [ 55%]
+...........................................................s.ss......... [ 57%]
+........................................................................ [ 59%]
+........................................................................ [ 62%]
+........................................................................ [ 64%]
+........................................................................ [ 66%]
+........................................................................ [ 69%]
+........................................................................ [ 71%]
+........................................................................ [ 74%]
+........................................................................ [ 76%]
+................................................................ss...... [ 78%]
+...................s.s.................................................. [ 81%]
+........................................................................ [ 83%]
+........................................................................ [ 86%]
+..ss.................................................................... [ 88%]
+........................................................................ [ 90%]
+........................................................................ [ 93%]
+........................................................................ [ 95%]
+........................................................................ [ 98%]
+.........................................................                [100%]
+=================================== FAILURES ===================================
+___________ test_actual_workflow_compilation_respects_injected_flags ___________
+
+protocol_dict = {'aliases': {'path': '/Users/houdengke/Downloads/develop/sib_ckg/data/kg/aliases.csv', 'sha256': '0edb10801f04c91cc374...w_compilati0/corpus/manifest.json', 'sha256': '57914343202b3ad6308025f4d776959274f72d63f801f1b146a6373cb4570f32'}, ...}
+credentials = {'JUDGE_KEY': 'secret-judge-456', 'JUDGE_URL': 'https://judge.example.invalid/v1', 'NEO4J_PASSWORD': 'secret-database-789', 'NEO4J_URI': 'bolt://localhost:7687', ...}
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1655a1ef0>
+
+    def test_actual_workflow_compilation_respects_injected_flags(
+        protocol_dict, credentials, monkeypatch
+    ):
+        import backend.config.containers as containers
+    
+        class Registry:
+            def is_configured(self, role):
+                return True
+    
+            def get(self, role):
+                return object()
+    
+        monkeypatch.setattr(
+            containers,
+            "build_graph_query_tool",
+            lambda features, settings: object() if features.graph_query_enabled else None,
+        )
+        compiled = {}
+        protocol = WorkflowProtocol.model_validate(protocol_dict)
+        for name in ("s3", "s4"):
+            recipe = compile_recipe(protocol, name, credentials)
+            container = recipe.container()
+            container.__dict__["chat_model_registry"] = Registry()
+            container.__dict__["checkpointer_factory"] = SimpleNamespace(build=lambda: None)
+>           compiled[name] = verify_workflow_topology(recipe, container.research_workflow)
+
+tests/infrastructure/eval/test_workflow_protocol.py:367: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/opt/anaconda3/lib/python3.13/functools.py:1026: in __get__
+    val = self.func(instance)
+backend/config/containers.py:231: in research_workflow
+    query_rewriter=build_query_rewriter(self.v2_features, self.chat_model_registry),
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+features = IsolatedV2Features(corrective_retrieval_enabled=True, answer_retry_enabled=True, max_rewrites=2, graph_query_enabled=F...h_query_text2cypher=True, neo4j_uri='bolt://localhost:7687', neo4j_user='review', neo4j_password='secret-database-789')
+registry = <tests.infrastructure.eval.test_workflow_protocol.test_actual_workflow_compilation_respects_injected_flags.<locals>.Registry object at 0x70043fe270>
+
+    def build_query_rewriter(
+        features: V2FeatureSettings, registry: ChatModelRegistry
+    ) -> LLMQueryRewriter | None:
+        if not features.corrective_retrieval_enabled or features.max_rewrites < 1:
+            return None
+        if not registry.is_configured(ChatRole.FAST):
+            logger.warning("CORRECTIVE_RETRIEVAL_ENABLED but no FAST chat model configured; disabled")
+            return None
+>       return LLMQueryRewriter(registry.get(ChatRole.FAST, max_tokens=256, disable_thinking=True))
+E       TypeError: test_actual_workflow_compilation_respects_injected_flags.<locals>.Registry.get() got an unexpected keyword argument 'max_tokens'
+
+backend/infrastructure/tools/factory.py:35: TypeError
+=============================== warnings summary ===============================
+../../../../../opt/anaconda3/lib/python3.13/site-packages/_pytest/config/__init__.py:1441
+  /opt/anaconda3/lib/python3.13/site-packages/_pytest/config/__init__.py:1441: PytestConfigWarning: Unknown config option: asyncio_mode
+  
+    self._warn_or_fail_if_strict(f"Unknown config option: {key}\n")
+
+../../../../../opt/anaconda3/lib/python3.13/site-packages/fastapi/testclient.py:1
+  /opt/anaconda3/lib/python3.13/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+tests/infrastructure/ai/test_sdk_retry_control.py:153
+  /Users/houdengke/Downloads/develop/sib_ckg/tests/infrastructure/ai/test_sdk_retry_control.py:153: PytestUnknownMarkWarning: Unknown pytest.mark.asyncio - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    @pytest.mark.asyncio
+
+../../../../../opt/anaconda3/lib/python3.13/site-packages/pandas/core/computation/expressions.py:23
+  /opt/anaconda3/lib/python3.13/site-packages/pandas/core/computation/expressions.py:23: UserWarning: Pandas requires version '2.10.2' or newer of 'numexpr' (version '2.10.1' currently installed).
+    from pandas.core.computation.check import NUMEXPR_INSTALLED
+
+tests/infrastructure/integrations/test_mcp.py:135
+  /Users/houdengke/Downloads/develop/sib_ckg/tests/infrastructure/integrations/test_mcp.py:135: PytestUnknownMarkWarning: Unknown pytest.mark.asyncio - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    @pytest.mark.asyncio
+
+tests/infrastructure/integrations/test_mcp.py:182
+  /Users/houdengke/Downloads/develop/sib_ckg/tests/infrastructure/integrations/test_mcp.py:182: PytestUnknownMarkWarning: Unknown pytest.mark.asyncio - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    @pytest.mark.asyncio
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/infrastructure/eval/test_workflow_protocol.py::test_actual_workflow_compilation_respects_injected_flags
+1 failed, 2994 passed, 14 skipped, 6 warnings in 82.39s (0:01:22)
+Failed to send compressed multipart ingest: Connection error caused failure to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. Please confirm your internet connection. ConnectTimeout(MaxRetryError("HTTPSConnectionPool(host='api.smith.langchain.com', port=443): Max retries exceeded with url: /runs/multipart (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.smith.langchain.com', port=443) at 0x7007afd590>, 'Connection to api.smith.langchain.com timed out. (connect timeout=3)'))"))
+Content-Length: 5817
+API Key: lsv2_********************************************83trace=01a27a16-7083-70a2-8b77-7e908c6c3cd8,id=01a27a16-7083-70a2-8b77-7e908c6c3cd8; trace=01a27a16-7083-70a2-8b77-7e908c6c3cd8,id=01a27a16-7084-7492-a805-6fc0f9fd9593; trace=01a27a16-7083-70a2-8b77-7e908c6c3cd8,id=01a27a16-7084-7492-a805-6fc0f9fd9593; trace=01a27a16-7083-70a2-8b77-7e908c6c3cd8,id=01a27a16-7084-7492-a805-6fd5b5e1fcc6; trace=01a27a16-7083-70a2-8b77-7e908c6c3cd8,id=01a27a16-7084-7492-a805-6fd5b5e1fcc6; trace=01a27a16-7083-70a2-8b77-7e908c6c3cd8,id=01a27a16-7084-7492-a805-6fe8e81c4357; trace=01a27a16-7083-70a2-8b77-7e908c6c3cd8,id=01a27a16-7084-7492-a805-6fe8e81c4357; trace=01a27a16-7083-70a2-8b77-7e908c6c3cd8,id=01a27a16-7085-7a42-a926-19e0aa943531; trace=01a27a16-7083-70a2-8b77-7e908c6c3cd8,id=01a27a16-7085-7a42-a926-19e0aa943531; trace=01a27a16-7083-70a2-8b77-7e908c6c3cd8,id=01a27a16-7085-7a42-a926-19fdf4f833c4; trace=01a27a16-7083-70a2-8b77-7e908c6c3cd8,id=01a27a16-7085-7a42-a926-19fdf4f833c4; trace=01a27a16-7083-70a2-8b77-7e908c6c3cd8,id=01a27a16-7085-7a42-a926-1a0456dda2cb; trace=01a27a16-7083-70a2-8b77-7e908c6c3cd8,id=01a27a16-7085-7a42-a926-1a0456dda2cb; trace=01a27a16-7083-70a2-8b77-7e908c6c3cd8,id=01a27a16-7085-7a42-a926-1a19f3ffd581; trace=01a27a16-7083-70a2-8b77-7e908c6c3cd8,id=01a27a16-7085-7a42-a926-1a19f3ffd581; trace=01a27a16-7083-70a2-8b77-7e908c6c3cd8,id=01a27a16-7086-76d2-926a-5c540ef7fbe7; trace=01a27a16-7083-70a2-8b77-7e908c6c3cd8,id=01a27a16-7086-76d2-926a-5c540ef7fbe7; trace=01a27a16-7083-70a2-8b77-7e908c6c3cd8,id=01a27a16-7086-76d2-926a-5c6bce7f936b; trace=01a27a16-7083-70a2-8b77-7e908c6c3cd8,id=01a27a16-7086-76d2-926a-5c6bce7f936b; trace=01a27a16-7083-70a2-8b77-7e908c6c3cd8,id=01a27a16-7083-70a2-8b77-7e908c6c3cd8; trace=01a27a16-709b-7642-acb5-3de2fd0ebf88,id=01a27a16-709b-7642-acb5-3de2fd0ebf88; trace=01a27a16-709b-7642-acb5-3de2fd0ebf88,id=01a27a16-709b-7642-acb5-3df0b40fd8b3; trace=01a27a16-709b-7642-acb5-3de2fd0ebf88,id=01a27a16-709b-7642-acb5-3df0b40fd8b3; trace=01a27a16-709b-7642-acb5-3de2fd0ebf88,id=01a27a16-709c-7571-ad35-d812df7f029f; trace=01a27a16-709b-7642-acb5-3de2fd0ebf88,id=01a27a16-709c-7571-ad35-d812df7f029f; trace=01a27a16-709b-7642-acb5-3de2fd0ebf88,id=01a27a16-709c-7571-ad35-d821496aa8d5; trace=01a27a16-709b-7642-acb5-3de2fd0ebf88,id=01a27a16-709c-7571-ad35-d821496aa8d5; trace=01a27a16-709b-7642-acb5-3de2fd0ebf88,id=01a27a16-709c-7571-ad35-d83f29b68d24; trace=01a27a16-709b-7642-acb5-3de2fd0ebf88,id=01a27a16-709c-7571-ad35-d83f29b68d24; trace=01a27a16-709b-7642-acb5-3de2fd0ebf88,id=01a27a16-709d-7d81-8ace-2195bc91e06b; trace=01a27a16-709b-7642-acb5-3de2fd0ebf88,id=01a27a16-709d-7d81-8ace-2195bc91e06b; trace=01a27a16-709b-7642-acb5-3de2fd0ebf88,id=01a27a16-709d-7d81-8ace-21af606d8010; trace=01a27a16-709b-7642-acb5-3de2fd0ebf88,id=01a27a16-709d-7d81-8ace-21af606d8010; trace=01a27a16-709b-7642-acb5-3de2fd0ebf88,id=01a27a16-709d-7d81-8ace-21bb0531243a; trace=01a27a16-709b-7642-acb5-3de2fd0ebf88,id=01a27a16-709d-7d81-8ace-21bb0531243a; trace=01a27a16-709b-7642-acb5-3de2fd0ebf88,id=01a27a16-709e-7092-9d1f-dc154da31d46; trace=01a27a16-709b-7642-acb5-3de2fd0ebf88,id=01a27a16-709e-7092-9d1f-dc154da31d46; trace=01a27a16-709b-7642-acb5-3de2fd0ebf88,id=01a27a16-709e-7092-9d1f-dc27f6c60c28; trace=01a27a16-709b-7642-acb5-3de2fd0ebf88,id=01a27a16-709e-7092-9d1f-dc27f6c60c28; trace=01a27a16-709b-7642-acb5-3de2fd0ebf88,id=01a27a16-709b-7642-acb5-3de2fd0ebf88
+make: *** [test] Error 1

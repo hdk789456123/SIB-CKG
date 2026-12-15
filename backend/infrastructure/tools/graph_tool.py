@@ -68,6 +68,100 @@ _BY_FAMILY = re.compile(
     r"各(?:个)?(?:材料)?(?:家族|体系)|按(?:材料)?(?:家族|体系)|\b(?:per|by|each|all)\s+(?:material\s+)?famil(?:y|ies)\b|\bfamily\s+statistics\b",
     re.IGNORECASE,
 )
+_SOURCE_LOOKUP = re.compile(
+    r'^In\s+(?:the paper titled\s+)?[“\"](?P<title>[^”\"]+)[”\"],\s*'
+    r'(?P<request>.+?)\?$', re.IGNORECASE,
+)
+_SAMPLE_LOOKUP = re.compile(
+    r'(?:what specific capacity|what capacity|what capacity retention|what average voltage|'
+    r'what is the absolute difference in reported specific capacity)\s+'
+    r'(?:is reported )?for\s+(?:the sample\s+|sample\s+)?(?P<sample>.+?)\s+'
+    r'(?P<conditions>at\s+.+|between the measurement\s+.+)', re.IGNORECASE,
+)
+_TEMPERATURE = re.compile(rf'({_NUM})\s*°C\b')
+
+
+def source_record_fallback(question: str) -> tuple[str, dict[str, object]] | None:
+    """Represent one source/sample request without importing benchmark IDs or answers.
+
+    Only the explicit numeric-condition grammar is accepted. A missing graph condition
+    is not a wildcard. Comparisons return the two source measurements, not an
+    unattested derived value. Sequence words (e.g. returning) remain unsupported.
+    """
+    # The evaluator appends an output contract after the actual question. Never parse
+    # units/numbers in that contract as requested experimental conditions.
+    text = normalize_scientific_text(question.split('\n', 1)[0], case_sensitive_units=True)
+    # Descriptive sentences after '?' may themselves impose an unsupported scope.
+    parts = text.split('?', 1)
+    if len(parts) != 2:
+        return None
+    tail = parts[1].strip()
+    if tail and tail != 'Compare the two reported measurements; do not infer a causal effect.':
+        return None
+    source = _SOURCE_LOOKUP.fullmatch(parts[0] + '?')
+    if not source:
+        return None
+    request = _SAMPLE_LOOKUP.fullmatch(source['request'])
+    if not request:
+        return None
+    sample = request['sample'].strip()
+    if not sample or re.search(r'\b(?:except|excluding|without|under|above|at|for)\b', sample, re.I):
+        return None
+    prop = next((name for name, pattern in _PROPERTY_HINTS if pattern.search(source['request'])), None)
+    if prop is None:
+        return None
+    condition_text = request['conditions']
+    if condition_text.startswith('between the measurement '):
+        clauses = condition_text[len('between the measurement '):].split(' and the measurement ')
+        if len(clauses) != 2:
+            return None
+    else:
+        clauses = [condition_text]
+    parsed = []
+    keys = ('c_rate', 'current_density_mA_g', 'voltage_low_V', 'voltage_high_V', 'cycle_number', 'temperature_C')
+    for clause in clauses:
+        parameters: dict[str, object] = dict.fromkeys(keys)
+        residual = clause
+        try:
+            for pattern, field in ((_TEMPERATURE, 'temperature_C'), (_RATE, 'c_rate'),
+                                   (_DENSITY, 'current_density_mA_g'), (_CYCLES, 'cycle_number')):
+                matches = list(pattern.finditer(residual))
+                if len(matches) > 1:
+                    return None
+                if matches:
+                    match = matches[0]
+                    if field in {'c_rate', 'current_density_mA_g'} and match[2] != {'c_rate': 'C', 'current_density_mA_g': 'mA/g'}[field]:
+                        return None
+                    value = _finite_number(match[1], nonnegative=field != 'temperature_C')
+                    if field == 'cycle_number':
+                        if value != int(value) or value > 2**63 - 1:
+                            return None
+                        value = int(value)
+                    parameters[field] = value
+                    residual = residual[:match.start()] + ' ' + residual[match.end():]
+            windows = list(_WINDOW.finditer(residual))
+            if len(windows) > 1:
+                return None
+            if windows:
+                match = windows[0]
+                if any(unit != 'V' for unit in (match[2], match[4]) if unit is not None):
+                    return None
+                low, high = (_finite_number(match[i], nonnegative=True) for i in (1, 3))
+                if low >= high:
+                    return None
+                parameters.update(voltage_low_V=low, voltage_high_V=high)
+                residual = residual[:match.start()] + ' ' + residual[match.end():]
+        except UnsupportedTemplateQuery:
+            return None
+        residual = re.sub(r'\b(?:at|between|and|after)\b|[\s,()]', '', residual, flags=re.I)
+        if residual or not any(v is not None for v in parameters.values()):
+            return None
+        parsed.append(parameters)
+    title = source['title'].lower()
+    return 'source_record_lookup', render_parameters(
+        'source_record_lookup', property=prop, sample=sample.replace(' ', '').lower(),
+        paper_title=title, conditions=parsed,
+    )
 
 
 def statistics_fallback(text: str) -> tuple[str, dict[str, object]]:
@@ -168,6 +262,9 @@ def template_fallback(question: str) -> tuple[str, dict[str, object]]:
     to a broad top-materials query for those would silently change the question.
     """
     text = normalize_scientific_text(question, case_sensitive_units=True)
+    lookup = source_record_fallback(question)
+    if lookup is not None:
+        return lookup
     if requests_graph_statistics(text):
         return statistics_fallback(text)
     if _UNSUPPORTED.search(text) or re.search(r"(?<![A-Za-z])(?:Na|Li)[A-Za-z0-9()./·+-]*\d", text):
@@ -328,6 +425,12 @@ class GraphQueryTool:
         self._reader = reader
 
     def query(self, question: str) -> GraphQueryResult:
+        lookup = source_record_fallback(question)
+        if lookup is not None:
+            name, parameters = lookup
+            guarded = guard_cypher(TEMPLATES[name].cypher, trusted_parameters=True)
+            rows = self._reader.read(guarded.cypher, parameters)
+            return GraphQueryResult('ok' if rows else 'empty', rows, guarded.cypher, f'template:{name}')
         statistics = requests_graph_statistics(question)
         if statistics:
             try:

@@ -349,7 +349,7 @@ def test_actual_workflow_compilation_respects_injected_flags(
         def is_configured(self, role):
             return True
 
-        def get(self, role):
+        def get(self, role, **options):
             return object()
 
     monkeypatch.setattr(

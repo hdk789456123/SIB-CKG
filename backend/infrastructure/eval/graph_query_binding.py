@@ -269,7 +269,12 @@ class BoundGraphQueryTool:
             result = self._delegate.query(question)
             attestation = self._attestor.verify(result.rows)
             result.aggregate_attestations = attestation.get("aggregates", [])
-            trace.update(status="verified", method=result.method, **attestation)
+            trace.update(
+                status="verified" if result.rows else result.status,
+                query_status=result.status, graph_hit=bool(result.rows),
+                method=result.method, measurement_ids=[row.get('measurement_id') for row in result.rows],
+                **attestation,
+            )
             return result
         except Exception as error:
             trace.update(status="failed", error_type=type(error).__name__)

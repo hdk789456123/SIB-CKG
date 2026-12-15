@@ -1,0 +1,413 @@
+{
+  "schema": "r5_batch2_execution_protocol_v3",
+  "date": "2026-12-15",
+  "supersedes": {
+    "file": "execution_protocol_v2.json",
+    "sha256": "8ecf88f31fa423bfa317a5d045033ff0c2b87a9e08415abd250278cce5f3ddb2",
+    "historical_file_unchanged": true
+  },
+  "main_comparisons": [
+    {
+      "name": "s0_plan",
+      "kind": "simple",
+      "protocol": "simple.json",
+      "option": "--system",
+      "split": "test",
+      "group": "main",
+      "benchmark": "data/benchmark/v2/test.jsonl",
+      "benchmark_sha256": "a1394c02fac143f992a260f618e28b40cc1b39f5944f7fe8af8aa8c10055ae49",
+      "review": "data/benchmark/v2/test.review.json",
+      "items": 95,
+      "required_reporting_flags": [
+        "--qualitative-mechanism"
+      ],
+      "generation_authorized": false
+    },
+    {
+      "name": "s1",
+      "kind": "simple",
+      "protocol": "simple.json",
+      "option": "--system",
+      "split": "test",
+      "group": "main",
+      "benchmark": "data/benchmark/v2/test.jsonl",
+      "benchmark_sha256": "a1394c02fac143f992a260f618e28b40cc1b39f5944f7fe8af8aa8c10055ae49",
+      "review": "data/benchmark/v2/test.review.json",
+      "items": 95,
+      "required_reporting_flags": [
+        "--qualitative-mechanism"
+      ],
+      "generation_authorized": false
+    },
+    {
+      "name": "s2",
+      "kind": "historical",
+      "protocol": "s2.json",
+      "option": null,
+      "split": "test",
+      "group": "main",
+      "benchmark": "data/benchmark/v2/test.jsonl",
+      "benchmark_sha256": "a1394c02fac143f992a260f618e28b40cc1b39f5944f7fe8af8aa8c10055ae49",
+      "review": "data/benchmark/v2/test.review.json",
+      "items": 95,
+      "required_reporting_flags": [
+        "--qualitative-mechanism"
+      ],
+      "generation_authorized": false
+    },
+    {
+      "name": "s3",
+      "kind": "workflow",
+      "protocol": "common.json",
+      "option": "--recipe",
+      "split": "test",
+      "group": "main",
+      "benchmark": "data/benchmark/v2/test.jsonl",
+      "benchmark_sha256": "a1394c02fac143f992a260f618e28b40cc1b39f5944f7fe8af8aa8c10055ae49",
+      "review": "data/benchmark/v2/test.review.json",
+      "items": 95,
+      "required_reporting_flags": [
+        "--qualitative-mechanism"
+      ],
+      "generation_authorized": false
+    },
+    {
+      "name": "s4",
+      "kind": "workflow",
+      "protocol": "common.json",
+      "option": "--recipe",
+      "split": "test",
+      "group": "main",
+      "benchmark": "data/benchmark/v2/test.jsonl",
+      "benchmark_sha256": "a1394c02fac143f992a260f618e28b40cc1b39f5944f7fe8af8aa8c10055ae49",
+      "review": "data/benchmark/v2/test.review.json",
+      "items": 95,
+      "required_reporting_flags": [
+        "--qualitative-mechanism"
+      ],
+      "generation_authorized": false
+    }
+  ],
+  "dev_variants": [
+    {
+      "name": "s0_common",
+      "kind": "simple",
+      "protocol": "simple.json",
+      "option": "--system",
+      "split": "dev",
+      "group": "ablation_or_prompt_control",
+      "benchmark": "data/benchmark/v2/dev_ablation_19.jsonl",
+      "benchmark_sha256": "081eeaa9033eebb9f4f8ce089b4a3491b191726ce91e34d9e517ca29361bbc0b",
+      "review": "data/benchmark/v2/dev_ablation_19.review.json",
+      "items": 19,
+      "required_reporting_flags": [
+        "--qualitative-mechanism"
+      ],
+      "generation_authorized": false
+    },
+    {
+      "name": "no_judge",
+      "kind": "workflow",
+      "protocol": "common.json",
+      "option": "--recipe",
+      "split": "dev",
+      "group": "ablation_or_prompt_control",
+      "benchmark": "data/benchmark/v2/dev_ablation_19.jsonl",
+      "benchmark_sha256": "081eeaa9033eebb9f4f8ce089b4a3491b191726ce91e34d9e517ca29361bbc0b",
+      "review": "data/benchmark/v2/dev_ablation_19.review.json",
+      "items": 19,
+      "required_reporting_flags": [
+        "--qualitative-mechanism"
+      ],
+      "generation_authorized": false
+    },
+    {
+      "name": "no_rerank",
+      "kind": "workflow",
+      "protocol": "common.json",
+      "option": "--recipe",
+      "split": "dev",
+      "group": "ablation_or_prompt_control",
+      "benchmark": "data/benchmark/v2/dev_ablation_19.jsonl",
+      "benchmark_sha256": "081eeaa9033eebb9f4f8ce089b4a3491b191726ce91e34d9e517ca29361bbc0b",
+      "review": "data/benchmark/v2/dev_ablation_19.review.json",
+      "items": 19,
+      "required_reporting_flags": [
+        "--qualitative-mechanism"
+      ],
+      "generation_authorized": false
+    },
+    {
+      "name": "no_entity_linking",
+      "kind": "workflow",
+      "protocol": "unlinked.json",
+      "option": "--recipe",
+      "split": "dev",
+      "group": "ablation_or_prompt_control",
+      "benchmark": "data/benchmark/v2/dev_ablation_19.jsonl",
+      "benchmark_sha256": "081eeaa9033eebb9f4f8ce089b4a3491b191726ce91e34d9e517ca29361bbc0b",
+      "review": "data/benchmark/v2/dev_ablation_19.review.json",
+      "items": 19,
+      "required_reporting_flags": [
+        "--qualitative-mechanism"
+      ],
+      "generation_authorized": false
+    },
+    {
+      "name": "regex_data",
+      "kind": "workflow",
+      "protocol": "regex.json",
+      "option": "--recipe",
+      "split": "dev",
+      "group": "ablation_or_prompt_control",
+      "benchmark": "data/benchmark/v2/dev_ablation_19.jsonl",
+      "benchmark_sha256": "081eeaa9033eebb9f4f8ce089b4a3491b191726ce91e34d9e517ca29361bbc0b",
+      "review": "data/benchmark/v2/dev_ablation_19.review.json",
+      "items": 19,
+      "required_reporting_flags": [
+        "--qualitative-mechanism"
+      ],
+      "generation_authorized": false
+    },
+    {
+      "name": "hyde_on",
+      "kind": "workflow",
+      "protocol": "common.json",
+      "option": "--recipe",
+      "split": "dev",
+      "group": "ablation_or_prompt_control",
+      "benchmark": "data/benchmark/v2/dev_ablation_19.jsonl",
+      "benchmark_sha256": "081eeaa9033eebb9f4f8ce089b4a3491b191726ce91e34d9e517ca29361bbc0b",
+      "review": "data/benchmark/v2/dev_ablation_19.review.json",
+      "items": 19,
+      "required_reporting_flags": [
+        "--qualitative-mechanism"
+      ],
+      "generation_authorized": false
+    },
+    {
+      "name": "no_sparse",
+      "kind": "workflow",
+      "protocol": "common.json",
+      "option": "--recipe",
+      "split": "dev",
+      "group": "ablation_or_prompt_control",
+      "benchmark": "data/benchmark/v2/dev_ablation_19.jsonl",
+      "benchmark_sha256": "081eeaa9033eebb9f4f8ce089b4a3491b191726ce91e34d9e517ca29361bbc0b",
+      "review": "data/benchmark/v2/dev_ablation_19.review.json",
+      "items": 19,
+      "required_reporting_flags": [
+        "--qualitative-mechanism"
+      ],
+      "generation_authorized": false
+    },
+    {
+      "name": "no_rewrite",
+      "kind": "workflow",
+      "protocol": "common.json",
+      "option": "--recipe",
+      "split": "dev",
+      "group": "ablation_or_prompt_control",
+      "benchmark": "data/benchmark/v2/dev_ablation_19.jsonl",
+      "benchmark_sha256": "081eeaa9033eebb9f4f8ce089b4a3491b191726ce91e34d9e517ca29361bbc0b",
+      "review": "data/benchmark/v2/dev_ablation_19.review.json",
+      "items": 19,
+      "required_reporting_flags": [
+        "--qualitative-mechanism"
+      ],
+      "generation_authorized": false
+    }
+  ],
+  "dev_reference": {
+    "name": "s4",
+    "kind": "workflow",
+    "protocol": "common.json",
+    "option": "--recipe",
+    "split": "dev",
+    "group": "paired_reference",
+    "benchmark": "data/benchmark/v2/dev_ablation_19.jsonl",
+    "benchmark_sha256": "081eeaa9033eebb9f4f8ce089b4a3491b191726ce91e34d9e517ca29361bbc0b",
+    "review": "data/benchmark/v2/dev_ablation_19.review.json",
+    "items": 19,
+    "required_reporting_flags": [
+      "--qualitative-mechanism"
+    ],
+    "generation_authorized": false
+  },
+  "eighth_variant": "S0 common is the original supplementary prompt control; other seven are feature/data ablations.",
+  "planned_executions": {
+    "main": 475,
+    "dev_variants": 152,
+    "dev_reference": 19,
+    "total": 646,
+    "old_total": 736,
+    "reduction": 90
+  },
+  "same_configuration_reuse": "Retest may be reused only after all resource, code, scoring, prompt and question bindings match; no silent mix or reruns to select better answers.",
+  "sensitivity_scopes": {
+    "test": {
+      "executed": 95,
+      "exclude_ambiguity": 78,
+      "quantitative": 92,
+      "quantitative_exclude_ambiguity": 75
+    },
+    "dev": {
+      "executed": 19,
+      "exclude_ambiguity": 18,
+      "quantitative": 18,
+      "quantitative_exclude_ambiguity": 17
+    }
+  },
+  "mechanism": {
+    "disposition": "保留原值",
+    "reason": "Only three test cases: qualitative display, no quality ratios or significance. Frozen questions and rubric unchanged.",
+    "test_case_ids": [
+      "C004",
+      "C005",
+      "C006"
+    ],
+    "dev_case_ids": [
+      "C001",
+      "C002",
+      "C003"
+    ],
+    "reporting": "qualitative_only",
+    "report_accuracy": false,
+    "include_in_any_quality_rate": false,
+    "include_in_cost_latency": true,
+    "thesis_note": "机理类仅3个test案例，按定性案例展示，不报告比率，不纳入总体质量率分母。"
+  },
+  "statistics": {
+    "unit": "same question, same order and scoring contract",
+    "binary_significance": "two-sided exact McNemar",
+    "binary_output": [
+      "paired_n",
+      "only_a",
+      "only_b",
+      "discordant",
+      "p_value"
+    ],
+    "independent_proportion_comparison": false,
+    "difference_interval": "paired question bootstrap",
+    "main_prespecified_pairs": [
+      [
+        "s0_plan",
+        "s4"
+      ],
+      [
+        "s1",
+        "s4"
+      ],
+      [
+        "s2",
+        "s4"
+      ],
+      [
+        "s3",
+        "s4"
+      ]
+    ],
+    "dev_prespecified_pairs": [
+      [
+        "s0_common",
+        "s4"
+      ],
+      [
+        "no_judge",
+        "s4"
+      ],
+      [
+        "no_rerank",
+        "s4"
+      ],
+      [
+        "no_entity_linking",
+        "s4"
+      ],
+      [
+        "regex_data",
+        "s4"
+      ],
+      [
+        "hyde_on",
+        "s4"
+      ],
+      [
+        "no_sparse",
+        "s4"
+      ],
+      [
+        "no_rewrite",
+        "s4"
+      ]
+    ],
+    "multiplicity": "Holm within four main contrasts and separately eight dev contrasts; report raw and adjusted p",
+    "mechanism_excluded": true,
+    "errors": "failures count as non-success; never discard failed pairs"
+  },
+  "full_run_authorized": false,
+  "current_authorization": "repair and same ten dev item retest only",
+  "frozen_question_changes": 0,
+  "rubric_changes": 0,
+  "historical_R2_test_runs": 0,
+  "gpu_training": false,
+  "planned_tables": [
+    "main_results.csv",
+    "ablation_results.csv",
+    "cost_latency.csv"
+  ],
+  "error_analysis_minimum": 30,
+  "protocol_files_sha256": {
+    "outputs/eval/r5/batch2-20261215/protocols/common.json": "5c04c9ab93e1d76c4c444289785053878d79a2df2c5da0d2e3f1834212bd7c50",
+    "outputs/eval/r5/batch2-20261215/protocols/regex.json": "b81f1cf6094435e34b18a1d05c342d03dc219abe784ba355f4f51c8b65828257",
+    "outputs/eval/r5/batch2-20261215/protocols/s2.json": "b31479e7f092c281d1457fa4af67bd4623048a0f2b9e2c8268de499d51f6b3d0",
+    "outputs/eval/r5/batch2-20261215/protocols/simple.json": "52e751c05030ed00f2798ec069216a9a7dd1eea376767ad5945c02d527cff403",
+    "outputs/eval/r5/batch2-20261215/protocols/unlinked.json": "cdec538abce49525c240b95a01f265b45dace124abee211898db6353e09da770"
+  },
+  "historical_vendor_billed_total_CNY": null,
+  "debug_contamination": {
+    "结论": "采纳",
+    "理由": "Exclude all ten dev items used in calibration/debugging; keep frozen dev29 byte-identical.",
+    "source": "data/benchmark/v2/dev.jsonl",
+    "source_sha256": "35ac088890c0f09c7670b1eda0e0c643cac9e0d6039b68318a3197a9637f67eb",
+    "excluded_debug_ids": [
+      "A007",
+      "A013",
+      "B004",
+      "B013",
+      "C001",
+      "C002",
+      "D001",
+      "D002",
+      "E012",
+      "E013"
+    ],
+    "derived_sha256": "081eeaa9033eebb9f4f8ce089b4a3491b191726ce91e34d9e517ca29361bbc0b",
+    "remaining_ids": [
+      "A015",
+      "A017",
+      "A023",
+      "A025",
+      "A037",
+      "A045",
+      "A056",
+      "A057",
+      "B014",
+      "C003",
+      "D003",
+      "D004",
+      "D005",
+      "D006",
+      "D007",
+      "D008",
+      "D009",
+      "D010",
+      "E018"
+    ],
+    "source_rows_preserved_verbatim": true,
+    "ai_review_register": "AI-R5-004",
+    "human_review_completed": false
+  },
+  "budget_cap_CNY": 139,
+  "authorization_scope": "same original 10 dev questions only; full main/ablation execution requires user authorization"
+}

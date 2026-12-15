@@ -114,6 +114,25 @@ TEMPLATES: dict[str, QueryTemplate] = {
     template.name: template
     for template in (
         QueryTemplate(
+            "source_record_lookup",
+            "Source/sample/property lookup with exact requested conditions; unknown fields never match.",
+            "MATCH (m:Material)-[:HAS_MEASUREMENT]->(x:Measurement {property: $property}) "
+            "WHERE (toLower(replace(coalesce(x.material_mention, m.label), ' ', '')) = $sample "
+            "OR toLower(replace(m.label, ' ', '')) = $sample) "
+            "AND EXISTS { MATCH (x)-[:SUPPORTED_BY]->(:Evidence)-[:FROM]->(pub:Publication) "
+            "WHERE toLower(replace(replace(replace(pub.title, '‐', '-'), '−', '-'), '–', '-')) = $paper_title } "
+            "AND any(condition IN $conditions WHERE "
+            "(condition.c_rate IS NULL OR x.c_rate = condition.c_rate) "
+            "AND (condition.current_density_mA_g IS NULL OR x.current_density_mA_g = condition.current_density_mA_g) "
+            "AND (condition.voltage_low_V IS NULL OR x.voltage_low_V = condition.voltage_low_V) "
+            "AND (condition.voltage_high_V IS NULL OR x.voltage_high_V = condition.voltage_high_V) "
+            "AND (condition.cycle_number IS NULL OR x.cycle_number = condition.cycle_number) "
+            "AND (condition.temperature_C IS NULL OR x.temperature_C = condition.temperature_C)) "
+            + MEASUREMENT_RETURN_EVIDENCE
+            + " ORDER BY measurement_id LIMIT 200",
+            ("property", "sample", "paper_title", "conditions"),
+        ),
+        QueryTemplate(
             "measurements_of_material",
             "All measurements of one material (by canonical composition or label).",
             "MATCH (m:Material)-[:HAS_MEASUREMENT]->(x:Measurement) "

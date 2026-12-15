@@ -1,0 +1,251 @@
+{
+  "question_sha256": "12ffcfd8be1a43c955b3e5c39125fab2a721ce3cf53054f2900011ca88c9b2bc",
+  "status": "completed",
+  "raw_answer_not_yet_scored": "## Material context\n- **Cathode family:** O3-type layered transition-metal oxide for sodium-ion batteries.\n- **Material:** NaNi₀.₃₃Fe₀.₃₃Mn₀.₃₃O₂ (NFM), surface-modified with a cross-linked polymer (CLP) layer applied by a **straightforward wet-chemical method**; the best-performing variant is denoted **NFM@CLP1** [[paper:P0147]] (p. 1 abstract; p. 2; p. 9).\n- **Problem addressed:** rapid capacity fade caused by **instability of the interface structure** of O3-type cathodes [[paper:P0147]] (p. 1).\n\n## 1. Interfacial stabilization mechanism\n- **Physical barrier / contact isolation:** the CLP layer acts as an \"efficient physical barrier,\" preventing **direct contact between the cathode particles and the electrolyte**, thereby suppressing parasitic side reactions and **protecting the cathode–electrolyte interphase (CEI) film during cycling** [[paper:P0147]] (p. 2).\n- **CEI chemical stabilization (XPS evidence):** XPS analysis shows the coating **inhibits decomposition of the CEI membrane during cycling**, yielding a substantially more stable electrode interface [[paper:P0147]] (p. 1, abstract).\n- **Design rationale borrowed from polymer electrolyte membranes:** CLPs are established PEM materials in solid-state Li batteries, chosen for **thermal stability, interfacial compatibility, cycling stability and safety** — i.e., a compliant, chemically compatible interphase rather than a rigid inorganic shell [[paper:P0147]] (p. 2).\n\n## 2. Sodium-transport mechanism\n- **Oxygen-containing functionality as the Na⁺-active motif:** the abstract attributes the kinetic benefit to the coating's **oxygen-containing groups** (the retrieved abstract text is truncated at \"Moreover, the oxygen-containing…\"), i.e., polar O sites in the cross-linked network that interact with Na⁺ [[paper:P0147]] (p. 1).\n- **Promoted salt/solvent dissociation and transfer:** the authors state the coating **facilitates dissociation of Na⁺ from the electrolyte** and its **more efficient intercalation into the electrode material**, which they explicitly link to the **enhanced rate capability of NFM@CLP1** [[paper:P0147]] (p. 9).\n- **Net claim:** the CLP coating improves rate performance by **optimizing Na⁺ kinetics** at the interface, not merely by passivating the surface — a dual \"protect + conduct\" role [[paper:P0147]] (p. 9).\n\n## Evidence trace\n| Claim | Source locator |\n|---|---|\n| O3-NFM, interface-instability problem, XPS-verified CEI protection, oxygen-containing groups | [[paper:P0147]] p. 1 (abstract) |\n| Wet-chemical CLP coating; physical barrier; CEI protection; PEM-derived rationale | [[paper:P0147]] p. 2 |\n| Na⁺ dissociation from electrolyte → faster intercalation → rate capability of NFM@CLP1 | [[paper:P0147]] p. 9 |\n\n## Limits of the retrieved evidence\n- The retrieved excerpts contain **no quantitative electrochemical values** (capacity, retention, rate currents, D_Na⁺, EIS/activation energies) and **no figure/table identifiers**, so the magnitude of the improvement cannot be stated here.\n- The **specific oxygen functional groups** (e.g., C=O / C–O–C) and the exact coordination/desolvation pathway are **cut off in the retrieved abstract**; the mechanistic wording above is limited to what the excerpts explicitly state.\n- Related but distinct coating chemistries on the same NFM family — ALD Al₂O₃ [[paper:P1022]], sodium-conducting ammonium phosphomolybdate [[paper:P0984]], and residual-alkali→NaF conversion [[paper:P1624]] — are **background only** and should not be substituted for the CLP mechanism.",
+  "answer_sha256": "bb081615ac7a4f71c7a92167e3d5f511c115684289ff55ce0186dac7190803ca",
+  "cited_papers": [
+    "P0147",
+    "P0984",
+    "P1022",
+    "P1624"
+  ],
+  "available_papers": [
+    "P0147",
+    "P0984",
+    "P1022",
+    "P1624"
+  ],
+  "cited_graph_aggregates": [],
+  "available_graph_aggregates": [],
+  "workflow_traces": [
+    {
+      "name": "planner",
+      "detail": "task_type=fact_qa, focus=mechanism discussion sections,interfacial characterization data,ionic conductivity analysis",
+      "status": "completed"
+    },
+    {
+      "name": "retrieve",
+      "detail": "mode=default, documents=7",
+      "status": "completed"
+    },
+    {
+      "name": "evidence_gate",
+      "detail": "mode=local_grounded, local=sufficient, external=skipped, run_mcp=False",
+      "status": "completed"
+    },
+    {
+      "name": "mcp",
+      "detail": "skipped=policy, focus=mechanism discussion sections,interfacial characterization data,ionic conductivity analysis, evidence_policy_run=False",
+      "status": "completed"
+    },
+    {
+      "name": "answer",
+      "detail": "result_keys=answer,evidence_policy",
+      "status": "completed"
+    },
+    {
+      "name": "verify",
+      "detail": "phase=initial, judge_mode=llm_judge, confidence=1.0",
+      "status": "completed"
+    }
+  ],
+  "elapsed_seconds": 39.197710208944045,
+  "degradations": [],
+  "retrievals": [
+    {
+      "query_sha256": "12ffcfd8be1a43c955b3e5c39125fab2a721ce3cf53054f2900011ca88c9b2bc",
+      "documents": [
+        {
+          "chunk_id": "retrieval:2e127156f860d5dee879ca697f3be874cf15f9d60400ec823c6e37850543aa95",
+          "paper_id": "P1022",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.7692
+        },
+        {
+          "chunk_id": "retrieval:4fba399a20816f604b7576aacd45bcdf7c5ae5ae11ebc10d83f1dcf2b63d2492",
+          "paper_id": "P0147",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.5983
+        },
+        {
+          "chunk_id": "retrieval:0c5358e4df2e21dcad9648c8a9f0cd54635db217016f73574ab2bd2d53241680",
+          "paper_id": "P0147",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.527
+        },
+        {
+          "chunk_id": "retrieval:08b1557104ca70b2b74ea1637495ac7782aa33ccb4bb523a8ede3d9dd70d8763",
+          "paper_id": "P0984",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.5177
+        },
+        {
+          "chunk_id": "retrieval:0cb5770ea6d08932a2e9bf6d3cf11ec4c8925a1650e50c67689bcfb4dfc05fef",
+          "paper_id": "P1624",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.4706
+        },
+        {
+          "chunk_id": "retrieval:f98a58ae53d4811d7d60f778c422a0c0798bd5453e9af54484eca75b7aca55db",
+          "paper_id": "P0147",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.3106
+        },
+        {
+          "chunk_id": "retrieval:e14c4db6b9fe38c0f701db14cab871fa8d440c2435df9f2bd67259c68e76a42f",
+          "paper_id": "P0147",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.1389
+        }
+      ],
+      "graph_evidence": []
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "d0cca5fb2ea7d6bb9a6bd652ccee562bae092f01f4e25b4f5197a4f89ae6ee69",
+      "allowed_papers": [
+        "P0147",
+        "P0984",
+        "P1022",
+        "P1624"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P1022]]",
+          "source_name": "Interfacial chemistry regulation of Na(Ni1/3Fe1/3Mn1/3)O2 cathodes via atomic layer deposition for high-performance sodium-ion batteries",
+          "content_sha256": "197b187069ee8769706578dc48de954b42ad673320bf8f60c5e2e53389bb69a4"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P0147]]",
+          "source_name": "A Cross-Linked Polymer Coating Strategy to Enhance the Performance of NaNi0.33Fe0.33Mn0.33O2 Cathode for Sodium-Ion Batteries",
+          "content_sha256": "a7ba8e33ef0dc289ea868f224a30a3a89f895a6aa7eb95efbb6a49b4dbb5393f"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P0147]]",
+          "source_name": "A Cross-Linked Polymer Coating Strategy to Enhance the Performance of NaNi0.33Fe0.33Mn0.33O2 Cathode for Sodium-Ion Batteries",
+          "content_sha256": "28c81bab9f584cd382b789cb864bd9e6d7c666af0e6c825dec1f1881ce782b1e"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P0984]]",
+          "source_name": "In Situ Wet Coating of Ammonium Phosphomolybdate for",
+          "content_sha256": "752ea762741240fee298c8e4d47b4a322ac342f78a1b6977428455a5563210ea"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P1624]]",
+          "source_name": "Stabilizing Layered Oxide Cathodes Based on Universal Surface Residual Alkali Conversion Chemistry for Rechargeable Secondary Batteries",
+          "content_sha256": "0d582d38acabc13a903c1ecc0b660c72e58cd16b1d0d84355a974a600b5e33ca"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P0147]]",
+          "source_name": "A Cross-Linked Polymer Coating Strategy to Enhance the Performance of NaNi0.33Fe0.33Mn0.33O2 Cathode for Sodium-Ion Batteries",
+          "content_sha256": "2e17d969dbb44fec778684c0cbaeb73118a87a4aa52d865f7204437dd82f010e"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P0147]]",
+          "source_name": "A Cross-Linked Polymer Coating Strategy to Enhance the Performance of NaNi0.33Fe0.33Mn0.33O2 Cathode for Sodium-Ion Batteries",
+          "content_sha256": "f97efbdfba5f22cf7295b836b6ee10d771d3b790962705850a48cf57f0c441ae"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797345325.613806,
+      "messages_sha256": "9f5bb9361f572cee97f03371b48dbc4f987b3a521109c67453f22873bc9bf72e",
+      "input_tokens": 340,
+      "output_tokens": 169,
+      "total_tokens": 509,
+      "monetary_cost": null,
+      "output_text_chars": 534,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797345328.115653,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797345348.137299,
+      "messages_sha256": "148386492dd71f95ea054ac8bc9b332eb3e051d8f46d8043df311c5cc05465a5",
+      "input_tokens": 3376,
+      "output_tokens": 1375,
+      "total_tokens": 4751,
+      "monetary_cost": null,
+      "output_text_chars": 3531,
+      "finish_reason": "stop",
+      "reasoning_tokens": 448,
+      "error_chain_types": [],
+      "finished_unix": 1797345363.751016,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797345363.7777011,
+      "messages_sha256": "8cedd6942167e0642949910d4651fd37a3bf4ae6de8995bd8782fa6f52bf7c25",
+      "input_tokens": 2902,
+      "output_tokens": 32,
+      "total_tokens": 2934,
+      "monetary_cost": null,
+      "output_text_chars": 83,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797345364.787175,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 3,
+    "blocked_before_invoke": 0,
+    "returned": 3,
+    "failed_or_pending": 0,
+    "known_usage_n": 3,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 8194,
+    "total_tokens": 8194,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": 8194,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

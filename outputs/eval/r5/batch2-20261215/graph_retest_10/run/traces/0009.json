@@ -1,0 +1,317 @@
+{
+  "question_sha256": "639fa9a984bff3a3a098043b8a06f66266011c1f3d1de10abbb15207c4e1a80d",
+  "status": "completed",
+  "raw_answer_not_yet_scored": "## Answer\n\n**Publication:** *Structural and Electrochemical Sodium (De)intercalation Properties of Carbon‑Coated NASICON‑Na₃₊ᵧV₂₋ᵧMnᵧ(PO₄)₃ Cathodes for Na‑Ion Batteries* — paper_id **P058**, DOI: 10.1002/aesr.202200081 [[paper:P058]]\n\n### Material / cathode family\n- **Family:** NASICON‑type polyanion phosphate cathode (carbon‑coated Na₃₊ᵧV₂₋ᵧMnᵧ(PO₄)₃ series).\n- **Sample matching the query:** the Mn‑rich end member **γ = 1**, formula **Na₄VMn(PO₄)₃** (graph‑normalized composition Na₄MnV(PO₄)₃).\n\n### Key electrochemical value\n| Property | Value | Conditions (as recorded) |\n|---|---|---|\n| Capacity retention | **82 %** | 1C, 100 cycles |\n| Comparison sample γ = 0.75 | 90 % | 1C, 100 cycles |\n\n### Supporting evidence (verbatim)\n> \"Mn‑rich cathodes γ=0.75 and 1) exhibit noticeable capacity decay (90% and 82% of their initial capacities after 100 cycles, respectively)\"\n\nTrace: `paper_id=P058`; `evidence_id=Evidence:P058:5a83fc5017d6a55d`; `chunk_id=5a83fc5017d6a55d`; `source_line_number=4977`; `measurement_id=Measurement:source:55d7f9da…`; conditions `c_rate=1.0`, `cycle_number=100`; `grounding_status=pass` [[paper:P058]].\n\n### Caveats and disambiguation\n- **Voltage window (2.75–3.8 V):** the retrieved record stores only `c_rate=1.0` and `cycle_number=100`; the 2.75–3.8 V window is **not present in the supplied evidence fields**, so it is consistent with the query but not independently confirmed here. Verification would require the cycling figure/experimental section of P058.\n- **Not P050:** *Reaction mechanisms of NASICON‑type Na₄MnV(PO₄)₃/C* reports **87 %** retention at **0.1C, 2.5–3.8 V, 100 cycles** (\"which is 87 % of the original reversible capacity\") — same normalized composition but a different value, rate and voltage window, so it does not match the query [[paper:P050]].\n- **Not P077:** NVMP@C entries report 72.9 % (200 mA g⁻¹, 200 cycles), 91.5 % and 72.1 % (−40 °C), none matching 82 %/1C/100 cycles [[paper:P077]].",
+  "answer_sha256": "1e85e1dc0b0c516e258bae880f9e366be58b34c9d9f21a40f15604e4793d2205",
+  "cited_papers": [
+    "P050",
+    "P058",
+    "P077"
+  ],
+  "available_papers": [
+    "P050",
+    "P058",
+    "P077",
+    "P0898",
+    "P097",
+    "P1097",
+    "P1157",
+    "P1325",
+    "P1922",
+    "P2234"
+  ],
+  "cited_graph_aggregates": [],
+  "available_graph_aggregates": [],
+  "workflow_traces": [
+    {
+      "name": "planner",
+      "detail": "task_type=fact_qa, focus=capacity retention,gamma=1,1C rate,publication source",
+      "status": "completed"
+    },
+    {
+      "name": "retrieve",
+      "detail": "mode=default, documents=8",
+      "status": "completed"
+    },
+    {
+      "name": "evidence_gate",
+      "detail": "mode=local_grounded, local=sufficient, external=skipped, run_mcp=False",
+      "status": "completed"
+    },
+    {
+      "name": "mcp",
+      "detail": "skipped=policy, focus=capacity retention,gamma=1,1C rate,publication source, evidence_policy_run=False",
+      "status": "completed"
+    },
+    {
+      "name": "answer",
+      "detail": "result_keys=answer,evidence_policy",
+      "status": "completed"
+    },
+    {
+      "name": "verify",
+      "detail": "phase=initial, judge_mode=llm_judge, confidence=0.0",
+      "status": "completed"
+    }
+  ],
+  "elapsed_seconds": 27.625428792089224,
+  "degradations": [],
+  "retrievals": [
+    {
+      "query_sha256": "639fa9a984bff3a3a098043b8a06f66266011c1f3d1de10abbb15207c4e1a80d",
+      "documents": [
+        {
+          "chunk_id": "retrieval:56e13a4247b76330135622b44431b1b58550121f6189dfeec688bc560a3defd9",
+          "paper_id": "P1922",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.7873
+        },
+        {
+          "chunk_id": "retrieval:6ea08c6d39def46f6c2bc50f82799a2bf0a76997208cc10642a595a7de7c23a5",
+          "paper_id": "P1097",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.768
+        },
+        {
+          "chunk_id": "retrieval:bd6f285074726ecd50edf27f3ed4817f24794189c5fde2ec78c0c399d830189b",
+          "paper_id": "P0898",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.0953
+        },
+        {
+          "chunk_id": "figure-description-c8e684c5506ea1b970b69d99",
+          "paper_id": "P1157",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0806
+        },
+        {
+          "chunk_id": "figure-description-37d6f5a986d4c486dd44a245",
+          "paper_id": "P1157",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0796
+        },
+        {
+          "chunk_id": "retrieval:d5f9569ba7954e204e1e03069debbb94fff0e3e5d68f2b8fe93f4d6fa7ce8519",
+          "paper_id": "P1325",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.0633
+        },
+        {
+          "chunk_id": "figure-description-8ba914a291d620bc4952de2e",
+          "paper_id": "P097",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.02
+        },
+        {
+          "chunk_id": "figure-description-6523f3e8d38def6046fc08c5",
+          "paper_id": "P2234",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0129
+        }
+      ],
+      "graph_evidence": [
+        "Evidence:P050:77d3adc803b158a1",
+        "Evidence:P058:5a83fc5017d6a55d",
+        "Evidence:P077:c0200cba188c728c",
+        "Evidence:P077:6418e9666eb240bb",
+        "Evidence:P077:6418e9666eb240bb"
+      ]
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "747faf7f18aaa7fea26e398ab3c2131a627ff1a3d466a1dd395257688a906651",
+      "allowed_papers": [
+        "P050",
+        "P058",
+        "P077",
+        "P0898",
+        "P097",
+        "P1097",
+        "P1157",
+        "P1325",
+        "P1922",
+        "P2234"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P1922]]",
+          "source_name": "Trace Ti/Mg co-doped O3-type layered oxide cathodes with enhanced kinetics and stability for sodium-ion batteries",
+          "content_sha256": "d48b54ae41c2c883b76f35dbe6bddb1ed55b153f5ddf90939baadb1f24321fcd"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P1097]]",
+          "source_name": "Li/Cu synergistic stabilization surface in P2-type Mn-based layered oxides: inhibiting Jahn-Teller effect via regulating spin state for stable sodium-ion batteries",
+          "content_sha256": "4f2c952ca3f37c0160ec6f173bcf02504b0b2a72439c03cdd7b2c7f1dbc65c91"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P0898]]",
+          "source_name": "High-entropy layered oxides for sodium-ion cathodes: A review of entropy stabilization vs. electrochemical practicality",
+          "content_sha256": "99dd3eccd25a5755debf07b439c6263b08e49d48cd27dbc803c0a58d10de975d"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P1157]]",
+          "source_name": "Mg doping enhances the structural stability and Na⁺ transport kinetics of P2-type transition-metal oxide cathode materials",
+          "content_sha256": "f02e4cc34ead09f9d3d40c62864ee8eb3850c3988a04bea2a291196170d3fd0c"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P1157]]",
+          "source_name": "Mg doping enhances the structural stability and Na⁺ transport kinetics of P2-type transition-metal oxide cathode materials",
+          "content_sha256": "90eeecee79b6d0b841cf861a11b5bd4870a1a9e6d8c4fdc289ac577a7468024c"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P1325]]",
+          "source_name": "Optimization of the synthesis and modiﬁcation process of",
+          "content_sha256": "b66d87213d5da67bbd04fa36ea436ad03ae59e9f1c2a2ce88db10545418cb921"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P097]]",
+          "source_name": "In operando Synchrotron XRD/XAS Investigation of Sodium Insertion into the Prussian Blue Analogue Cathode Material Na1.32Mn[Fe(CN)6]0.83Â·z H2O",
+          "content_sha256": "5a34ace553d503f5d31ca36c59863e33c86e6f86e38fece623af5004e82a7958"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 8,
+          "publication_marker": "[[paper:P2234]]",
+          "source_name": "High voltage and superior cyclability of indium hexacyanoferrate cathodes for aqueous Na-ion batteries enabled by superconcentrated NaClO4 electrolytes",
+          "content_sha256": "bc3e1e5f95f05156eab92a0e95fe41a791f031447cda698ac7e5d2453a6c3fc9"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P050]]",
+          "source_name": "Reaction mechanisms of NASICON-type Na4MnV(PO4)3/C as a cathode for sodium-ion batteries",
+          "content_sha256": "8e858b79918b56715132c96e8b0f9bbe56746fd872820f586d4729472bc35ec9"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P058]]",
+          "source_name": "Structural and Electrochemical Sodium (De)intercalation Properties of Carbon‐Coated NASICON‐Na3+yV2−yMny(PO4)3 Cathodes for Na‐Ion Batteries",
+          "content_sha256": "264d147fb3b5f7b9e77d9120b69edaca27fb7303a0df8b3547b34e5ee6ecea3e"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P077]]",
+          "source_name": "Bimetal‐Substituted Polyanion Cathode for Sodium‐Ion Batteries: Less Vanadium and Boosted Low‐Temperature Kinetics",
+          "content_sha256": "afac618ad1e1a6256cc58a068dbbee791f34645ab5f4c2458c694b054e7bbeda"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P077]]",
+          "source_name": "Bimetal‐Substituted Polyanion Cathode for Sodium‐Ion Batteries: Less Vanadium and Boosted Low‐Temperature Kinetics",
+          "content_sha256": "d1698e8a2cb15699b4700d2ae3a49fe040de02bad00b62397dd9f2079f82d073"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P077]]",
+          "source_name": "Bimetal‐Substituted Polyanion Cathode for Sodium‐Ion Batteries: Less Vanadium and Boosted Low‐Temperature Kinetics",
+          "content_sha256": "c7166bacd3966a391b0a2826b2c2c7f622d94cf48b53c3ef3c40f15316b912db"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797345473.4482958,
+      "messages_sha256": "b4182e08b8de30303f0ec9a5de3cffea8bbb2feb9ffa2128ceedd1e1e71d2414",
+      "input_tokens": 321,
+      "output_tokens": 153,
+      "total_tokens": 474,
+      "monetary_cost": null,
+      "output_text_chars": 475,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797345475.209134,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797345490.6267562,
+      "messages_sha256": "5b623be7f7685349dc6c1a6f47716be5acffa31808e52141ec3a14237f0e9f20",
+      "input_tokens": 11385,
+      "output_tokens": 989,
+      "total_tokens": 12374,
+      "monetary_cost": null,
+      "output_text_chars": 1954,
+      "finish_reason": "stop",
+      "reasoning_tokens": 254,
+      "error_chain_types": [],
+      "finished_unix": 1797345500.021305,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797345500.033207,
+      "messages_sha256": "6fa51090222e2a72720f2f943464e2de30975620cebe70a44f57983ddb179fad",
+      "input_tokens": 2987,
+      "output_tokens": 44,
+      "total_tokens": 3031,
+      "monetary_cost": null,
+      "output_text_chars": 109,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797345501.04967,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 3,
+    "blocked_before_invoke": 0,
+    "returned": 3,
+    "failed_or_pending": 0,
+    "known_usage_n": 3,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 15879,
+    "total_tokens": 15879,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": 15879,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

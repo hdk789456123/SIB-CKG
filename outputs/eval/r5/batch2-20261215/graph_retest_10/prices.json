@@ -1,0 +1,28 @@
+{
+  "retrieved_date": "2026-12-15",
+  "currency": "CNY",
+  "unit": "per million tokens",
+  "billing_scope": "Beijing/global real-time public list rates; not invoice; no free quota, cache or promotional discount assumed",
+  "models": {
+    "qwen4-max": {
+      "input": 10,
+      "output": 30,
+      "source": "https://help.aliyun.com/zh/model-studio/qwen4-max"
+    },
+    "qwen3.8-flash": {
+      "input": 0.8,
+      "output": 2.7,
+      "source": "https://help.aliyun.com/zh/model-studio/qwen3-8-flash"
+    },
+    "deepseek-v4.1-flash": {
+      "busy_input": 2,
+      "busy_output": 8,
+      "idle_input": 1,
+      "idle_output": 4,
+      "idle_hours_Asia_Shanghai": "22:00-08:00 at response completion",
+      "source": "https://help.aliyun.com/zh/model-studio/deepseek-v4-1-flash"
+    }
+  },
+  "historical_vendor_billed_total": null,
+  "unknown_invoice_not_zero": true
+}

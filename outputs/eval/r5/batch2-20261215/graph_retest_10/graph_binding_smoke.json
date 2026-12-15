@@ -1,0 +1,93 @@
+{
+  "schema": "r5_graph_binding_smoke_v1",
+  "snapshot_sha256": "a76c1d67ea931bff62a0300c319c220c7d8c60869c0e09c3fa4fecaedd274c96",
+  "model_calls": 0,
+  "checks": [
+    {
+      "item_id": "A007",
+      "trace": {
+        "question_sha256": "b71dc2d0b727144d367c1ebe557cda7e06c6616688452ba65338b21e20fa0730",
+        "status": "verified",
+        "query_status": "ok",
+        "graph_hit": true,
+        "method": "template:source_record_lookup",
+        "measurement_ids": [
+          "source:70bad4009c353a3834fb2be6c3d525ea0e3907ea181756e64bd26d11fef0c4cc"
+        ],
+        "rows": 1,
+        "unique_measurements": 1,
+        "all_returned_rows_bound": true,
+        "source_semantics_certified": false
+      },
+      "rows": [
+        {
+          "measurement_id": "source:70bad4009c353a3834fb2be6c3d525ea0e3907ea181756e64bd26d11fef0c4cc",
+          "paper_id": "P058",
+          "material_mention": "γ=1",
+          "property": "specific_capacity",
+          "value": 45.0,
+          "unit": "mAh/g",
+          "c_rate": 1.0,
+          "voltage_low_V": 2.75,
+          "voltage_high_V": 4.2,
+          "cycle_number": 50,
+          "temperature_C": null,
+          "evidence": "capacities of γ=0.75 and 1 cathodes rapidly decay from 90 to 75 and 45 mAh/g at 1C rate at the end of 50 cycles"
+        }
+      ],
+      "expected_value_present": false
+    },
+    {
+      "item_id": "A013",
+      "trace": {
+        "question_sha256": "9ca8981f90a2bcb4c9a92e0b9fa23d074916c38d54ea6250e0b0c7276b6ddeed",
+        "status": "empty",
+        "query_status": "empty",
+        "graph_hit": false,
+        "method": "template:source_record_lookup",
+        "measurement_ids": [],
+        "rows": 0,
+        "unique_measurements": 0,
+        "all_returned_rows_bound": true,
+        "source_semantics_certified": false
+      },
+      "rows": [],
+      "expected_value_present": false
+    },
+    {
+      "item_id": "B004",
+      "trace": {
+        "question_sha256": "254af9d21923d7ee14a86b37cd0b2a8259bd6b8de5bab584f1e10873e7e839f4",
+        "status": "unsupported",
+        "query_status": "unsupported",
+        "graph_hit": false,
+        "method": "template:unsupported",
+        "measurement_ids": [],
+        "rows": 0,
+        "unique_measurements": 0,
+        "all_returned_rows_bound": true,
+        "source_semantics_certified": false
+      },
+      "rows": [],
+      "expected_value_present": false
+    },
+    {
+      "item_id": "B013",
+      "trace": {
+        "question_sha256": "6a6c2cff1144b37e3f0fb67215488b41eb382afa8a46018fdda29f23812b0c15",
+        "status": "empty",
+        "query_status": "empty",
+        "graph_hit": false,
+        "method": "template:source_record_lookup",
+        "measurement_ids": [],
+        "rows": 0,
+        "unique_measurements": 0,
+        "all_returned_rows_bound": true,
+        "source_semantics_certified": false
+      },
+      "rows": [],
+      "expected_value_present": false
+    }
+  ],
+  "gold_records_imported": 0
+}

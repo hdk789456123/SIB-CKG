@@ -272,3 +272,15 @@ def test_controlled_per_measurement_contract_rejects_unsourced_aggregate(graph_r
     files, _, _ = graph_row
     with pytest.raises(GraphQueryBindingError):
         BoundGraphRowAttestor(files["nodes"], files["edges"]).verify([{"count": 100}])
+
+
+@pytest.mark.parametrize('status', ['empty', 'unsupported'])
+def test_zero_rows_do_not_claim_verified_graph_hit(graph_row, status):
+    files, _, _ = graph_row
+    result = GraphQueryResult(status, [], method='template:unsupported')
+    delegate = SimpleNamespace(_text2cypher=object(), query=lambda _: result)
+    tool = BoundGraphQueryTool(delegate, BoundGraphRowAttestor(files['nodes'], files['edges']))
+    tool.query('capacity')
+    assert tool.calls[0]['status'] == status
+    assert tool.calls[0]['graph_hit'] is False
+    assert tool.calls[0]['rows'] == 0

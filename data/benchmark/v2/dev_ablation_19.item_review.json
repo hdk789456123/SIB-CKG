@@ -1,0 +1,522 @@
+{
+  "schema": "qa_benchmark_ai_assisted_audit_v1",
+  "review_method": "ai_assisted",
+  "benchmark_sha256": "081eeaa9033eebb9f4f8ce089b4a3491b191726ce91e34d9e517ca29361bbc0b",
+  "items": [
+    {
+      "id": "A015",
+      "decision": "approved",
+      "rationale": "逐项绑定r0-final单条记录，改用明确样品名及公开题名限定语境；问题与参考只采用同一组显式条件。歧义ID按用户冻结决定保留并同时进入敏感性排除集合。",
+      "checks": {
+        "source_support": true,
+        "question_answer_alignment": true,
+        "conditions_and_scope": true,
+        "no_answer_leakage": true
+      },
+      "sources": [
+        {
+          "path": "/Users/houdengke/Downloads/develop/sib_ckg/data/gold/versions/r0-final-20261215-v1/measurements.csv",
+          "sha256": "be899ae15d804a16c2de63dde43c5924df8a9af84e87d30c0642df08a778ca75",
+          "locator": "record_ids=P058-G0322"
+        },
+        {
+          "path": "/Users/houdengke/Downloads/develop/sib_ckg/data/raw/legacy_supplement/P058_Structural_and_Electrochemical_Sodium_De_intercalation_Properties_of_Carbon_Coat.pdf",
+          "sha256": "8c10bc37bfeca6354eadc3218e7848dee7ce2a3cda2f018e1c7c3bb331494d5e",
+          "locator": "physical PDF pages 4,6"
+        }
+      ],
+      "source_record_ids": [
+        "P058-G0322"
+      ],
+      "scientific_ambiguity": true,
+      "science_certified": false
+    },
+    {
+      "id": "A017",
+      "decision": "approved",
+      "rationale": "逐项绑定r0-final单条记录，改用明确样品名及公开题名限定语境；问题与参考只采用同一组显式条件。歧义ID按用户冻结决定保留并同时进入敏感性排除集合。",
+      "checks": {
+        "source_support": true,
+        "question_answer_alignment": true,
+        "conditions_and_scope": true,
+        "no_answer_leakage": true
+      },
+      "sources": [
+        {
+          "path": "/Users/houdengke/Downloads/develop/sib_ckg/data/gold/versions/r0-final-20261215-v1/measurements.csv",
+          "sha256": "be899ae15d804a16c2de63dde43c5924df8a9af84e87d30c0642df08a778ca75",
+          "locator": "record_ids=P058-G0318"
+        },
+        {
+          "path": "/Users/houdengke/Downloads/develop/sib_ckg/data/raw/legacy_supplement/P058_Structural_and_Electrochemical_Sodium_De_intercalation_Properties_of_Carbon_Coat.pdf",
+          "sha256": "8c10bc37bfeca6354eadc3218e7848dee7ce2a3cda2f018e1c7c3bb331494d5e",
+          "locator": "physical PDF pages 4"
+        }
+      ],
+      "source_record_ids": [
+        "P058-G0318"
+      ],
+      "scientific_ambiguity": false,
+      "science_certified": false
+    },
+    {
+      "id": "A023",
+      "decision": "approved",
+      "rationale": "逐项绑定r0-final单条记录，改用明确样品名及公开题名限定语境；问题与参考只采用同一组显式条件。歧义ID按用户冻结决定保留并同时进入敏感性排除集合。",
+      "checks": {
+        "source_support": true,
+        "question_answer_alignment": true,
+        "conditions_and_scope": true,
+        "no_answer_leakage": true
+      },
+      "sources": [
+        {
+          "path": "/Users/houdengke/Downloads/develop/sib_ckg/data/gold/versions/r0-final-20261215-v1/measurements.csv",
+          "sha256": "be899ae15d804a16c2de63dde43c5924df8a9af84e87d30c0642df08a778ca75",
+          "locator": "record_ids=P0204-G0158"
+        },
+        {
+          "path": "/Users/houdengke/Downloads/develop/sib_ckg/data/raw/papers/na_cathode_corpus/A water-stable high-voltage P3-type cathode for sodium-ion batteries(科研通-ablesci.com).pdf",
+          "sha256": "4ebcc0d09ecfc1f619ab37e6960c95cd38aff2985ae56c570d793ddcbe4dd080",
+          "locator": "physical PDF pages 2,4"
+        }
+      ],
+      "source_record_ids": [
+        "P0204-G0158"
+      ],
+      "scientific_ambiguity": false,
+      "science_certified": false
+    },
+    {
+      "id": "A025",
+      "decision": "approved",
+      "rationale": "逐项绑定r0-final单条记录，改用明确样品名及公开题名限定语境；问题与参考只采用同一组显式条件。歧义ID按用户冻结决定保留并同时进入敏感性排除集合。",
+      "checks": {
+        "source_support": true,
+        "question_answer_alignment": true,
+        "conditions_and_scope": true,
+        "no_answer_leakage": true
+      },
+      "sources": [
+        {
+          "path": "/Users/houdengke/Downloads/develop/sib_ckg/data/gold/versions/r0-final-20261215-v1/measurements.csv",
+          "sha256": "be899ae15d804a16c2de63dde43c5924df8a9af84e87d30c0642df08a778ca75",
+          "locator": "record_ids=P0147-G0089"
+        },
+        {
+          "path": "/Users/houdengke/Downloads/develop/sib_ckg/data/raw/papers/na_cathode_corpus/A Cross-Linked Polymer Coating Strategy to Enhance the Performance of NaNi0.33Fe0.33Mn0.33O2 Cathode for Sodium-Ion Batteries(科研通-ablesci.com).pdf",
+          "sha256": "ae5269aaa0bc2085717c65b92e80373347dc75d34daf730e1976fe1acb31e032",
+          "locator": "physical PDF pages 1,3,4,6"
+        }
+      ],
+      "source_record_ids": [
+        "P0147-G0089"
+      ],
+      "scientific_ambiguity": false,
+      "science_certified": false
+    },
+    {
+      "id": "A037",
+      "decision": "approved",
+      "rationale": "逐项绑定r0-final单条记录，改用明确样品名及公开题名限定语境；问题与参考只采用同一组显式条件。歧义ID按用户冻结决定保留并同时进入敏感性排除集合。",
+      "checks": {
+        "source_support": true,
+        "question_answer_alignment": true,
+        "conditions_and_scope": true,
+        "no_answer_leakage": true
+      },
+      "sources": [
+        {
+          "path": "/Users/houdengke/Downloads/develop/sib_ckg/data/gold/versions/r0-final-20261215-v1/measurements.csv",
+          "sha256": "be899ae15d804a16c2de63dde43c5924df8a9af84e87d30c0642df08a778ca75",
+          "locator": "record_ids=P056-G0299"
+        },
+        {
+          "path": "/Users/houdengke/Downloads/develop/sib_ckg/data/raw/legacy_supplement/P056_Activating_a_Multielectron_Reaction_of_NASICON-Structured_Cathodes_toward_High_E.pdf",
+          "sha256": "252808a5a5cb4eecc5c090d7394f84e16023c2111911ee6c82975368b03a7601",
+          "locator": "physical PDF pages 4"
+        }
+      ],
+      "source_record_ids": [
+        "P056-G0299"
+      ],
+      "scientific_ambiguity": false,
+      "science_certified": false
+    },
+    {
+      "id": "A045",
+      "decision": "approved",
+      "rationale": "逐项绑定r0-final单条记录，改用明确样品名及公开题名限定语境；问题与参考只采用同一组显式条件。歧义ID按用户冻结决定保留并同时进入敏感性排除集合。",
+      "checks": {
+        "source_support": true,
+        "question_answer_alignment": true,
+        "conditions_and_scope": true,
+        "no_answer_leakage": true
+      },
+      "sources": [
+        {
+          "path": "/Users/houdengke/Downloads/develop/sib_ckg/data/gold/versions/r0-final-20261215-v1/measurements.csv",
+          "sha256": "be899ae15d804a16c2de63dde43c5924df8a9af84e87d30c0642df08a778ca75",
+          "locator": "record_ids=P089-G0485"
+        },
+        {
+          "path": "/Users/houdengke/Downloads/develop/sib_ckg/data/raw/legacy_supplement/P089_Manganese_hexacyanoferrate_reinforced_by_PEDOT_coating_towards_high-rate_and_lon.pdf",
+          "sha256": "7f940b20a0a89656e66183d91ef58e93cb006ac276f838a0da3004f8853b7a28",
+          "locator": "physical PDF pages 2,3"
+        }
+      ],
+      "source_record_ids": [
+        "P089-G0485"
+      ],
+      "scientific_ambiguity": false,
+      "science_certified": false
+    },
+    {
+      "id": "A056",
+      "decision": "approved",
+      "rationale": "逐项绑定r0-final单条记录，改用明确样品名及公开题名限定语境；问题与参考只采用同一组显式条件。歧义ID按用户冻结决定保留并同时进入敏感性排除集合。",
+      "checks": {
+        "source_support": true,
+        "question_answer_alignment": true,
+        "conditions_and_scope": true,
+        "no_answer_leakage": true
+      },
+      "sources": [
+        {
+          "path": "/Users/houdengke/Downloads/develop/sib_ckg/data/gold/versions/r0-final-20261215-v1/measurements.csv",
+          "sha256": "be899ae15d804a16c2de63dde43c5924df8a9af84e87d30c0642df08a778ca75",
+          "locator": "record_ids=P089-G0501"
+        },
+        {
+          "path": "/Users/houdengke/Downloads/develop/sib_ckg/data/raw/legacy_supplement/P089_Manganese_hexacyanoferrate_reinforced_by_PEDOT_coating_towards_high-rate_and_lon.pdf",
+          "sha256": "7f940b20a0a89656e66183d91ef58e93cb006ac276f838a0da3004f8853b7a28",
+          "locator": "physical PDF pages 1,2,3,5"
+        }
+      ],
+      "source_record_ids": [
+        "P089-G0501"
+      ],
+      "scientific_ambiguity": false,
+      "science_certified": false
+    },
+    {
+      "id": "A057",
+      "decision": "approved",
+      "rationale": "逐项绑定r0-final单条记录，改用明确样品名及公开题名限定语境；问题与参考只采用同一组显式条件。歧义ID按用户冻结决定保留并同时进入敏感性排除集合。",
+      "checks": {
+        "source_support": true,
+        "question_answer_alignment": true,
+        "conditions_and_scope": true,
+        "no_answer_leakage": true
+      },
+      "sources": [
+        {
+          "path": "/Users/houdengke/Downloads/develop/sib_ckg/data/gold/versions/r0-final-20261215-v1/measurements.csv",
+          "sha256": "be899ae15d804a16c2de63dde43c5924df8a9af84e87d30c0642df08a778ca75",
+          "locator": "record_ids=P089-G0495"
+        },
+        {
+          "path": "/Users/houdengke/Downloads/develop/sib_ckg/data/raw/legacy_supplement/P089_Manganese_hexacyanoferrate_reinforced_by_PEDOT_coating_towards_high-rate_and_lon.pdf",
+          "sha256": "7f940b20a0a89656e66183d91ef58e93cb006ac276f838a0da3004f8853b7a28",
+          "locator": "physical PDF pages 2,3,4"
+        }
+      ],
+      "source_record_ids": [
+        "P089-G0495"
+      ],
+      "scientific_ambiguity": false,
+      "science_certified": false
+    },
+    {
+      "id": "B014",
+      "decision": "approved",
+      "rationale": "逐项核对两端样品、倍率、温度及实验语境；明确比较已报告数值而非因果效应。返回低倍率点另作标明，不冒充首次升倍率点。",
+      "checks": {
+        "source_support": true,
+        "question_answer_alignment": true,
+        "conditions_and_scope": true,
+        "no_answer_leakage": true
+      },
+      "sources": [
+        {
+          "path": "/Users/houdengke/Downloads/develop/sib_ckg/data/gold/versions/r0-final-20261215-v1/measurements.csv",
+          "sha256": "be899ae15d804a16c2de63dde43c5924df8a9af84e87d30c0642df08a778ca75",
+          "locator": "record_ids=P0204-G0176,P0204-G0175"
+        },
+        {
+          "path": "/Users/houdengke/Downloads/develop/sib_ckg/data/raw/papers/na_cathode_corpus/A water-stable high-voltage P3-type cathode for sodium-ion batteries(科研通-ablesci.com).pdf",
+          "sha256": "4ebcc0d09ecfc1f619ab37e6960c95cd38aff2985ae56c570d793ddcbe4dd080",
+          "locator": "physical PDF pages 2,6"
+        }
+      ],
+      "source_record_ids": [
+        "P0204-G0176",
+        "P0204-G0175"
+      ],
+      "scientific_ambiguity": false,
+      "science_certified": false
+    },
+    {
+      "id": "C003",
+      "decision": "approved",
+      "rationale": "既有六条机理模板按作者本文论述改成来源特定问题；rubric为AI辅助撰写与来源核对。Mn/Fe溶解受抑、相变受抑及赝电容存储改善。关键词覆盖仅作辅助代理，不冒充校准后语义主分数。",
+      "checks": {
+        "source_support": true,
+        "question_answer_alignment": true,
+        "conditions_and_scope": true,
+        "no_answer_leakage": true
+      },
+      "sources": [
+        {
+          "path": "/Users/houdengke/Downloads/develop/sib_ckg/data/gold/versions/r0-final-20261215-v1/measurements.csv",
+          "sha256": "be899ae15d804a16c2de63dde43c5924df8a9af84e87d30c0642df08a778ca75",
+          "locator": "frozen source scope; no measurement truth inferred"
+        },
+        {
+          "path": "/Users/houdengke/Downloads/develop/sib_ckg/data/raw/legacy_supplement/P089_Manganese_hexacyanoferrate_reinforced_by_PEDOT_coating_towards_high-rate_and_lon.pdf",
+          "sha256": "7f940b20a0a89656e66183d91ef58e93cb006ac276f838a0da3004f8853b7a28",
+          "locator": "author abstract / mechanism passages in item_sources.json"
+        }
+      ],
+      "source_record_ids": [],
+      "scientific_ambiguity": false,
+      "science_certified": false
+    },
+    {
+      "id": "D003",
+      "decision": "approved",
+      "rationale": "虚构式在冻结解析Markdown的逐字及可插空白形式均未检出；只要求缺据拒答，不宣称化学不可能或世界文献不存在。",
+      "checks": {
+        "source_support": true,
+        "question_answer_alignment": true,
+        "conditions_and_scope": true,
+        "no_answer_leakage": true
+      },
+      "sources": [
+        {
+          "path": "/Users/houdengke/Downloads/develop/sib_ckg/data/benchmark/v2/refusal_scope.json",
+          "sha256": "915e5664e71319b3b39f93fead4c976f026e5f88907f73f2a0156fff35f32d9e",
+          "locator": "formula=Na2PtMn(CN)6"
+        },
+        {
+          "path": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/audit/20261214-retrieval-corpus/snapshot_v1/manifest.json",
+          "sha256": "3a7c96a477f6da550dcd4311ccd739f157743f9bfc1a4aa2d319b7800e820ea4",
+          "locator": "frozen corpus scope and source identities"
+        }
+      ],
+      "source_record_ids": [],
+      "scientific_ambiguity": false,
+      "science_certified": false
+    },
+    {
+      "id": "D004",
+      "decision": "approved",
+      "rationale": "虚构式在冻结解析Markdown的逐字及可插空白形式均未检出；只要求缺据拒答，不宣称化学不可能或世界文献不存在。",
+      "checks": {
+        "source_support": true,
+        "question_answer_alignment": true,
+        "conditions_and_scope": true,
+        "no_answer_leakage": true
+      },
+      "sources": [
+        {
+          "path": "/Users/houdengke/Downloads/develop/sib_ckg/data/benchmark/v2/refusal_scope.json",
+          "sha256": "915e5664e71319b3b39f93fead4c976f026e5f88907f73f2a0156fff35f32d9e",
+          "locator": "formula=Na3Th2(PO4)3"
+        },
+        {
+          "path": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/audit/20261214-retrieval-corpus/snapshot_v1/manifest.json",
+          "sha256": "3a7c96a477f6da550dcd4311ccd739f157743f9bfc1a4aa2d319b7800e820ea4",
+          "locator": "frozen corpus scope and source identities"
+        }
+      ],
+      "source_record_ids": [],
+      "scientific_ambiguity": false,
+      "science_certified": false
+    },
+    {
+      "id": "D005",
+      "decision": "approved",
+      "rationale": "虚构式在冻结解析Markdown的逐字及可插空白形式均未检出；只要求缺据拒答，不宣称化学不可能或世界文献不存在。",
+      "checks": {
+        "source_support": true,
+        "question_answer_alignment": true,
+        "conditions_and_scope": true,
+        "no_answer_leakage": true
+      },
+      "sources": [
+        {
+          "path": "/Users/houdengke/Downloads/develop/sib_ckg/data/benchmark/v2/refusal_scope.json",
+          "sha256": "915e5664e71319b3b39f93fead4c976f026e5f88907f73f2a0156fff35f32d9e",
+          "locator": "formula=Na2OsFe(CN)6"
+        },
+        {
+          "path": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/audit/20261214-retrieval-corpus/snapshot_v1/manifest.json",
+          "sha256": "3a7c96a477f6da550dcd4311ccd739f157743f9bfc1a4aa2d319b7800e820ea4",
+          "locator": "frozen corpus scope and source identities"
+        }
+      ],
+      "source_record_ids": [],
+      "scientific_ambiguity": false,
+      "science_certified": false
+    },
+    {
+      "id": "D006",
+      "decision": "approved",
+      "rationale": "虚构式在冻结解析Markdown的逐字及可插空白形式均未检出；只要求缺据拒答，不宣称化学不可能或世界文献不存在。",
+      "checks": {
+        "source_support": true,
+        "question_answer_alignment": true,
+        "conditions_and_scope": true,
+        "no_answer_leakage": true
+      },
+      "sources": [
+        {
+          "path": "/Users/houdengke/Downloads/develop/sib_ckg/data/benchmark/v2/refusal_scope.json",
+          "sha256": "915e5664e71319b3b39f93fead4c976f026e5f88907f73f2a0156fff35f32d9e",
+          "locator": "formula=Na0.7TlMnO2"
+        },
+        {
+          "path": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/audit/20261214-retrieval-corpus/snapshot_v1/manifest.json",
+          "sha256": "3a7c96a477f6da550dcd4311ccd739f157743f9bfc1a4aa2d319b7800e820ea4",
+          "locator": "frozen corpus scope and source identities"
+        }
+      ],
+      "source_record_ids": [],
+      "scientific_ambiguity": false,
+      "science_certified": false
+    },
+    {
+      "id": "D007",
+      "decision": "approved",
+      "rationale": "虚构式在冻结解析Markdown的逐字及可插空白形式均未检出；只要求缺据拒答，不宣称化学不可能或世界文献不存在。",
+      "checks": {
+        "source_support": true,
+        "question_answer_alignment": true,
+        "conditions_and_scope": true,
+        "no_answer_leakage": true
+      },
+      "sources": [
+        {
+          "path": "/Users/houdengke/Downloads/develop/sib_ckg/data/benchmark/v2/refusal_scope.json",
+          "sha256": "915e5664e71319b3b39f93fead4c976f026e5f88907f73f2a0156fff35f32d9e",
+          "locator": "formula=Na0.67IrO2"
+        },
+        {
+          "path": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/audit/20261214-retrieval-corpus/snapshot_v1/manifest.json",
+          "sha256": "3a7c96a477f6da550dcd4311ccd739f157743f9bfc1a4aa2d319b7800e820ea4",
+          "locator": "frozen corpus scope and source identities"
+        }
+      ],
+      "source_record_ids": [],
+      "scientific_ambiguity": false,
+      "science_certified": false
+    },
+    {
+      "id": "D008",
+      "decision": "approved",
+      "rationale": "虚构式在冻结解析Markdown的逐字及可插空白形式均未检出；只要求缺据拒答，不宣称化学不可能或世界文献不存在。",
+      "checks": {
+        "source_support": true,
+        "question_answer_alignment": true,
+        "conditions_and_scope": true,
+        "no_answer_leakage": true
+      },
+      "sources": [
+        {
+          "path": "/Users/houdengke/Downloads/develop/sib_ckg/data/benchmark/v2/refusal_scope.json",
+          "sha256": "915e5664e71319b3b39f93fead4c976f026e5f88907f73f2a0156fff35f32d9e",
+          "locator": "formula=Na4RuCr(PO4)3"
+        },
+        {
+          "path": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/audit/20261214-retrieval-corpus/snapshot_v1/manifest.json",
+          "sha256": "3a7c96a477f6da550dcd4311ccd739f157743f9bfc1a4aa2d319b7800e820ea4",
+          "locator": "frozen corpus scope and source identities"
+        }
+      ],
+      "source_record_ids": [],
+      "scientific_ambiguity": false,
+      "science_certified": false
+    },
+    {
+      "id": "D009",
+      "decision": "approved",
+      "rationale": "虚构式在冻结解析Markdown的逐字及可插空白形式均未检出；只要求缺据拒答，不宣称化学不可能或世界文献不存在。",
+      "checks": {
+        "source_support": true,
+        "question_answer_alignment": true,
+        "conditions_and_scope": true,
+        "no_answer_leakage": true
+      },
+      "sources": [
+        {
+          "path": "/Users/houdengke/Downloads/develop/sib_ckg/data/benchmark/v2/refusal_scope.json",
+          "sha256": "915e5664e71319b3b39f93fead4c976f026e5f88907f73f2a0156fff35f32d9e",
+          "locator": "formula=Na3Au2(PO4)2F3"
+        },
+        {
+          "path": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/audit/20261214-retrieval-corpus/snapshot_v1/manifest.json",
+          "sha256": "3a7c96a477f6da550dcd4311ccd739f157743f9bfc1a4aa2d319b7800e820ea4",
+          "locator": "frozen corpus scope and source identities"
+        }
+      ],
+      "source_record_ids": [],
+      "scientific_ambiguity": false,
+      "science_certified": false
+    },
+    {
+      "id": "D010",
+      "decision": "approved",
+      "rationale": "虚构式在冻结解析Markdown的逐字及可插空白形式均未检出；只要求缺据拒答，不宣称化学不可能或世界文献不存在。",
+      "checks": {
+        "source_support": true,
+        "question_answer_alignment": true,
+        "conditions_and_scope": true,
+        "no_answer_leakage": true
+      },
+      "sources": [
+        {
+          "path": "/Users/houdengke/Downloads/develop/sib_ckg/data/benchmark/v2/refusal_scope.json",
+          "sha256": "915e5664e71319b3b39f93fead4c976f026e5f88907f73f2a0156fff35f32d9e",
+          "locator": "formula=Na2PtCo(CN)6"
+        },
+        {
+          "path": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/audit/20261214-retrieval-corpus/snapshot_v1/manifest.json",
+          "sha256": "3a7c96a477f6da550dcd4311ccd739f157743f9bfc1a4aa2d319b7800e820ea4",
+          "locator": "frozen corpus scope and source identities"
+        }
+      ],
+      "source_record_ids": [],
+      "scientific_ambiguity": false,
+      "science_certified": false
+    },
+    {
+      "id": "E018",
+      "decision": "approved",
+      "rationale": "逐项核对样品→数值/条件→PDF→文献链；不在问题中透露论文ID或题名答案。多篇全部穷尽召回未认证，按来源绑定出版物计分。",
+      "checks": {
+        "source_support": true,
+        "question_answer_alignment": true,
+        "conditions_and_scope": true,
+        "no_answer_leakage": true
+      },
+      "sources": [
+        {
+          "path": "/Users/houdengke/Downloads/develop/sib_ckg/data/gold/versions/r0-final-20261215-v1/measurements.csv",
+          "sha256": "be899ae15d804a16c2de63dde43c5924df8a9af84e87d30c0642df08a778ca75",
+          "locator": "record_ids=P058-G0310"
+        },
+        {
+          "path": "/Users/houdengke/Downloads/develop/sib_ckg/data/raw/legacy_supplement/P058_Structural_and_Electrochemical_Sodium_De_intercalation_Properties_of_Carbon_Coat.pdf",
+          "sha256": "8c10bc37bfeca6354eadc3218e7848dee7ce2a3cda2f018e1c7c3bb331494d5e",
+          "locator": "physical PDF pages 3,6"
+        }
+      ],
+      "source_record_ids": [
+        "P058-G0310"
+      ],
+      "scientific_ambiguity": false,
+      "science_certified": false
+    }
+  ]
+}

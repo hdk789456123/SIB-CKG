@@ -52,7 +52,8 @@ class LLMQueryRewriter:
         "Rewrite the question into one search query for a sodium-ion battery cathode literature "
         "index. Expand abbreviations, add synonyms and the English technical terms, translate "
         "Chinese to English, and do NOT add numbers or facts that are not in the question. "
-        "Return only the query text.\n\nQuestion: {query}\nAlready tried: {previous}"
+        "Return a single line of at most 60 words, query text only; no reasoning, explanation "
+        "or answer.\n\nQuestion: {query}\nAlready tried: {previous}"
     )
 
     def __init__(self, chat_model: Any) -> None:

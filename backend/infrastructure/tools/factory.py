@@ -32,7 +32,7 @@ def build_query_rewriter(
     if not registry.is_configured(ChatRole.FAST):
         logger.warning("CORRECTIVE_RETRIEVAL_ENABLED but no FAST chat model configured; disabled")
         return None
-    return LLMQueryRewriter(registry.get(ChatRole.FAST))
+    return LLMQueryRewriter(registry.get(ChatRole.FAST, max_tokens=256, disable_thinking=True))
 
 
 def build_graph_query_tool(

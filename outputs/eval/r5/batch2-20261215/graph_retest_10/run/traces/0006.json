@@ -1,0 +1,268 @@
+{
+  "question_sha256": "acda8aaf7c9c00c5accff4c7dd7bad16ed3a0e6ab167ab4dcd0521791a13f6f6",
+  "status": "completed",
+  "raw_answer_not_yet_scored": "## Short answer\n\nIn this paper the authors attribute the activation of the high‑voltage V⁴⁺/V⁵⁺ couple to **Cr acting as an electrochemically inactive substituent on the V site of the NASICON framework, which lowers the electronic \"forbidden\" gap (band gap) of the host and changes the Na‑storage pathway to a solid‑solution reaction** — together making the full three‑electron vanadium redox accessible and reversible in a nonaqueous electrolyte [[paper:P056]] (p. 2, abstract/introductory summary).\n\n## Material and family\n\n| Item | Content | Trace |\n|---|---|---|\n| Cathode family | NASICON‑type polyanionic phosphate (Na‑superionic conductor framework) | [[paper:P056]] p. 2 |\n| Composition | **Na₃V₁.₅Cr₀.₅(PO₄)₃** — partial Cr substitution for V, with a uniform carbon coating on micro-/nanoparticles | [[paper:P056]] Fig. 1 caption; p. 2 |\n| Structure | Single rhombohedral NASICON phase, space group *R*-3*c*, confirmed by synchrotron powder XRD + Rietveld refinement; HAADF/HRTEM + SAED and EDS mapping (Na, V, Cr, P, O, C) show homogeneous Cr distribution and the carbon layer | [[paper:P056]] Fig. 1a,b,e–j |\n| Valence-state check | XPS of Cr 2p and V 2p with deconvolution used to establish the Cr/V oxidation states in the as‑prepared compound | [[paper:P056]] Fig. 1c,d |\n\n## Mechanistic explanation given by the authors\n\n1. **Cr is an electrochemically inactive dopant** in the NASICON lattice — it does not itself supply redox capacity; its role is electronic/structural. The retrieved text states it \"can contribute to a decreased forbidd…\" (i.e., a narrowed forbidden band / band gap), which is the authors' stated origin of improved intrinsic electronic transport that permits the high‑voltage V⁴⁺/V⁵⁺ step to be reached [[paper:P056]] (p. 2). *Caveat: the retrieved sentence is truncated at this point, so the exact wording and any accompanying DFT density‑of‑states numbers are not verifiable from the supplied evidence.*\n2. **Full activation of the three‑electron vanadium reaction** (rather than only the low‑voltage couples) in a nonaqueous electrolyte is the central claim; the high‑voltage V⁴⁺/V⁵⁺ contribution is what extends the usable window and energy density [[paper:P056]] (p. 2).\n3. **Reaction‑pathway change:** advanced characterization shows a *unique solid‑solution reaction* during sodium storage instead of the usual multi‑step two‑phase behaviour, giving a \"smoother sodium diffusion process\"; this is independently **verified by ab initio calculations** [[paper:P056]] (p. 2). Removing sluggish two‑phase boundaries is the kinetic part of the argument for why the high‑voltage step becomes reversible.\n4. **Carbon coating is a separate, enabling factor**, not the doping mechanism: the uniformly coated carbon layer on micro-/nanoparticles is credited with the fast, stable rate performance [[paper:P056]] (p. 2).\n\n## Key electrochemical properties reported\n\n- Operating window **4.2–1.0 V** (vs Na⁺/Na), i.e., wide enough to include the high‑voltage V⁴⁺/V⁵⁺ region and the low‑voltage step [[paper:P056]] (p. 2).\n- **Overall energy density improved at all C‑rates relative to the pristine (Cr‑free) electrode**; fast and stable performance at various current densities [[paper:P056]] (p. 2).\n- Specific capacity (mAh g⁻¹), plateau voltages, and cycling‑retention numbers are **not contained in the retrieved chunks**, so no numeric values are quoted here. Lattice parameters printed in Fig. 1a are low‑confidence figure readings and are not treated as measurements.\n\n## Evidence trace and limits\n\n- Primary: [[paper:P056]] — p. 2 text (Cr as inactive dopant, decreased \"forbidd…\", three‑electron activation, solid‑solution + ab initio verification, 4.2–1.0 V, carbon coating); Fig. 1 caption/panels (composition Na₃V₁.₅Cr₀.₅(PO₄)₃, *R*-3*c* refinement, Cr 2p / V 2p XPS, HAADF/EDS).\n- Context only, not the mechanism source: high‑entropy and medium‑entropy NASICON doping papers likewise report V⁴⁺/V⁵⁺ activation plus a reversible single solid‑solution phase reaction [[paper:P0899]], [[paper:P0151]] — consistent with, but independent of, the Cr‑doping argument here.\n- To confirm the band‑gap/DOS wording and any quantitative V⁴⁺/V⁵⁺ capacity split, the full p. 2 sentence and the DFT/ex‑situ XAS figures of [[paper:P056]] would need to be retrieved.",
+  "answer_sha256": "d08748dff6f49c26b2b77c364fa47391b8b3b36bfe7a185144a1c1ebb55c3367",
+  "cited_papers": [
+    "P0151",
+    "P056",
+    "P0899"
+  ],
+  "available_papers": [
+    "P0151",
+    "P056",
+    "P0899",
+    "P2203",
+    "P2213",
+    "P2234"
+  ],
+  "cited_graph_aggregates": [],
+  "available_graph_aggregates": [],
+  "workflow_traces": [
+    {
+      "name": "planner",
+      "detail": "task_type=fact_qa, focus=Cr doping effect on electronic structure,V4+/V5+ redox potential shift,NASICON structural stability,Mechanistic discussion in results",
+      "status": "completed"
+    },
+    {
+      "name": "retrieve",
+      "detail": "mode=default, documents=8",
+      "status": "completed"
+    },
+    {
+      "name": "evidence_gate",
+      "detail": "mode=local_grounded, local=sufficient, external=skipped, run_mcp=False",
+      "status": "completed"
+    },
+    {
+      "name": "mcp",
+      "detail": "skipped=policy, focus=Cr doping effect on electronic structure,V4+/V5+ redox potential shift,NASICON structural stability,Mechanistic discussion in results, evidence_policy_run=False",
+      "status": "completed"
+    },
+    {
+      "name": "answer",
+      "detail": "result_keys=answer,evidence_policy",
+      "status": "completed"
+    },
+    {
+      "name": "verify",
+      "detail": "phase=initial, judge_mode=llm_judge, confidence=0.5",
+      "status": "completed"
+    }
+  ],
+  "elapsed_seconds": 44.82178733299952,
+  "degradations": [],
+  "retrievals": [
+    {
+      "query_sha256": "acda8aaf7c9c00c5accff4c7dd7bad16ed3a0e6ab167ab4dcd0521791a13f6f6",
+      "documents": [
+        {
+          "chunk_id": "retrieval:4c94cce0160f3735f5092440d6cbd710ce4bd530d7e5f6dc10a747e94ac8634a",
+          "paper_id": "P056",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.982
+        },
+        {
+          "chunk_id": "retrieval:9535accc355313add395c2a904626f2200d35ff945ce2fc2f99ea2853de8e28f",
+          "paper_id": "P056",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.4795
+        },
+        {
+          "chunk_id": "retrieval:54a24d836528b4f5075d2d233504fe5ac735fb5ee7fd006160607e2b34cc25e1",
+          "paper_id": "P0899",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.3829
+        },
+        {
+          "chunk_id": "retrieval:b87a8b050cc9ca93e6b9688b3fc9027fae217fa38fb3925f0a493cfa4208dfc2",
+          "paper_id": "P0151",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.2818
+        },
+        {
+          "chunk_id": "figure-description-fd2a023ab418a816ea117207",
+          "paper_id": "P056",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0969
+        },
+        {
+          "chunk_id": "figure-description-46bc7cd75a2665d92a72a371",
+          "paper_id": "P2213",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0195
+        },
+        {
+          "chunk_id": "figure-description-421c36eeaedfb09a6882968c",
+          "paper_id": "P2203",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0155
+        },
+        {
+          "chunk_id": "figure-description-6523f3e8d38def6046fc08c5",
+          "paper_id": "P2234",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0097
+        }
+      ],
+      "graph_evidence": []
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "e674300ba960f51902bd13438f1359781a718c2299440a4ed51ff82dbdac3ce2",
+      "allowed_papers": [
+        "P0151",
+        "P056",
+        "P0899",
+        "P2203",
+        "P2213",
+        "P2234"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P056]]",
+          "source_name": "Activating a Multielectron Reaction of NASICON-Structured Cathodes toward High Energy Density for Sodium-Ion Batteries",
+          "content_sha256": "686f9f3d9d5c53baf79f5efc16ad7f80e20f30bc1ffdbf316689c64f5bc387e4"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P056]]",
+          "source_name": "Activating a Multielectron Reaction of NASICON-Structured Cathodes toward High Energy Density for Sodium-Ion Batteries",
+          "content_sha256": "90d6e73ff2652dd7606ab0068ac819922baf2a596e0b7f0fcd7c9c09e4a786cb"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P0899]]",
+          "source_name": "High-entropy doping in NASICON cathodes: Activating the V4+/V5+ redox couple and inducing a reversible single solid-solution phase reaction for advanced sodium ion batteries",
+          "content_sha256": "29951b6d74de69fb85d81f52c1c965b2481ab81f2f4817a6ce141136e8a75958"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P0151]]",
+          "source_name": "A Medium‐Entropy NASICON Cathode for Sodium‐Ion Batteries Achieving High Energy Density Through Dual Enhancement of Voltage and Capacity",
+          "content_sha256": "a6bc48637365096c532a618bef6704f77fec10b78244d07f70192ed6da0d0bc9"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P056]]",
+          "source_name": "Activating a Multielectron Reaction of NASICON-Structured Cathodes toward High Energy Density for Sodium-Ion Batteries",
+          "content_sha256": "4b2d3d4d8c4cc1184da28aa80909beebd080eed044af95465ae908c93d72f2b3"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P2213]]",
+          "source_name": "How simple are the models of Na intercalation in aqueous media?",
+          "content_sha256": "c8f0fd833ec67b7f78552554857c1628b20f6add57b38a44591154246fe77eda"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P2203]]",
+          "source_name": "Monoclinic Sodium Iron Hexacyanoferrate Cathode and Non-Flammable Glyme-Based Electrolyte for Inexpensive Sodium-Ion Batteries",
+          "content_sha256": "6600e90a6da1a392771c8f95f8b8216327be09721bdfb79bf99514216874ca69"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 8,
+          "publication_marker": "[[paper:P2234]]",
+          "source_name": "High voltage and superior cyclability of indium hexacyanoferrate cathodes for aqueous Na-ion batteries enabled by superconcentrated NaClO4 electrolytes",
+          "content_sha256": "bc3e1e5f95f05156eab92a0e95fe41a791f031447cda698ac7e5d2453a6c3fc9"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797345364.81081,
+      "messages_sha256": "23d43299f1165bbcffc8eb567c6e4173af49341d526fcf752752bf2c99c4e4f6",
+      "input_tokens": 327,
+      "output_tokens": 170,
+      "total_tokens": 497,
+      "monetary_cost": null,
+      "output_text_chars": 548,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797345367.287033,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797345384.129059,
+      "messages_sha256": "6273ba5dcbdfa9cee2773b9231cc0d1999dea176a3fbaa75dc42754b9d98bd27",
+      "input_tokens": 7739,
+      "output_tokens": 2043,
+      "total_tokens": 9782,
+      "monetary_cost": null,
+      "output_text_chars": 4294,
+      "finish_reason": "stop",
+      "reasoning_tokens": 849,
+      "error_chain_types": [],
+      "finished_unix": 1797345408.6062531,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797345408.627336,
+      "messages_sha256": "319867f27647a9d3022a258a75703478bd223cb7f3b6a280b45f017136d2e16c",
+      "input_tokens": 3621,
+      "output_tokens": 39,
+      "total_tokens": 3660,
+      "monetary_cost": null,
+      "output_text_chars": 104,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797345409.609647,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 3,
+    "blocked_before_invoke": 0,
+    "returned": 3,
+    "failed_or_pending": 0,
+    "known_usage_n": 3,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 13939,
+    "total_tokens": 13939,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": 13939,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

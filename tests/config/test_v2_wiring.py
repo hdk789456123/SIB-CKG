@@ -15,7 +15,8 @@ class _Registry:
     def is_configured(self, role) -> bool:  # type: ignore[no-untyped-def]
         return self.configured
 
-    def get(self, role):  # type: ignore[no-untyped-def]
+    def get(self, role, **options):  # type: ignore[no-untyped-def]
+        self.options = options
         return object()
 
 
@@ -34,6 +35,46 @@ def test_rewriter_needs_flag_budget_and_a_fast_model() -> None:
     assert build_query_rewriter(on, _Registry(True)) is not None  # type: ignore[arg-type]
     assert build_query_rewriter(on, _Registry(False)) is None  # type: ignore[arg-type]
     assert build_query_rewriter(_features(CORRECTIVE_RETRIEVAL_ENABLED=True, MAX_QUERY_REWRITES=0), _Registry(True)) is None  # type: ignore[arg-type]
+
+
+def test_rewriter_has_its_own_compact_non_thinking_budget():
+    registry = _Registry(True)
+    build_query_rewriter(_features(CORRECTIVE_RETRIEVAL_ENABLED=True), registry)
+    assert registry.options == {'max_tokens': 256, 'disable_thinking': True}
+
+
+def test_rewriter_budget_and_thinking_flag_reach_real_sdk_request(monkeypatch):
+    import json
+
+    import httpx
+    from langchain_openai import ChatOpenAI
+
+    from backend.infrastructure.ai.chat_models import ChatModelRegistry
+
+    requests = []
+
+    def respond(request):
+        requests.append(json.loads(request.content))
+        return httpx.Response(200, json={
+            'id': 'fixture', 'object': 'chat.completion', 'created': 1, 'model': 'qwen-fixture',
+            'choices': [{'index': 0, 'finish_reason': 'stop',
+                         'message': {'role': 'assistant', 'content': 'sample capacity'}}],
+            'usage': {'prompt_tokens': 10, 'completion_tokens': 2, 'total_tokens': 12},
+        })
+
+    with httpx.Client(transport=httpx.MockTransport(respond)) as client:
+        def init(model, *, model_provider, **kwargs):
+            return ChatOpenAI(model=model, http_client=client, **kwargs)
+
+        monkeypatch.setattr('backend.infrastructure.ai.chat_models.init_chat_model', init)
+        settings = AppSettings(_env_file=None, chat_fast_provider='openai',
+                               chat_fast_model='qwen-fixture', openai_api_key='fixture',
+                               openai_base_url='https://fixture.invalid/v1')
+        rewriter = build_query_rewriter(_features(CORRECTIVE_RETRIEVAL_ENABLED=True), ChatModelRegistry(settings))
+        assert rewriter.rewrite(query='sample capacity', previous_queries=[]) == 'sample capacity'
+    assert len(requests) == 1
+    assert requests[0].get('max_completion_tokens', requests[0].get('max_tokens')) == 256
+    assert requests[0]['enable_thinking'] is False
 
 
 def test_graph_tool_degrades_instead_of_raising() -> None:

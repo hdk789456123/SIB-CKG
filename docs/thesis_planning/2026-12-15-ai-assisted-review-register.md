@@ -172,3 +172,13 @@ outputs/eval/r5/batch2-20261215/cost_pilot_10/保存10道dev题的52次逻辑调
 用户明确授权修复与相同10题dev复测；修改Judge/规划器短输出预算、Text2Cypher异步连接池循环生命周期、SDK异常usage/短输出元数据留存、Judge对答案内嵌指令的数据边界；评测改为五组test95及八组dev29、S4-dev同题参考，使用exact McNemar和配对bootstrap，机理仅3个test案例不报比率。代码、真实SDK请求测试、本地HTTP循环复现、全部逐次调用与原响应保存在outputs/eval/r5/batch2-20261215/。
 
 短格式首轮42调用/10题中8降级，排除其作为最终验收；JSON对象模式部分轮6题/28调用捕获record/refusal指令劫持，停止后排除其作为最终10题统计，所有费用保留。最后cost_retest_10_schema的42调用/10题全有usage，0题级运行降级；Judge理由均值24.9字/最长39字。五次诊断单列，修复本次总117调用，公开价折算¥3.3672372，非发票；历史9次用量仍unknown。最终8道定量QA只有2/8成功，2道数值JSON未评分，故调用无降级不认证QA质量。题库及rubric零改；dev调试后对照仅探索性。正式评测和GPU训练未启动，报告/登记不冒称人工审核。
+
+## AI-R5-004 单记录图查询、干净dev19与同题10题诊断
+
+采纳：AI辅助修改backend/infrastructure/tools/{graph_tool.py,query_templates.py,factory.py}、backend/infrastructure/eval/graph_query_binding.py、backend/workflows/research/nodes/rewrite.py及对应4个测试文件；source_record_lookup参数绑定来源标题、样品、属性和六条件，保留原43字段供行绑定核验。查询改写max_tokens=256、enable_thinking=false，经真实SDK本地传输测试；空结果不再标verified，trace保留唯一测量ID。未向图导入gold，原题和rubric不变。
+
+采纳：data/benchmark/v2/dev_ablation_19.{jsonl,item_review.json,review.json,provenance.json}排除调试A007/A013/B004/B013/C001/C002/D001/D002/E012/E013；19行逐字保留原dev，审核声明仍为AI辅助、不是人工标注。执行设计v3保留主表5×95，消融8×19加S4参考19，共646次，预算上限139元；正式执行仍未授权。
+
+保留原值并写理由：绑定来源图未抽到A007的90起始容量，A013电压及P089温度/部分窗口缺失；不把题目参数或gold写回来源图。OQ-R5-001/002记录出处与版本处置。排除：本轮不能作为图谱门通过或正式QA认证。33次调用/10题均有真实usage，0未知；2题重复改写降级，全部保留不重跑。定量3/8，严格数值记录0/2；A007唯一返回行45并非目标90，另9题图行数0。公开价折算1.0272734元、每题0.10272734元；非实付账单，历史9次用量和总发票仍unknown。
+
+结果与逐次用量：outputs/eval/r5/batch2-20261215/graph_retest_10/；复现入口scripts/check_r5_graph_lookup.py、run_r5_graph_retest.py、summarize_r5_graph_retest.py。支持环境100项针对测试、基础Python3.13全仓2995 passed/14 skipped；基础环境旧Ruff的9个UP038另保留，Python3.11项目环境make lint输出All checks passed!。84个audit目录/7873文件、341个旧评测文件及.env不变。计划/HANDOFF仅更新原三行，未运行test split、正式/消融、GPU或微调。
