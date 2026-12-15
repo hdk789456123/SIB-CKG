@@ -79,6 +79,7 @@ lint: ## ruff on plan-v2 modules
 	$(PY) -m ruff check $(LINT_PATHS)
 
 test: ## full test suite (no network, no Neo4j needed)
+	@$(PY) -c 'import sys; print("TEST_PYTHON=" + sys.executable + " (" + sys.version.split()[0] + ")", flush=True)'
 	$(PY) -m pytest -q
 
 status: ## current-version extraction coverage, remaining papers and recorded cost (read-only)

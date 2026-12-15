@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import importlib.util
 import json
 import socket
 
@@ -148,6 +149,7 @@ def test_actual_sync_sdk_sends_only_one_request_on_retryable_failure(failure, er
     assert ledger.summary()["total_tokens"] is None
 
 
+@pytest.mark.skipif(importlib.util.find_spec("pytest_asyncio") is None, reason="requires pytest-asyncio (project dev extra)")
 @pytest.mark.asyncio
 @pytest.mark.parametrize("failure,error", [(429, RateLimitError), (500, InternalServerError), ("timeout", APIConnectionError)])
 async def test_actual_async_sdk_sends_only_one_request_on_retryable_failure(failure, error, monkeypatch):

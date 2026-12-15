@@ -57,14 +57,21 @@ def test_reported_ice_above_100_percent_remains_valid(validator) -> None:
     assert validator.check_row(row, row["evidence_quote"]) == []
 
 
-def test_signed_corrections_are_present_in_drafts_and_merged_gold() -> None:
+def test_signed_corrections_are_present_in_drafts_and_frozen_gold() -> None:
+    """Check historical signoffs against their frozen 572-row snapshot.
+
+    Later R0 versions may explicitly split or exclude these records and replace
+    their notes. Those authorized revisions do not invalidate the original
+    signoff regression; current-version integrity is checked by its own verifier.
+    """
     gold = PROJECT_ROOT / "data/gold"
 
     def read(path: Path) -> list[dict[str, str]]:
         with path.open(encoding="utf-8-sig", newline="") as handle:
             return list(csv.DictReader(handle))
 
-    merged = read(gold / "measurements.csv")
+    merged = read(gold / "versions/ai-assisted-20261215-working-v1/base_snapshot/measurements.csv")
+    assert len(merged) == 572
     expected = {
         ("P0162", 2): {"cycle_number": ""},
         ("P0162", 3): {"cycle_number": ""},

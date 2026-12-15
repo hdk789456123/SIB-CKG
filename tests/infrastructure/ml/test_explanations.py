@@ -23,8 +23,8 @@ def _synthetic():
     return frame, target, meta
 
 
+@pytest.mark.skipif(importlib.util.find_spec("shap") is None, reason="requires shap (project research extra)")
 def test_real_tree_shap_writes_four_plots_with_reconstructable_attributions(tmp_path):
-    pytest.importorskip("shap")
     X, y, meta = _synthetic()
     model = HistGradientBoostingRegressor(max_iter=30, min_samples_leaf=5, random_state=0).fit(X, y)
     result = explain_model(model, X, y, tmp_path, sample_metadata=meta, seed=7, max_samples=35)
@@ -65,8 +65,8 @@ def test_unsupported_model_is_explicit_non_shap_fallback_and_removes_stale_shap_
     assert Path(result["figures"][0]).name == "permutation_importance.png"
 
 
+@pytest.mark.skipif(importlib.util.find_spec("shap") is None, reason="requires shap (project research extra)")
 def test_constant_model_does_not_generate_four_uninformative_figures(tmp_path):
-    pytest.importorskip("shap")
     X, _, meta = _synthetic()
     y = pd.Series(np.full(len(X), 100.0))
     model = HistGradientBoostingRegressor(max_iter=5, random_state=0).fit(X, y)
@@ -77,8 +77,8 @@ def test_constant_model_does_not_generate_four_uninformative_figures(tmp_path):
     assert (tmp_path / "shap_values.csv").exists()
 
 
+@pytest.mark.skipif(importlib.util.find_spec("shap") is None, reason="requires shap (project research extra)")
 def test_property_training_card_weights_and_grouped_validation(tmp_path, monkeypatch):
-    pytest.importorskip("shap")
     path = Path(__file__).resolve().parents[3] / "scripts/train_property_models.py"
     spec = importlib.util.spec_from_file_location("train_property_models", path)
     assert spec and spec.loader

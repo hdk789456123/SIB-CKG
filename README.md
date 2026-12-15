@@ -721,11 +721,23 @@ python scripts/compare_qa_runs.py --benchmark /path/to/frozen-benchmark.jsonl \
 显式选test时使用含split和时间戳的新目录，保留历史test结果。
 
 ```bash
-python -m pytest tests -q
+make test
 npm --prefix frontend run typecheck
 npm --prefix frontend run test:run
 NEXT_TELEMETRY_DISABLED=1 npm --prefix frontend run build
 ```
+
+
+make test通过PY选择解释器（默认当前PATH中的python），先打印绝对路径及版本。
+2026-12-15批次0的2977 passed, 6 skipped来自
+/opt/anaconda3/envs/sib-rag-py311/bin/python（Python 3.11.15），不是基础Conda解释器。
+本机/opt/anaconda3/bin/python为3.13.5，缺pytest-asyncio及shap时，
+5个异步用例和3个SHAP用例显式skipif，连同原有6个跳过，口径为2969 passed, 14 skipped。
+缺依赖不记作测试通过；用 python -m pytest -q -rs 查看逐项跳过原因。
+pytest-asyncio已在项目dev依赖、shap在research依赖声明；完整开发/研究安装使用
+受支持的Python3.11及 python -m pip install -e '.[dev,research]'。
+项目环境复现命令：make test PY=/opt/anaconda3/envs/sib-rag-py311/bin/python。
+不同解释器分别报告，不把缺依赖环境的跳过计为另一环境的通过。
 
 补充说明：
 - 文档命令均对应当前仓库入口：后端从 `run_api.py` 启动，索引从 `scripts/build_index.py` 构建，不再使用旧 `src/` 路径命令。

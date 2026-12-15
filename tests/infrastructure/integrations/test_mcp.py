@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import asyncio
+import importlib.util
 import json
 import sys
 import types
@@ -130,6 +131,7 @@ def test_mcp_runtime_collect_invokes_loaded_tools(monkeypatch) -> None:
     assert [item.content for item in observations] == ["hit-a", "hit-b"]
 
 
+@pytest.mark.skipif(importlib.util.find_spec("pytest_asyncio") is None, reason="requires pytest-asyncio (project dev extra)")
 @pytest.mark.asyncio
 async def test_mcp_runtime_loads_multiple_servers_concurrently(monkeypatch) -> None:
     settings = AppSettings(_env_file=None, mcp_enabled=True, project_root=Path("/tmp"))
@@ -176,6 +178,7 @@ async def test_mcp_runtime_loads_multiple_servers_concurrently(monkeypatch) -> N
     assert max_active == 2
 
 
+@pytest.mark.skipif(importlib.util.find_spec("pytest_asyncio") is None, reason="requires pytest-asyncio (project dev extra)")
 @pytest.mark.asyncio
 async def test_mcp_runtime_ignores_single_server_failure_during_async_load(monkeypatch) -> None:
     settings = AppSettings(_env_file=None, mcp_enabled=True, project_root=Path("/tmp"))
