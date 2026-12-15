@@ -1,0 +1,50 @@
+{
+  "version": "r5-v2-r0-final-20261215",
+  "frozen_at": "2026-12-15T19:58:07.165006+08:00",
+  "review_entry": "AI-R5-001",
+  "original_candidates": 131,
+  "candidate_dispositions": {
+    "排除": 13,
+    "采纳": 118
+  },
+  "mechanism_templates_reviewed": 6,
+  "frozen_items": 124,
+  "target_200_reached": false,
+  "category_counts": {
+    "numeric": 53,
+    "aggregate": 16,
+    "mechanism": 6,
+    "unanswerable": 30,
+    "multihop": 19
+  },
+  "splits": {
+    "dev": {
+      "path": "data/benchmark/v2/dev.jsonl",
+      "sha256": "35ac088890c0f09c7670b1eda0e0c643cac9e0d6039b68318a3197a9637f67eb",
+      "items": 29,
+      "excluding_scientific_ambiguity_items": 27
+    },
+    "test": {
+      "path": "data/benchmark/v2/test.jsonl",
+      "sha256": "a1394c02fac143f992a260f618e28b40cc1b39f5944f7fe8af8aa8c10055ae49",
+      "items": 95,
+      "excluding_scientific_ambiguity_items": 78
+    }
+  },
+  "input_sha256": {
+    "data/benchmark/v2/candidates.csv": "ebe9d4e733c7208b1294a9b5323f153198462ccf1c12182a25da8451b422cb76",
+    "data/benchmark/v2/mechanism_template.csv": "d6a3147ef3a32118fb780a7bb6b8fa415ef1f4d686aeeb6df2feb69e4aac3001",
+    "data/gold/measurements.csv": "be899ae15d804a16c2de63dde43c5924df8a9af84e87d30c0642df08a778ca75",
+    "data/gold/materials.csv": "724ce8a66b5120b16da6d98b05cb4864468855878bd1c26d96f414737f84a933",
+    "data/gold/papers.csv": "875b9ff7f0e2ccd8123b2826316183fd69de5f8a9a98940ced08945e5a6d1914",
+    "data/gold/versions/r0-final-20261215-v1/sensitivity_membership.csv": "d9e059e410c4620816d86c51cf37298c2feaf029827a167b333b40786d8e6039"
+  },
+  "both_sensitivity_scopes_required": true,
+  "r0_scientific_ambiguity_certified": false,
+  "historical_R2_test_rerun": false,
+  "R5_new_test_run_count_before_freeze": 0,
+  "human_judge_calibrated": false,
+  "mechanism_keyword_scores_main_metric": false,
+  "quality_certified": false,
+  "new_model_calls_for_review": 0
+}

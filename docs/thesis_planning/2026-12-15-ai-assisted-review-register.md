@@ -158,3 +158,7 @@
 - P089原PDF物理2/3页视觉确认EDOT为µL、空位□和水合·，原引文保持解析文本并在notes说明；三个PEDOT投料标签不误记成质量百分比，涂层不当体相dopants。12篇短引文收口及P069结构字样收敛的修改前24文件存intermediate/pre_final_evidence_refinement/，前后字段/SHA在pre_finalization_revision_log.json。
 - verification.json重放30篇/114项/1140字段/157精确锚点，核对156源、378旧产物、30输入不变；verification_probes.json记录未改副本通过及7类反例拒绝，反例只改临时副本。Ruff/编译通过，无产品代码修改、未重跑全仓；机器验证不独立证明科学语义或原论文正确。
 - 全部gold_applied=false、gold_frozen=false、human_review_completed=false。data/gold/materials.csv仍只有表头，本轮来源提案独立保存；measurements/原复标/历史test不改。新增API0、GPU0，历史实际账单继续未知；R7 GPU训练/LoRA微调同一项仍未授权。
+
+## AI-R5-001 R5题库来源核对
+
+原131候选逐条三态裁决见data/benchmark/v2/candidate_decisions.csv；6条既有机理模板按本文来源核对并补AI辅助rubric。实际冻结124题，不凑200；逐题来源与方法见item_sources.json及各split.review.json。审核为AI辅助审核，非真人、非盲评；107科学歧义按用户冻结决定双口径报告。
