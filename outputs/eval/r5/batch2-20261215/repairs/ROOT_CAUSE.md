@@ -1,0 +1,15 @@
+# R5调用故障根因与处置（AI-R5-003）
+
+结论：Text2Cypher可复现的根因在本地异步客户端生命周期。不是提高超时或增加重试可以修好的故障。旧记录只有APIConnectionError类型，未保存每次cause链，不能据此逐次认证供应商无故障；以下证据可独立复现并消除相同的交替失败模式。
+
+GraphQueryTool.query调用run_sync，后者每次asyncio.run新建并关闭一个事件循环；工具工厂却在初始化时创建一个长期复用的AsyncOpenAI/httpx异步连接池。首次请求的keep-alive连接绑定已关闭的循环，后续重用时抛RuntimeError: Event loop is closed，被SDK包成APIConnectionError。原9次失败均约3–4ms，且按失败/成功交替发生，明显未触及120秒超时；逻辑调用按序执行，没有本地并发请求堆积。
+
+证据：text2cypher_before.log使用真实localhost HTTP/1.1 keep-alive服务，4次串行调用为成功/失败/成功/失败；错误链含Event loop is closed。外部模型调用0。服务端计数仍递增，说明不能把异常等同于“请求未到达/费用为0”。原9次用量继续unknown。
+
+修复：仅工厂创建的Text2Cypher后端启用request_scoped_client=True；每次在其执行循环内创建、关闭异步客户端。抽取批处理默认客户端复用行为保留。没有提高超时、没有增加重试，也不把后备路径当验收证据。text2cypher_after.log同样四次均成功；test_loop_safe_backend额外覆盖普通同步入口和已有事件循环中的线程入口，6次请求/6次返回。
+
+Judge/规划器另有输出预算根因：默认启用的长推理和无上界的分析式输出与结构化解析不匹配。旧规划器3次LengthFinishReasonError的原始SDK异常显示8190–8192输出token，其中多数/全部为reasoning。短输出配置显式关闭Qwen/DeepSeek的thinking；Judge仅score、≤80字符reason、evidence_ids与可选failure_type，max_tokens=1200；规划器固定五字段schema、≤3短子任务，max_tokens=1500。无新增解析重试。
+
+调用侧增加输出字符数、finish_reason、reasoning token及不含异常文本的cause类型链；SDK异常中的实际usage直接保留，失败仍记failed。缺失或不一致usage继续unknown，不记0。真实SDK序列化测试检查两个预算与enable_thinking=false均被发送，且单次调用无重试。
+
+用户要求复测相同10道dev题；原标定不覆写，复测单列cost_retest_10。正式全量保持未授权。

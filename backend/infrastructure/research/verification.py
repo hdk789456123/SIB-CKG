@@ -15,7 +15,7 @@ from backend.infrastructure.graph.source_measurements import SOURCE_MEASUREMENT_
 from backend.infrastructure.retrieval.citations import traceable_graph_documents
 from backend.infrastructure.verification import keyword_support_report
 from backend.infrastructure.verification.crag import decide_crag
-from backend.infrastructure.verification.judge import parse_judge_payload
+from backend.infrastructure.verification.judge import parse_compact_judge_payload
 from backend.infrastructure.verification.runtime import VerificationRuntimeSettings
 from backend.infrastructure.verification.self_reflection import apply_self_rag_revision
 from backend.workflows.research.contracts import (
@@ -32,21 +32,19 @@ logger = logging.getLogger(__name__)
 _LLM_JUDGE_CONFIDENCE_THRESHOLD = 0.5
 _LLM_JUDGE_SUPPORT_RATIO_THRESHOLD = 0.5
 
-_JUDGE_SYSTEM_PROMPT = """You are a factual evidence judge.
-Return strict JSON with:
-{
-  "claims": [{"claim": "...", "verdict": "supported", "evidence_ids": [1], "failure_type": null, "reasoning": "..."}],
-  "overall_confidence": 0.0
-}
-Only use verdict values: supported, partially_supported, not_supported.
-For unsupported claims, set failure_type to exactly one of:
+_JUDGE_SYSTEM_PROMPT = """Judge the complete answer against the supplied evidence.
+Output ONE short JSON object, no analysis, Markdown or claim-by-claim list:
+{"score": 1, "reason": "one sentence, at most 80 characters", "evidence_ids": [1], "failure_type": null}
+score is 1 only when all material claims are supported, 0.5 for partial support, or 0 for no support.
+reason MUST be at most 80 characters. Cite only 1-based IDs in the supplied Evidence list (at most 6).
+For partial/no support, failure_type may be one of:
 answer_correctable (the same cited evidence directly resolves an omission, misquotation, or attribution error),
 evidence_insufficient (the cited source does not establish the claim),
 topic_mismatch (wrong material or topic), condition_mismatch (different test condition),
 source_disallowed (the cited item is not an acceptable source for this claim),
 same_source_conflict (one publication reports multiple values that must all be shown with conditions),
 evaluator_uncertain (the evidence or verdict is ambiguous).
-Use evidence_ids as 1-based indices into the supplied Evidence list. Do not mark an unsupported claim answer_correctable
+Do not mark an unsupported claim answer_correctable
 unless the cited evidence directly supplies the correction. If the evidence is absent or ambiguous, do not request rewriting.
 """
 
@@ -266,7 +264,7 @@ class RegistryJudgeAdapter:
             return 0.0, []
 
         try:
-            model = self._chat_models.get(ChatRole.JUDGE)
+            model = self._chat_models.get(ChatRole.JUDGE, max_tokens=1200, disable_thinking=True)
             response = invoke_observed(
                 model,
                 [
@@ -298,7 +296,17 @@ class RegistryJudgeAdapter:
                 "LLM judge returned an unparseable JSON payload; degrading to keyword verification."
             )
             return 0.0, []
-        return parse_judge_payload(payload)
+        try:
+            from backend.infrastructure.tools.graph_statistics import select_evidence_documents
+
+            return parse_compact_judge_payload(
+                payload, answer=answer,
+                evidence_count=len(select_evidence_documents(documents, limit=6)),
+            )
+        except ValueError as error:
+            report_degradation("judge", "invalid_compact_response", error)
+            logger.warning("LLM judge response violates the compact schema.")
+            return 0.0, []
 
 
 class RegistrySelfRAGAdapter:

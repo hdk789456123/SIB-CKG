@@ -1,0 +1,956 @@
+TEST_PYTHON=/opt/anaconda3/bin/python (3.13.5)
+python -m pytest -q
+........................................................................ [  2%]
+........................................................................ [  4%]
+............sss...........................................FF.FFF...F..F. [  7%]
+............F.....F..................................................... [  9%]
+........................................................................ [ 12%]
+........................................................................ [ 14%]
+........................................................................ [ 16%]
+........................................................................ [ 19%]
+........................................................................ [ 21%]
+........................................................................ [ 24%]
+........................................................................ [ 26%]
+........................................................................ [ 28%]
+........................................................................ [ 31%]
+........................................................................ [ 33%]
+........................................................................ [ 36%]
+........................................................................ [ 38%]
+........................................................................ [ 40%]
+........................................................................ [ 43%]
+........................................................................ [ 45%]
+........................................................................ [ 48%]
+........................................................................ [ 50%]
+........................................................................ [ 52%]
+........................................ss.............................. [ 55%]
+......................................................s.ss.............. [ 57%]
+........................................................................ [ 60%]
+........................................................................ [ 62%]
+........................................................................ [ 64%]
+........................................................................ [ 67%]
+........................................................................ [ 69%]
+.....F.................................................................. [ 72%]
+........................................................................ [ 74%]
+........................................................................ [ 77%]
+...............................................ss....................... [ 79%]
+..s.s................................................................... [ 81%]
+........................................................................ [ 84%]
+.........................................................ss............. [ 86%]
+........................................................................ [ 89%]
+........................................................................ [ 91%]
+........................................................................ [ 93%]
+........................................................................ [ 96%]
+........................................................................ [ 98%]
+.......................................                                  [100%]
+=================================== FAILURES ===================================
+______ test_native_s3_execution_credits_only_explicit_publication_markers ______
+
+inputs = (ControlledProtocol(schema_version='controlled_workflow_protocol_v1', primary=ChatBinding(model='qwen-fixture', family...ex_data_manifest=None), {'TEST_KEY': 'synthetic-credential-never-serialize', 'TEST_URL': 'https://fixture.invalid/v1'})
+
+    def test_native_s3_execution_credits_only_explicit_publication_markers(inputs):
+        adapter, registry = system(inputs)
+>       answer = adapter.answer("Explain the cathode.")
+
+tests/infrastructure/eval/test_controlled_workflow.py:258: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <backend.infrastructure.eval.controlled_workflow.ControlledWorkflowSystem object at 0x701d9d2c40>
+question = 'Explain the cathode.'
+
+    def answer(self, question: str) -> SystemAnswer:
+        with self._lock:
+            trace = {
+                "question_sha256": hashlib.sha256(question.encode()).hexdigest(),
+                "status": "running",
+            }
+            started = time.monotonic()
+            self._answerer.reset()
+            self._retriever.calls = []
+            if self._graph_query_tool is not None:
+                self._graph_query_tool.calls = []
+    
+            def save_usage(position, call):
+                if self._usage_sink is not None:
+                    self._usage_sink(len(self.metadata["executions"]) + 1, position, call)
+    
+            with (
+                capture_degradations() as events,
+                capture_model_usage(save_usage, self._check_inputs) as usage,
+            ):
+                try:
+                    self._check_inputs()
+                    state = self._workflow.invoke_state(ResearchChatRequest(query=question))
+                    self._check_inputs()
+                    answer = self._workflow.answer_from_state(state)
+                    result = answer.result
+                    text = next(
+                        (
+                            str(result[key])
+                            for key in ("answer", "summary", "report", "text")
+                            if isinstance(result.get(key), str)
+                        ),
+                        json.dumps(result, ensure_ascii=False),
+                    )
+                    trace["raw_answer_not_yet_scored"] = text
+                    if events or usage.persistence_failed:
+                        trace["status"] = "operational_error"
+                        raise SystemOperationalError("required_component_degraded")
+                    cited = explicit_citations(text, self._answerer.allowed_papers)
+                    graph_cited = sorted(
+                        {
+                            identity
+                            if identity in self._answerer.allowed_aggregates
+                            else f"unresolved:{identity}"
+                            for match in _GRAPH_CITATION.finditer(text)
+                            if (identity := match.group(1).strip())
+                        }
+                    )
+                    trace.update(
+                        status="completed",
+                        answer_sha256=hashlib.sha256(text.encode()).hexdigest(),
+                        cited_papers=cited,
+                        available_papers=sorted(self._answerer.allowed_papers),
+                        cited_graph_aggregates=graph_cited,
+                        available_graph_aggregates=sorted(self._answerer.allowed_aggregates),
+                        workflow_traces=state.get("traces", []),
+                    )
+                    return SystemAnswer(
+                        text, cited_papers=cited, cost_tokens=usage.summary()["total_tokens"]
+                    )
+                except Exception as error:
+                    if usage.persistence_failed:
+                        self._trace_persistence_failed = True
+                    trace.update(
+                        status="operational_error",
+                        error_type=type(error).__name__,
+                        failure_code=error.code
+                        if isinstance(error, SystemOperationalError)
+                        else "uncaught_workflow_error",
+                    )
+                    # Providers may put endpoints/credentials into exception messages.
+                    # Preserve only the diagnostic class/code in benchmark error rows.
+>                   raise SystemOperationalError("controlled_workflow_failed") from None
+E                   backend.infrastructure.eval.controlled_workflow.SystemOperationalError: controlled_workflow_failed
+
+backend/infrastructure/eval/controlled_workflow.py:506: SystemOperationalError
+------------------------------ Captured log call -------------------------------
+WARNING  backend.infrastructure.research.planning:planning.py:140 Structured planner failed; falling back to heuristic plan.
+Traceback (most recent call last):
+  File "/Users/houdengke/Downloads/develop/sib_ckg/backend/infrastructure/research/planning.py", line 130, in plan
+    model = self._chat_models.get(ChatRole.FAST, max_tokens=1500, disable_thinking=True)
+TypeError: Registry.get() got an unexpected keyword argument 'max_tokens'
+WARNING  backend.infrastructure.research.verification:verification.py:286 LLM judge invocation failed; degrading to keyword verification.
+Traceback (most recent call last):
+  File "/Users/houdengke/Downloads/develop/sib_ckg/backend/infrastructure/research/verification.py", line 267, in verify
+    model = self._chat_models.get(ChatRole.JUDGE, max_tokens=1200, disable_thinking=True)
+TypeError: Registry.get() got an unexpected keyword argument 'max_tokens'
+_ test_nested_native_planner_answer_and_judge_usage_is_complete_and_per_question _
+
+inputs = (ControlledProtocol(schema_version='controlled_workflow_protocol_v1', primary=ChatBinding(model='qwen-fixture', family...ex_data_manifest=None), {'TEST_KEY': 'synthetic-credential-never-serialize', 'TEST_URL': 'https://fixture.invalid/v1'})
+
+    def test_nested_native_planner_answer_and_judge_usage_is_complete_and_per_question(inputs):
+        registry = Registry()
+        counts = {"input_tokens": 2, "output_tokens": 3, "total_tokens": 5}
+        registry.fast.usage = counts
+        original = registry.invoke
+    
+        def invoke(role, messages):
+            return original(role, messages).model_copy(update={"usage_metadata": counts})
+    
+        registry.invoke = invoke
+        adapter, _ = system(inputs, registry=registry)
+        for _ in range(2):
+>           answer = adapter.answer("Explain the cathode.")
+
+tests/infrastructure/eval/test_controlled_workflow.py:281: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <backend.infrastructure.eval.controlled_workflow.ControlledWorkflowSystem object at 0x701dc65e00>
+question = 'Explain the cathode.'
+
+    def answer(self, question: str) -> SystemAnswer:
+        with self._lock:
+            trace = {
+                "question_sha256": hashlib.sha256(question.encode()).hexdigest(),
+                "status": "running",
+            }
+            started = time.monotonic()
+            self._answerer.reset()
+            self._retriever.calls = []
+            if self._graph_query_tool is not None:
+                self._graph_query_tool.calls = []
+    
+            def save_usage(position, call):
+                if self._usage_sink is not None:
+                    self._usage_sink(len(self.metadata["executions"]) + 1, position, call)
+    
+            with (
+                capture_degradations() as events,
+                capture_model_usage(save_usage, self._check_inputs) as usage,
+            ):
+                try:
+                    self._check_inputs()
+                    state = self._workflow.invoke_state(ResearchChatRequest(query=question))
+                    self._check_inputs()
+                    answer = self._workflow.answer_from_state(state)
+                    result = answer.result
+                    text = next(
+                        (
+                            str(result[key])
+                            for key in ("answer", "summary", "report", "text")
+                            if isinstance(result.get(key), str)
+                        ),
+                        json.dumps(result, ensure_ascii=False),
+                    )
+                    trace["raw_answer_not_yet_scored"] = text
+                    if events or usage.persistence_failed:
+                        trace["status"] = "operational_error"
+                        raise SystemOperationalError("required_component_degraded")
+                    cited = explicit_citations(text, self._answerer.allowed_papers)
+                    graph_cited = sorted(
+                        {
+                            identity
+                            if identity in self._answerer.allowed_aggregates
+                            else f"unresolved:{identity}"
+                            for match in _GRAPH_CITATION.finditer(text)
+                            if (identity := match.group(1).strip())
+                        }
+                    )
+                    trace.update(
+                        status="completed",
+                        answer_sha256=hashlib.sha256(text.encode()).hexdigest(),
+                        cited_papers=cited,
+                        available_papers=sorted(self._answerer.allowed_papers),
+                        cited_graph_aggregates=graph_cited,
+                        available_graph_aggregates=sorted(self._answerer.allowed_aggregates),
+                        workflow_traces=state.get("traces", []),
+                    )
+                    return SystemAnswer(
+                        text, cited_papers=cited, cost_tokens=usage.summary()["total_tokens"]
+                    )
+                except Exception as error:
+                    if usage.persistence_failed:
+                        self._trace_persistence_failed = True
+                    trace.update(
+                        status="operational_error",
+                        error_type=type(error).__name__,
+                        failure_code=error.code
+                        if isinstance(error, SystemOperationalError)
+                        else "uncaught_workflow_error",
+                    )
+                    # Providers may put endpoints/credentials into exception messages.
+                    # Preserve only the diagnostic class/code in benchmark error rows.
+>                   raise SystemOperationalError("controlled_workflow_failed") from None
+E                   backend.infrastructure.eval.controlled_workflow.SystemOperationalError: controlled_workflow_failed
+
+backend/infrastructure/eval/controlled_workflow.py:506: SystemOperationalError
+------------------------------ Captured log call -------------------------------
+WARNING  backend.infrastructure.research.planning:planning.py:140 Structured planner failed; falling back to heuristic plan.
+Traceback (most recent call last):
+  File "/Users/houdengke/Downloads/develop/sib_ckg/backend/infrastructure/research/planning.py", line 130, in plan
+    model = self._chat_models.get(ChatRole.FAST, max_tokens=1500, disable_thinking=True)
+TypeError: Registry.get() got an unexpected keyword argument 'max_tokens'
+WARNING  backend.infrastructure.research.verification:verification.py:286 LLM judge invocation failed; degrading to keyword verification.
+Traceback (most recent call last):
+  File "/Users/houdengke/Downloads/develop/sib_ckg/backend/infrastructure/research/verification.py", line 267, in verify
+    model = self._chat_models.get(ChatRole.JUDGE, max_tokens=1200, disable_thinking=True)
+TypeError: Registry.get() got an unexpected keyword argument 'max_tokens'
+_ test_native_answer_node_stream_callback_is_accounted_without_forcing_invoke __
+
+inputs = (ControlledProtocol(schema_version='controlled_workflow_protocol_v1', primary=ChatBinding(model='qwen-fixture', family...ex_data_manifest=None), {'TEST_KEY': 'synthetic-credential-never-serialize', 'TEST_URL': 'https://fixture.invalid/v1'})
+
+    def test_native_answer_node_stream_callback_is_accounted_without_forcing_invoke(inputs):
+        registry = Registry()
+        counts = {"input_tokens": 2, "output_tokens": 3, "total_tokens": 5}
+        registry.fast.usage = counts
+        original_get = registry.get
+        streams = []
+    
+        def get(role):
+            if role is ChatRole.PRIMARY:
+    
+                def stream(messages):
+                    streams.append(messages)
+                    yield AIMessageChunk(content=registry.answer)
+                    yield AIMessageChunk(content="", usage_metadata=counts)
+    
+                return SimpleNamespace(
+                    stream=stream,
+                    invoke=lambda messages: pytest.fail(
+                        "stream-capable model must keep native streaming behavior"
+                    ),
+                )
+            return original_get(role)
+    
+        registry.get = get
+        adapter, _ = system(inputs, registry=registry)
+>       answer = adapter.answer("Explain the cathode.")
+
+tests/infrastructure/eval/test_controlled_workflow.py:332: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <backend.infrastructure.eval.controlled_workflow.ControlledWorkflowSystem object at 0x70204b0af0>
+question = 'Explain the cathode.'
+
+    def answer(self, question: str) -> SystemAnswer:
+        with self._lock:
+            trace = {
+                "question_sha256": hashlib.sha256(question.encode()).hexdigest(),
+                "status": "running",
+            }
+            started = time.monotonic()
+            self._answerer.reset()
+            self._retriever.calls = []
+            if self._graph_query_tool is not None:
+                self._graph_query_tool.calls = []
+    
+            def save_usage(position, call):
+                if self._usage_sink is not None:
+                    self._usage_sink(len(self.metadata["executions"]) + 1, position, call)
+    
+            with (
+                capture_degradations() as events,
+                capture_model_usage(save_usage, self._check_inputs) as usage,
+            ):
+                try:
+                    self._check_inputs()
+                    state = self._workflow.invoke_state(ResearchChatRequest(query=question))
+                    self._check_inputs()
+                    answer = self._workflow.answer_from_state(state)
+                    result = answer.result
+                    text = next(
+                        (
+                            str(result[key])
+                            for key in ("answer", "summary", "report", "text")
+                            if isinstance(result.get(key), str)
+                        ),
+                        json.dumps(result, ensure_ascii=False),
+                    )
+                    trace["raw_answer_not_yet_scored"] = text
+                    if events or usage.persistence_failed:
+                        trace["status"] = "operational_error"
+                        raise SystemOperationalError("required_component_degraded")
+                    cited = explicit_citations(text, self._answerer.allowed_papers)
+                    graph_cited = sorted(
+                        {
+                            identity
+                            if identity in self._answerer.allowed_aggregates
+                            else f"unresolved:{identity}"
+                            for match in _GRAPH_CITATION.finditer(text)
+                            if (identity := match.group(1).strip())
+                        }
+                    )
+                    trace.update(
+                        status="completed",
+                        answer_sha256=hashlib.sha256(text.encode()).hexdigest(),
+                        cited_papers=cited,
+                        available_papers=sorted(self._answerer.allowed_papers),
+                        cited_graph_aggregates=graph_cited,
+                        available_graph_aggregates=sorted(self._answerer.allowed_aggregates),
+                        workflow_traces=state.get("traces", []),
+                    )
+                    return SystemAnswer(
+                        text, cited_papers=cited, cost_tokens=usage.summary()["total_tokens"]
+                    )
+                except Exception as error:
+                    if usage.persistence_failed:
+                        self._trace_persistence_failed = True
+                    trace.update(
+                        status="operational_error",
+                        error_type=type(error).__name__,
+                        failure_code=error.code
+                        if isinstance(error, SystemOperationalError)
+                        else "uncaught_workflow_error",
+                    )
+                    # Providers may put endpoints/credentials into exception messages.
+                    # Preserve only the diagnostic class/code in benchmark error rows.
+>                   raise SystemOperationalError("controlled_workflow_failed") from None
+E                   backend.infrastructure.eval.controlled_workflow.SystemOperationalError: controlled_workflow_failed
+
+backend/infrastructure/eval/controlled_workflow.py:506: SystemOperationalError
+------------------------------ Captured log call -------------------------------
+WARNING  backend.infrastructure.research.planning:planning.py:140 Structured planner failed; falling back to heuristic plan.
+Traceback (most recent call last):
+  File "/Users/houdengke/Downloads/develop/sib_ckg/backend/infrastructure/research/planning.py", line 130, in plan
+    model = self._chat_models.get(ChatRole.FAST, max_tokens=1500, disable_thinking=True)
+TypeError: test_native_answer_node_stream_callback_is_accounted_without_forcing_invoke.<locals>.get() got an unexpected keyword argument 'max_tokens'
+WARNING  backend.infrastructure.research.verification:verification.py:286 LLM judge invocation failed; degrading to keyword verification.
+Traceback (most recent call last):
+  File "/Users/houdengke/Downloads/develop/sib_ckg/backend/infrastructure/research/verification.py", line 267, in verify
+    model = self._chat_models.get(ChatRole.JUDGE, max_tokens=1200, disable_thinking=True)
+TypeError: test_native_answer_node_stream_callback_is_accounted_without_forcing_invoke.<locals>.get() got an unexpected keyword argument 'max_tokens'
+_____________ test_unused_and_invented_citations_are_not_credited ______________
+
+inputs = (ControlledProtocol(schema_version='controlled_workflow_protocol_v1', primary=ChatBinding(model='qwen-fixture', family...ex_data_manifest=None), {'TEST_KEY': 'synthetic-credential-never-serialize', 'TEST_URL': 'https://fixture.invalid/v1'})
+
+    def test_unused_and_invented_citations_are_not_credited(inputs):
+        adapter, registry = system(inputs)
+        registry.answer = "No explicit publication marker."
+>       assert adapter.answer("Explain.").cited_papers == []
+
+tests/infrastructure/eval/test_controlled_workflow.py:342: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <backend.infrastructure.eval.controlled_workflow.ControlledWorkflowSystem object at 0x16bd62580>
+question = 'Explain.'
+
+    def answer(self, question: str) -> SystemAnswer:
+        with self._lock:
+            trace = {
+                "question_sha256": hashlib.sha256(question.encode()).hexdigest(),
+                "status": "running",
+            }
+            started = time.monotonic()
+            self._answerer.reset()
+            self._retriever.calls = []
+            if self._graph_query_tool is not None:
+                self._graph_query_tool.calls = []
+    
+            def save_usage(position, call):
+                if self._usage_sink is not None:
+                    self._usage_sink(len(self.metadata["executions"]) + 1, position, call)
+    
+            with (
+                capture_degradations() as events,
+                capture_model_usage(save_usage, self._check_inputs) as usage,
+            ):
+                try:
+                    self._check_inputs()
+                    state = self._workflow.invoke_state(ResearchChatRequest(query=question))
+                    self._check_inputs()
+                    answer = self._workflow.answer_from_state(state)
+                    result = answer.result
+                    text = next(
+                        (
+                            str(result[key])
+                            for key in ("answer", "summary", "report", "text")
+                            if isinstance(result.get(key), str)
+                        ),
+                        json.dumps(result, ensure_ascii=False),
+                    )
+                    trace["raw_answer_not_yet_scored"] = text
+                    if events or usage.persistence_failed:
+                        trace["status"] = "operational_error"
+                        raise SystemOperationalError("required_component_degraded")
+                    cited = explicit_citations(text, self._answerer.allowed_papers)
+                    graph_cited = sorted(
+                        {
+                            identity
+                            if identity in self._answerer.allowed_aggregates
+                            else f"unresolved:{identity}"
+                            for match in _GRAPH_CITATION.finditer(text)
+                            if (identity := match.group(1).strip())
+                        }
+                    )
+                    trace.update(
+                        status="completed",
+                        answer_sha256=hashlib.sha256(text.encode()).hexdigest(),
+                        cited_papers=cited,
+                        available_papers=sorted(self._answerer.allowed_papers),
+                        cited_graph_aggregates=graph_cited,
+                        available_graph_aggregates=sorted(self._answerer.allowed_aggregates),
+                        workflow_traces=state.get("traces", []),
+                    )
+                    return SystemAnswer(
+                        text, cited_papers=cited, cost_tokens=usage.summary()["total_tokens"]
+                    )
+                except Exception as error:
+                    if usage.persistence_failed:
+                        self._trace_persistence_failed = True
+                    trace.update(
+                        status="operational_error",
+                        error_type=type(error).__name__,
+                        failure_code=error.code
+                        if isinstance(error, SystemOperationalError)
+                        else "uncaught_workflow_error",
+                    )
+                    # Providers may put endpoints/credentials into exception messages.
+                    # Preserve only the diagnostic class/code in benchmark error rows.
+>                   raise SystemOperationalError("controlled_workflow_failed") from None
+E                   backend.infrastructure.eval.controlled_workflow.SystemOperationalError: controlled_workflow_failed
+
+backend/infrastructure/eval/controlled_workflow.py:506: SystemOperationalError
+------------------------------ Captured log call -------------------------------
+WARNING  backend.infrastructure.research.planning:planning.py:140 Structured planner failed; falling back to heuristic plan.
+Traceback (most recent call last):
+  File "/Users/houdengke/Downloads/develop/sib_ckg/backend/infrastructure/research/planning.py", line 130, in plan
+    model = self._chat_models.get(ChatRole.FAST, max_tokens=1500, disable_thinking=True)
+TypeError: Registry.get() got an unexpected keyword argument 'max_tokens'
+WARNING  backend.infrastructure.research.verification:verification.py:286 LLM judge invocation failed; degrading to keyword verification.
+Traceback (most recent call last):
+  File "/Users/houdengke/Downloads/develop/sib_ckg/backend/infrastructure/research/verification.py", line 267, in verify
+    model = self._chat_models.get(ChatRole.JUDGE, max_tokens=1200, disable_thinking=True)
+TypeError: Registry.get() got an unexpected keyword argument 'max_tokens'
+_ test_citation_markers_bind_each_numbered_evidence_section_without_ambiguity __
+
+inputs = (ControlledProtocol(schema_version='controlled_workflow_protocol_v1', primary=ChatBinding(model='qwen-fixture', family...ex_data_manifest=None), {'TEST_KEY': 'synthetic-credential-never-serialize', 'TEST_URL': 'https://fixture.invalid/v1'})
+
+    def test_citation_markers_bind_each_numbered_evidence_section_without_ambiguity(inputs):
+        class MixedRetriever(Retriever):
+            def retrieve(self, **kwargs):
+                result = super().retrieve(**kwargs)
+                result.documents.append(
+                    Document(
+                        page_content="Another cathode evidence.",
+                        metadata={"paper_id": "P2", "source_name": "Paper one", "reranker_score": 0.8},
+                    )
+                )
+                result.graph_rag = GraphRAGContext(
+                    evidence_documents=[
+                        Document(
+                            page_content="Graph evidence with the same local index one.",
+                            metadata={
+                                "paper_id": "P3",
+                                "evidence_id": "e3",
+                                "source_name": "Paper one",
+                            },
+                        )
+                    ]
+                )
+                return result
+    
+        adapter, registry = system(inputs, retriever=MixedRetriever())
+>       adapter.answer("Explain.")
+
+tests/infrastructure/eval/test_controlled_workflow.py:373: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <backend.infrastructure.eval.controlled_workflow.ControlledWorkflowSystem object at 0x16bfd8650>
+question = 'Explain.'
+
+    def answer(self, question: str) -> SystemAnswer:
+        with self._lock:
+            trace = {
+                "question_sha256": hashlib.sha256(question.encode()).hexdigest(),
+                "status": "running",
+            }
+            started = time.monotonic()
+            self._answerer.reset()
+            self._retriever.calls = []
+            if self._graph_query_tool is not None:
+                self._graph_query_tool.calls = []
+    
+            def save_usage(position, call):
+                if self._usage_sink is not None:
+                    self._usage_sink(len(self.metadata["executions"]) + 1, position, call)
+    
+            with (
+                capture_degradations() as events,
+                capture_model_usage(save_usage, self._check_inputs) as usage,
+            ):
+                try:
+                    self._check_inputs()
+                    state = self._workflow.invoke_state(ResearchChatRequest(query=question))
+                    self._check_inputs()
+                    answer = self._workflow.answer_from_state(state)
+                    result = answer.result
+                    text = next(
+                        (
+                            str(result[key])
+                            for key in ("answer", "summary", "report", "text")
+                            if isinstance(result.get(key), str)
+                        ),
+                        json.dumps(result, ensure_ascii=False),
+                    )
+                    trace["raw_answer_not_yet_scored"] = text
+                    if events or usage.persistence_failed:
+                        trace["status"] = "operational_error"
+                        raise SystemOperationalError("required_component_degraded")
+                    cited = explicit_citations(text, self._answerer.allowed_papers)
+                    graph_cited = sorted(
+                        {
+                            identity
+                            if identity in self._answerer.allowed_aggregates
+                            else f"unresolved:{identity}"
+                            for match in _GRAPH_CITATION.finditer(text)
+                            if (identity := match.group(1).strip())
+                        }
+                    )
+                    trace.update(
+                        status="completed",
+                        answer_sha256=hashlib.sha256(text.encode()).hexdigest(),
+                        cited_papers=cited,
+                        available_papers=sorted(self._answerer.allowed_papers),
+                        cited_graph_aggregates=graph_cited,
+                        available_graph_aggregates=sorted(self._answerer.allowed_aggregates),
+                        workflow_traces=state.get("traces", []),
+                    )
+                    return SystemAnswer(
+                        text, cited_papers=cited, cost_tokens=usage.summary()["total_tokens"]
+                    )
+                except Exception as error:
+                    if usage.persistence_failed:
+                        self._trace_persistence_failed = True
+                    trace.update(
+                        status="operational_error",
+                        error_type=type(error).__name__,
+                        failure_code=error.code
+                        if isinstance(error, SystemOperationalError)
+                        else "uncaught_workflow_error",
+                    )
+                    # Providers may put endpoints/credentials into exception messages.
+                    # Preserve only the diagnostic class/code in benchmark error rows.
+>                   raise SystemOperationalError("controlled_workflow_failed") from None
+E                   backend.infrastructure.eval.controlled_workflow.SystemOperationalError: controlled_workflow_failed
+
+backend/infrastructure/eval/controlled_workflow.py:506: SystemOperationalError
+------------------------------ Captured log call -------------------------------
+WARNING  backend.infrastructure.research.planning:planning.py:140 Structured planner failed; falling back to heuristic plan.
+Traceback (most recent call last):
+  File "/Users/houdengke/Downloads/develop/sib_ckg/backend/infrastructure/research/planning.py", line 130, in plan
+    model = self._chat_models.get(ChatRole.FAST, max_tokens=1500, disable_thinking=True)
+TypeError: Registry.get() got an unexpected keyword argument 'max_tokens'
+WARNING  backend.infrastructure.research.verification:verification.py:286 LLM judge invocation failed; degrading to keyword verification.
+Traceback (most recent call last):
+  File "/Users/houdengke/Downloads/develop/sib_ckg/backend/infrastructure/research/verification.py", line 267, in verify
+    model = self._chat_models.get(ChatRole.JUDGE, max_tokens=1200, disable_thinking=True)
+TypeError: Registry.get() got an unexpected keyword argument 'max_tokens'
+_____ test_true_no_evidence_refusal_is_not_treated_as_a_component_failure ______
+
+inputs = (ControlledProtocol(schema_version='controlled_workflow_protocol_v1', primary=ChatBinding(model='qwen-fixture', family...ex_data_manifest=None), {'TEST_KEY': 'synthetic-credential-never-serialize', 'TEST_URL': 'https://fixture.invalid/v1'})
+
+    def test_true_no_evidence_refusal_is_not_treated_as_a_component_failure(inputs):
+        adapter, registry = system(inputs, retriever=Retriever(empty=True))
+>       result = adapter.answer("Unknown cathode?")
+
+tests/infrastructure/eval/test_controlled_workflow.py:438: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <backend.infrastructure.eval.controlled_workflow.ControlledWorkflowSystem object at 0x7020422890>
+question = 'Unknown cathode?'
+
+    def answer(self, question: str) -> SystemAnswer:
+        with self._lock:
+            trace = {
+                "question_sha256": hashlib.sha256(question.encode()).hexdigest(),
+                "status": "running",
+            }
+            started = time.monotonic()
+            self._answerer.reset()
+            self._retriever.calls = []
+            if self._graph_query_tool is not None:
+                self._graph_query_tool.calls = []
+    
+            def save_usage(position, call):
+                if self._usage_sink is not None:
+                    self._usage_sink(len(self.metadata["executions"]) + 1, position, call)
+    
+            with (
+                capture_degradations() as events,
+                capture_model_usage(save_usage, self._check_inputs) as usage,
+            ):
+                try:
+                    self._check_inputs()
+                    state = self._workflow.invoke_state(ResearchChatRequest(query=question))
+                    self._check_inputs()
+                    answer = self._workflow.answer_from_state(state)
+                    result = answer.result
+                    text = next(
+                        (
+                            str(result[key])
+                            for key in ("answer", "summary", "report", "text")
+                            if isinstance(result.get(key), str)
+                        ),
+                        json.dumps(result, ensure_ascii=False),
+                    )
+                    trace["raw_answer_not_yet_scored"] = text
+                    if events or usage.persistence_failed:
+                        trace["status"] = "operational_error"
+                        raise SystemOperationalError("required_component_degraded")
+                    cited = explicit_citations(text, self._answerer.allowed_papers)
+                    graph_cited = sorted(
+                        {
+                            identity
+                            if identity in self._answerer.allowed_aggregates
+                            else f"unresolved:{identity}"
+                            for match in _GRAPH_CITATION.finditer(text)
+                            if (identity := match.group(1).strip())
+                        }
+                    )
+                    trace.update(
+                        status="completed",
+                        answer_sha256=hashlib.sha256(text.encode()).hexdigest(),
+                        cited_papers=cited,
+                        available_papers=sorted(self._answerer.allowed_papers),
+                        cited_graph_aggregates=graph_cited,
+                        available_graph_aggregates=sorted(self._answerer.allowed_aggregates),
+                        workflow_traces=state.get("traces", []),
+                    )
+                    return SystemAnswer(
+                        text, cited_papers=cited, cost_tokens=usage.summary()["total_tokens"]
+                    )
+                except Exception as error:
+                    if usage.persistence_failed:
+                        self._trace_persistence_failed = True
+                    trace.update(
+                        status="operational_error",
+                        error_type=type(error).__name__,
+                        failure_code=error.code
+                        if isinstance(error, SystemOperationalError)
+                        else "uncaught_workflow_error",
+                    )
+                    # Providers may put endpoints/credentials into exception messages.
+                    # Preserve only the diagnostic class/code in benchmark error rows.
+>                   raise SystemOperationalError("controlled_workflow_failed") from None
+E                   backend.infrastructure.eval.controlled_workflow.SystemOperationalError: controlled_workflow_failed
+
+backend/infrastructure/eval/controlled_workflow.py:506: SystemOperationalError
+------------------------------ Captured log call -------------------------------
+WARNING  backend.infrastructure.research.planning:planning.py:140 Structured planner failed; falling back to heuristic plan.
+Traceback (most recent call last):
+  File "/Users/houdengke/Downloads/develop/sib_ckg/backend/infrastructure/research/planning.py", line 130, in plan
+    model = self._chat_models.get(ChatRole.FAST, max_tokens=1500, disable_thinking=True)
+TypeError: Registry.get() got an unexpected keyword argument 'max_tokens'
+__________________ test_no_judge_ablation_makes_no_judge_call __________________
+
+inputs = (ControlledProtocol(schema_version='controlled_workflow_protocol_v1', primary=ChatBinding(model='qwen-fixture', family...ex_data_manifest=None), {'TEST_KEY': 'synthetic-credential-never-serialize', 'TEST_URL': 'https://fixture.invalid/v1'})
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x701f2df700>
+
+    def test_no_judge_ablation_makes_no_judge_call(inputs, monkeypatch):
+        monkeypatch.setattr(
+            controlled, "build_graph_query_tool", lambda *a, **k: SimpleNamespace(_text2cypher=object())
+        )
+        adapter, registry = system(inputs, recipe_name="no_judge")
+>       assert adapter.answer("Explain.").text
+
+tests/infrastructure/eval/test_controlled_workflow.py:463: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <backend.infrastructure.eval.controlled_workflow.ControlledWorkflowSystem object at 0x701f28dd30>
+question = 'Explain.'
+
+    def answer(self, question: str) -> SystemAnswer:
+        with self._lock:
+            trace = {
+                "question_sha256": hashlib.sha256(question.encode()).hexdigest(),
+                "status": "running",
+            }
+            started = time.monotonic()
+            self._answerer.reset()
+            self._retriever.calls = []
+            if self._graph_query_tool is not None:
+                self._graph_query_tool.calls = []
+    
+            def save_usage(position, call):
+                if self._usage_sink is not None:
+                    self._usage_sink(len(self.metadata["executions"]) + 1, position, call)
+    
+            with (
+                capture_degradations() as events,
+                capture_model_usage(save_usage, self._check_inputs) as usage,
+            ):
+                try:
+                    self._check_inputs()
+                    state = self._workflow.invoke_state(ResearchChatRequest(query=question))
+                    self._check_inputs()
+                    answer = self._workflow.answer_from_state(state)
+                    result = answer.result
+                    text = next(
+                        (
+                            str(result[key])
+                            for key in ("answer", "summary", "report", "text")
+                            if isinstance(result.get(key), str)
+                        ),
+                        json.dumps(result, ensure_ascii=False),
+                    )
+                    trace["raw_answer_not_yet_scored"] = text
+                    if events or usage.persistence_failed:
+                        trace["status"] = "operational_error"
+                        raise SystemOperationalError("required_component_degraded")
+                    cited = explicit_citations(text, self._answerer.allowed_papers)
+                    graph_cited = sorted(
+                        {
+                            identity
+                            if identity in self._answerer.allowed_aggregates
+                            else f"unresolved:{identity}"
+                            for match in _GRAPH_CITATION.finditer(text)
+                            if (identity := match.group(1).strip())
+                        }
+                    )
+                    trace.update(
+                        status="completed",
+                        answer_sha256=hashlib.sha256(text.encode()).hexdigest(),
+                        cited_papers=cited,
+                        available_papers=sorted(self._answerer.allowed_papers),
+                        cited_graph_aggregates=graph_cited,
+                        available_graph_aggregates=sorted(self._answerer.allowed_aggregates),
+                        workflow_traces=state.get("traces", []),
+                    )
+                    return SystemAnswer(
+                        text, cited_papers=cited, cost_tokens=usage.summary()["total_tokens"]
+                    )
+                except Exception as error:
+                    if usage.persistence_failed:
+                        self._trace_persistence_failed = True
+                    trace.update(
+                        status="operational_error",
+                        error_type=type(error).__name__,
+                        failure_code=error.code
+                        if isinstance(error, SystemOperationalError)
+                        else "uncaught_workflow_error",
+                    )
+                    # Providers may put endpoints/credentials into exception messages.
+                    # Preserve only the diagnostic class/code in benchmark error rows.
+>                   raise SystemOperationalError("controlled_workflow_failed") from None
+E                   backend.infrastructure.eval.controlled_workflow.SystemOperationalError: controlled_workflow_failed
+
+backend/infrastructure/eval/controlled_workflow.py:506: SystemOperationalError
+------------------------------ Captured log call -------------------------------
+WARNING  backend.infrastructure.research.planning:planning.py:140 Structured planner failed; falling back to heuristic plan.
+Traceback (most recent call last):
+  File "/Users/houdengke/Downloads/develop/sib_ckg/backend/infrastructure/research/planning.py", line 130, in plan
+    model = self._chat_models.get(ChatRole.FAST, max_tokens=1500, disable_thinking=True)
+TypeError: Registry.get() got an unexpected keyword argument 'max_tokens'
+______ test_unparseable_judge_response_is_visible_in_controlled_execution ______
+
+inputs = (ControlledProtocol(schema_version='controlled_workflow_protocol_v1', primary=ChatBinding(model='qwen-fixture', family...ex_data_manifest=None), {'TEST_KEY': 'synthetic-credential-never-serialize', 'TEST_URL': 'https://fixture.invalid/v1'})
+
+    def test_unparseable_judge_response_is_visible_in_controlled_execution(inputs):
+        adapter, registry = system(inputs)
+        original = registry.invoke
+    
+        def invoke(role, messages):
+            return AIMessage(content="not JSON") if role is ChatRole.JUDGE else original(role, messages)
+    
+        registry.invoke = invoke
+        with pytest.raises(controlled.SystemOperationalError):
+            adapter.answer("Explain.")
+>       assert any(
+            event["component"] == "judge" and event["code"] == "unparseable_response"
+            for event in adapter.metadata["executions"][0]["degradations"]
+        )
+E       assert False
+E        +  where False = any(<generator object test_unparseable_judge_response_is_visible_in_controlled_execution.<locals>.<genexpr> at 0x16bfc9e50>)
+
+tests/infrastructure/eval/test_controlled_workflow.py:620: AssertionError
+------------------------------ Captured log call -------------------------------
+WARNING  backend.infrastructure.research.planning:planning.py:140 Structured planner failed; falling back to heuristic plan.
+Traceback (most recent call last):
+  File "/Users/houdengke/Downloads/develop/sib_ckg/backend/infrastructure/research/planning.py", line 130, in plan
+    model = self._chat_models.get(ChatRole.FAST, max_tokens=1500, disable_thinking=True)
+TypeError: Registry.get() got an unexpected keyword argument 'max_tokens'
+WARNING  backend.infrastructure.research.verification:verification.py:286 LLM judge invocation failed; degrading to keyword verification.
+Traceback (most recent call last):
+  File "/Users/houdengke/Downloads/develop/sib_ckg/backend/infrastructure/research/verification.py", line 267, in verify
+    model = self._chat_models.get(ChatRole.JUDGE, max_tokens=1200, disable_thinking=True)
+TypeError: Registry.get() got an unexpected keyword argument 'max_tokens'
+_ test_cli_explicit_fixture_execution_uses_shared_bound_scorer_without_reference_leak _
+
+inputs = (ControlledProtocol(schema_version='controlled_workflow_protocol_v1', primary=ChatBinding(model='qwen-fixture', family...ex_data_manifest=None), {'TEST_KEY': 'synthetic-credential-never-serialize', 'TEST_URL': 'https://fixture.invalid/v1'})
+tmp_path = PosixPath('/private/var/folders/nt/8ssvb6w968x4r1llv9r06kjc0000gn/T/pytest-of-houdengke/pytest-525/test_cli_explicit_fixture_exec0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x70203da4a0>
+
+    def test_cli_explicit_fixture_execution_uses_shared_bound_scorer_without_reference_leak(
+        inputs, tmp_path, monkeypatch
+    ):
+        from scripts import run_controlled_qa as cli
+    
+        config, env, benchmark, review = write_cli_inputs(inputs, tmp_path)
+        adapter, registry = system(inputs)
+        adapter.finish_validation = lambda: None
+        monkeypatch.setattr(cli, "preflight", lambda *a: adapter.ready)
+        monkeypatch.setattr(cli, "ControlledWorkflowSystem", lambda *a: adapter)
+        out = tmp_path / "run"
+        assert (
+            cli.main(
+                [
+                    "--protocol",
+                    str(config),
+                    "--recipe",
+                    "s3",
+                    "--env-file",
+                    str(env),
+                    "--out-dir",
+                    str(out),
+                    "--run-with-model-calls",
+                    "--benchmark",
+                    str(benchmark),
+                    "--benchmark-review",
+                    str(review),
+                ]
+            )
+            == 0
+        )
+        manifest = json.loads((out / "run_manifest.json").read_text())
+        result = json.loads(next(out.glob("*.jsonl")).read_text())
+>       assert manifest["status"] == "completed" and result["cited_papers"] == ["P1"]
+E       AssertionError: assert ('completed_wi...tional_errors' == 'completed'
+E         
+E         - completed
+E         + completed_with_operational_errors)
+
+tests/infrastructure/eval/test_controlled_workflow.py:844: AssertionError
+----------------------------- Captured stdout call -----------------------------
+{"status": "completed_with_operational_errors", "out_dir": "/private/var/folders/nt/8ssvb6w968x4r1llv9r06kjc0000gn/T/pytest-of-houdengke/pytest-525/test_cli_explicit_fixture_exec0/run"}
+------------------------------ Captured log call -------------------------------
+WARNING  backend.infrastructure.research.planning:planning.py:140 Structured planner failed; falling back to heuristic plan.
+Traceback (most recent call last):
+  File "/Users/houdengke/Downloads/develop/sib_ckg/backend/infrastructure/research/planning.py", line 130, in plan
+    model = self._chat_models.get(ChatRole.FAST, max_tokens=1500, disable_thinking=True)
+TypeError: Registry.get() got an unexpected keyword argument 'max_tokens'
+WARNING  backend.infrastructure.research.verification:verification.py:286 LLM judge invocation failed; degrading to keyword verification.
+Traceback (most recent call last):
+  File "/Users/houdengke/Downloads/develop/sib_ckg/backend/infrastructure/research/verification.py", line 267, in verify
+    model = self._chat_models.get(ChatRole.JUDGE, max_tokens=1200, disable_thinking=True)
+TypeError: Registry.get() got an unexpected keyword argument 'max_tokens'
+_ test_llm_planner_path_upgrades_threshold_questions_but_respects_other_types __
+
+    def test_llm_planner_path_upgrades_threshold_questions_but_respects_other_types() -> None:
+        query = "Which cathodes exceed 150 mAh/g at 1C?"
+        upgraded = PlannerService(_Registry(TaskType.FACT_QA)).plan(query=query, messages=[])  # type: ignore[arg-type]
+>       assert upgraded.task_type is TaskType.QUANTITATIVE and upgraded.retrieval_focus == ["text"]
+E       AssertionError: assert (<TaskType.QUANTITATIVE: 'quantitative_query'> is <TaskType.QUANTITATIVE: 'quantitative_query'> and ['table', 'text'] == ['text']
+E        +  where <TaskType.QUANTITATIVE: 'quantitative_query'> = PlanSchema(task_type=<TaskType.QUANTITATIVE: 'quantitative_query'>, sub_tasks=['Translate the question into a structur...ite the source evidence'], retrieval_focus=['table', 'text'], expected_output_format='quantitative_table', entities=[]).task_type
+E        +  and   <TaskType.QUANTITATIVE: 'quantitative_query'> = TaskType.QUANTITATIVE
+E         
+E         At index 0 diff: 'table' != 'text'
+E         Left contains one more item: 'text'
+E         Use -v to get more diff)
+
+tests/infrastructure/tools/test_graph_workflow.py:171: AssertionError
+------------------------------ Captured log call -------------------------------
+WARNING  backend.infrastructure.research.planning:planning.py:140 Structured planner failed; falling back to heuristic plan.
+Traceback (most recent call last):
+  File "/Users/houdengke/Downloads/develop/sib_ckg/backend/infrastructure/research/planning.py", line 130, in plan
+    model = self._chat_models.get(ChatRole.FAST, max_tokens=1500, disable_thinking=True)
+TypeError: _Registry.get() got an unexpected keyword argument 'max_tokens'
+=============================== warnings summary ===============================
+../../../../../opt/anaconda3/lib/python3.13/site-packages/_pytest/config/__init__.py:1441
+  /opt/anaconda3/lib/python3.13/site-packages/_pytest/config/__init__.py:1441: PytestConfigWarning: Unknown config option: asyncio_mode
+  
+    self._warn_or_fail_if_strict(f"Unknown config option: {key}\n")
+
+../../../../../opt/anaconda3/lib/python3.13/site-packages/fastapi/testclient.py:1
+  /opt/anaconda3/lib/python3.13/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+tests/infrastructure/ai/test_sdk_retry_control.py:153
+  /Users/houdengke/Downloads/develop/sib_ckg/tests/infrastructure/ai/test_sdk_retry_control.py:153: PytestUnknownMarkWarning: Unknown pytest.mark.asyncio - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    @pytest.mark.asyncio
+
+../../../../../opt/anaconda3/lib/python3.13/site-packages/pandas/core/computation/expressions.py:23
+  /opt/anaconda3/lib/python3.13/site-packages/pandas/core/computation/expressions.py:23: UserWarning: Pandas requires version '2.10.2' or newer of 'numexpr' (version '2.10.1' currently installed).
+    from pandas.core.computation.check import NUMEXPR_INSTALLED
+
+tests/infrastructure/integrations/test_mcp.py:135
+  /Users/houdengke/Downloads/develop/sib_ckg/tests/infrastructure/integrations/test_mcp.py:135: PytestUnknownMarkWarning: Unknown pytest.mark.asyncio - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    @pytest.mark.asyncio
+
+tests/infrastructure/integrations/test_mcp.py:182
+  /Users/houdengke/Downloads/develop/sib_ckg/tests/infrastructure/integrations/test_mcp.py:182: PytestUnknownMarkWarning: Unknown pytest.mark.asyncio - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    @pytest.mark.asyncio
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/infrastructure/eval/test_controlled_workflow.py::test_native_s3_execution_credits_only_explicit_publication_markers
+FAILED tests/infrastructure/eval/test_controlled_workflow.py::test_nested_native_planner_answer_and_judge_usage_is_complete_and_per_question
+FAILED tests/infrastructure/eval/test_controlled_workflow.py::test_native_answer_node_stream_callback_is_accounted_without_forcing_invoke
+FAILED tests/infrastructure/eval/test_controlled_workflow.py::test_unused_and_invented_citations_are_not_credited
+FAILED tests/infrastructure/eval/test_controlled_workflow.py::test_citation_markers_bind_each_numbered_evidence_section_without_ambiguity
+FAILED tests/infrastructure/eval/test_controlled_workflow.py::test_true_no_evidence_refusal_is_not_treated_as_a_component_failure
+FAILED tests/infrastructure/eval/test_controlled_workflow.py::test_no_judge_ablation_makes_no_judge_call
+FAILED tests/infrastructure/eval/test_controlled_workflow.py::test_unparseable_judge_response_is_visible_in_controlled_execution
+FAILED tests/infrastructure/eval/test_controlled_workflow.py::test_cli_explicit_fixture_execution_uses_shared_bound_scorer_without_reference_leak
+FAILED tests/infrastructure/tools/test_graph_workflow.py::test_llm_planner_path_upgrades_threshold_questions_but_respects_other_types
+10 failed, 2967 passed, 14 skipped, 6 warnings in 83.04s (0:01:23)
+make: *** [test] Error 1

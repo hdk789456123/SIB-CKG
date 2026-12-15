@@ -44,6 +44,7 @@ def main(argv=None):
     parser.add_argument("--benchmark-review", type=Path)
     parser.add_argument("--split", choices=["dev", "test"], default="dev")
     parser.add_argument("--limit", type=int, default=0)
+    parser.add_argument("--qualitative-mechanism", action="store_true")
     args = parser.parse_args(argv)
     if args.limit < 0:
         parser.error("--limit must be nonnegative")
@@ -145,7 +146,7 @@ def main(argv=None):
         usage_store.verify(system.metadata["executions"])
         inputs_unchanged()
         save_results(results, args.out_dir / f"{system.name}.jsonl")
-        summary = summarize(items, results)
+        summary = summarize(items, results, qualitative_categories={"mechanism"} if args.qualitative_mechanism else frozenset())
         write_json(args.out_dir / "summary.json", summary)
         manifest["status"] = (
             "completed_with_operational_errors" if summary["errors"] else "completed"

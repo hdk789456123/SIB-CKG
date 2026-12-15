@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "/tmp/sib_r5_judge_contract_probe_context.py", line 28, in <module>
+    result=RegistryJudgeAdapter(registry).verify(answer=json.loads(Path('outputs/eval/r5/batch2-20261215/cost_retest_10/run/traces/0001.json').read_text())['raw_answer_not_yet_scored'],documents=[Document(page_content=text,metadata=meta) for text,meta in zip(json.loads(Path('/tmp/sib_judge_actual_docs.json').read_text())['documents'],json.loads(Path('/tmp/sib_judge_actual_docs.json').read_text())['metadatas'])])
+                                                                                                                                                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/sib_r5_judge_contract_probe_context.py", line 28, in <listcomp>
+    result=RegistryJudgeAdapter(registry).verify(answer=json.loads(Path('outputs/eval/r5/batch2-20261215/cost_retest_10/run/traces/0001.json').read_text())['raw_answer_not_yet_scored'],documents=[Document(page_content=text,metadata=meta) for text,meta in zip(json.loads(Path('/tmp/sib_judge_actual_docs.json').read_text())['documents'],json.loads(Path('/tmp/sib_judge_actual_docs.json').read_text())['metadatas'])])
+                                                                                                                                                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/sib-rag-py311/lib/python3.11/site-packages/langchain_core/documents/base.py", line 315, in __init__
+    super().__init__(page_content=page_content, **kwargs)  # type: ignore[call-arg,unused-ignore]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/sib-rag-py311/lib/python3.11/site-packages/langchain_core/load/serializable.py", line 118, in __init__
+    super().__init__(*args, **kwargs)
+  File "/opt/anaconda3/envs/sib-rag-py311/lib/python3.11/site-packages/pydantic/main.py", line 263, in __init__
+    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pydantic_core._pydantic_core.ValidationError: 1 validation error for Document
+page_content
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type

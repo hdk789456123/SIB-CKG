@@ -50,18 +50,23 @@ class ParsedResponse:
 
 class OpenAICompatibleBackend:
     def __init__(
-        self, settings: ExtractionSettings, *, usage_component: str = "structured_extraction"
+        self, settings: ExtractionSettings, *, usage_component: str = "structured_extraction",
+        request_scoped_client: bool = False,
     ) -> None:
-        from openai import AsyncOpenAI
-
         if not settings.api_key:
             raise RuntimeError("EXTRACTION_API_KEY / OPENAI_API_KEY is not set")
         self._settings = settings
         self._usage_component = usage_component
-        self._client = AsyncOpenAI(
-            api_key=settings.api_key,
-            base_url=settings.base_url or None,
-            timeout=settings.request_timeout_s,
+        self._request_scoped_client = request_scoped_client
+        self._client = None if request_scoped_client else self._new_client()
+
+    def _new_client(self):
+        from openai import AsyncOpenAI
+
+        return AsyncOpenAI(
+            api_key=self._settings.api_key,
+            base_url=self._settings.base_url or None,
+            timeout=self._settings.request_timeout_s,
             max_retries=0,  # retries are handled in ExtractionClient
         )
 
@@ -75,7 +80,7 @@ class OpenAICompatibleBackend:
             model=self._settings.model,
             transport="openai_async_create_sdk_retries_disabled",
         ) as call:
-            response = await self._client.chat.completions.create(
+            request = dict(
                 model=self._settings.model,
                 messages=messages,  # type: ignore[arg-type]
                 temperature=self._settings.temperature,
@@ -83,6 +88,14 @@ class OpenAICompatibleBackend:
                 response_format={"type": "json_object"},
                 extra_body=extra_body or None,
             )
+            if getattr(self, "_request_scoped_client", False):
+                # GraphQueryTool.run_sync creates and closes a loop per query.
+                # Close its connection pool in that same loop; never reuse an
+                # AsyncOpenAI transport attached to an already-closed loop.
+                async with self._new_client() as client:
+                    response = await client.chat.completions.create(**request)
+            else:
+                response = await self._client.chat.completions.create(**request)
             call.observe(raw_openai_usage(response))
         choice = response.choices[0]
         content = choice.message.content or ""

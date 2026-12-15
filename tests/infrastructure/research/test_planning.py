@@ -46,7 +46,7 @@ class DummyRegistry:
     def is_configured(self, role: ChatRole) -> bool:
         return self.enabled
 
-    def get(self, role: ChatRole) -> DummyChatModel:
+    def get(self, role: ChatRole, **options: object) -> DummyChatModel:
         self.roles.append(role)
         return self.model
 

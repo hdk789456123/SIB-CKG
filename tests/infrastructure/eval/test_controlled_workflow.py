@@ -143,7 +143,7 @@ class Registry:
     def is_configured(self, role):
         return True
 
-    def get(self, role):
+    def get(self, role, **options):
         if role is ChatRole.FAST:
             return self.fast
         return SimpleNamespace(invoke=lambda messages: self.invoke(role, messages))
@@ -157,14 +157,9 @@ class Registry:
         return AIMessage(
             content=json.dumps(
                 {
-                    "claims": [
-                        {
-                            "claim": "Grounded explanation",
-                            "verdict": "supported",
-                            "evidence_ids": [1],
-                        }
-                    ],
-                    "overall_confidence": 0.99,
+                    "score": 1,
+                    "reason": "Evidence supports the answer.",
+                    "evidence_ids": [1],
                 }
             )
         )
@@ -311,7 +306,7 @@ def test_native_answer_node_stream_callback_is_accounted_without_forcing_invoke(
     original_get = registry.get
     streams = []
 
-    def get(role):
+    def get(role, **options):
         if role is ChatRole.PRIMARY:
 
             def stream(messages):
@@ -325,7 +320,7 @@ def test_native_answer_node_stream_callback_is_accounted_without_forcing_invoke(
                     "stream-capable model must keep native streaming behavior"
                 ),
             )
-        return original_get(role)
+        return original_get(role, **options)
 
     registry.get = get
     adapter, _ = system(inputs, registry=registry)

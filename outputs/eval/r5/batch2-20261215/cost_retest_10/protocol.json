@@ -1,0 +1,49 @@
+{
+  "authorization": "User explicitly authorized repair and same-ten-question retest; full execution still requires confirmation.",
+  "original_benchmark_sha256": "df833b4e650acff62e57aa3f9d83469232dbb1066887e07e43721e7f6c532b79",
+  "benchmark_sha256": "df833b4e650acff62e57aa3f9d83469232dbb1066887e07e43721e7f6c532b79",
+  "selected_ids": [
+    "A007",
+    "A013",
+    "B004",
+    "B013",
+    "C001",
+    "C002",
+    "D001",
+    "D002",
+    "E012",
+    "E013"
+  ],
+  "split": "dev",
+  "system": "s4",
+  "question_changes": 0,
+  "rubric_changes": 0,
+  "full_run_authorized": false,
+  "design_protocol": "execution_protocol_v2.json",
+  "design_protocol_sha256": "8ecf88f31fa423bfa317a5d045033ff0c2b87a9e08415abd250278cce5f3ddb2",
+  "planner": {
+    "max_tokens": 1500,
+    "disable_thinking": true,
+    "schema": "PlanSchema",
+    "max_subtasks": 3
+  },
+  "judge": {
+    "max_tokens": 1200,
+    "disable_thinking": true,
+    "schema": "score, reason <=80 chars, evidence_ids, optional failure_type"
+  },
+  "other_chat": {
+    "max_tokens": 8192,
+    "timeout": 180,
+    "stream_usage": true,
+    "sdk_max_retries": 0
+  },
+  "text2cypher": {
+    "client_lifetime": "one request, same loop for open and close",
+    "timeout": 120,
+    "max_tokens": 4096,
+    "sdk_max_retries": 0
+  },
+  "quality_reporting": "mechanism qualitative only; no mechanism rate or inclusion in total quality rates",
+  "no_additional_retest_or_full_run": true
+}

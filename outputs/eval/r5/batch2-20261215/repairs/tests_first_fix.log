@@ -1,0 +1,171 @@
+...................................FFF......................F...F        [100%]
+=================================== FAILURES ===================================
+_________________ test_planner_prefers_fast_structured_output __________________
+
+    def test_planner_prefers_fast_structured_output() -> None:
+        structured = DummyStructuredModel(
+            {
+                "task_type": "summary",
+                "sub_tasks": ["collect evidence"],
+                "retrieval_focus": ["text"],
+                "expected_output_format": "structured_summary",
+                "entities": [],
+            }
+        )
+        registry = DummyRegistry(DummyChatModel(structured))
+        service = PlannerService(registry)
+    
+        plan = service.plan(query="Summarize sodium-ion cathodes", messages=[])
+    
+>       assert registry.roles == [ChatRole.FAST]
+E       AssertionError: assert [] == [<ChatRole.FAST: 'fast'>]
+E         
+E         Right contains one more item: <ChatRole.FAST: 'fast'>
+E         Use -v to get more diff
+
+tests/infrastructure/research/test_planning.py:69: AssertionError
+------------------------------ Captured log call -------------------------------
+WARNING  backend.infrastructure.research.planning:planning.py:140 Structured planner failed; falling back to heuristic plan.
+Traceback (most recent call last):
+  File "/Users/houdengke/Downloads/develop/sib_ckg/backend/infrastructure/research/planning.py", line 130, in plan
+    model = self._chat_models.get(ChatRole.FAST, max_tokens=1500, disable_thinking=True)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: DummyRegistry.get() got an unexpected keyword argument 'max_tokens'
+_____ test_planner_appends_current_query_when_history_does_not_include_it ______
+
+    def test_planner_appends_current_query_when_history_does_not_include_it() -> None:
+        structured = DummyStructuredModel(
+            {
+                "task_type": "fact_qa",
+                "sub_tasks": ["collect evidence"],
+                "retrieval_focus": ["text"],
+                "expected_output_format": "answer",
+                "entities": [],
+            }
+        )
+        registry = DummyRegistry(DummyChatModel(structured))
+        service = PlannerService(registry)
+    
+        service.plan(
+            query="latest query",
+            messages=[
+                SystemMessage(content="existing system"),
+                AIMessage(content="prior response"),
+            ],
+        )
+    
+>       sent_messages = structured.invocations[0]
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       IndexError: list index out of range
+
+tests/infrastructure/research/test_planning.py:97: IndexError
+------------------------------ Captured log call -------------------------------
+WARNING  backend.infrastructure.research.planning:planning.py:140 Structured planner failed; falling back to heuristic plan.
+Traceback (most recent call last):
+  File "/Users/houdengke/Downloads/develop/sib_ckg/backend/infrastructure/research/planning.py", line 130, in plan
+    model = self._chat_models.get(ChatRole.FAST, max_tokens=1500, disable_thinking=True)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: DummyRegistry.get() got an unexpected keyword argument 'max_tokens'
+____ test_planner_does_not_duplicate_current_query_if_latest_human_matches _____
+
+    def test_planner_does_not_duplicate_current_query_if_latest_human_matches() -> None:
+        structured = DummyStructuredModel(
+            {
+                "task_type": "fact_qa",
+                "sub_tasks": ["collect evidence"],
+                "retrieval_focus": ["text"],
+                "expected_output_format": "answer",
+                "entities": [],
+            }
+        )
+        registry = DummyRegistry(DummyChatModel(structured))
+        service = PlannerService(registry)
+    
+        service.plan(
+            query="same query",
+            messages=[
+                AIMessage(content="prior response"),
+                HumanMessage(content="same query"),
+            ],
+        )
+    
+>       sent_messages = structured.invocations[0]
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       IndexError: list index out of range
+
+tests/infrastructure/research/test_planning.py:124: IndexError
+------------------------------ Captured log call -------------------------------
+WARNING  backend.infrastructure.research.planning:planning.py:140 Structured planner failed; falling back to heuristic plan.
+Traceback (most recent call last):
+  File "/Users/houdengke/Downloads/develop/sib_ckg/backend/infrastructure/research/planning.py", line 130, in plan
+    model = self._chat_models.get(ChatRole.FAST, max_tokens=1500, disable_thinking=True)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: DummyRegistry.get() got an unexpected keyword argument 'max_tokens'
+_ test_model_adapter_gets_separate_source_records_and_explicit_review_limits[judge] _
+
+adapter = 'judge'
+
+    @pytest.mark.parametrize("adapter", ["judge", "reflection"])
+    def test_model_adapter_gets_separate_source_records_and_explicit_review_limits(adapter):
+        calls = []
+    
+        class Registry:
+            def is_configured(self, role):
+                return True
+    
+            def get(self, role):
+                def invoke(messages):
+                    calls.append(messages)
+                    return SimpleNamespace(content=json.dumps({
+                        "claims": [], "overall_confidence": 0,
+                        "unsupported_claims": [], "revised_answer": "unchanged",
+                    }))
+                return SimpleNamespace(invoke=invoke)
+    
+        docs = [_source_document(1), _source_document(2)]
+        if adapter == "judge":
+            RegistryJudgeAdapter(Registry()).verify(answer="unchanged", documents=docs)
+        else:
+            RegistrySelfRAGAdapter(Registry()).reflect(query="Compare samples", answer="unchanged", documents=docs)
+>       assert len(calls) == 1
+E       assert 0 == 1
+E        +  where 0 = len([])
+
+tests/infrastructure/research/test_source_verification_provenance.py:67: AssertionError
+------------------------------ Captured log call -------------------------------
+WARNING  backend.infrastructure.research.verification:verification.py:286 LLM judge invocation failed; degrading to keyword verification.
+Traceback (most recent call last):
+  File "/Users/houdengke/Downloads/develop/sib_ckg/backend/infrastructure/research/verification.py", line 267, in verify
+    model = self._chat_models.get(ChatRole.JUDGE, max_tokens=1200, disable_thinking=True)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: test_model_adapter_gets_separate_source_records_and_explicit_review_limits.<locals>.Registry.get() got an unexpected keyword argument 'max_tokens'
+___________ test_legacy_adapter_does_not_add_source_row_instructions ___________
+
+    def test_legacy_adapter_does_not_add_source_row_instructions():
+        prompts = []
+        registry = SimpleNamespace(
+            is_configured=lambda role: True,
+            get=lambda role: SimpleNamespace(invoke=lambda messages: (
+                prompts.extend(messages) or SimpleNamespace(content='{"claims": [], "overall_confidence": 0}')
+            )),
+        )
+        RegistryJudgeAdapter(registry).verify(answer="unchanged", documents=[Document(page_content="legacy evidence")])
+>       assert "Source-row evidence" not in prompts[0].content
+                                            ^^^^^^^^^^
+E       IndexError: list index out of range
+
+tests/infrastructure/research/test_source_verification_provenance.py:101: IndexError
+------------------------------ Captured log call -------------------------------
+WARNING  backend.infrastructure.research.verification:verification.py:286 LLM judge invocation failed; degrading to keyword verification.
+Traceback (most recent call last):
+  File "/Users/houdengke/Downloads/develop/sib_ckg/backend/infrastructure/research/verification.py", line 267, in verify
+    model = self._chat_models.get(ChatRole.JUDGE, max_tokens=1200, disable_thinking=True)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: test_legacy_adapter_does_not_add_source_row_instructions.<locals>.<lambda>() got an unexpected keyword argument 'max_tokens'
+=========================== short test summary info ============================
+FAILED tests/infrastructure/research/test_planning.py::test_planner_prefers_fast_structured_output
+FAILED tests/infrastructure/research/test_planning.py::test_planner_appends_current_query_when_history_does_not_include_it
+FAILED tests/infrastructure/research/test_planning.py::test_planner_does_not_duplicate_current_query_if_latest_human_matches
+FAILED tests/infrastructure/research/test_source_verification_provenance.py::test_model_adapter_gets_separate_source_records_and_explicit_review_limits[judge]
+FAILED tests/infrastructure/research/test_source_verification_provenance.py::test_legacy_adapter_does_not_add_source_row_instructions
+5 failed, 60 passed in 3.35s

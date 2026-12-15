@@ -87,6 +87,21 @@ class UsageLedger:
         with self._lock:
             total = response_total_tokens(response)
             usage = _usage(response)
+            metadata = getattr(response, "response_metadata", {}) or {}
+            content = getattr(response, "content", None)
+            chars = getattr(response, "output_text_chars", None)
+            if chars is None and isinstance(content, str):
+                chars = len(content)
+            call["output_text_chars"] = chars if type(chars) is int and chars >= 0 else None
+            call["finish_reason"] = metadata.get("finish_reason")
+            details = (usage or {}).get("output_token_details") or (usage or {}).get("completion_tokens_details") or {}
+            reasoning = details.get("reasoning", details.get("reasoning_tokens")) if isinstance(details, dict) else None
+            call["reasoning_tokens"] = reasoning if type(reasoning) is int and reasoning >= 0 else None
+            chain, cursor = [], error
+            while cursor is not None and len(chain) < 8:
+                chain.append(type(cursor).__name__)
+                cursor = cursor.__cause__ or cursor.__context__
+            call["error_chain_types"] = chain
             call["total_tokens"] = total
             if usage is not None and total is not None:
                 for target, keys in (
@@ -148,6 +163,10 @@ def model_call(component, messages, *, model=None, transport="langchain_invoke")
         yield SimpleNamespace(observe=lambda response: setattr(observed, "response", response))
     except BaseException as exc:
         error = exc
+        # OpenAI raises before returning the raw message on finish_reason=length.
+        # Its completion still contains billable usage; keep the failed status.
+        if observed.response is None and getattr(exc, "completion", None) is not None:
+            observed.response = raw_openai_usage(exc.completion)
         raise
     finally:
         ledger.end(call, observed.response, error)
@@ -171,11 +190,16 @@ def stream_observed(model, messages, *, component):
     ) as call:
         aggregate = None
         unsupported = False
+        chars = 0
+        finish_reason = None
         for chunk in model.stream(messages):
             if isinstance(chunk, AIMessageChunk):
                 # LangChain chunk addition defines usage metadata as additive deltas.
                 # Aggregate only metadata; no generated or reasoning text is retained here.
                 observed = AIMessageChunk(content="", usage_metadata=chunk.usage_metadata)
+                if isinstance(chunk.content, str):
+                    chars += len(chunk.content)
+                finish_reason = chunk.response_metadata.get("finish_reason") or finish_reason
                 try:
                     aggregate = observed if aggregate is None else aggregate + observed
                 except Exception:
@@ -184,7 +208,10 @@ def stream_observed(model, messages, *, component):
                 unsupported = True
             yield chunk
         if not unsupported:
-            call.observe(aggregate)
+            call.observe(SimpleNamespace(
+                usage_metadata=aggregate.usage_metadata if aggregate is not None else None,
+                response_metadata={"finish_reason": finish_reason}, output_text_chars=chars,
+            ))
 
 
 def invoke_structured_observed(model, schema, messages, *, component):
@@ -210,7 +237,17 @@ def raw_openai_usage(response):
             k: getattr(usage, k, None)
             for k in ("prompt_tokens", "completion_tokens", "total_tokens")
         }
-    return SimpleNamespace(response_metadata={"token_usage": value})
+    if not isinstance(usage, dict):
+        details = getattr(usage, "completion_tokens_details", None)
+        if details is not None:
+            value["completion_tokens_details"] = {"reasoning_tokens": getattr(details, "reasoning_tokens", None)}
+    choices = getattr(response, "choices", [])
+    first = choices[0] if choices else None
+    content = getattr(getattr(first, "message", None), "content", None)
+    return SimpleNamespace(
+        response_metadata={"token_usage": value, "finish_reason": getattr(first, "finish_reason", None)},
+        content=content,
+    )
 
 
 def response_total_tokens(reply) -> int | None:

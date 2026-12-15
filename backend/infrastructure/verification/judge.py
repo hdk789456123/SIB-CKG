@@ -1,8 +1,54 @@
 from __future__ import annotations
 
 from collections.abc import Sequence
+from typing import Literal
+
+from pydantic import BaseModel, ConfigDict, Field, field_validator
 
 from backend.domain.trust import ClaimVerdict
+
+
+class CompactJudgePayload(BaseModel):
+    """One bounded answer-level judgement, not an unbounded claim-by-claim essay."""
+
+    model_config = ConfigDict(extra="forbid")
+    score: Literal[0, 0.5, 1]
+    reason: str = Field(min_length=1, max_length=80)
+    evidence_ids: list[int] = Field(max_length=6)
+    failure_type: Literal[
+        "answer_correctable", "evidence_insufficient", "topic_mismatch", "condition_mismatch",
+        "source_disallowed", "same_source_conflict", "evaluator_uncertain",
+    ] | None = None
+
+    @field_validator("score", mode="before")
+    @classmethod
+    def numeric_score(cls, value):
+        if type(value) not in (int, float):
+            raise ValueError("score must be numeric")
+        return value
+
+    @field_validator("evidence_ids", mode="before")
+    @classmethod
+    def integer_ids(cls, value):
+        if not isinstance(value, list) or any(type(v) is not int or v < 1 for v in value):
+            raise ValueError("evidence IDs must be positive integers")
+        return value
+
+
+def parse_compact_judge_payload(
+    payload: dict[str, object], *, answer: str, evidence_count: int
+) -> tuple[float, list[ClaimVerdict]]:
+    result = CompactJudgePayload.model_validate(payload)
+    if any(i > evidence_count for i in result.evidence_ids):
+        raise ValueError("judge cited evidence outside the supplied list")
+    if result.score > 0 and not result.evidence_ids:
+        raise ValueError("positive support requires cited evidence")
+    verdict = {0: "not_supported", 0.5: "partially_supported", 1: "supported"}[result.score]
+    return float(result.score), [ClaimVerdict(
+        claim=answer, verdict=verdict, evidence_ids=result.evidence_ids,
+        reasoning=result.reason,
+        failure_type=None if result.score == 1 else result.failure_type or "evaluator_uncertain",
+    )]
 
 
 def _coerce_confidence(value: object) -> float:

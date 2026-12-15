@@ -26,17 +26,20 @@ def _json(path: Path, value: object) -> None:
     path.write_text(json.dumps(value, ensure_ascii=False, indent=2, allow_nan=False) + "\n", encoding="utf-8")
 
 
-def compare_files(benchmark: Path, results_a: Path, results_b: Path, out_dir: Path) -> dict:
+def compare_files(benchmark: Path, results_a: Path, results_b: Path, out_dir: Path, *, qualitative_mechanism: bool = False) -> dict:
     if out_dir.exists() or out_dir.is_symlink():
         raise FileExistsError("comparison output directory already exists")
     paths = {"benchmark": benchmark, "results_a": results_a, "results_b": results_b}
     hashes = {name: _sha(path) for name, path in paths.items()}
     items = load_benchmark(benchmark)
     a, b = load_results(results_a), load_results(results_b)
-    summary_a, summary_b = summarize(items, a), summarize(items, b)
-    comparison = compare(a, b)
+    categories = {"mechanism"} if qualitative_mechanism else frozenset()
+    summary_a = summarize(items, a, qualitative_categories=categories)
+    summary_b = summarize(items, b, qualitative_categories=categories)
+    comparison = compare(a, b, qualitative_categories=categories)
     report = {
-        "schema": "qa_bound_comparison_v1", "paired_n": len(items),
+        "schema": "qa_bound_comparison_v1", "paired_n": comparison["paired_n"],
+        "executed_paired_n": len(items), "mechanism_qualitative_only": qualitative_mechanism,
         "input_paths": {name: str(path.resolve()) for name, path in paths.items()},
         "input_sha256": hashes, "benchmark_content_sha256": summary_a["benchmark_content_sha256"],
         "benchmark_contract_sha256": summary_a["benchmark_contract_sha256"],
@@ -62,7 +65,7 @@ def compare_files(benchmark: Path, results_a: Path, results_b: Path, out_dir: Pa
                     "a_known_tokens": left.cost_tokens, "b_known_tokens": right.cost_tokens})
         (staging / "REPORT.md").write_text(
             "# Bound QA comparison\n\n"
-            f"Compared {len(items)} complete, aligned questions: {a[0].system_name} vs {b[0].system_name}.\n\n"
+            f"Compared {comparison['paired_n']} quantitative pairs from {len(items)} complete, aligned questions: {a[0].system_name} vs {b[0].system_name}.\n\n"
             f"Accuracy difference (A minus B): {comparison['accuracy_diff_a_minus_b']}; "
             f"95% paired bootstrap interval: {comparison['diff_ci95']}; "
             f"two-sided exact McNemar p: {comparison['p_value']}.\n\n"
@@ -87,13 +90,14 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--results-a", type=Path, required=True)
     parser.add_argument("--results-b", type=Path, required=True)
     parser.add_argument("--out-dir", type=Path, required=True)
+    parser.add_argument("--qualitative-mechanism", action="store_true")
     args = parser.parse_args(argv)
     def guard(event, arguments):
         if event in {"socket.connect", "socket.getaddrinfo"}:
             raise RuntimeError("paired QA comparison is offline-only")
     sys.addaudithook(guard)
     try:
-        report = compare_files(args.benchmark, args.results_a, args.results_b, args.out_dir)
+        report = compare_files(args.benchmark, args.results_a, args.results_b, args.out_dir, qualitative_mechanism=args.qualitative_mechanism)
     except (ValueError, OSError, TypeError) as error:
         parser.exit(2, f"QA comparison rejected: {error}\n")
     print(json.dumps(report, ensure_ascii=False))

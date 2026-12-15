@@ -337,7 +337,7 @@ def test_registry_judge_adapter_logs_and_degrades_when_model_invocation_fails(ca
         def is_configured(self, _: object) -> bool:
             return True
 
-        def get(self, _: object) -> ExplodingModel:
+        def get(self, _: object, **options: object) -> ExplodingModel:
             return ExplodingModel()
 
     adapter = RegistryJudgeAdapter(FakeRegistry())  # type: ignore[arg-type]
@@ -362,7 +362,7 @@ def test_registry_self_rag_adapter_logs_and_degrades_when_model_invocation_fails
         def is_configured(self, _: object) -> bool:
             return True
 
-        def get(self, _: object) -> ExplodingModel:
+        def get(self, _: object, **options: object) -> ExplodingModel:
             return ExplodingModel()
 
     adapter = RegistrySelfRAGAdapter(FakeRegistry())  # type: ignore[arg-type]

@@ -298,7 +298,10 @@ def run_benchmark(items: Sequence[BenchmarkItem], system: QASystem) -> list[Item
     return results
 
 
-def summarize(items: Sequence[BenchmarkItem], results: Sequence[ItemResult]) -> dict[str, object]:
+def summarize(
+    items: Sequence[BenchmarkItem], results: Sequence[ItemResult], *,
+    qualitative_categories: set[str] | frozenset[str] = frozenset(),
+) -> dict[str, object]:
     _validate_result_sequence(results)
     ids = [item.id for item in items]
     if len(ids) != len(set(ids)):
@@ -317,6 +320,44 @@ def summarize(items: Sequence[BenchmarkItem], results: Sequence[ItemResult]) -> 
         if (result.correct != bool(expected.get("correct")) or result.refused != bool(expected.get("refused"))
                 or result.scores != {k: v for k, v in expected.items() if k not in {"correct", "refused"}}):
             raise ValueError("result score differs from deterministic replay")
+    if qualitative_categories:
+        # Validate/replay the entire executed set above, then report quantitative
+        # rates only over the declared eligible subset. Costs, errors and latency
+        # retain all executed questions. No saved score or answer is changed.
+        eligible = [i for i, r in enumerate(results) if r.category not in qualitative_categories]
+        if not eligible:
+            raise ValueError("qualitative-only sets have no quantitative denominator")
+        from dataclasses import replace
+
+        subset_items = [items[i] for i in eligible]
+        bindings = _benchmark_fingerprints(subset_items)
+        subset_results = []
+        for position, i in enumerate(eligible, 1):
+            result = replace(results[i], item_position=position, benchmark_items_n=len(eligible),
+                benchmark_content_sha256=bindings["benchmark_content_sha256"],
+                benchmark_contract_sha256=bindings["benchmark_contract_sha256"])
+            result.result_sha256 = _result_hash(result)
+            subset_results.append(result)
+        report = summarize(subset_items, subset_results)
+        latencies = sorted(r.latency_s for r in results)
+        report.update(n=len(results), quantitative_n=len(eligible),
+            qualitative_n=len(results) - len(eligible),
+            errors=sum(bool(r.error) for r in results),
+            latency_p50_s=latencies[len(latencies) // 2],
+            latency_p95_s=latencies[min(len(latencies) - 1, int(len(latencies) * 0.95))],
+            token_usage={
+                "known_n": sum(r.cost_tokens is not None for r in results),
+                "unknown_n": sum(r.cost_tokens is None for r in results),
+                "known_total_tokens": sum(r.cost_tokens or 0 for r in results),
+                "total_tokens": sum(r.cost_tokens for r in results) if all(r.cost_tokens is not None for r in results) else None,
+                "monetary_cost": None,
+            }, **_benchmark_fingerprints(items))
+        report["accuracy_definition"] = "declared quantitative categories only; qualitative cases excluded from every quality rate"
+        for category in sorted(qualitative_categories):
+            count = sum(r.category == category for r in results)
+            if count:
+                report["by_category"][category] = {"n": count, "reporting": "qualitative_only"}
+        return report
     by_id = {item.id: item for item in items}
     ordered = [by_id[result.item_id] for result in results]
     by_category: dict[str, list[float]] = defaultdict(list)
@@ -393,7 +434,10 @@ def summarize(items: Sequence[BenchmarkItem], results: Sequence[ItemResult]) -> 
     return summary
 
 
-def compare(results_a: Sequence[ItemResult], results_b: Sequence[ItemResult]) -> dict[str, object]:
+def compare(
+    results_a: Sequence[ItemResult], results_b: Sequence[ItemResult], *,
+    qualitative_categories: set[str] | frozenset[str] = frozenset(),
+) -> dict[str, object]:
     """Paired comparison on identical questions: McNemar exact test and paired bootstrap."""
     _validate_result_sequence(results_a)
     _validate_result_sequence(results_b)
@@ -405,11 +449,16 @@ def compare(results_a: Sequence[ItemResult], results_b: Sequence[ItemResult]) ->
                 != (right.benchmark_content_sha256, right.benchmark_contract_sha256, right.item_content_sha256,
                     right.system_prompt_sha256, right.category, right.answerable)):
             raise ValueError("systems have incompatible benchmark or scoring contract bindings")
-    a = [r.correct for r in results_a]
-    b = [r.correct for r in results_b]
+    eligible = [i for i, r in enumerate(results_a) if r.category not in qualitative_categories]
+    if not eligible:
+        raise ValueError("no quantitative pairs")
+    a = [results_a[i].correct for i in eligible]
+    b = [results_b[i].correct for i in eligible]
     diff, low, high = paired_bootstrap_diff([float(x) for x in a], [float(x) for x in b])
     return {"accuracy_diff_a_minus_b": round(diff, 4), "diff_ci95": [round(low, 4), round(high, 4)],
-            "paired_n": len(a), "benchmark_content_sha256": results_a[0].benchmark_content_sha256,
+            "paired_n": len(a), "executed_paired_n": len(results_a),
+            "qualitative_excluded_n": len(results_a) - len(a),
+            "benchmark_content_sha256": results_a[0].benchmark_content_sha256,
             "benchmark_contract_sha256": results_a[0].benchmark_contract_sha256,
             "system_a": results_a[0].system_name, "system_b": results_b[0].system_name, **mcnemar_exact(a, b)}
 

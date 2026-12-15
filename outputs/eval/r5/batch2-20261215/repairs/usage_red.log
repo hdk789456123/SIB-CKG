@@ -1,0 +1,91 @@
+FFF                                                                      [100%]
+=================================== FAILURES ===================================
+_ test_length_exception_keeps_actual_usage_without_claiming_success[usage0-5] __
+
+usage = {'completion_tokens': 3, 'prompt_tokens': 2, 'total_tokens': 5}
+expected = 5
+
+    @pytest.mark.parametrize('usage,expected', [
+        ({'prompt_tokens': 2, 'completion_tokens': 3, 'total_tokens': 5}, 5),
+        (None, None),
+        ({'prompt_tokens': 2, 'completion_tokens': 3, 'total_tokens': 8}, None),
+    ])
+    def test_length_exception_keeps_actual_usage_without_claiming_success(usage, expected):
+        from openai import LengthFinishReasonError
+        from openai.types.chat import ChatCompletion
+        completion = ChatCompletion.model_validate({
+            'id': 'fixture', 'object': 'chat.completion', 'created': 1, 'model': 'fixture',
+            'choices': [{'index': 0, 'finish_reason': 'length', 'message': {'role': 'assistant', 'content': 'cut'}}],
+            'usage': usage,
+        })
+        def fail(_):
+            raise LengthFinishReasonError(completion=completion)
+        with capture_model_usage() as ledger, pytest.raises(LengthFinishReasonError):
+            invoke_observed(SimpleNamespace(invoke=fail), 'q', component='planner')
+        assert ledger.calls[0]['status'] == 'failed'
+>       assert ledger.calls[0]['total_tokens'] == expected
+E       assert None == 5
+
+tests/infrastructure/ai/test_model_usage.py:545: AssertionError
+_ test_length_exception_keeps_actual_usage_without_claiming_success[None-None] _
+
+usage = None, expected = None
+
+    @pytest.mark.parametrize('usage,expected', [
+        ({'prompt_tokens': 2, 'completion_tokens': 3, 'total_tokens': 5}, 5),
+        (None, None),
+        ({'prompt_tokens': 2, 'completion_tokens': 3, 'total_tokens': 8}, None),
+    ])
+    def test_length_exception_keeps_actual_usage_without_claiming_success(usage, expected):
+        from openai import LengthFinishReasonError
+        from openai.types.chat import ChatCompletion
+        completion = ChatCompletion.model_validate({
+            'id': 'fixture', 'object': 'chat.completion', 'created': 1, 'model': 'fixture',
+            'choices': [{'index': 0, 'finish_reason': 'length', 'message': {'role': 'assistant', 'content': 'cut'}}],
+            'usage': usage,
+        })
+        def fail(_):
+            raise LengthFinishReasonError(completion=completion)
+        with capture_model_usage() as ledger, pytest.raises(LengthFinishReasonError):
+            invoke_observed(SimpleNamespace(invoke=fail), 'q', component='planner')
+        assert ledger.calls[0]['status'] == 'failed'
+        assert ledger.calls[0]['total_tokens'] == expected
+>       assert ledger.calls[0]['finish_reason'] == 'length'
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       KeyError: 'finish_reason'
+
+tests/infrastructure/ai/test_model_usage.py:546: KeyError
+_ test_length_exception_keeps_actual_usage_without_claiming_success[usage2-None] _
+
+usage = {'completion_tokens': 3, 'prompt_tokens': 2, 'total_tokens': 8}
+expected = None
+
+    @pytest.mark.parametrize('usage,expected', [
+        ({'prompt_tokens': 2, 'completion_tokens': 3, 'total_tokens': 5}, 5),
+        (None, None),
+        ({'prompt_tokens': 2, 'completion_tokens': 3, 'total_tokens': 8}, None),
+    ])
+    def test_length_exception_keeps_actual_usage_without_claiming_success(usage, expected):
+        from openai import LengthFinishReasonError
+        from openai.types.chat import ChatCompletion
+        completion = ChatCompletion.model_validate({
+            'id': 'fixture', 'object': 'chat.completion', 'created': 1, 'model': 'fixture',
+            'choices': [{'index': 0, 'finish_reason': 'length', 'message': {'role': 'assistant', 'content': 'cut'}}],
+            'usage': usage,
+        })
+        def fail(_):
+            raise LengthFinishReasonError(completion=completion)
+        with capture_model_usage() as ledger, pytest.raises(LengthFinishReasonError):
+            invoke_observed(SimpleNamespace(invoke=fail), 'q', component='planner')
+        assert ledger.calls[0]['status'] == 'failed'
+        assert ledger.calls[0]['total_tokens'] == expected
+>       assert ledger.calls[0]['finish_reason'] == 'length'
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       KeyError: 'finish_reason'
+
+tests/infrastructure/ai/test_model_usage.py:546: KeyError
+=========================== short test summary info ============================
+FAILED tests/infrastructure/ai/test_model_usage.py::test_length_exception_keeps_actual_usage_without_claiming_success[usage0-5]
+FAILED tests/infrastructure/ai/test_model_usage.py::test_length_exception_keeps_actual_usage_without_claiming_success[None-None]
+FAILED tests/infrastructure/ai/test_model_usage.py::test_length_exception_keeps_actual_usage_without_claiming_success[usage2-None]
+3 failed, 27 deselected in 2.39s

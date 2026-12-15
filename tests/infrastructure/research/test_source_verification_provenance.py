@@ -50,12 +50,12 @@ def test_model_adapter_gets_separate_source_records_and_explicit_review_limits(a
         def is_configured(self, role):
             return True
 
-        def get(self, role):
+        def get(self, role, **options):
             def invoke(messages):
                 calls.append(messages)
                 return SimpleNamespace(content=json.dumps({
-                    "claims": [], "overall_confidence": 0,
-                    "unsupported_claims": [], "revised_answer": "unchanged",
+                    **({"score": 0, "reason": "Evidence is ambiguous", "evidence_ids": [1]}
+                       if adapter == "judge" else {"unsupported_claims": [], "revised_answer": "unchanged"}),
                 }))
             return SimpleNamespace(invoke=invoke)
 
@@ -93,8 +93,8 @@ def test_legacy_adapter_does_not_add_source_row_instructions():
     prompts = []
     registry = SimpleNamespace(
         is_configured=lambda role: True,
-        get=lambda role: SimpleNamespace(invoke=lambda messages: (
-            prompts.extend(messages) or SimpleNamespace(content='{"claims": [], "overall_confidence": 0}')
+        get=lambda role, **options: SimpleNamespace(invoke=lambda messages: (
+            prompts.extend(messages) or SimpleNamespace(content='{"score":0,"reason":"Insufficient evidence","evidence_ids":[]}')
         )),
     )
     RegistryJudgeAdapter(registry).verify(answer="unchanged", documents=[Document(page_content="legacy evidence")])

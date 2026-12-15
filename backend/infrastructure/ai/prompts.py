@@ -12,7 +12,10 @@ PLANNER_SYSTEM_PROMPT = (
     "summary, report, and quantitative_query (the question filters, ranks or thresholds "
     "measured values, e.g. 'which materials exceed 150 mAh/g at 1C' or 'top 5 by capacity "
     "retention after 500 cycles'; choose it whenever a numeric condition and a performance "
-    "metric appear together)."
+    "metric appear together). Output only the fixed five-field JSON schema, without "
+    "analysis, rationale, Markdown or an answer to the question. Use at most 3 short "
+    "sub_tasks (each <=80 characters), at most 4 retrieval_focus entries and at most "
+    "5 entities. Keep expected_output_format to a short format name."
 )
 
 ANSWER_SYSTEM_PROMPT = (

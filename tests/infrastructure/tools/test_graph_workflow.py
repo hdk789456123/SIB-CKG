@@ -161,7 +161,7 @@ class _Registry:
     def is_configured(self, role) -> bool:  # type: ignore[no-untyped-def]
         return True
 
-    def get(self, role):  # type: ignore[no-untyped-def]
+    def get(self, role, **options):  # type: ignore[no-untyped-def]
         return _FakeModel(self.task_type)
 
 

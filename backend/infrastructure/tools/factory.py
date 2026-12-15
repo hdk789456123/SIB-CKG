@@ -74,7 +74,9 @@ def build_graph_query_tool(
                 model=settings.chat_primary_model,
             )
             text2cypher = Text2Cypher(
-                OpenAICompatibleBackend(llm, usage_component="text2cypher"),
+                OpenAICompatibleBackend(
+                    llm, usage_component="text2cypher", request_scoped_client=True
+                ),
                 reader,
                 row_validator=row_validator,
             )

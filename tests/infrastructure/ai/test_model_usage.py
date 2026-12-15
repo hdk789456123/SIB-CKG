@@ -522,3 +522,26 @@ def test_hyde_is_recorded_once_and_numeric_skip_remains_zero(monkeypatch):
         assert hyde.expand_query_with_hyde("Explain crystal stability.", settings) == "synthetic"
         hyde.expand_query_with_hyde("Which materials exceed 150 mAh/g at 1C?", settings)
     assert ledger.summary()["invocations"] == 1 and ledger.calls[0]["model"] == "fixture-hyde"
+
+
+@pytest.mark.parametrize('usage,expected', [
+    ({'prompt_tokens': 2, 'completion_tokens': 3, 'total_tokens': 5}, 5),
+    (None, None),
+    ({'prompt_tokens': 2, 'completion_tokens': 3, 'total_tokens': 8}, None),
+])
+def test_length_exception_keeps_actual_usage_without_claiming_success(usage, expected):
+    from openai import LengthFinishReasonError
+    from openai.types.chat import ChatCompletion
+    completion = ChatCompletion.model_validate({
+        'id': 'fixture', 'object': 'chat.completion', 'created': 1, 'model': 'fixture',
+        'choices': [{'index': 0, 'finish_reason': 'length', 'message': {'role': 'assistant', 'content': 'cut'}}],
+        'usage': usage,
+    })
+    def fail(_):
+        raise LengthFinishReasonError(completion=completion)
+    with capture_model_usage() as ledger, pytest.raises(LengthFinishReasonError):
+        invoke_observed(SimpleNamespace(invoke=fail), 'q', component='planner')
+    assert ledger.calls[0]['status'] == 'failed'
+    assert ledger.calls[0]['total_tokens'] == expected
+    assert ledger.calls[0]['finish_reason'] == 'length'
+    assert ledger.calls[0]['output_text_chars'] == 3

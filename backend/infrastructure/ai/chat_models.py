@@ -44,7 +44,7 @@ PROFILE_DEFAULTS: dict[str, dict[ChatRole, tuple[str, str]]] = {
 class ChatModelRegistry:
     def __init__(self, settings: AppSettings) -> None:
         self._settings = settings
-        self._models: dict[ChatRole, Any] = {}
+        self._models: dict[tuple[ChatRole, int | None, bool], Any] = {}
 
     def is_configured(self, role: ChatRole) -> bool:
         resolved = self._resolve(role)
@@ -52,15 +52,26 @@ class ChatModelRegistry:
         model = resolved.model.strip()
         return bool(model) and provider not in {"", "none"}
 
-    def get(self, role: ChatRole) -> Any:
-        if role not in self._models:
+    def get(
+        self, role: ChatRole, *, max_tokens: int | None = None, disable_thinking: bool = False
+    ) -> Any:
+        """Keep compact task limits separate from the ordinary role's model."""
+        if max_tokens is not None and (type(max_tokens) is not int or max_tokens <= 0):
+            raise ValueError("max_tokens must be a positive integer")
+        key = (role, max_tokens, disable_thinking)
+        if key not in self._models:
             resolved = self._resolve(role)
-            self._models[role] = init_chat_model(
+            kwargs = dict(resolved.kwargs)
+            if max_tokens is not None:
+                kwargs["max_tokens"] = max_tokens
+            if disable_thinking and resolved.provider == "openai" and resolved.model.lower().startswith(("qwen", "deepseek")):
+                kwargs["extra_body"] = {"enable_thinking": False}
+            self._models[key] = init_chat_model(
                 resolved.model,
                 model_provider=resolved.provider,
-                **resolved.kwargs,
+                **kwargs,
             )
-        return self._models[role]
+        return self._models[key]
 
     def _resolve(self, role: ChatRole) -> ResolvedChatModel:
         defaults = PROFILE_DEFAULTS.get(

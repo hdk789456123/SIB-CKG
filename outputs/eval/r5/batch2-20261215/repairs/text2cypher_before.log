@@ -1,0 +1,5 @@
+call=1; status=returned; server_requests=1
+call=2; status=failed; server_requests=2; chain=['APIConnectionError: Connection error.', 'RuntimeError: Event loop is closed', 'RuntimeError: Event loop is closed', 'RuntimeError: no running event loop']
+call=3; status=returned; server_requests=3
+call=4; status=failed; server_requests=4; chain=['APIConnectionError: Connection error.', 'RuntimeError: Event loop is closed', 'RuntimeError: Event loop is closed', 'RuntimeError: no running event loop']
+external_model_calls=0; server=localhost_fixture

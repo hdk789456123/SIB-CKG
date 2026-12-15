@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import logging
 import re
-from typing import Any
+from typing import Annotated, Any
 
 from langchain.messages import HumanMessage, SystemMessage
 from langchain_core.messages import BaseMessage
@@ -112,10 +112,10 @@ def _normalized_cathode_entities(query: str) -> list[str]:
 
 class PlanSchema(BaseModel):
     task_type: TaskType = TaskType.FACT_QA
-    sub_tasks: list[str] = Field(default_factory=list)
-    retrieval_focus: list[str] = Field(default_factory=list)
-    expected_output_format: str = "answer"
-    entities: list[str] = Field(default_factory=list)
+    sub_tasks: list[Annotated[str, Field(max_length=80)]] = Field(default_factory=list, max_length=3)
+    retrieval_focus: list[str] = Field(default_factory=list, max_length=4)
+    expected_output_format: str = Field(default="answer", max_length=40)
+    entities: list[str] = Field(default_factory=list, max_length=5)
 
 
 class PlannerService:
@@ -127,7 +127,7 @@ class PlannerService:
             return self._heuristic_plan(query)
 
         try:
-            model = self._chat_models.get(ChatRole.FAST)
+            model = self._chat_models.get(ChatRole.FAST, max_tokens=1500, disable_thinking=True)
             response = invoke_structured_observed(
                 model,
                 PlanSchema,
