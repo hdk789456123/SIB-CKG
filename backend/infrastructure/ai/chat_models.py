@@ -81,8 +81,24 @@ class ChatModelRegistry:
 
         kwargs: dict[str, Any] = {"temperature": self._settings.temperature}
         if provider == "openai":
+            if self._settings.chat_sdk_max_retries is not None:
+                kwargs["max_retries"] = self._settings.chat_sdk_max_retries
             if self._settings.openai_api_key:
                 kwargs["api_key"] = self._settings.openai_api_key
             if self._settings.openai_base_url:
                 kwargs["base_url"] = self._settings.openai_base_url
+            if role is ChatRole.JUDGE:
+                # Plan v2 ADR-7: the judge may live on a different endpoint / model family
+                # than the generator, to avoid self-evaluation bias. Unset = previous behaviour.
+                judge_base_url = self._settings.chat_judge_base_url.strip()
+                judge_api_key = self._settings.chat_judge_api_key.strip()
+                if judge_base_url:
+                    kwargs["base_url"] = judge_base_url
+                if judge_api_key:
+                    kwargs["api_key"] = judge_api_key
         return ResolvedChatModel(provider=provider, model=model, kwargs=kwargs)
+
+    def judge_is_independent(self) -> bool:
+        """True when the judge differs from the generator in model or endpoint."""
+        primary, judge = self._resolve(ChatRole.PRIMARY), self._resolve(ChatRole.JUDGE)
+        return (primary.model, primary.kwargs.get("base_url")) != (judge.model, judge.kwargs.get("base_url"))

@@ -1,0 +1,1 @@
+Synthetic software fixture only. These labels, image hashes, model identifiers and relevance judgments are invented for contract tests. No real images or models are represented. Expected classification accuracy 1/3, coverage 2/3, present-only accuracy 1/2; CLIP macro Recall@5 1/4; VLM macro Recall@5 1/2. This is not a real R2b experiment or plan acceptance.

@@ -15,6 +15,9 @@ def search_dense_candidates(
 ) -> list[Document]:
     if top_k <= 0:
         return []
+    if getattr(runtime, "bound_hybrid_index_dir", None) is not None:
+        from backend.infrastructure.retrieval.bound_index_store import runtime_index
+        return runtime_index(runtime).search(query, top_k=max(top_k, runtime.top_k), channel="dense")
 
     store = load_vector_store(runtime)
     pairs = store.similarity_search_with_relevance_scores(query, k=max(top_k, runtime.top_k))

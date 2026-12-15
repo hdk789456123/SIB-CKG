@@ -273,7 +273,7 @@ def test_retrieval_service_preserves_graph_rag_and_reranker_outputs(monkeypatch)
     )
     monkeypatch.setattr(
         "backend.infrastructure.research.retrieval.rerank_documents",
-        lambda query, documents, model_name, top_k, provider: [
+        lambda query, documents, model_name, top_k, provider, **kwargs: [
             Document(
                 page_content=documents[1].page_content,
                 metadata={**documents[1].metadata, "reranker_score": 0.91},
@@ -343,10 +343,13 @@ def test_retrieval_service_applies_filter_then_rerank_and_normalizes_citations(m
 
     observed: dict[str, object] = {}
 
-    def fake_rerank(query: str, documents, model_name: str, top_k: int, provider: str):
+    def fake_rerank(
+        query: str, documents, model_name: str, top_k: int, provider: str, device: str = ""
+    ):
         observed["top_k"] = top_k
         observed["model_name"] = model_name
         observed["provider"] = provider
+        observed["device"] = device
         observed["documents"] = documents
         return reranked_docs[:top_k]
 
@@ -367,6 +370,7 @@ def test_retrieval_service_applies_filter_then_rerank_and_normalizes_citations(m
     assert observed["top_k"] == 8
     assert observed["model_name"] == "test-reranker"
     assert observed["provider"] == "huggingface"
+    assert observed["device"] == service._runtime_settings.reranker_device
     assert observed["documents"] == filtered_docs
     assert len(result.documents) == 8
     assert result.documents == reranked_docs[:8]

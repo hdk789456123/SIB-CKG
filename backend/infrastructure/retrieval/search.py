@@ -1,6 +1,10 @@
 from __future__ import annotations
 
+import logging
+
 from langchain_core.documents import Document
+
+from backend.infrastructure.diagnostics import report_degradation
 
 from .bm25 import search_bm25_candidates
 from .dense import search_dense_candidates
@@ -13,6 +17,7 @@ _TEXT_MODALITIES = {"text"}
 _TABLE_MODALITIES = {"table"}
 _FIGURE_MODALITIES = {"figure", "figure_caption", "figure_group", "image"}
 _EQUATION_MODALITIES = {"equation"}
+_LOGGER = logging.getLogger(__name__)
 
 
 def _filter_by_modality(documents: list[Document], modalities: set[str], *, top_k: int) -> list[Document]:
@@ -76,8 +81,40 @@ def search_figure_documents(
     top_k: int = 4,
     mode: str | None = None,
 ) -> list[Document]:
-    docs = _candidate_pool(query=query, runtime=runtime, top_k=top_k, mode=mode)
-    return _filter_by_modality(docs, _FIGURE_MODALITIES, top_k=top_k)
+    if top_k <= 0:
+        return []
+    try:
+        docs = _candidate_pool(query=query, runtime=runtime, top_k=top_k, mode=mode)
+    except Exception as error:
+        report_degradation("figure_retrieval", "native_search_failed", error)
+        if runtime.figure_index_dir is None:
+            raise
+        _LOGGER.warning("Native figure candidate retrieval failed; using the configured standalone figure index", exc_info=True)
+        docs = []
+    native = _filter_by_modality(docs, _FIGURE_MODALITIES, top_k=top_k)
+    if runtime.figure_index_dir is None:
+        return native
+    from .figure_index import search_indexed_figure_documents
+    from .multimodal import document_key
+
+    try:
+        indexed = search_indexed_figure_documents(
+            query, runtime.figure_index_dir, mode=_resolve_mode(runtime, mode), top_k=top_k,
+        )
+    except Exception as error:
+        report_degradation("figure_retrieval", "configured_index_failed", error)
+        indexed = []
+    if not indexed:
+        return native
+    # Fuse only the visual candidate lists, keeping both channels' provenance.
+    merged: dict[str, tuple[float, Document]] = {}
+    for ranking in (native, indexed):
+        for rank, doc in enumerate(ranking, 1):
+            key = document_key(doc)
+            score = merged.get(key, (0.0, doc))[0] + 1 / (60 + rank)
+            # Prefer the source-verified description when both point to one image.
+            merged[key] = (score, doc)
+    return [d for _, d in sorted(merged.values(), key=lambda x: -x[0])[:top_k]]
 
 
 def search_equation_documents(

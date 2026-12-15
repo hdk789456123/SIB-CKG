@@ -1,0 +1,114 @@
+﻿metric,value,unit,source_command,source_file,date,used_in,status
+gold_dev_measurements,102,rows,dev 5 篇汇总,data/gold/drafts/,2026-12-11,3.6 评测协议,unverified
+extraction_cost_dev_v2,0.0465,CNY,1 api call (其余命中缓存),outputs/runs/20261211-133504_pilot_v2_groundfix3/manifest.json,2026-12-11,3.6 实验成本,measured
+extraction_f1_dev_v3,0.816,ratio,scripts/extract_llm.py --gold-split dev --prompt-version extract_v2 + scripts/eval_extraction.py（合并行移出分母）,outputs/runs/20261211-143259_dev_repro/eval/metrics.json,2026-12-11,3.6 实验（dev）,pilot-unverified-gold
+extraction_precision_dev_v3,0.728,ratio,同上,outputs/runs/20261211-143259_dev_repro/eval/metrics.json,2026-12-11,3.6 实验（dev）,pilot-unverified-gold
+extraction_recall_dev_v3,0.929,ratio,同上,outputs/runs/20261211-143259_dev_repro/eval/metrics.json,2026-12-11,3.6 实验（dev）,pilot-unverified-gold
+extraction_f1_dev_v3_ci,0.695-0.959,ratio,bootstrap 1000 by paper,outputs/runs/20261211-143259_dev_repro/eval/metrics.json,2026-12-11,3.6 实验（dev）,pilot-unverified-gold
+extraction_combined_dev_v3,0/4,count,合并写法金标准行命中数（不计入 P/R/F1）,outputs/runs/20261211-143259_dev_repro/eval/metrics.json,2026-12-11,3.6 实验（dev）,pilot-unverified-gold
+extraction_f1_dev_layered,0.950,ratio,per_family.csv,outputs/runs/20261211-143259_dev_repro/eval/per_family.csv,2026-12-11,3.6 实验（dev）,pilot-unverified-gold
+extraction_f1_dev_polyanion,0.733,ratio,per_family.csv,outputs/runs/20261211-143259_dev_repro/eval/per_family.csv,2026-12-11,3.6 实验（dev）,pilot-unverified-gold
+extraction_f1_dev_pba,0.688,ratio,per_family.csv,outputs/runs/20261211-143259_dev_repro/eval/per_family.csv,2026-12-11,3.6 实验（dev）,pilot-unverified-gold
+baseline_regex_f1_dev,0.000,ratio,scripts/eval_extraction.py（正则输出无 material_mention，strict 全不匹配）,outputs/eval/regex_baseline/dev/metrics.json,2026-12-11,3.6 实验（消融 A）,pilot-unverified-gold
+baseline_regex_f1_dev_relaxed,0.177,ratio,同上（忽略材料）,outputs/eval/regex_baseline/dev/metrics.json,2026-12-11,3.6 实验（消融 A）,pilot-unverified-gold
+extraction_cache_hit_dev_repro,1.0,ratio,21/21 命中、0 次 API 调用,outputs/runs/20261211-143259_dev_repro/manifest.json,2026-12-11,3.6 实验（可复现性）,measured
+gold_total_final,572,rows,scripts/build_gold_measurements.py（P0217 合并后）,data/gold/measurements.csv,2026-12-11,3.6 评测协议,verified-signed
+prefill_vs_draft_f1,0.991,ratio,scripts/compare_prefill.py,outputs/eval/iaa/prefill_vs_draft.csv,2026-12-11,3.x 标注可靠性（补充，非人工IAA）,model-comparison-not-IAA
+r1_parsed_papers,2253,count,python scripts/queue_mineru.py --sync,data/processed/corpus_summary.json,2026-12-12,3.1 语料,measured
+iaa_strict_f1,1.000,ratio,scripts/annotation_agreement.py,data/gold/reannotation/agreement.csv,2026-12-11,3.x 修订后值+材料一致率（不计条件）,reconciled-value-material-only-not-original-blind-IAA
+r1_corpus_primary_papers,2253,count,registry（duplicate_of 为空；已删除损坏条目 P0121）,data/processed/corpus_registry.jsonl,2026-12-12,3.1 语料,measured
+r1_parse_failed_papers,0,count,P0121 源 PDF 截断已从语料移除（备份 corpus_registry.backup.jsonl）,data/processed/corpus_registry.jsonl,2026-12-12,3.1 语料,measured
+r1_parsed_by_family_layered,1839,count,按 screen_family 计数,data/processed/corpus_registry.jsonl,2026-12-12,3.1 语料,measured
+r1_parsed_by_family_polyanion,224,count,同上,data/processed/corpus_registry.jsonl,2026-12-12,3.1 语料,measured
+r1_parsed_by_family_pba,63,count,同上,data/processed/corpus_registry.jsonl,2026-12-12,3.1 语料,measured
+r1_parsed_cathode_three_families,2126,count,层状+聚阴离子+PBA（不含 unknown/other）,data/processed/corpus_registry.jsonl,2026-12-12,3.1 语料,measured
+r1_parsed_by_label_cathode_research,1934,count,screen_label 计数,data/processed/corpus_registry.jsonl,2026-12-12,3.1 语料,measured
+r1_parsed_storage_gb,5.3,GB,du -sh data/processed/mineru（已删 full.zip 与 *_origin.pdf）,data/processed/mineru,2026-12-12,3.1 语料,measured
+r2_test_A_f1,0.0000,ratio,regex baseline（同一 extract_metadata 直接扫 full.md）,outputs/eval/r2/ablation.csv,2026-12-12,3.6 实验（消融）,test-single-run
+r2_test_A_precision,0.0000,ratio,regex baseline（同一 extract_metadata 直接扫 full.md）,outputs/eval/r2/ablation.csv,2026-12-12,3.6 实验（消融）,test-single-run
+r2_test_A_recall,0.0000,ratio,regex baseline（同一 extract_metadata 直接扫 full.md）,outputs/eval/r2/ablation.csv,2026-12-12,3.6 实验（消融）,test-single-run
+r2_test_A_f1_ci,0.000-0.000,ratio,bootstrap 1000 by paper,outputs/eval/r2/ablation.csv,2026-12-12,3.6 实验（消融）,test-single-run
+r2_test_A_all_conditions_correct,,ratio,regex baseline（同一 extract_metadata 直接扫 full.md）,outputs/eval/r2/ablation.csv,2026-12-12,3.6 实验（消融）,test-single-run
+r2_test_A_combined_hit_rate,0.20,ratio,合并写法命中率（不计入 P/R/F1）,outputs/eval/r2/ablation.csv,2026-12-12,3.6 实验（消融）,test-single-run
+r2_test_A_cost_cny,0.0,CNY,regex baseline（同一 extract_metadata 直接扫 full.md）,outputs/eval/r2/ablation.csv,2026-12-12,3.6 实验成本,measured
+r2_test_B_f1,0.7992,ratio,LLM 仅正文,outputs/eval/r2/ablation.csv,2026-12-12,3.6 实验（消融）,test-single-run
+r2_test_B_precision,0.7835,ratio,LLM 仅正文,outputs/eval/r2/ablation.csv,2026-12-12,3.6 实验（消融）,test-single-run
+r2_test_B_recall,0.8155,ratio,LLM 仅正文,outputs/eval/r2/ablation.csv,2026-12-12,3.6 实验（消融）,test-single-run
+r2_test_B_f1_ci,0.725-0.856,ratio,bootstrap 1000 by paper,outputs/eval/r2/ablation.csv,2026-12-12,3.6 实验（消融）,test-single-run
+r2_test_B_all_conditions_correct,0.5263,ratio,LLM 仅正文,outputs/eval/r2/ablation.csv,2026-12-12,3.6 实验（消融）,test-single-run
+r2_test_B_combined_hit_rate,0.75,ratio,合并写法命中率（不计入 P/R/F1）,outputs/eval/r2/ablation.csv,2026-12-12,3.6 实验（消融）,test-single-run
+r2_test_B_cost_cny,1.5745,CNY,LLM 仅正文,outputs/eval/r2/ablation.csv,2026-12-12,3.6 实验成本,measured
+r2_test_C_f1,0.7904,ratio,LLM + 表格 + 图注（默认路由）,outputs/eval/r2/ablation.csv,2026-12-12,3.6 实验（消融）,test-single-run
+r2_test_C_precision,0.7420,ratio,LLM + 表格 + 图注（默认路由）,outputs/eval/r2/ablation.csv,2026-12-12,3.6 实验（消融）,test-single-run
+r2_test_C_recall,0.8455,ratio,LLM + 表格 + 图注（默认路由）,outputs/eval/r2/ablation.csv,2026-12-12,3.6 实验（消融）,test-single-run
+r2_test_C_f1_ci,0.732-0.843,ratio,bootstrap 1000 by paper,outputs/eval/r2/ablation.csv,2026-12-12,3.6 实验（消融）,test-single-run
+r2_test_C_all_conditions_correct,0.4746,ratio,LLM + 表格 + 图注（默认路由）,outputs/eval/r2/ablation.csv,2026-12-12,3.6 实验（消融）,test-single-run
+r2_test_C_combined_hit_rate,1.00,ratio,合并写法命中率（不计入 P/R/F1）,outputs/eval/r2/ablation.csv,2026-12-12,3.6 实验（消融）,test-single-run
+r2_test_C_cost_cny,1.8515,CNY,LLM + 表格 + 图注（默认路由）,outputs/eval/r2/ablation.csv,2026-12-12,3.6 实验成本,measured
+r2_test_D_f1,0.7569,ratio,C + grounding 过滤（判定器修复后离线重算）,outputs/eval/r2/D_regraded/metrics.json,2026-12-12,3.6 实验（消融）,test-single-run
+r2_test_D_precision,0.7349,ratio,C + grounding 过滤（判定器修复后离线重算）,outputs/eval/r2/D_regraded/metrics.json,2026-12-12,3.6 实验（消融）,test-single-run
+r2_test_D_recall,0.7812,ratio,C + grounding 过滤（判定器修复后离线重算）,outputs/eval/r2/D_regraded/metrics.json,2026-12-12,3.6 实验（消融）,test-single-run
+r2_test_D_f1_ci,0.684-0.818,ratio,C + grounding 过滤（判定器修复后离线重算）,outputs/eval/r2/D_regraded/metrics.json,2026-12-12,3.6 实验（消融）,test-single-run
+r2_test_D_all_conditions_correct,0.4368,ratio,C + grounding 过滤（判定器修复后离线重算）,outputs/eval/r2/D_regraded/metrics.json,2026-12-12,3.6 实验（消融）,test-single-run
+r2_test_D_combined_hit_rate,1.00,ratio,C + grounding 过滤（判定器修复后离线重算）,outputs/eval/r2/D_regraded/metrics.json,2026-12-12,3.6 实验（消融）,test-single-run
+r2_test_D_cost_cny,1.8515,CNY,C + grounding 过滤（判定器修复后离线重算）,outputs/eval/r2/D_regraded/metrics.json,2026-12-12,3.6 实验成本,measured
+r2_test_relaxed_f1_B,0.8223,ratio,relaxed 口径,outputs/eval/r2/B/metrics.json,2026-12-12,3.6 实验（消融）,test-single-run
+r2_test_relaxed_f1_C,0.8465,ratio,relaxed 口径,outputs/eval/r2/C/metrics.json,2026-12-12,3.6 实验（消融）,test-single-run
+r2_test_relaxed_f1_D,0.8158,ratio,relaxed 口径,outputs/eval/r2/D_regraded/metrics.json,2026-12-12,3.6 实验（消融）,test-single-run
+r2_test_total_cost_cny,3.426,CNY,B 1.5745 + C 1.8515（D 复用 C 的运行）,outputs/runs/*/manifest.json,2026-12-12,3.6 实验成本,measured
+r2_test_B_duration_s,338,s,B 组 wall clock,outputs/runs/20261212-114308_r2_test_B_text/manifest.json,2026-12-12,3.6 实验成本,measured
+r2_test_C_duration_s,398,s,C 组 wall clock,outputs/runs/20261212-114912_r2_test_C_routed/manifest.json,2026-12-12,3.6 实验成本,measured
+r2_full_extraction_candidates,2136,count,主论文 2253 − off_topic 117（见 run_full_extraction.py --dry-run）,data/processed/corpus_registry.jsonl,2026-12-12,3.7 全量抽取,measured
+r2_full_extraction_cost_cny,2.5598,CNY,已完成轮次累计；缓存命中 >95%,outputs/runs/full_extraction_rounds.jsonl,2026-12-12,3.7 全量抽取,in-progress
+r2_full_extraction_estimate_cny,130.45,CNY,dry-run 9257 calls / 35.6M input tokens 的预算上限估计,scripts/extract_llm.py --all-mineru --dry-run,2026-12-12,3.7 全量抽取,estimate
+r3_years_coverage,0.983,ratio,2171/2208 有 DOI 的论文拿到发表年（OpenAlex 批量）,data/processed/publication_years.jsonl,2026-12-12,4.x 年度趋势,measured
+r3_years_missing,37,count,OpenAlex 未收录；写作时注明,data/processed/publication_years.jsonl,2026-12-12,4.x 年度趋势,measured
+r5_benchmark_candidates_total,131,count,A 58 / B 23 / D 30 / E 20；C 类待人工撰写 rubric,data/benchmark/v2/candidates.csv,2026-12-12,5.x benchmark,generated-unverified
+r5_benchmark_candidates_A,58,count,numeric 带条件数值题（dev 12 / test 46）,data/benchmark/v2/candidates.csv,2026-12-12,5.x benchmark,generated-unverified
+r5_benchmark_candidates_B,23,count,aggregate：倍率差 20 + 族内 Top-3 排序 3,data/benchmark/v2/candidates.csv,2026-12-12,5.x benchmark,generated-unverified
+r5_benchmark_candidates_D,30,count,unanswerable：虚构化学式，ripgrep 校验语料中不存在,data/benchmark/v2/candidates.csv,2026-12-12,5.x benchmark,generated-unverified
+r5_benchmark_candidates_E,20,count,multihop：材料→测量→文献，按引用召回评分,data/benchmark/v2/candidates.csv,2026-12-12,5.x benchmark,generated-unverified
+r0_condition_all_agree_audit,62/113,count,match_records + all condition_matches,outputs/audit/20261212-183750_r0_signoff/condition_audit.json,2026-12-12,3.x 标注条件差异诊断,post-reconciliation-diagnostic-unresolved
+r0_condition_all_agree_rate_audit,0.5487,ratio,同上,outputs/audit/20261212-183750_r0_signoff/condition_audit.json,2026-12-12,3.x 标注条件差异诊断,post-reconciliation-diagnostic-not-blind-IAA
+r2_experimental_research_candidates,1934,count,run_full_extraction.py --status-json,data/processed/corpus_registry.jsonl,2026-12-12,3.x 性能数据库范围,measured-original-research-only
+r2_dev_integrity_v1_f1,0.823,ratio,extract_llm.py --gold-split dev --cache-only --prompt-version extract_v2; eval_extraction.py --split dev,outputs/runs/20261212-192332_integrity_dev_check/eval/metrics.json,2026-12-12,后处理修复dev诊断（非test最终指标）,dev-current-gold-unfrozen
+r2_dev_integrity_v1_dedup_f1,0.8125,ratio,extract_llm.py --gold-split dev --cache-only --prompt-version extract_v2; eval_extraction.py --split dev,outputs/runs/20261212-192332_integrity_dev_check/eval/metrics.json,2026-12-12,后处理修复dev诊断（非test最终指标）,dev-current-gold-unfrozen
+r3_kg_measurements_v2.0,34569,count,scripts/analyze_kg.py --version v2.0,/Users/houdengke/Downloads/develop/sib_ckg/outputs/figures/kg/v2.0/analysis_summary.json,2026-12-13,4 构效分析,measured
+r3_kg_papers_with_measurements_v2.0,1872,count,scripts/analyze_kg.py --version v2.0,/Users/houdengke/Downloads/develop/sib_ckg/outputs/figures/kg/v2.0/analysis_summary.json,2026-12-13,4 构效分析,measured
+r3_kg_figures_v2.0,9,count,scripts/analyze_kg.py --version v2.0,/Users/houdengke/Downloads/develop/sib_ckg/outputs/figures/kg/v2.0/analysis_summary.json,2026-12-13,4 构效分析,measured
+r2_full_extraction_papers_done_20261213,1934,papers,run_full_extraction.py --status-json + audit_research_snapshot.py,outputs/overnight/20261212-185906/audit_final/audit.json,2026-12-13,全量抽取结构验收,measured-structural-not-quality-certified
+r2_full_extraction_raw_records_20261213,37637,records,audit_research_snapshot.py,outputs/overnight/20261212-185906/audit_final/audit.json,2026-12-13,全量抽取统计,measured-structural-not-quality-certified
+r2_full_extraction_grounded_records_20261213,34942,records,audit_research_snapshot.py,outputs/overnight/20261212-185906/audit_final/audit.json,2026-12-13,全量抽取统计,measured-grounded-not-human-certified
+r2_full_extraction_conditioned_records_20261213,32188,records,audit_research_snapshot.py,outputs/overnight/20261212-185906/audit_final/audit.json,2026-12-13,全量条件数据量,measured-conditioned-not-accuracy
+r2_full_extraction_manifest_cost_20261213,139.0994,CNY,run_full_extraction.py --status-json (manifest sum),outputs/overnight/20261212-185906/status.json,2026-12-13,全量抽取成本估算,manifest-estimate-not-vendor-invoice
+r3_v2_nodes_20261213,50745,nodes,scripts/build_kg.py --version v2.0,data/kg/v2.0/kg_stats.json,2026-12-13,全量图谱结构统计,measured-not-quality-certified
+r3_v2_edges_20261213,112203,edges,scripts/build_kg.py --version v2.0,data/kg/v2.0/kg_stats.json,2026-12-13,全量图谱结构统计,measured-not-quality-certified
+r3_v2_material_nodes_20261213,5275,nodes,scripts/audit_research_snapshot.py,outputs/overnight/20261212-185906/audit_final/audit.json,2026-12-13,组成覆盖率分母,measured-definition-in-audit
+r3_v2_materials_with_composition_20261213,2541,nodes,scripts/audit_research_snapshot.py,outputs/overnight/20261212-185906/audit_final/audit.json,2026-12-13,组成覆盖率分子,measured-definition-in-audit
+r3_v2_composition_ratio_20261213,0.481706,ratio,scripts/audit_research_snapshot.py,outputs/overnight/20261212-185906/audit_final/audit.json,2026-12-13,低于85%目标门槛,measured-below-target
+r3b_specific_capacity_grounded_rows_20261213,15226,rows,scripts/train_property_models.py (full-corpus run),outputs/overnight/20261212-185906/ml/specific_capacity/grounded/cv_results.json,2026-12-13,全量性能预测,measured-grouped-cv
+r3b_specific_capacity_grounded_papers_20261213,1712,papers,scripts/train_property_models.py (full-corpus run),outputs/overnight/20261212-185906/ml/specific_capacity/grounded/cv_results.json,2026-12-13,GroupKFold按论文分组,measured-grouped-cv
+r3b_specific_capacity_gradient_boosting_mae_20261213,22.0101,mAh/g,scripts/train_property_models.py (full-corpus run),outputs/overnight/20261212-185906/ml/specific_capacity/grounded/cv_results.json,2026-12-13,五折GroupKFold性能,measured-not-final-paper-result
+r3b_specific_capacity_gradient_boosting_r2_20261213,0.4864,ratio,scripts/train_property_models.py (full-corpus run),outputs/overnight/20261212-185906/ml/specific_capacity/grounded/cv_results.json,2026-12-13,五折GroupKFold性能,measured-not-final-paper-result
+r3b_specific_capacity_interval_coverage_20261213,0.761395,ratio,scripts/train_property_models.py (held-out interval validation),outputs/overnight/20261212-185906/ml/specific_capacity/grounded/interval_validation.json,2026-12-13,名义80%预测区间覆盖,measured-below-nominal-coverage
+r3b_capacity_retention_grounded_rows_20261213,7543,rows,scripts/train_property_models.py (full-corpus run),outputs/overnight/20261212-185906/ml/capacity_retention/grounded/cv_results.json,2026-12-13,全量性能预测,measured-grouped-cv
+r3b_capacity_retention_grounded_papers_20261213,1637,papers,scripts/train_property_models.py (full-corpus run),outputs/overnight/20261212-185906/ml/capacity_retention/grounded/cv_results.json,2026-12-13,GroupKFold按论文分组,measured-grouped-cv
+r3b_capacity_retention_gradient_boosting_mae_20261213,12.7974,percentage_points,scripts/train_property_models.py (full-corpus run),outputs/overnight/20261212-185906/ml/capacity_retention/grounded/cv_results.json,2026-12-13,五折GroupKFold性能,measured-not-final-paper-result
+r3b_capacity_retention_gradient_boosting_r2_20261213,0.2655,ratio,scripts/train_property_models.py (full-corpus run),outputs/overnight/20261212-185906/ml/capacity_retention/grounded/cv_results.json,2026-12-13,五折GroupKFold性能,measured-not-final-paper-result
+r3b_capacity_retention_interval_coverage_20261213,0.777675,ratio,scripts/train_property_models.py (held-out interval validation),outputs/overnight/20261212-185906/ml/capacity_retention/grounded/interval_validation.json,2026-12-13,名义80%预测区间覆盖,measured-below-nominal-coverage
+r3_v2_per_paper_resolver_calls_20261213,8179,calls,audit_unresolved_materials.py (exact mention join),outputs/audit/20261213-kg-composition-audit/summary.json,2026-12-13,resolver-call denominator; differs from unique graph-node denominator,measured-definition-in-audit
+r3_v2_resolved_per_paper_calls_20261213,5445,calls,audit_unresolved_materials.py (formula + alias calls),outputs/audit/20261213-kg-composition-audit/REPORT.md,2026-12-13,formula/alias resolutions before global node merging,measured-definition-in-audit
+r3_v2_per_paper_resolution_ratio_20261213,0.6657,ratio,audit_unresolved_materials.py,outputs/audit/20261213-kg-composition-audit/summary.json,2026-12-13,66.57%; separate from graph-node coverage; below 85% target,measured-below-target
+r3_v2_unresolved_material_nodes_20261213,2734,nodes,audit_unresolved_materials.py,outputs/audit/20261213-kg-composition-audit/summary.json,2026-12-13,all currently paper-scoped,measured-review-queue-not-gold
+r3_v2_unresolved_no_formula_nodes_20261213,2472,nodes,audit_unresolved_materials.py exact mention join,outputs/audit/20261213-kg-composition-audit/summary.json,2026-12-13,no formula in selected material/measurement records,measured-no-deterministic-mapping
+r3_v2_unresolved_parser_rejected_nodes_20261213,262,nodes,audit_unresolved_materials.py + parse_formula,outputs/audit/20261213-kg-composition-audit/summary.json,2026-12-13,formula string exists but parser rejects; manual/source review required,measured-review-queue-not-gold
+r2b_image_refs_all_parsed,75490,image_refs,read-only inventory via scripts/extract_figures.py collect + parse_figure_refs,outputs/audit/20261213-r2b-corpus-inventory/REPORT.json,2026-12-13,R2b语料图像规模；解析器图注匹配计数不代表配对准确率或VLM结果,measured-parser-inventory
+r2b_image_captioned_refs_all_parsed,53781,image_refs,read-only inventory via scripts/extract_figures.py collect + parse_figure_refs,outputs/audit/20261213-r2b-corpus-inventory/REPORT.json,2026-12-13,R2b语料图像规模；解析器图注匹配计数不代表配对准确率或VLM结果,measured-parser-inventory
+r2b_unique_image_hashes_all_parsed,75291,sha256,read-only inventory via scripts/extract_figures.py collect + parse_figure_refs,outputs/audit/20261213-r2b-corpus-inventory/REPORT.json,2026-12-13,R2b语料图像规模；解析器图注匹配计数不代表配对准确率或VLM结果,measured-parser-inventory
+r2b_image_refs_cathode_research,63363,image_refs,read-only inventory via scripts/extract_figures.py collect + parse_figure_refs,outputs/audit/20261213-r2b-corpus-inventory/REPORT.json,2026-12-13,R2b语料图像规模；解析器图注匹配计数不代表配对准确率或VLM结果,measured-parser-inventory
+r2b_captioned_image_refs_cathode_research,45603,image_refs,read-only inventory via scripts/extract_figures.py collect + parse_figure_refs,outputs/audit/20261213-r2b-corpus-inventory/REPORT.json,2026-12-13,R2b语料图像规模；解析器图注匹配计数不代表配对准确率或VLM结果,measured-parser-inventory
+r2b_captioned_share_cathode_research,0.71971,ratio,read-only inventory via scripts/extract_figures.py collect + parse_figure_refs,outputs/audit/20261213-r2b-corpus-inventory/REPORT.json,2026-12-13,R2b语料图像规模；解析器图注匹配计数不代表配对准确率或VLM结果,measured-parser-inventory
+r2b_unique_image_hashes_cathode_research,63199,sha256,read-only inventory via scripts/extract_figures.py collect + parse_figure_refs,outputs/audit/20261213-r2b-corpus-inventory/REPORT.json,2026-12-13,R2b语料图像规模；解析器图注匹配计数不代表配对准确率或VLM结果,measured-parser-inventory
+r2b_image_bytes_cathode_research,1897060790,bytes,read-only inventory via scripts/extract_figures.py collect + parse_figure_refs,outputs/audit/20261213-r2b-corpus-inventory/REPORT.json,2026-12-13,R2b语料图像规模；解析器图注匹配计数不代表配对准确率或VLM结果,measured-parser-inventory
+model_budget_cap_cny_20261215,800,CNY,user instruction 2026-12-15,docs/thesis_planning/BATCH_INSTRUCTIONS_2026-12-15.md,2026-12-15,费用上限；不是实际累计费用,user-authorized-budget-limit
+model_vendor_billed_total_cny_20261215,unknown,CNY,retain unknown: no complete vendor invoice supplied; overlapping estimates must not be summed,outputs/thesis/numbers_detail.csv,2026-12-15,真实平台累计费用；不可用历史估算或重复消融成本替代,unknown-not-zero-not-an-estimate

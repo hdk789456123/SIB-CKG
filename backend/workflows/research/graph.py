@@ -94,13 +94,24 @@ from backend.workflows.research.contracts import (
 #      - make_finalize_node: 创建结果整合节点
 #      - make_remember_memory_node: 创建记忆保存节点
 from backend.workflows.research.nodes.answer import make_answer_node
+from backend.workflows.research.nodes.answer_retry import (
+    make_answer_retry_node,
+    needs_answer_retry,
+    needs_retry_verification,
+)
 from backend.workflows.research.nodes.evidence_gate import make_evidence_gate_node
 from backend.workflows.research.nodes.finalize import make_finalize_node
+from backend.workflows.research.nodes.graph_query import GraphQueryPort, make_graph_query_node
 from backend.workflows.research.nodes.mcp import make_mcp_node
 from backend.workflows.research.nodes.memory import make_load_memory_node, make_remember_memory_node
 from backend.workflows.research.nodes.planner import make_planner_node
 from backend.workflows.research.nodes.retrieve import make_retrieve_node
-from backend.workflows.research.nodes.verify import make_verify_node
+from backend.workflows.research.nodes.rewrite import (
+    QueryRewriterPort,
+    make_rewrite_node,
+    needs_rewrite,
+)
+from backend.workflows.research.nodes.verify import make_verify_node, supports_assessment_only
 from backend.workflows.research.policies.evidence import EvidencePolicySettings
 
 # [13] 工作流状态定义：
@@ -253,6 +264,10 @@ class ResearchWorkflow:
             mcp_runtime: MCPPort | None = None,
             evidence_policy_settings: EvidencePolicySettings | None = None,
             checkpointer: Any | None = None,
+            query_rewriter: QueryRewriterPort | None = None,
+            max_rewrites: int = 2,
+            graph_query_tool: GraphQueryPort | None = None,
+            answer_retry_enabled: bool = False,
     ) -> None:
         # [24] 存储必需的服务依赖
         self._planner = planner
@@ -268,6 +283,14 @@ class ResearchWorkflow:
         self._memory = memory or _NoopMemoryRuntime()
         self._mcp_runtime = mcp_runtime or _NoopMCPRuntime()
         self._evidence_policy_settings = evidence_policy_settings or EvidencePolicySettings()
+        # 计划 v2 R4：纠错检索（可选）。未注入 rewriter 时保持原有线性流程，行为完全不变。
+        self._query_rewriter = query_rewriter
+        self._max_rewrites = max_rewrites
+        # 计划 v2 R4：定量问题的知识图谱查询工具（可选；未注入时无此节点）
+        self._graph_query_tool = graph_query_tool
+        # Decide compatibility before compiling the graph so legacy verifiers never get
+        # a dormant rewrite node they cannot safely support.
+        self._answer_retry_enabled = answer_retry_enabled and supports_assessment_only(verifier)
 
         # [26] 编译工作流图
         #      这会创建所有节点并连接边，返回可执行的图对象
@@ -312,7 +335,10 @@ class ResearchWorkflow:
         builder.add_node("answer", make_answer_node(self._answerer))
 
         # 节点7：验证答案质量（自我反思、引用检查）
-        builder.add_node("verify", make_verify_node(self._verifier))
+        builder.add_node("verify", make_verify_node(
+            self._verifier, allow_refinement=not self._answer_retry_enabled,
+            track_attempts=self._answer_retry_enabled,
+        ))
 
         # 节点8：整合所有信息，生成最终答案
         builder.add_node("finalize", make_finalize_node())
@@ -334,10 +360,28 @@ class ResearchWorkflow:
         builder.add_edge("planner", "retrieve")
 
         # 检索文档 → 证据门控
-        builder.add_edge("retrieve", "evidence_gate")
+        if self._graph_query_tool is not None:
+            # 定量问题：检索后追加知识图谱查询结果，再统一进入证据门控
+            builder.add_node("graph_query", make_graph_query_node(self._graph_query_tool))
+            builder.add_edge("retrieve", "graph_query")
+            builder.add_edge("graph_query", "evidence_gate")
+        else:
+            builder.add_edge("retrieve", "evidence_gate")
 
         # 证据门控 → 回答前 MCP 兜底（节点内部按策略决定是否跳过）
-        builder.add_edge("evidence_gate", "mcp")
+        # 计划 v2 R4：注入 query_rewriter 后，本地证据不足时先改写查询重检索（最多 max_rewrites 轮），
+        # 仍不足再进入 MCP 兜底 / 拒答路径（受 CRAG 启发的纠错检索）。
+        if self._query_rewriter is not None:
+            builder.add_node("rewrite_query", make_rewrite_node(self._query_rewriter))
+            max_rewrites = self._max_rewrites
+            builder.add_conditional_edges(
+                "evidence_gate",
+                lambda state: "rewrite_query" if needs_rewrite(state, max_attempts=max_rewrites) else "mcp",
+                {"rewrite_query": "rewrite_query", "mcp": "mcp"},
+            )
+            builder.add_edge("rewrite_query", "retrieve")
+        else:
+            builder.add_edge("evidence_gate", "mcp")
 
         # MCP 兜底 → 生成答案
         builder.add_edge("mcp", "answer")
@@ -346,7 +390,23 @@ class ResearchWorkflow:
         builder.add_edge("answer", "verify")
 
         # 验证质量 → 整合结果
-        builder.add_edge("verify", "finalize")
+        if self._answer_retry_enabled:
+            # The retry branch is acyclic: second verification always proceeds to finalize.
+            builder.add_node("rewrite_answer", make_answer_retry_node(self._answerer))
+            builder.add_node("verify_retry", make_verify_node(
+                self._verifier, allow_refinement=False, track_attempts=True, phase="rewrite",
+            ))
+            builder.add_conditional_edges(
+                "verify", lambda state: "rewrite_answer" if needs_answer_retry(state) else "finalize",
+                {"rewrite_answer": "rewrite_answer", "finalize": "finalize"},
+            )
+            builder.add_conditional_edges(
+                "rewrite_answer", lambda state: "verify_retry" if needs_retry_verification(state) else "finalize",
+                {"verify_retry": "verify_retry", "finalize": "finalize"},
+            )
+            builder.add_edge("verify_retry", "finalize")
+        else:
+            builder.add_edge("verify", "finalize")
 
         # 整合结果 → 保存记忆
         builder.add_edge("finalize", "remember_memory")
@@ -380,7 +440,7 @@ class ResearchWorkflow:
 
         # [36] 构建初始状态字典
         #      所有字段都在 state.py 中有详细定义
-        return {
+        state: ResearchGraphState = {
             # 请求上下文
             "query": request.query,  # 用户查询
             "mode": request.mode,  # 运行模式
@@ -413,6 +473,9 @@ class ResearchWorkflow:
             "self_rag": None,  # Self-RAG 反思记录
             "llm_judge": None,  # LLM Judge 评估
         }
+        if self._answer_retry_enabled:
+            state.update(answer_retry=None, verification_attempts=[], retry_failure=None)
+        return state
 
     # [37] 构建调用配置：设置 LangGraph 的执行参数
     #      参数：request - 研究聊天请求

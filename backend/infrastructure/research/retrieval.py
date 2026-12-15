@@ -7,7 +7,8 @@ from langchain_core.documents import Document
 
 from backend.domain.chat import TaskType
 from backend.domain.citation import Citation
-from backend.infrastructure.retrieval.citations import build_citations
+from backend.infrastructure.diagnostics import report_degradation
+from backend.infrastructure.retrieval.citations import append_graph_citations, build_citations
 from backend.infrastructure.retrieval.extract import extract_metrics_tool
 from backend.infrastructure.retrieval.filters import apply_metadata_filter, parse_filter_conditions
 from backend.infrastructure.retrieval.graph_retrieval import retrieve_graph_context
@@ -219,8 +220,10 @@ class RetrievalService:
                     runtime.reranker_model,
                     top_k=final_limit,
                     provider=runtime.reranker_provider,
+                    device=runtime.reranker_device,
                 )
-            except Exception:
+            except Exception as error:
+                report_degradation("reranker", "service_rerank_failed", error)
                 logger.warning("Reranker failed in RetrievalService; falling back to truncation.", exc_info=True)
         return documents[:final_limit]
 
@@ -246,7 +249,8 @@ class RetrievalService:
         graph_rag = None
         try:
             graph_rag = retrieve_graph_context(query, self._runtime_settings)
-        except Exception:
+        except Exception as error:
+            report_degradation("graph_retrieval", "service_graph_failed", error)
             logger.warning(
                 "GraphRAG sidecar failed in RetrievalService; continuing without graph context.",
                 exc_info=True,
@@ -256,6 +260,8 @@ class RetrievalService:
             documents=documents,
             retrieved_by_tool=retrieved_by_tool,
             extracted_records=extract_metrics_tool(documents),
-            citations=self._normalize_citations(build_citations(documents)),
+            citations=self._normalize_citations(append_graph_citations(
+                build_citations(documents), graph_rag.evidence_documents if graph_rag is not None else [],
+            )),
             graph_rag=graph_rag,
         )

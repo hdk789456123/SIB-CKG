@@ -122,6 +122,21 @@ def test_reranker_registry_uses_explicit_model() -> None:
     assert resolved.model == "BAAI/bge-reranker-v2-m3"
 
 
+def test_reranker_registry_falls_back_to_embedding_device() -> None:
+    """EMBEDDING_DEVICE alone must move the CrossEncoder off CPU, matching the embedding stack."""
+    settings = AppSettings(_env_file=None, embedding_device="mps", reranker_device="")
+    registry = RerankerRegistry(settings)
+
+    assert registry.resolve().kwargs == {"device": "mps"}
+
+
+def test_reranker_registry_prefers_dedicated_device() -> None:
+    settings = AppSettings(_env_file=None, embedding_device="mps", reranker_device="cpu")
+    registry = RerankerRegistry(settings)
+
+    assert registry.resolve().kwargs == {"device": "cpu"}
+
+
 def test_vision_registry_supports_disabled_provider() -> None:
     settings = AppSettings(
         _env_file=None,

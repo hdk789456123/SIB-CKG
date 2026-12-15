@@ -1,0 +1,55 @@
+{
+  "schema_version": "r2b-offline-v1",
+  "scope": "synthetic_fixture",
+  "expected_figures": 3,
+  "expected_queries": 2,
+  "gold_review": {
+    "status": "synthetic_fixture",
+    "reviewer": "synthetic-fixture-author"
+  },
+  "qrels_review": {
+    "status": "synthetic_fixture",
+    "reviewer": "synthetic-fixture-author",
+    "complete_for_frozen_corpus": true
+  },
+  "methods": {
+    "classification": {
+      "method_id": "fixture-classification-v1",
+      "model_id": "synthetic-classification-no-model"
+    },
+    "clip": {
+      "method_id": "fixture-clip-v1",
+      "model_id": "synthetic-clip-no-model"
+    },
+    "vlm": {
+      "method_id": "fixture-vlm-v1",
+      "model_id": "synthetic-vlm-no-model"
+    }
+  },
+  "inputs": {
+    "gold": {
+      "path": "gold.csv",
+      "sha256": "94cbbba10ec3835955c12bdc20d40f0fdd4d6ac635ba6448a5a32cba35ca6d32"
+    },
+    "candidates": {
+      "path": "candidates.json",
+      "sha256": "fbc32d5f4d43640421de51afcc49feb497c53f09cf1e31a7e4ca5adacf4f5310"
+    },
+    "predictions": {
+      "path": "predictions.json",
+      "sha256": "e6fab3b04d1f7521563f2cd07ce7c2446dfa1628c5ab424e7f75804630808b98"
+    },
+    "qrels": {
+      "path": "qrels.json",
+      "sha256": "4f2312ada5b57c896bd64fbc6502b439f7ec7a8bc01fbc3f0b15cb437740c45a"
+    },
+    "clip_rankings": {
+      "path": "clip_rankings.json",
+      "sha256": "a42dc932ec6002b988ee461b26ba646fb76443a12752f75cf38c39bf7466378b"
+    },
+    "vlm_rankings": {
+      "path": "vlm_rankings.json",
+      "sha256": "d4976982c488e1533f5a2b74c0b7e9ca1514bb272db233cdcbce469e4a99cb44"
+    }
+  }
+}

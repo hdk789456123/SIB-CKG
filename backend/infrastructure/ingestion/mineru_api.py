@@ -6,7 +6,9 @@ import re
 import subprocess
 import time
 import zipfile
-from collections.abc import Iterable
+from collections.abc import Callable, Iterable
+from concurrent.futures import ThreadPoolExecutor
+from threading import Lock
 from dataclasses import dataclass
 from datetime import UTC, datetime
 from pathlib import Path
@@ -24,6 +26,50 @@ DEFAULT_MAX_ZIP_DOWNLOAD_BYTES = 2 * 1024 * 1024 * 1024
 
 class MinerUApiError(RuntimeError):
     """Raised when MinerU API conversion cannot complete."""
+
+
+_RETRY_STATUS = frozenset({429, 500, 502, 503, 504})
+
+
+def _request_with_retry(
+    client: httpx.Client,
+    method: str,
+    url: str,
+    *,
+    attempts: int = 4,
+    base_delay: float = 30.0,
+    max_delay: float = 120.0,
+    sleep_fn: Callable[[float], None] = time.sleep,
+    **kwargs: Any,
+) -> httpx.Response:
+    """Retry transient MinerU failures (429 / 5xx / network) with exponential backoff.
+
+    The MinerU batch endpoint rate-limits a 60-file request and the polling endpoint can
+    hit a transient DNS failure; both used to abort a whole run. Non-retryable statuses are
+    returned to the caller, which still calls ``raise_for_status``.
+    """
+    last_error: Exception | None = None
+    for attempt in range(attempts):
+        try:
+            response = client.request(method, url, **kwargs)
+        except httpx.TransportError as exc:
+            last_error = exc
+            if attempt < attempts - 1:
+                sleep_fn(min(base_delay * (2**attempt), max_delay))
+            continue
+        if response.status_code not in _RETRY_STATUS:
+            return response
+        last_error = httpx.HTTPStatusError(
+            f"retryable status {response.status_code}",
+            request=response.request,
+            response=response,
+        )
+        if attempt < attempts - 1:
+            retry_after = response.headers.get("Retry-After", "").strip()
+            delay = float(retry_after) if retry_after.isdigit() else min(base_delay * (2**attempt), max_delay)
+            sleep_fn(delay)
+    assert last_error is not None
+    raise last_error
 
 
 @dataclass(frozen=True, slots=True)
@@ -176,10 +222,16 @@ class MinerUApiClient:
             "language": self.language,
             "is_ocr": self.is_ocr,
         }
-        response = client.post(
+        response = _request_with_retry(
+            client,
+            "POST",
             f"{self.base_url}/api/v4/file-urls/batch",
             headers=self._headers(),
             json=payload,
+            # Batch creation is rate-limited; with several batches in flight the account
+            # burns through the short backoff window quickly, so allow more attempts.
+            attempts=6,
+            max_delay=300.0,
         )
         response.raise_for_status()
         body = response.json()
@@ -206,7 +258,9 @@ class MinerUApiClient:
     ) -> list[MinerUResultItem]:
         deadline = time.monotonic() + self.timeout_seconds
         while time.monotonic() < deadline:
-            response = client.get(
+            response = _request_with_retry(
+                client,
+                "GET",
                 f"{self.base_url}/api/v4/extract-results/batch/{batch_id}",
                 headers=self._headers(),
             )
@@ -291,7 +345,37 @@ class MinerUApiClient:
         full_md = _find_full_md(output_dir)
         if full_md is None:
             raise MinerUApiError(f"MinerU result {item.data_id} did not contain full.md")
+        _prune_archives(output_dir, zip_path)
         return full_md
+
+
+def save_failed_batches(entries: list[dict[str, Any]], path: Path) -> None:
+    """Append timed-out/failed batch ids so they can be recovered without re-uploading."""
+    existing: list[dict[str, Any]] = []
+    if path.exists():
+        try:
+            loaded = json.loads(path.read_text(encoding="utf-8"))
+            if isinstance(loaded, list):
+                existing = [item for item in loaded if isinstance(item, dict)]
+        except (OSError, json.JSONDecodeError):
+            existing = []
+    seen = {str(item.get("batch_id")) for item in existing}
+    merged = existing + [item for item in entries if str(item.get("batch_id")) not in seen]
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(merged, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def _prune_archives(output_dir: Path, zip_path: Path) -> None:
+    """Drop the download archive and MinerU's echo of the source PDF after extraction.
+
+    Both are redundant once ``full.md`` and ``content_list`` exist, and together they cost
+    about 13 MB per paper (19.9 GB across the 1.3 k papers parsed in R1).
+    """
+    for path in (zip_path, *output_dir.glob("*_origin.pdf")):
+        try:
+            path.unlink()
+        except OSError:
+            continue
 
 
 def _record_failure(
@@ -404,12 +488,23 @@ def convert_pdfs_with_mineru(
         return sorted(converted)
 
     api_client = MinerUApiClient(settings)
+    failed_batches: list[dict[str, Any]] = []
+    manifest_lock = Lock()
+
     with httpx.Client(timeout=httpx.Timeout(settings.mineru_timeout_seconds)) as client:
-        for batch_items in _batch(pending, settings.mineru_batch_size):
+
+        def run_batch(batch_items: list[PendingPdf]) -> None:
+            batch_id = ""
             try:
                 batch_id, upload_urls = api_client.request_upload_urls(client, batch_items)
-                for pdf, upload_url in zip(batch_items, upload_urls, strict=True):
-                    api_client.upload_pdf(client, upload_url, pdf.path)
+                # Presigned uploads go straight to object storage, so uploading a batch in
+                # parallel is safe and removes the per-file round trip from the critical path.
+                with ThreadPoolExecutor(max_workers=min(8, len(batch_items))) as upload_pool:
+                    for _ in upload_pool.map(
+                        lambda pair: api_client.upload_pdf(client, pair[1], pair[0].path),
+                        zip(batch_items, upload_urls, strict=True),
+                    ):
+                        pass
                 expected_data_ids = {pdf.data_id for pdf in batch_items}
                 results = {
                     item.data_id: item
@@ -440,17 +535,46 @@ def convert_pdfs_with_mineru(
                         if strict_mode:
                             raise MinerUApiError(_safe_exception_message(exc)) from exc
                         continue
-                    files_manifest[str(pdf.path.resolve())] = {
-                        "sha256": pdf.sha256,
-                        "status": "done",
-                        "data_id": pdf.data_id,
-                        "batch_id": batch_id,
-                        "output_md": str(full_md),
-                        "updated_at": _now_iso(),
-                        "error": "",
-                    }
-                    converted.append(full_md)
+                    with manifest_lock:
+                        files_manifest[str(pdf.path.resolve())] = {
+                            "sha256": pdf.sha256,
+                            "status": "done",
+                            "data_id": pdf.data_id,
+                            "batch_id": batch_id,
+                            "output_md": str(full_md),
+                            "updated_at": _now_iso(),
+                            "error": "",
+                        }
+                        converted.append(full_md)
+            except (MinerUApiError, httpx.HTTPError) as exc:
+                # A slow or rate-limited batch must not abort the remaining batches: MinerU
+                # keeps working on the server and finished items can be recovered with
+                # ``scripts/recover_mineru_batch.py --batch-id <id>``.
+                if strict_mode:
+                    raise
+                message = _safe_exception_message(exc)
+                with manifest_lock:
+                    failed_batches.append(
+                        {
+                            "batch_id": batch_id,
+                            "data_ids": [pdf.data_id for pdf in batch_items],
+                            "error": message,
+                            "at": _now_iso(),
+                        }
+                    )
+                    for pdf in batch_items:
+                        _record_failure(files_manifest, pdf, batch_id, message)
             finally:
-                save_mineru_manifest(manifest, manifest_path)
+                with manifest_lock:
+                    save_mineru_manifest(manifest, manifest_path)
+
+        workers = max(1, min(settings.mineru_concurrency, len(pending)))
+        with ThreadPoolExecutor(max_workers=workers) as batch_pool:
+            futures = [batch_pool.submit(run_batch, items) for items in _batch(pending, settings.mineru_batch_size)]
+            for future in futures:
+                future.result()
+
+    if failed_batches:
+        save_failed_batches(failed_batches, output_root / "failed_batches.json")
 
     return sorted(converted)

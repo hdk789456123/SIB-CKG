@@ -54,3 +54,22 @@ def test_add_documents_to_store_in_batches_respects_batch_size() -> None:
 
     assert [len(call_documents) for call_documents, _ in store.calls] == [2, 2, 1]
     assert [call_ids for _, call_ids in store.calls] == [["id-0", "id-1"], ["id-2", "id-3"], ["id-4"]]
+
+
+def test_embedding_sequence_length_is_applied_without_mutating_default_cache(monkeypatch):
+    from types import SimpleNamespace
+
+    from backend.infrastructure.retrieval import vectorstores
+
+    def fake_embedding(**kwargs):
+        return SimpleNamespace(_client=SimpleNamespace(max_seq_length=8192))
+
+    monkeypatch.setattr(vectorstores, 'HuggingFaceEmbeddings', fake_embedding)
+    vectorstores.build_embeddings.cache_clear()
+    try:
+        default = vectorstores.build_embeddings('test-model', 'cpu')
+        limited = vectorstores.build_embeddings('test-model', 'cpu', 1024)
+        assert limited._client.max_seq_length == 1024
+        assert default._client.max_seq_length == 8192
+    finally:
+        vectorstores.build_embeddings.cache_clear()

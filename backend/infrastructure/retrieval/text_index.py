@@ -1,7 +1,7 @@
 from __future__ import annotations
 
 import math
-import re
+from collections import Counter
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -9,13 +9,14 @@ from langchain_core.documents import Document
 
 from .loader import load_chunk_documents
 from .runtime import RetrievalRuntimeSettings
+from .tokenization import tokenize
 
-_TOKEN_PATTERN = re.compile(r"[A-Za-z0-9\-\+\.]+")
 _INDEX_CACHE: dict[tuple[Path, float, float, float], _BM25Index] = {}
 
 
 def _tokenize(text: str) -> list[str]:
-    return [token.lower() for token in _TOKEN_PATTERN.findall(text)]
+    """Domain tokenizer: Chinese bigrams + canonical formula tokens (see tokenization.py)."""
+    return tokenize(text)
 
 
 @dataclass(slots=True)
@@ -31,6 +32,8 @@ class _BM25Index:
         self._b = b
         self._tokenized_documents = [_tokenize(document.page_content) for document in documents]
         self._doc_lengths = [len(tokens) for tokens in self._tokenized_documents]
+        # Precomputed once; the old code recounted every document on every query.
+        self._term_counts = [Counter(tokens) for tokens in self._tokenized_documents]
         self._avg_doc_length = sum(self._doc_lengths) / max(len(self._doc_lengths), 1)
         self._doc_frequencies: dict[str, int] = {}
 
@@ -49,16 +52,12 @@ class _BM25Index:
             return []
 
         scored_documents: list[_ScoredDocument] = []
-        for document, tokens, doc_length in zip(
+        for document, term_counts, doc_length in zip(
             self._documents,
-            self._tokenized_documents,
+            self._term_counts,
             self._doc_lengths,
             strict=False,
         ):
-            term_counts: dict[str, int] = {}
-            for token in tokens:
-                term_counts[token] = term_counts.get(token, 0) + 1
-
             score = 0.0
             for term in query_terms:
                 term_frequency = term_counts.get(term, 0)

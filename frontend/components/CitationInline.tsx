@@ -8,6 +8,7 @@ const MODALITY_META: Record<string, { icon: React.ElementType; label: string; co
   text: { icon: FileText, label: '文本', color: 'text-[var(--brand-600)] bg-[var(--brand-100)] border-[var(--brand-100)]' },
   table: { icon: Table, label: '表格', color: 'text-emerald-700 bg-emerald-50 border-emerald-100' },
   figure_caption: { icon: ImageIcon, label: '图注', color: 'text-violet-700 bg-violet-50 border-violet-100' },
+  figure: { icon: ImageIcon, label: '图像证据', color: 'text-violet-700 bg-violet-50 border-violet-100' },
   figure_group: { icon: ImageIcon, label: '图组', color: 'text-violet-700 bg-violet-50 border-violet-100' },
   image: { icon: ImageIcon, label: '图片', color: 'text-violet-700 bg-violet-50 border-violet-100' },
   equation: { icon: Sigma, label: '公式', color: 'text-amber-700 bg-amber-50 border-amber-100' },
@@ -25,7 +26,24 @@ function formatCitationMeta(citation: Citation): string {
     citation.page != null ? `p.${citation.page}` : null,
     citation.table_id ?? null,
     citation.figure_id ?? null,
+    citation.visual_sample_id ? `sample: ${citation.visual_sample_id}` : null,
     citation.panel_id ?? citation.panel_label ?? null,
+    citation.paper_id ? `paper: ${citation.paper_id}` : null,
+    citation.chunk_id ? `chunk: ${citation.chunk_id}` : null,
+    citation.evidence_id ? `evidence: ${citation.evidence_id}` : null,
+    citation.doi ? `DOI: ${citation.doi}` : null,
+    citation.aggregate_id ? '图谱派生统计' : null,
+    citation.aggregate_n != null ? `${citation.aggregate_n} 条测量记录` : null,
+    citation.aggregate_paper_count != null ? `${citation.aggregate_paper_count} 篇来源` : null,
+    citation.aggregate_complete_source_snapshot_bound === false ? '查询结果自洽校验，未绑定完整图快照' : null,
+    citation.data_origin === 'legacy_regex' ? '正则抽取候选' : null,
+    citation.claim_support === 'not_assessed' ? '来源主张未审核' : null,
+    citation.reading_confidence === 'low' ? '低置信度图像证据' : null,
+    citation.visual_validation_status === 'unvalidated' ? '模型描述未人工验证' : null,
+    citation.model_predicted_type ? `模型图类型: ${citation.model_predicted_type}` : null,
+    citation.model ? `模型: ${citation.model}` : null,
+    citation.prompt_version ? `提示版本: ${citation.prompt_version}` : null,
+    citation.numeric_use_allowed === false ? '不可作为实验数值' : null,
   ].filter(Boolean)
 
   return anchors.join(' · ')
@@ -78,7 +96,7 @@ export function CitationInline({ citations, defaultOpen = false }: Props) {
                   <div className="truncate font-medium text-[var(--text-primary)]">{displayName}</div>
                   <div className="mt-1 flex items-center gap-1.5 text-[var(--text-muted)]">
                     <Icon className="h-3 w-3 shrink-0" />
-                    <span>{formatCitationMeta(c)}</span>
+                    <span className="min-w-0 break-words">{formatCitationMeta(c)}</span>
                   </div>
                 </div>
                 <span className={`shrink-0 rounded-full border px-2 py-1 text-[10px] font-semibold ${m.color}`}>

@@ -9,6 +9,10 @@ from langchain_core.documents import Document
 
 from backend.domain.trust import ClaimVerdict
 from backend.infrastructure.ai.chat_models import ChatModelRegistry, ChatRole
+from backend.infrastructure.ai.model_usage import invoke_observed
+from backend.infrastructure.diagnostics import report_degradation
+from backend.infrastructure.graph.source_measurements import SOURCE_MEASUREMENT_IDENTITY
+from backend.infrastructure.retrieval.citations import traceable_graph_documents
 from backend.infrastructure.verification import keyword_support_report
 from backend.infrastructure.verification.crag import decide_crag
 from backend.infrastructure.verification.judge import parse_judge_payload
@@ -31,10 +35,19 @@ _LLM_JUDGE_SUPPORT_RATIO_THRESHOLD = 0.5
 _JUDGE_SYSTEM_PROMPT = """You are a factual evidence judge.
 Return strict JSON with:
 {
-  "claims": [{"claim": "...", "verdict": "supported", "evidence_ids": [1], "reasoning": "..."}],
+  "claims": [{"claim": "...", "verdict": "supported", "evidence_ids": [1], "failure_type": null, "reasoning": "..."}],
   "overall_confidence": 0.0
 }
 Only use verdict values: supported, partially_supported, not_supported.
+For unsupported claims, set failure_type to exactly one of:
+answer_correctable (the same cited evidence directly resolves an omission, misquotation, or attribution error),
+evidence_insufficient (the cited source does not establish the claim),
+topic_mismatch (wrong material or topic), condition_mismatch (different test condition),
+source_disallowed (the cited item is not an acceptable source for this claim),
+same_source_conflict (one publication reports multiple values that must all be shown with conditions),
+evaluator_uncertain (the evidence or verdict is ambiguous).
+Use evidence_ids as 1-based indices into the supplied Evidence list. Do not mark an unsupported claim answer_correctable
+unless the cited evidence directly supplies the correction. If the evidence is absent or ambiguous, do not request rewriting.
 """
 
 _SELF_RAG_SYSTEM_PROMPT = """You are a reflective answer critic.
@@ -46,9 +59,21 @@ Return strict JSON with:
 Only use action values: keep, revise.
 """
 
+_SOURCE_ROW_INSTRUCTION = """
+Source-row evidence contains automatically extracted observations. IDs and hashes establish provenance only.
+A grounding pass does not certify sample attribution, conditions or interpretation of a numeric expression.
+claim_support=not_assessed means the observation has not been independently reviewed.
+Check the complete evidence_quote against the answer's sample, units and conditions; do not accept a
+structured value merely because it appears in metadata. Distinguish range endpoints from scalar measurements
+and from observations at different conditions. When the quote does not establish the claim, retain uncertainty;
+do not invent independent validation or convert an ambiguous range into a supported scalar fact.
+"""
+
 
 class JudgePort(Protocol):
-    def verify(self, *, answer: str, documents: list[Document]) -> tuple[float, list[ClaimVerdict]]: ...
+    def verify(
+        self, *, answer: str, documents: list[Document]
+    ) -> tuple[float, list[ClaimVerdict]]: ...
 
 
 class SelfRAGPort(Protocol):
@@ -126,14 +151,77 @@ def _extract_json_payload(text: str) -> dict[str, object] | None:
     return None
 
 
+def _source_row_instruction(documents: list[Document]) -> str:
+    return (
+        _SOURCE_ROW_INSTRUCTION
+        if any(
+            document.metadata.get("measurement_identity") == SOURCE_MEASUREMENT_IDENTITY
+            for document in documents[:6]
+        )
+        else ""
+    )
+
+
 def _format_documents(documents: list[Document], *, limit: int = 6) -> str:
+    from backend.infrastructure.tools.graph_statistics import select_evidence_documents
+
     lines: list[str] = []
-    for index, document in enumerate(documents[:limit], start=1):
+    for index, document in enumerate(select_evidence_documents(documents, limit=limit), start=1):
         metadata = document.metadata or {}
         source = metadata.get("source_name", "unknown")
         section = metadata.get("section_label") or metadata.get("section") or "root"
         snippet = " ".join(document.page_content.split())
-        lines.append(f"[{index}] source={source} section={section}\n{snippet[:600]}")
+        structured = {
+            key: metadata[key]
+            for key in (
+                "paper_id",
+                "doi",
+                "evidence_id",
+                "chunk_id",
+                "material",
+                "formula",
+                "property",
+                "value",
+                "unit",
+                "conditions",
+                "current_density_mA_g",
+                "c_rate",
+                "voltage_low_V",
+                "voltage_high_V",
+                "cycle_number",
+                "temperature_C",
+                "grounding_status",
+                "plausibility",
+                "numeric_use_allowed",
+                "measurement_eligible",
+                "publication_id",
+                "measurement_id",
+                "material_mention",
+                "material_formula",
+                "material_composition",
+                "sample_key",
+                "measurement_identity",
+                "graph_schema",
+                "graph_version",
+                "evidence_quote",
+                "source_input_sha256",
+                "source_line_number",
+                "source_record_sha256",
+                "aggregate_summary",
+                "claim_support",
+                "data_origin",
+                "training_eligible",
+            )
+            if metadata.get(key) is not None
+        }
+        structured_text = (
+            f"\nStructured evidence metadata: {json.dumps(structured, ensure_ascii=False, default=str)}"
+            if structured
+            else ""
+        )
+        lines.append(
+            f"[{index}] source={source} section={section}\n{snippet[:600]}{structured_text}"
+        )
     return "\n\n".join(lines) if lines else "No evidence."
 
 
@@ -179,9 +267,12 @@ class RegistryJudgeAdapter:
 
         try:
             model = self._chat_models.get(ChatRole.JUDGE)
-            response = model.invoke(
+            response = invoke_observed(
+                model,
                 [
-                    SystemMessage(content=_JUDGE_SYSTEM_PROMPT),
+                    SystemMessage(
+                        content=_JUDGE_SYSTEM_PROMPT + _source_row_instruction(documents)
+                    ),
                     HumanMessage(
                         content=(
                             f"Answer:\n{answer}\n\n"
@@ -189,9 +280,11 @@ class RegistryJudgeAdapter:
                             "Return JSON only."
                         )
                     ),
-                ]
+                ],
+                component="independent_judge",
             )
-        except Exception:
+        except Exception as error:
+            report_degradation("judge", "invocation_failed", error)
             logger.warning(
                 "LLM judge invocation failed; degrading to keyword verification.",
                 exc_info=True,
@@ -200,6 +293,7 @@ class RegistryJudgeAdapter:
 
         payload = _extract_json_payload(_message_text(response))
         if payload is None:
+            report_degradation("judge", "unparseable_response")
             logger.warning(
                 "LLM judge returned an unparseable JSON payload; degrading to keyword verification."
             )
@@ -225,9 +319,12 @@ class RegistrySelfRAGAdapter:
             # Phase 5 reuses the judge-capable role for self-reflection so all
             # model initialization stays inside ChatModelRegistry.
             model = self._chat_models.get(ChatRole.JUDGE)
-            response = model.invoke(
+            response = invoke_observed(
+                model,
                 [
-                    SystemMessage(content=_SELF_RAG_SYSTEM_PROMPT),
+                    SystemMessage(
+                        content=_SELF_RAG_SYSTEM_PROMPT + _source_row_instruction(documents)
+                    ),
                     HumanMessage(
                         content=(
                             f"Query:\n{query}\n\n"
@@ -236,9 +333,11 @@ class RegistrySelfRAGAdapter:
                             "Return JSON only."
                         )
                     ),
-                ]
+                ],
+                component="self_reflection",
             )
-        except Exception:
+        except Exception as error:
+            report_degradation("self_reflection", "invocation_failed", error)
             logger.warning(
                 "Self-RAG reflection failed; keeping the original answer.",
                 exc_info=True,
@@ -247,11 +346,26 @@ class RegistrySelfRAGAdapter:
 
         payload = _extract_json_payload(_message_text(response))
         if payload is None:
+            report_degradation("self_reflection", "unparseable_response")
             logger.warning(
                 "Self-RAG returned an unparseable JSON payload; keeping the original answer."
             )
             return answer, []
         return apply_self_rag_revision(original_answer=answer, payload=payload)
+
+
+def _local_verification_documents(retrieved: RetrievedContext) -> list[Document]:
+    graph_documents = (
+        retrieved.graph_rag.evidence_documents if retrieved.graph_rag is not None else []
+    )
+    # Model-read figure values remain supplemental context rather than numeric proof.
+    graph_evidence = [
+        document
+        for document in traceable_graph_documents(graph_documents)
+        if document.metadata.get("numeric_use_allowed") is not False
+        and document.metadata.get("measurement_eligible") is not False
+    ]
+    return [*retrieved.documents, *graph_evidence]
 
 
 class VerificationService:
@@ -276,32 +390,68 @@ class VerificationService:
         plan: ResearchPlanDraft,
         mode: str | None = None,
         mcp_observations: list[dict[str, Any]] | None = None,
+        allow_refinement: bool = True,
     ) -> VerificationOutcome:
         external_documents = _mcp_observations_to_documents(mcp_observations)
         active_retrieved = retrieved
-        verification_documents = [*active_retrieved.documents, *external_documents]
+        verification_documents = [
+            *_local_verification_documents(active_retrieved),
+            *external_documents,
+        ]
         trust = keyword_support_report(answer.text, verification_documents)
         refined_retrieved: RetrievedContext | None = None
 
         if (
-            self._runtime.crag_enabled
+            allow_refinement
+            and self._runtime.crag_enabled
             and self._retriever is not None
             and verification_documents
             and (trust.confidence or 0.0) < self._runtime.crag_confidence_high
         ):
             refined_retrieved = self._retriever.retrieve(query=query, plan=plan, mode=mode)
-            if refined_retrieved.documents:
+            if _local_verification_documents(refined_retrieved):
                 active_retrieved = refined_retrieved
-                verification_documents = [*active_retrieved.documents, *external_documents]
+                verification_documents = [
+                    *_local_verification_documents(active_retrieved),
+                    *external_documents,
+                ]
                 trust = keyword_support_report(answer.text, verification_documents)
+
+        revised_answer = None
+        self_rag_reflections: list[SelfRAGReflection] = []
+        if (
+            allow_refinement
+            and self._runtime.self_rag_enabled
+            and self._self_rag is not None
+            and verification_documents
+        ):
+            revised_text, self_rag_reflections = self._self_rag.reflect(
+                query=query,
+                answer=answer.text,
+                documents=verification_documents,
+            )
+            self_rag_reflections = self_rag_reflections[: self._runtime.self_rag_max_reflections]
+            if revised_text != answer.text:
+                revised_answer = AnswerDraft(
+                    text=revised_text,
+                    result=_revised_result(answer, revised_text),
+                )
+
+        # Bind every reported verdict and score to the answer returned to the user.
+        final_text = revised_answer.text if revised_answer is not None else answer.text
+        trust = keyword_support_report(final_text, verification_documents)
 
         llm_judge_claims: list[ClaimVerdict] = []
 
         if self._runtime.llm_judge_enabled and self._judge is not None and verification_documents:
-            confidence, verdicts = self._judge.verify(answer=answer.text, documents=verification_documents)
+            confidence, verdicts = self._judge.verify(
+                answer=final_text, documents=verification_documents
+            )
             if verdicts:
                 supported_count = sum(
-                    1 for verdict in verdicts if verdict.verdict in {"supported", "partially_supported"}
+                    1
+                    for verdict in verdicts
+                    if verdict.verdict in {"supported", "partially_supported"}
                 )
                 support_ratio = supported_count / len(verdicts)
                 answer_supported = (
@@ -330,23 +480,10 @@ class VerificationService:
                 confidence=trust.confidence,
                 high=self._runtime.crag_confidence_high,
                 low=self._runtime.crag_confidence_low,
-                refined_docs_count=len(active_retrieved.documents) if refined_retrieved is not None else 0,
+                refined_docs_count=len(_local_verification_documents(active_retrieved))
+                if refined_retrieved is not None
+                else 0,
             )
-
-        revised_answer = None
-        self_rag_reflections: list[SelfRAGReflection] = []
-        if self._runtime.self_rag_enabled and self._self_rag is not None and verification_documents:
-            revised_text, self_rag_reflections = self._self_rag.reflect(
-                query=query,
-                answer=answer.text,
-                documents=verification_documents,
-            )
-            self_rag_reflections = self_rag_reflections[: self._runtime.self_rag_max_reflections]
-            if revised_text != answer.text:
-                revised_answer = AnswerDraft(
-                    text=revised_text,
-                    result=_revised_result(answer, revised_text),
-                )
 
         return VerificationOutcome(
             trust_report=trust,

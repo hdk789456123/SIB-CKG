@@ -38,6 +38,44 @@ export interface Citation {
   panel_label?: string | null
   panel_id?: string | null
   image_path?: string | null
+  paper_id?: string | null
+  doi?: string | null
+  publication_id?: string | null
+  measurement_id?: string | null
+  material_mention?: string | null
+  sample_key?: string | null
+  measurement_identity?: string | null
+  graph_schema?: string | null
+  graph_version?: string | null
+  source_input_sha256?: string | null
+  source_line_number?: number | null
+  source_record_sha256?: string | null
+  claim_support?: string | null
+  data_origin?: string | null
+  training_eligible?: boolean | null
+  grounding_status?: string | null
+  aggregate_id?: string | null
+  aggregate_schema?: string | null
+  aggregate_snapshot_sha256?: string | null
+  aggregate_members_sha256?: string | null
+  aggregate_n?: number | null
+  aggregate_paper_count?: number | null
+  aggregate_binding_level?: string | null
+  aggregate_complete_source_snapshot_bound?: boolean | null
+  chunk_id?: string | null
+  evidence_id?: string | null
+  evidence_quote?: string | null
+  image_sha256?: string | null
+  model?: string | null
+  prompt_version?: string | null
+  reading_confidence?: string | null
+  model_reading_confidence?: string | null
+  visual_validation_status?: string | null
+  image_integrity_status?: string | null
+  visual_sample_id?: string | null
+  model_predicted_type?: string | null
+  measurement_eligible?: boolean | null
+  numeric_use_allowed?: boolean | null
 }
 
 // ── 可信度报告 ────────────────────────────────────────────────
@@ -63,6 +101,7 @@ export interface GraphRAGInfo {
   entities: string[]
   community_summaries: string[]
   graph_context: string
+  evidence_documents?: Array<{ page_content: string; metadata: Record<string, unknown> }>
 }
 
 // ── CRAG ──────────────────────────────────────────────────────

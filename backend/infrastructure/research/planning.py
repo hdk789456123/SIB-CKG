@@ -15,8 +15,11 @@ from backend.domain.cathode_taxonomy import (
     VISUAL_QUERY_HINTS,
 )
 from backend.domain.chat import TaskType
+from backend.domain.query_intent import is_quantitative_query
 from backend.infrastructure.ai.chat_models import ChatModelRegistry, ChatRole
+from backend.infrastructure.ai.model_usage import invoke_structured_observed
 from backend.infrastructure.ai.prompts import PLANNER_SYSTEM_PROMPT
+from backend.infrastructure.diagnostics import report_degradation
 
 logger = logging.getLogger(__name__)
 
@@ -50,6 +53,11 @@ _TASK_SUBTASKS: dict[TaskType, list[str]] = {
         "Organize findings by sections",
         "Draft a concise report",
     ],
+    TaskType.QUANTITATIVE: [
+        "Translate the question into a structured graph query",
+        "Retrieve matching measurements with their test conditions",
+        "Report values with conditions and cite the source evidence",
+    ],
 }
 
 _RETRIEVAL_FOCUS: dict[TaskType, list[str]] = {
@@ -57,6 +65,7 @@ _RETRIEVAL_FOCUS: dict[TaskType, list[str]] = {
     TaskType.COMPARISON: ["table", "text", "figure"],
     TaskType.SUMMARY: ["table", "text", "equation"],
     TaskType.REPORT: ["text", "table", "figure", "equation"],
+    TaskType.QUANTITATIVE: ["table", "text"],
 }
 
 _OUTPUT_FORMAT: dict[TaskType, str] = {
@@ -64,6 +73,7 @@ _OUTPUT_FORMAT: dict[TaskType, str] = {
     TaskType.COMPARISON: "comparison_report",
     TaskType.SUMMARY: "structured_summary",
     TaskType.REPORT: "report_brief",
+    TaskType.QUANTITATIVE: "quantitative_table",
 }
 
 
@@ -118,15 +128,34 @@ class PlannerService:
 
         try:
             model = self._chat_models.get(ChatRole.FAST)
-            structured_model = model.with_structured_output(PlanSchema)
-            response = structured_model.invoke(self._build_messages(query=query, messages=messages))
-            return PlanSchema.model_validate(response)
-        except Exception:
+            response = invoke_structured_observed(
+                model,
+                PlanSchema,
+                self._build_messages(query=query, messages=messages),
+                component="planner",
+            )
+            return self._enforce_quantitative(query, PlanSchema.model_validate(response))
+        except Exception as error:
+            report_degradation("planner", "structured_planning_failed", error)
             logger.warning(
                 "Structured planner failed; falling back to heuristic plan.",
                 exc_info=True,
             )
             return self._heuristic_plan(query)
+
+    def _enforce_quantitative(self, query: str, plan: PlanSchema) -> PlanSchema:
+        """The model often answers 'fact_qa' for threshold questions; the rule is more reliable."""
+        if plan.task_type is TaskType.FACT_QA and is_quantitative_query(query):
+            return plan.model_copy(
+                update={
+                    "task_type": TaskType.QUANTITATIVE,
+                    "sub_tasks": _TASK_SUBTASKS[TaskType.QUANTITATIVE],
+                    "expected_output_format": _OUTPUT_FORMAT[TaskType.QUANTITATIVE],
+                    "retrieval_focus": plan.retrieval_focus
+                    or _RETRIEVAL_FOCUS[TaskType.QUANTITATIVE],
+                }
+            )
+        return plan
 
     def _build_messages(self, *, query: str, messages: list[Any]) -> list[BaseMessage]:
         retained_messages = [message for message in messages if isinstance(message, BaseMessage)]
@@ -162,6 +191,8 @@ class PlannerService:
             return TaskType.SUMMARY
         if _REPORT_PATTERN.search(query):
             return TaskType.REPORT
+        if is_quantitative_query(query):
+            return TaskType.QUANTITATIVE
         return TaskType.FACT_QA
 
     def _resolve_retrieval_focus(self, query: str, task_type: TaskType) -> list[str]:

@@ -97,8 +97,23 @@ function formatCitationLocation(citation: Citation): string {
     page,
     tableId ? `table: ${tableId}` : null,
     figureId ? `figure: ${figureId}` : null,
+    citation.visual_sample_id?.trim() ? `sample: ${citation.visual_sample_id.trim()}` : null,
     panelId ? `panel: ${panelId}` : panelLabel ? `panel: ${panelLabel}` : null,
     figureGroupId ? `figure_group: ${figureGroupId}` : null,
+    citation.paper_id?.trim() ? `paper: ${citation.paper_id.trim()}` : null,
+    citation.chunk_id?.trim() ? `chunk: ${citation.chunk_id.trim()}` : null,
+    citation.evidence_id?.trim() ? `evidence: ${citation.evidence_id.trim()}` : null,
+    citation.doi?.trim() ? `DOI: ${citation.doi.trim()}` : null,
+    citation.aggregate_id ? '图谱派生统计' : null,
+    citation.aggregate_n != null ? `${citation.aggregate_n} 条测量记录` : null,
+    citation.aggregate_paper_count != null ? `${citation.aggregate_paper_count} 篇来源` : null,
+    citation.aggregate_complete_source_snapshot_bound === false ? '查询结果自洽校验，未绑定完整图快照' : null,
+    citation.data_origin === 'legacy_regex' ? '正则抽取候选' : null,
+    citation.claim_support === 'not_assessed' ? '来源主张未审核' : null,
+    citation.reading_confidence === 'low' ? '低置信度图像证据' : null,
+    citation.visual_validation_status === 'unvalidated' ? '模型描述未人工验证' : null,
+    citation.model_predicted_type?.trim() ? `模型图类型: ${citation.model_predicted_type.trim()}` : null,
+    citation.numeric_use_allowed === false ? '不可作为实验数值' : null,
   ]
     .filter(Boolean)
     .join(' · ')

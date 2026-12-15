@@ -2,7 +2,7 @@
 
 > 由 `scripts/flag_gold_rows.py` 生成。标记含义见脚本 docstring；
 > 未被标记的行是“正文直接写明的数值”，按规范不需要逐条复核。
-> 总计 569 行，其中 128 行带标记。
+> 总计 568 行，其中 128 行带标记。
 
 ## P0131（4 行待核）
 
@@ -71,7 +71,7 @@
 |---|---|---|---|---|---|
 | 18 | NFMLZ | specific_capacity | 100.4 | conflict | At 10 C, NFMLZ delivers 100.4 mAh/g , outperforming NFM (78.5 mAh~g-1) , NFML (9 |
 
-## P0217（8 行待核）
+## P0217（7 行待核）
 
 | 行 | 样品 | 属性 | 值 | 标记 | 原文片段 |
 |---|---|---|---|---|---|
@@ -79,10 +79,9 @@
 | 3 | NLCR-Air | capacity_retention | 80.8 | inherited | at a charging current density of 5 C, NLCR-Ar demonstrated a noticeable decline  |
 | 4 | NLCR-Ar | capacity_retention | 75.2 | inherited | When the current density went to 10C, NLCR-Ar displayed a capacity retention of  |
 | 5 | NLCR-Air | capacity_retention | 89.1 | inherited | When the current density went to 10C, NLCR-Ar displayed a capacity retention of  |
-| 6 | NLCR-Ar | specific_capacity | 110 | approx | For 20 C tests, both NLCR-Ar and NLCR-Air showed ≈110 mAh/g capacity |
-| 7 | NLCR-Air | specific_capacity | 110 | approx | For 20 C tests, both NLCR-Ar and NLCR-Air showed ≈110 mAh/g capacity |
-| 8 | NLCR-Ar | capacity_retention | 66.3 | inherited | after 700 cycles, NLCR-Ar retained only 66.3% of its initial capacity. Yet, for  |
-| 9 | NLCR-Air | capacity_retention | 87.7 | inherited | after 700 cycles, NLCR-Ar retained only 66.3% of its initial capacity. Yet, for  |
+| 6 | NLCR-Ar and NLCR-Air | specific_capacity | 110 | approx | For 20 C tests, both NLCR-Ar and NLCR-Air showed ≈110 mAh/g capacity |
+| 7 | NLCR-Ar | capacity_retention | 66.3 | inherited | At the current density of 20 C, the NLCR-Air sample showed 87.7% capacity retent |
+| 8 | NLCR-Air | capacity_retention | 87.7 | inherited | At the current density of 20 C, the NLCR-Air sample showed 87.7% capacity retent |
 
 ## P0221（6 行待核）
 
@@ -143,12 +142,13 @@
 |---|---|---|---|---|---|
 | 12 | NMCP | energy_density | 470 | approx | yielding a high energy density of ≈470 Wh kg<sup>-1</sup> |
 
-## P064（2 行待核）
+## P064（3 行待核）
 
 | 行 | 样品 | 属性 | 值 | 标记 | 原文片段 |
 |---|---|---|---|---|---|
 | 4 | Na3.2Ni0.2V1.8(PO4)2F2O | capacity_retention | 85 | approx | a stable discharge capacity of 107 mAh/g after 900 cycles with a capacity retent |
 | 11 | Na3.2Ni0.2V1.8(PO4)2F2O | average_voltage | 3.85 | approx | which lead to an average operation voltage of 3.85 V |
+| 14 | Na3.2Ni0.2V1.8(PO4)2F2O||HC full cell | capacity_retention | 85 | approx | 83 mAh/g capacity was maintained after 500 cycles, which corresponds to 85% capa |
 
 ## P073（11 行待核）
 

@@ -45,7 +45,7 @@ class RerankerRegistry:
         return ResolvedModel(
             provider=self._settings.resolve_reranker_provider(),
             model=self._settings.reranker_model.strip(),
-            kwargs={},
+            kwargs={"device": self._settings.resolve_reranker_device()},
         )
 
 

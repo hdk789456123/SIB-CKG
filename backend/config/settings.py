@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from pydantic import AliasChoices, Field
+from pydantic import AliasChoices, Field, field_validator
 from pydantic_settings import BaseSettings, PydanticBaseSettingsSource, SettingsConfigDict
 
 
@@ -14,6 +14,7 @@ class AppSettings(BaseSettings):
         extra="ignore"：告诉 Pydantic 在加载配置时忽略任何未在模型中定义的额外字段。即，如果 .env 文件中有多余的字段，Pydantic 会自动忽略。
         populate_by_name=True：启用根据字段名填充配置值，这意味着如果环境变量或 .env 文件中的字段名与模型中的字段名匹配，Pydantic 会自动将其赋值给相应字段。
     """
+
     model_config = SettingsConfigDict(
         env_file=".env",
         env_file_encoding="utf-8",
@@ -27,6 +28,7 @@ class AppSettings(BaseSettings):
         dotenv_settings：.env 文件设置源，加载 .env 文件中的配置。
         file_secret_settings：文件密钥设置源，通常用于加载文件中的敏感配置（如 API 密钥、密钥文件等）。
     """
+
     @classmethod
     def settings_customise_sources(
         cls,
@@ -66,6 +68,17 @@ class AppSettings(BaseSettings):
         validation_alias=AliasChoices("CHAT_PROFILE", "MODEL_PROFILE"),
     )
     temperature: float = 0.1
+    # None retains the provider default; controlled evaluations explicitly require zero.
+    chat_sdk_max_retries: int | None = Field(
+        default=None, ge=0, validation_alias=AliasChoices("CHAT_SDK_MAX_RETRIES")
+    )
+
+    @field_validator("chat_sdk_max_retries", mode="before")
+    @classmethod
+    def validate_chat_sdk_max_retries(cls, value: object) -> object:
+        if isinstance(value, bool) or (value is not None and not isinstance(value, (int, str))):
+            raise ValueError("chat SDK retries must be a nonnegative integer or unset")
+        return value
 
     chat_primary_provider: str = Field(
         default="",
@@ -77,8 +90,14 @@ class AppSettings(BaseSettings):
     )
     chat_fast_provider: str = Field(default="", validation_alias=AliasChoices("CHAT_FAST_PROVIDER"))
     chat_fast_model: str = Field(default="", validation_alias=AliasChoices("CHAT_FAST_MODEL"))
-    chat_judge_provider: str = Field(default="", validation_alias=AliasChoices("CHAT_JUDGE_PROVIDER"))
+    chat_judge_provider: str = Field(
+        default="", validation_alias=AliasChoices("CHAT_JUDGE_PROVIDER")
+    )
     chat_judge_model: str = Field(default="", validation_alias=AliasChoices("CHAT_JUDGE_MODEL"))
+    chat_judge_base_url: str = Field(
+        default="", validation_alias=AliasChoices("CHAT_JUDGE_BASE_URL")
+    )
+    chat_judge_api_key: str = Field(default="", validation_alias=AliasChoices("CHAT_JUDGE_API_KEY"))
 
     openai_api_key: str = Field(default="", validation_alias=AliasChoices("OPENAI_API_KEY"))
     openai_base_url: str = Field(default="", validation_alias=AliasChoices("OPENAI_BASE_URL"))
@@ -94,7 +113,9 @@ class AppSettings(BaseSettings):
         validation_alias=AliasChoices("MINERU_API_BASE_URL"),
     )
     mineru_api_token: str = Field(default="", validation_alias=AliasChoices("MINERU_API_TOKEN"))
-    mineru_model_version: str = Field(default="vlm", validation_alias=AliasChoices("MINERU_MODEL_VERSION"))
+    mineru_model_version: str = Field(
+        default="vlm", validation_alias=AliasChoices("MINERU_MODEL_VERSION")
+    )
     mineru_output_dir: Path = Field(
         default=Path("data/processed/mineru"),
         validation_alias=AliasChoices("MINERU_OUTPUT_DIR"),
@@ -109,6 +130,12 @@ class AppSettings(BaseSettings):
         default=10,
         ge=1,
         validation_alias=AliasChoices("MINERU_POLL_INTERVAL_SECONDS"),
+    )
+    mineru_concurrency: int = Field(
+        default=4,
+        ge=1,
+        le=16,
+        validation_alias=AliasChoices("MINERU_CONCURRENCY"),
     )
     mineru_timeout_seconds: int = Field(
         default=1800,
@@ -144,7 +171,9 @@ class AppSettings(BaseSettings):
         default=Path("vector_store/chroma"),
         validation_alias=AliasChoices("CHROMA_DIR"),
     )
-    milvus_uri: str = Field(default="http://localhost:19530", validation_alias=AliasChoices("MILVUS_URI"))
+    milvus_uri: str = Field(
+        default="http://localhost:19530", validation_alias=AliasChoices("MILVUS_URI")
+    )
     embedding_text_provider: str = Field(
         default="huggingface",
         validation_alias=AliasChoices("EMBEDDING_TEXT_PROVIDER"),
@@ -161,8 +190,13 @@ class AppSettings(BaseSettings):
         default="",
         validation_alias=AliasChoices("EMBEDDING_IMAGE_MODEL", "IMAGE_EMBEDDING_MODEL"),
     )
-    embedding_model: str = Field(default="BAAI/bge-m3", validation_alias=AliasChoices("EMBEDDING_MODEL"))
+    embedding_model: str = Field(
+        default="BAAI/bge-m3", validation_alias=AliasChoices("EMBEDDING_MODEL")
+    )
     embedding_device: str = Field(default="cpu", validation_alias=AliasChoices("EMBEDDING_DEVICE"))
+    embedding_max_seq_length: int | None = Field(
+        default=None, gt=0, validation_alias=AliasChoices("EMBEDDING_MAX_SEQ_LENGTH")
+    )
     chunk_size: int = Field(default=900, validation_alias=AliasChoices("CHUNK_SIZE"))
     chunk_overlap: int = Field(default=150, validation_alias=AliasChoices("CHUNK_OVERLAP"))
     top_k: int = Field(default=4, validation_alias=AliasChoices("TOP_K"))
@@ -170,7 +204,9 @@ class AppSettings(BaseSettings):
     hybrid_alpha: float = Field(default=0.6, validation_alias=AliasChoices("HYBRID_ALPHA"))
     bm25_k1: float = Field(default=1.5, validation_alias=AliasChoices("BM25_K1"))
     bm25_b: float = Field(default=0.75, validation_alias=AliasChoices("BM25_B"))
-    multimodal_enabled: bool = Field(default=True, validation_alias=AliasChoices("MULTIMODAL_ENABLED"))
+    multimodal_enabled: bool = Field(
+        default=True, validation_alias=AliasChoices("MULTIMODAL_ENABLED")
+    )
     image_index_path: Path = Field(
         default=Path("data/processed/image_index.jsonl"),
         validation_alias=AliasChoices("IMAGE_INDEX_PATH"),
@@ -180,7 +216,9 @@ class AppSettings(BaseSettings):
         validation_alias=AliasChoices("IMAGE_EMBEDDING_MODEL"),
     )
     image_top_k: int = Field(default=2, validation_alias=AliasChoices("IMAGE_TOP_K"))
-    image_score_weight: float = Field(default=0.35, validation_alias=AliasChoices("IMAGE_SCORE_WEIGHT"))
+    image_score_weight: float = Field(
+        default=0.35, validation_alias=AliasChoices("IMAGE_SCORE_WEIGHT")
+    )
     image_upload_max_bytes: int = Field(
         default=10 * 1024 * 1024,
         ge=1,
@@ -191,6 +229,15 @@ class AppSettings(BaseSettings):
         validation_alias=AliasChoices("IMAGE_UPLOAD_ALLOWED_TYPES"),
     )
     reranker_enabled: bool = Field(default=False, validation_alias=AliasChoices("RERANKER_ENABLED"))
+    bge_sparse_enabled: bool = Field(
+        default=False, validation_alias=AliasChoices("BGE_SPARSE_ENABLED")
+    )
+    bge_sparse_model: str = Field(
+        default="BAAI/bge-m3", validation_alias=AliasChoices("BGE_SPARSE_MODEL")
+    )
+    bound_hybrid_index_dir: Path | None = Field(
+        default=None, validation_alias=AliasChoices("BOUND_HYBRID_INDEX_DIR")
+    )
     reranker_provider: str = Field(
         default="huggingface",
         validation_alias=AliasChoices("RERANKER_PROVIDER"),
@@ -199,6 +246,9 @@ class AppSettings(BaseSettings):
         default="BAAI/bge-reranker-v2-m3",
         validation_alias=AliasChoices("RERANKER_MODEL"),
     )
+    # Rerank runs on the retrieval hot path; unset falls back to EMBEDDING_DEVICE so one
+    # setting moves the whole local model stack off CPU.
+    reranker_device: str = Field(default="", validation_alias=AliasChoices("RERANKER_DEVICE"))
     vision_primary_provider: str = Field(
         default="",
         validation_alias=AliasChoices("VISION_PRIMARY_PROVIDER", "VLM_PROVIDER"),
@@ -214,6 +264,10 @@ class AppSettings(BaseSettings):
     )
     vlm_max_tokens: int = Field(default=400, validation_alias=AliasChoices("VLM_MAX_TOKENS"))
     hyde_enabled: bool = Field(default=False, validation_alias=AliasChoices("HYDE_ENABLED"))
+    # HyDE is high-frequency and only needs vocabulary, so it defaults to the fast role
+    # rather than the primary one. Unset falls back to CHAT_FAST_MODEL, then CHAT_PRIMARY_MODEL.
+    hyde_provider: str = Field(default="", validation_alias=AliasChoices("HYDE_PROVIDER"))
+    hyde_model: str = Field(default="", validation_alias=AliasChoices("HYDE_MODEL"))
     graph_retrieval_enabled: bool = Field(
         default=True,
         validation_alias=AliasChoices("GRAPH_RETRIEVAL_ENABLED"),
@@ -226,6 +280,28 @@ class AppSettings(BaseSettings):
         default=5,
         ge=1,
         validation_alias=AliasChoices("GRAPH_RETRIEVAL_TOP_K"),
+    )
+    # Explicit opt-in to the offline v2 Measurement/Evidence graph. None preserves
+    # the frozen legacy extraction_preview retrieval path (ADR-14).
+    graph_v2_dir: Path | None = Field(default=None, validation_alias=AliasChoices("GRAPH_V2_DIR"))
+    graph_entity_linking_enabled: bool = Field(
+        default=False, validation_alias=AliasChoices("GRAPH_ENTITY_LINKING_ENABLED")
+    )
+    graph_entity_resolution_enabled: bool = Field(
+        default=True, validation_alias=AliasChoices("GRAPH_ENTITY_RESOLUTION_ENABLED")
+    )
+    # Existing absolute local directory only; the graph adapter never downloads weights.
+    graph_entity_model_path: Path | None = Field(
+        default=None, validation_alias=AliasChoices("GRAPH_ENTITY_MODEL_PATH")
+    )
+    # Optional full FigureRecord JSONL, searched locally by the v2 sidecar. This
+    # neither enables VLM calls nor changes the corpus, measurements or training.
+    figure_evidence_path: Path | None = Field(
+        default=None, validation_alias=AliasChoices("FIGURE_EVIDENCE_PATH")
+    )
+    # Immutable figure-description index; optional, separate from normal corpus indexes.
+    figure_index_dir: Path | None = Field(
+        default=None, validation_alias=AliasChoices("FIGURE_INDEX_DIR")
     )
 
     contextual_chunking_enabled: bool = Field(
@@ -262,9 +338,13 @@ class AppSettings(BaseSettings):
         default=True,
         validation_alias=AliasChoices("LLM_JUDGE_ENABLED"),
     )
-    langsmith_tracing: bool = Field(default=False, validation_alias=AliasChoices("LANGSMITH_TRACING"))
+    langsmith_tracing: bool = Field(
+        default=False, validation_alias=AliasChoices("LANGSMITH_TRACING")
+    )
     langsmith_api_key: str = Field(default="", validation_alias=AliasChoices("LANGSMITH_API_KEY"))
-    langsmith_project: str = Field(default="sib-ckg", validation_alias=AliasChoices("LANGSMITH_PROJECT"))
+    langsmith_project: str = Field(
+        default="sib-ckg", validation_alias=AliasChoices("LANGSMITH_PROJECT")
+    )
     langsmith_endpoint: str = Field(
         default="https://api.smith.langchain.com",
         validation_alias=AliasChoices("LANGSMITH_ENDPOINT"),
@@ -332,6 +412,10 @@ class AppSettings(BaseSettings):
 
     def resolve_reranker_provider(self) -> str:
         return (self.reranker_provider or "huggingface").strip().lower()
+
+    def resolve_reranker_device(self) -> str:
+        """RERANKER_DEVICE wins, otherwise follow the embedding device."""
+        return (self.reranker_device or self.embedding_device or "").strip()
 
     def resolve_vision_primary_provider(self) -> str:
         return (self.vision_primary_provider or "").strip().lower()

@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import json
 from collections.abc import Callable
 from typing import Any
 
@@ -9,12 +10,16 @@ from langchain_core.messages import BaseMessage
 
 from backend.domain.chat import TaskType
 from backend.infrastructure.ai.chat_models import ChatModelRegistry, ChatRole
+from backend.infrastructure.ai.model_usage import invoke_observed, stream_observed
 from backend.infrastructure.ai.prompts import ANSWER_SYSTEM_PROMPT
+from backend.infrastructure.diagnostics import report_degradation
+from backend.infrastructure.retrieval.citations import traceable_graph_documents
 from backend.infrastructure.retrieval.figures import (
     format_visual_evidence_block,
     is_visual_document,
     summarize_figure_documents,
 )
+from backend.infrastructure.tools.graph_statistics import select_evidence_documents
 from backend.workflows.research.contracts import (
     AnswerDraft,
     GraphRAGContext,
@@ -51,8 +56,12 @@ class AnswerService:
         policy = EvidencePolicyDecision.from_payload(evidence_policy)
         observations = list(mcp_observations or [])
         policy_is_explicit = evidence_policy is not None
-        if policy_is_explicit and (policy.answer_mode is AnswerMode.REFUSE or not policy.should_call_llm):
-            return self._no_evidence_answer(query=query, plan=plan, retrieved=retrieved, policy=policy)
+        if policy_is_explicit and (
+            policy.answer_mode is AnswerMode.REFUSE or not policy.should_call_llm
+        ):
+            return self._no_evidence_answer(
+                query=query, plan=plan, retrieved=retrieved, policy=policy
+            )
 
         model = self._chat_models.get(ChatRole.PRIMARY)
         prompt_messages = self._build_messages(
@@ -65,9 +74,12 @@ class AnswerService:
             mcp_observations=observations,
         )
 
-        text = self._generate_text(model, prompt_messages=prompt_messages, on_token=on_token).strip()
+        text = self._generate_text(
+            model, prompt_messages=prompt_messages, on_token=on_token
+        ).strip()
 
         if not text:
+            report_degradation("answerer", "empty_generation")
             text = self._fallback_answer(query=query, plan=plan, retrieved=retrieved).text
 
         result = self._shape_result(text=text, plan=plan, retrieved=retrieved)
@@ -112,7 +124,11 @@ class AnswerService:
         )
 
         retained_messages = [message for message in messages if isinstance(message, BaseMessage)]
-        return [SystemMessage(content=ANSWER_SYSTEM_PROMPT), *retained_messages, HumanMessage(content=answer_instruction)]
+        return [
+            SystemMessage(content=ANSWER_SYSTEM_PROMPT),
+            *retained_messages,
+            HumanMessage(content=answer_instruction),
+        ]
 
     def _generate_text(
         self,
@@ -126,7 +142,9 @@ class AnswerService:
             text_parts: list[str] = []
             token_writer = on_token
             try:
-                for chunk in model.stream(prompt_messages):
+                for chunk in stream_observed(
+                    model, prompt_messages, component="answer_generation_stream"
+                ):
                     text = self._message_text(chunk)
                     if not text:
                         continue
@@ -134,12 +152,13 @@ class AnswerService:
                     if token_writer is not None:
                         token_writer(text)
                 return "".join(text_parts)
-            except Exception:
+            except Exception as error:
+                report_degradation("answerer", "stream_failed", error)
                 # Fallback to non-stream path if streaming is unsupported at runtime.
                 pass
 
         if callable(getattr(model, "invoke", None)):
-            response = model.invoke(prompt_messages)
+            response = invoke_observed(model, prompt_messages, component="answer_generation")
             text = self._message_text(response)
             if on_token is not None and text:
                 on_token(text)
@@ -178,8 +197,7 @@ class AnswerService:
         return {
             "summary": text,
             "materials": [
-                {"name": entity, "records": grouped.get(entity, [])[:4]}
-                for entity in entities
+                {"name": entity, "records": grouped.get(entity, [])[:4]} for entity in entities
             ],
             "comparison_points": [],
         }
@@ -232,7 +250,9 @@ class AnswerService:
         if documents_available:
             sections.append(f"Retrieved evidence:\n{self._evidence_block(retrieved.documents)}")
         if graph_rag_available:
-            sections.append(f"GraphRAG supplemental context:\n{self._graph_rag_block(retrieved.graph_rag)}")
+            sections.append(
+                f"GraphRAG supplemental context:\n{self._graph_rag_block(retrieved.graph_rag)}"
+            )
 
         if key_performance != "无":
             text = (
@@ -241,8 +261,7 @@ class AnswerService:
                 "- 默认按钠离子电池正极材料语义解读。\n\n"
                 "### 关键性能\n"
                 f"{key_performance}\n\n"
-                "### 证据追踪\n"
-                + "\n\n".join(sections)
+                "### 证据追踪\n" + "\n\n".join(sections)
             )
         else:
             text = (
@@ -267,9 +286,20 @@ class AnswerService:
 
         graph_rag = retrieved.graph_rag
         if graph_rag is not None and not graph_rag.is_empty():
+            for document in traceable_graph_documents(graph_rag.evidence_documents)[:3]:
+                source = self._clean_prompt_value(
+                    document.metadata.get("source_name"), default="unknown"
+                )
+                quote = self._clean_prompt_value(
+                    document.metadata.get("evidence_quote") or document.page_content,
+                    default="<empty>",
+                )
+                if document.metadata.get("numeric_use_allowed") is False:
+                    lines.append(f"- 图像补充证据（低置信度，不可作为实验数值）{source}: {quote}")
+                else:
+                    lines.append(f"- 图谱文献证据 {source}: {quote}")
             entities = [
-                self._clean_prompt_value(entity, default="")
-                for entity in graph_rag.entities[:3]
+                self._clean_prompt_value(entity, default="") for entity in graph_rag.entities[:3]
             ]
             entities = [entity for entity in entities if entity]
             if entities:
@@ -290,7 +320,9 @@ class AnswerService:
 
     def _evidence_block(self, documents: list[Document], *, limit: int = 8) -> str:
         blocks: list[str] = []
-        for index, document in enumerate(documents[:limit], start=1):
+        for index, document in enumerate(
+            select_evidence_documents(documents, limit=limit), start=1
+        ):
             if is_visual_document(document):
                 blocks.append(format_visual_evidence_block(document, index=index))
                 continue
@@ -311,6 +343,10 @@ class AnswerService:
             default="text",
         )
         snippet = self._clean_prompt_value(document.page_content, default="<empty>")
+        if metadata.get("aggregate_summary") is not None:
+            snippet += "\nComputed graph aggregate metadata: " + json.dumps(
+                metadata["aggregate_summary"], ensure_ascii=False
+            )
         return (
             f'[{index}] source_name="{source}" page={page} section="{section}" '
             f"modality={modality} retrieval_channel={retrieval_channel}\n"
@@ -369,7 +405,9 @@ class AnswerService:
         for item in summaries[:limit]:
             figure_id = self._clean_prompt_value(item.get("figure_id"), default="n/a")
             panel_id = self._clean_prompt_value(item.get("panel_id"), default="n/a")
-            retrieval_channel = self._clean_prompt_value(item.get("retrieval_channel"), default="unknown")
+            retrieval_channel = self._clean_prompt_value(
+                item.get("retrieval_channel"), default="unknown"
+            )
             caption = self._clean_prompt_value(item.get("caption"), default="n/a")
             lines.append(
                 f"- figure_id={figure_id} panel_id={panel_id} "
@@ -383,8 +421,7 @@ class AnswerService:
 
         lines: list[str] = []
         cleaned_entities = [
-            self._clean_prompt_value(entity, default="")
-            for entity in graph_rag.entities[:10]
+            self._clean_prompt_value(entity, default="") for entity in graph_rag.entities[:10]
         ]
         entities = [entity for entity in cleaned_entities if entity]
         if entities:
@@ -396,6 +433,9 @@ class AnswerService:
         ]
         summaries = [summary for summary in cleaned_summaries if summary]
         if summaries:
+            lines.append(
+                "Community summaries are background only; cite publications only from traceable evidence."
+            )
             lines.append("Community summaries:")
             lines.extend(f"- {summary}" for summary in summaries)
 
@@ -403,6 +443,55 @@ class AnswerService:
         if graph_context:
             lines.append("Graph context:")
             lines.append(graph_context)
+        evidence_documents = traceable_graph_documents(graph_rag.evidence_documents)
+        if evidence_documents:
+            lines.append(
+                "Traceable graph evidence (cite its publication and evidence identifiers):"
+            )
+            for index, document in enumerate(evidence_documents[:8], start=1):
+                if is_visual_document(document):
+                    lines.append(format_visual_evidence_block(document, index=index))
+                else:
+                    lines.append(self._format_text_evidence_block(document, index=index))
+                provenance = [
+                    f"{key}={self._clean_prompt_value(document.metadata[key], default='n/a')}"
+                    for key in (
+                        "paper_id",
+                        "doi",
+                        "publication_id",
+                        "measurement_id",
+                        "chunk_id",
+                        "evidence_id",
+                        "evidence_quote",
+                        "image_sha256",
+                        "model",
+                        "prompt_version",
+                        "reading_confidence",
+                        "model_reading_confidence",
+                        "measurement_eligible",
+                        "numeric_use_allowed",
+                        "material_mention",
+                        "sample_key",
+                        "measurement_identity",
+                        "graph_schema",
+                        "graph_version",
+                        "source_input_sha256",
+                        "source_line_number",
+                        "source_record_sha256",
+                        "aggregate_summary",
+                        "claim_support",
+                        "data_origin",
+                        "training_eligible",
+                        "grounding_status",
+                    )
+                    if document.metadata.get(key) is not None
+                ]
+                if provenance:
+                    lines.append("Provenance: " + "; ".join(provenance))
+                if document.metadata.get("numeric_use_allowed") is False:
+                    lines.append(
+                        "This is low-confidence visual context. Do not use model-read values as experimental measurements."
+                    )
         return "\n".join(lines) if lines else "无"
 
     def _clean_prompt_value(self, value: object, *, default: str) -> str:

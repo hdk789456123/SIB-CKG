@@ -410,3 +410,36 @@ def test_verification_service_uses_mcp_observations_as_external_evidence() -> No
     assert trust.answer_supported is True
     assert trust.unique_sources == 1
     assert "No evidence retrieved" not in trust.recommendation
+
+
+def test_final_revised_answer_is_judged_instead_of_original_draft() -> None:
+    class AnswerAwareJudge:
+        def verify(self, *, answer, documents):
+            return 0.9, [ClaimVerdict(
+                claim=answer, verdict="not_supported" if answer == "revised answer" else "supported",
+                evidence_ids=[], reasoning="Answer-specific judgment",
+            )]
+
+    outcome = VerificationService(
+        runtime=_runtime(self_rag_enabled=True, llm_judge_enabled=True, crag_enabled=True),
+        judge=AnswerAwareJudge(), self_rag=StubSelfRAG(),
+    ).verify(query="q", answer=AnswerDraft(text="draft", result={"answer": "draft"}),
+             retrieved=RetrievedContext(documents=[Document(page_content="draft evidence")]), plan=_plan())
+    assert outcome.revised_answer.text == "revised answer"
+    assert outcome.llm_judge[0].claim == outcome.revised_answer.text
+    assert outcome.trust_report.answer_supported is False
+
+
+def test_keyword_fallback_scores_final_revised_answer_when_judge_unavailable() -> None:
+    class UnavailableJudge:
+        def verify(self, *, answer, documents):
+            return 0.0, []
+
+    outcome = VerificationService(
+        runtime=_runtime(self_rag_enabled=True, llm_judge_enabled=True),
+        judge=UnavailableJudge(), self_rag=StubSelfRAG(),
+    ).verify(query="q", answer=AnswerDraft(text="sodium capacity", result={"answer": "sodium capacity"}),
+             retrieved=RetrievedContext(documents=[Document(page_content="sodium capacity")]), plan=_plan())
+    assert outcome.trust_report.judge_mode == "keyword"
+    assert outcome.trust_report.answer_supported is False
+    assert outcome.trust_report.evidence_overlap == 0.0

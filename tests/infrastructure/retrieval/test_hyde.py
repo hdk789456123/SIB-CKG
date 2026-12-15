@@ -10,7 +10,14 @@ from backend.infrastructure.retrieval.runtime import RetrievalRuntimeSettings
 from backend.infrastructure.retrieval.search import search_text_documents
 
 
-def _runtime(*, hyde_enabled: bool = True, provider: str = "openai", model: str = "gpt-4.1-mini") -> RetrievalRuntimeSettings:
+def _runtime(
+    *,
+    hyde_enabled: bool = True,
+    provider: str = "openai",
+    model: str = "gpt-4.1-mini",
+    hyde_model: str = "",
+    hyde_provider: str = "",
+) -> RetrievalRuntimeSettings:
     from pathlib import Path
 
     return RetrievalRuntimeSettings(
@@ -43,6 +50,8 @@ def _runtime(*, hyde_enabled: bool = True, provider: str = "openai", model: str 
         openai_base_url="",
         chat_primary_provider=provider,
         chat_primary_model=model,
+        hyde_provider=hyde_provider,
+        hyde_model=hyde_model,
         vision_primary_provider="none",
         vision_primary_model="",
     )
@@ -75,6 +84,50 @@ def test_expand_query_with_hyde_returns_original_on_any_failure(monkeypatch) -> 
     expanded = expand_query_with_hyde(query, _runtime())
 
     assert expanded == query
+
+
+def test_expand_query_with_hyde_prefers_dedicated_hyde_model_over_primary(monkeypatch) -> None:
+    """HyDE only needs vocabulary, so it must not spend the primary (flag-ship) model."""
+    observed: dict[str, object] = {}
+
+    class _Response:
+        content = "Hypothetical sodium cathode answer."
+
+    class _Model:
+        def invoke(self, prompt: str):
+            return _Response()
+
+    def _capture(*args, **kwargs):
+        observed["model"] = kwargs.get("model", args[0] if args else None)
+        return _Model()
+
+    monkeypatch.setattr("backend.infrastructure.retrieval.hyde.init_chat_model", _capture)
+
+    runtime = _runtime(model="qwen4-max", hyde_model="qwen3.8-flash")
+    expand_query_with_hyde("capacity over 200", runtime)
+
+    assert observed["model"] == "qwen3.8-flash"
+
+
+def test_expand_query_with_hyde_falls_back_to_primary_when_hyde_model_unset(monkeypatch) -> None:
+    observed: dict[str, object] = {}
+
+    class _Model:
+        def invoke(self, prompt: str):
+            class _Response:
+                content = "answer"
+
+            return _Response()
+
+    def _capture(*args, **kwargs):
+        observed["model"] = kwargs.get("model", args[0] if args else None)
+        return _Model()
+
+    monkeypatch.setattr("backend.infrastructure.retrieval.hyde.init_chat_model", _capture)
+
+    expand_query_with_hyde("capacity over 200", _runtime(model="qwen4-max"))
+
+    assert observed["model"] == "qwen4-max"
 
 
 def test_expand_query_with_hyde_returns_model_output_on_success(monkeypatch) -> None:

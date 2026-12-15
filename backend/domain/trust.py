@@ -8,6 +8,7 @@ class ClaimVerdict(BaseModel):
     verdict: str
     evidence_ids: list[int] = Field(default_factory=list)
     reasoning: str = ""
+    failure_type: str | None = None
 
 
 class TrustReport(BaseModel):

@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import contextlib
 import json
 import re
 from pathlib import Path
@@ -90,10 +91,8 @@ def _find_audit_record(
     source_sha256: str,
 ) -> dict[str, Any] | None:
     keys = [str(original_source.resolve())]
-    try:
+    with contextlib.suppress(ValueError):
         keys.append(str(original_source.resolve().relative_to(source_dir.resolve())))
-    except ValueError:
-        pass
     if source_sha256:
         keys.append(f"sha256:{source_sha256}")
     keys.append(f"file_name:{original_source.name}")

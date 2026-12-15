@@ -191,6 +191,16 @@ class ResearchGraphState(MessagesState):
     #      用途：在 answer 节点前控制“有证据才答”的硬保护
     evidence_policy: dict[str, Any] | None
 
+    # [18b] 纠错检索（计划 v2 R4）：证据不足时改写后的检索查询及历史
+    #       retrieval_query 为空时 retrieve 使用原始 query；rewritten_queries 限制改写轮数
+    retrieval_query: str | None
+    rewritten_queries: list[str]
+
+    # R4 单次答案重写的计数和逐轮裁决；与检索查询改写相互独立。
+    answer_retry: dict[str, Any] | None
+    verification_attempts: list[dict[str, Any]]
+    retry_failure: dict[str, Any] | None
+
     # [19] 信任报告
     #      结构：dict[str, Any]
     #      来源：verify 节点对答案进行质量评估

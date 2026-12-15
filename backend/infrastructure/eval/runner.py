@@ -8,7 +8,7 @@ from uuid import uuid4
 
 from backend.application.research_chat.dto import ResearchChatRequest
 from backend.domain.chat import ResearchAnswer
-from backend.workflows.research.contracts import RetrievedContext
+from backend.workflows.research.contracts import AnswerDraft, RetrievedContext
 
 logger = logging.getLogger(__name__)
 
@@ -37,6 +37,11 @@ class RagasRow:
     context_precision: float = 0.0
     context_recall: float = 0.0
     elapsed_s: float = 0.0
+    retrieved_documents: list[dict[str, Any]] = field(default_factory=list)
+    graph_context: str = ""
+    status: str = "ok"
+    error_type: str = ""
+    answer_result: dict[str, Any] = field(default_factory=dict)
 
 
 @dataclass(slots=True)
@@ -46,6 +51,10 @@ class RagasSummary:
     context_precision: float = 0.0
     context_recall: float = 0.0
     total_questions: int = 0
+    successful_questions: int = 0
+    failed_questions: int = 0
+    schema_version: int = 2
+    metric_denominator: str = "successful_questions"
     llm_used: bool = False
     mode: str = "hybrid"
     elapsed_total_s: float = 0.0
@@ -160,7 +169,11 @@ def run_ragas_benchmark(
 
         question_started_at = time.time()
         answer_text = ""
+        answer_result: dict[str, Any] = {}
         contexts = [""]
+        retrieved_documents: list[dict[str, Any]] = []
+        graph_context = ""
+        status, error_type = "ok", ""
         try:
             state = workflow.invoke_state(
                 ResearchChatRequest(
@@ -170,11 +183,25 @@ def run_ragas_benchmark(
                 )
             )
             answer = _answer_from_state(workflow, state)
-            answer_text = str(answer.result.get("answer", ""))
+            answer_result = dict(answer.result)
+            draft = state.get("answer_draft")
+            answer_text = draft.text if isinstance(draft, AnswerDraft) else ""
+            for key in ("answer", "summary", "comparison"):
+                value = answer_result.get(key)
+                if isinstance(value, str) and value.strip():
+                    answer_text = value
+                    break
             retrieved = state.get("retrieved_context")
             if isinstance(retrieved, RetrievedContext):
                 contexts = [doc.page_content[:800] for doc in retrieved.documents] or [""]
-        except Exception as exc:  # pragma: no cover - resilience matches legacy behavior
+                retrieved_documents = [
+                    {"page_content": doc.page_content, "metadata": dict(doc.metadata)}
+                    for doc in retrieved.documents
+                ]
+                if retrieved.graph_rag is not None:
+                    graph_context = retrieved.graph_rag.graph_context
+        except Exception as exc:
+            status, error_type = "error", type(exc).__name__
             logger.warning("Eval workflow execution failed for question %r: %s", question, exc)
 
         row = RagasRow(
@@ -183,6 +210,11 @@ def run_ragas_benchmark(
             contexts=contexts,
             ground_truth=str(record.get("ground_truth", "")),
             elapsed_s=round(time.time() - question_started_at, 2),
+            retrieved_documents=retrieved_documents,
+            graph_context=graph_context,
+            status=status,
+            error_type=error_type,
+            answer_result=answer_result,
         )
         rows.append(row)
 
@@ -190,37 +222,46 @@ def run_ragas_benchmark(
     llm_available = provider == "openai" and bool(getattr(runtime, "openai_api_key", ""))
     llm_requested = llm_available if use_llm is None else bool(use_llm)
 
-    if rows and llm_requested and llm_available:
-        rows, llm_used = _score_with_ragas_llm(rows, runtime)
+    scored_rows = [row for row in rows if row.status == "ok"]
+    if scored_rows and llm_requested and llm_available:
+        scored_rows, llm_used = _score_with_ragas_llm(scored_rows, runtime)
         if not llm_used:
-            rows = [_score_keyword_fallback(row) for row in rows]
+            scored_rows = [_score_keyword_fallback(row) for row in scored_rows]
     else:
-        rows = [_score_keyword_fallback(row) for row in rows]
+        scored_rows = [_score_keyword_fallback(row) for row in scored_rows]
         llm_used = False
 
     total = len(rows)
 
     def _mean(values: list[float]) -> float:
-        return round(sum(values) / total, 4) if total else 0.0
+        return round(sum(values) / len(scored_rows), 4) if scored_rows else 0.0
 
     return RagasSummary(
-        faithfulness=_mean([row.faithfulness for row in rows]),
-        answer_relevancy=_mean([row.answer_relevancy for row in rows]),
-        context_precision=_mean([row.context_precision for row in rows]),
-        context_recall=_mean([row.context_recall for row in rows]),
+        faithfulness=_mean([row.faithfulness for row in scored_rows]),
+        answer_relevancy=_mean([row.answer_relevancy for row in scored_rows]),
+        context_precision=_mean([row.context_precision for row in scored_rows]),
+        context_recall=_mean([row.context_recall for row in scored_rows]),
         total_questions=total,
+        successful_questions=len(scored_rows),
+        failed_questions=total - len(scored_rows),
         llm_used=llm_used,
         mode=eval_mode,
         elapsed_total_s=round(time.time() - started_at, 2),
         rows=[
             {
                 "question": row.question,
-                "answer": row.answer[:300],
+                "answer": row.answer,
+                "answer_result": row.answer_result,
+                "contexts": row.contexts,
+                "retrieved_documents": row.retrieved_documents,
+                "graph_context": row.graph_context,
+                "status": row.status,
+                "error_type": row.error_type,
                 "ground_truth": row.ground_truth,
-                "faithfulness": round(row.faithfulness, 4),
-                "answer_relevancy": round(row.answer_relevancy, 4),
-                "context_precision": round(row.context_precision, 4),
-                "context_recall": round(row.context_recall, 4),
+                "faithfulness": round(row.faithfulness, 4) if row.status == "ok" else None,
+                "answer_relevancy": round(row.answer_relevancy, 4) if row.status == "ok" else None,
+                "context_precision": round(row.context_precision, 4) if row.status == "ok" else None,
+                "context_recall": round(row.context_recall, 4) if row.status == "ok" else None,
                 "elapsed_s": row.elapsed_s,
             }
             for row in rows

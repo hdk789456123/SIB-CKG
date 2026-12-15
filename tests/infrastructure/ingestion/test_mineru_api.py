@@ -34,6 +34,7 @@ def _settings(tmp_path: Path, **overrides: object) -> AppSettings:
         "mineru_batch_size": 2,
         "mineru_poll_interval_seconds": 1,
         "mineru_timeout_seconds": 5,
+        "mineru_concurrency": 1,
     }
     values.update(overrides)
     return AppSettings(_env_file=None, **values)
@@ -97,7 +98,7 @@ def test_convert_pdfs_batches_uploads_downloads_and_extracts_full_md(
     assert [path.name for path in converted] == ["full.md", "full.md", "full.md"]
     assert all(path.exists() for path in converted)
     assert requested_batches == [["a.pdf", "b.pdf"], ["c.pdf"]]
-    assert uploaded == [b"pdf-a", b"pdf-b", b"pdf-c"]
+    assert sorted(uploaded) == [b"pdf-a", b"pdf-b", b"pdf-c"]
 
     manifest_text = (tmp_path / "processed" / "mineru" / "manifest.json").read_text(encoding="utf-8")
     assert "test-token" not in manifest_text
@@ -511,3 +512,263 @@ def test_download_zip_rejects_response_larger_than_configured_limit(
     assert converted == []
     manifest_text = (tmp_path / "processed" / "mineru" / "manifest.json").read_text(encoding="utf-8")
     assert "download exceeded 5 bytes" in manifest_text
+
+
+def test_timed_out_batch_is_recorded_and_remaining_batches_still_run(
+    monkeypatch: pytest.MonkeyPatch,
+    tmp_path: Path,
+) -> None:
+    """A batch that never finishes must not abort the batches behind it (R1, 500-paper runs)."""
+    from backend.infrastructure.ingestion.mineru_api import save_failed_batches  # noqa: F401
+
+    source_dir = tmp_path / "raw"
+    source_dir.mkdir()
+    for name in ("a.pdf", "b.pdf", "c.pdf", "d.pdf"):
+        (source_dir / name).write_bytes(name.encode())
+
+    batch_counter = {"n": 0}
+    result_ids: dict[str, list[str]] = {}
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        if request.method == "POST":
+            batch_counter["n"] += 1
+            batch_id = f"batch-{batch_counter['n']}"
+            body = json.loads(request.content.decode("utf-8"))
+            result_ids[batch_id] = [str(item["data_id"]) for item in body["files"]]
+            return httpx.Response(
+                200,
+                json={
+                    "code": 0,
+                    "data": {
+                        "batch_id": batch_id,
+                        "file_urls": [f"https://upload.test/{batch_id}/{i}" for i in range(len(body["files"]))],
+                    },
+                },
+            )
+        if request.method == "PUT":
+            return httpx.Response(200)
+        if request.method == "GET" and request.url.path.startswith("/api/v4/extract-results/batch/"):
+            batch_id = request.url.path.rsplit("/", 1)[-1]
+            if batch_id == "batch-1":  # first batch stays pending forever -> polling timeout
+                return httpx.Response(
+                    200,
+                    json={"code": 0, "data": {"extract_result": [
+                        {"data_id": data_id, "state": "pending"} for data_id in result_ids[batch_id]
+                    ]}},
+                )
+            return httpx.Response(
+                200,
+                json={"code": 0, "data": {"extract_result": [
+                    {"data_id": data_id, "state": "done", "full_zip_url": f"https://download.test/{data_id}.zip"}
+                    for data_id in result_ids[batch_id]
+                ]}},
+            )
+        if request.method == "GET" and request.url.host == "download.test":
+            return httpx.Response(200, content=_zip_bytes({"full.md": "# ok\n"}))
+        return httpx.Response(404)
+
+    original_client = httpx.Client
+    monkeypatch.setattr(
+        "backend.infrastructure.ingestion.mineru_api.httpx.Client",
+        lambda **kwargs: original_client(transport=httpx.MockTransport(handler), **kwargs),
+    )
+
+    settings = _settings(tmp_path, mineru_strict=False, mineru_batch_size=2, mineru_timeout_seconds=1)
+    converted = convert_pdfs_with_mineru(settings, source_dir=source_dir)
+
+    assert len(converted) == 2  # the second batch still ran
+    manifest = load_mineru_manifest(tmp_path / "processed" / "mineru" / "manifest.json")
+    statuses = sorted(value["status"] for value in manifest["files"].values())
+    assert statuses == ["done", "done", "failed", "failed"]
+
+    failed = json.loads((tmp_path / "processed" / "mineru" / "failed_batches.json").read_text(encoding="utf-8"))
+    assert [item["batch_id"] for item in failed] == ["batch-1"]
+    assert len(failed[0]["data_ids"]) == 2
+
+
+def test_save_failed_batches_appends_without_duplicating(tmp_path: Path) -> None:
+    from backend.infrastructure.ingestion.mineru_api import save_failed_batches
+
+    path = tmp_path / "failed_batches.json"
+    save_failed_batches([{"batch_id": "b1", "data_ids": ["x"], "error": "timeout", "at": "t1"}], path)
+    save_failed_batches(
+        [{"batch_id": "b1", "data_ids": ["x"], "error": "timeout", "at": "t2"},
+         {"batch_id": "b2", "data_ids": ["y"], "error": "timeout", "at": "t3"}],
+        path,
+    )
+
+    saved = json.loads(path.read_text(encoding="utf-8"))
+    assert [item["batch_id"] for item in saved] == ["b1", "b2"]
+
+
+def test_batches_run_concurrently(
+    monkeypatch: pytest.MonkeyPatch,
+    tmp_path: Path,
+) -> None:
+    """Batches must overlap: sequential submission was the wall-clock bottleneck in R1."""
+    import threading
+
+    source_dir = tmp_path / "raw"
+    source_dir.mkdir()
+    for name in ("a.pdf", "b.pdf", "c.pdf", "d.pdf"):
+        (source_dir / name).write_bytes(name.encode())
+
+    rendezvous = threading.Barrier(2, timeout=10)
+    batch_counter = {"n": 0}
+    counter_lock = threading.Lock()
+    result_ids: dict[str, list[str]] = {}
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        if request.method == "POST":
+            with counter_lock:
+                batch_counter["n"] += 1
+                batch_id = f"batch-{batch_counter['n']}"
+            body = json.loads(request.content.decode("utf-8"))
+            result_ids[batch_id] = [str(item["data_id"]) for item in body["files"]]
+            # Only two batches can be in flight at the same time; if submission were
+            # sequential this call would never be reached by a second thread.
+            rendezvous.wait()
+            return httpx.Response(
+                200,
+                json={
+                    "code": 0,
+                    "data": {
+                        "batch_id": batch_id,
+                        "file_urls": [f"https://upload.test/{batch_id}"],
+                    },
+                },
+            )
+        if request.method == "PUT":
+            return httpx.Response(200)
+        if request.method == "GET" and request.url.path.startswith("/api/v4/extract-results/batch/"):
+            batch_id = request.url.path.rsplit("/", 1)[-1]
+            return httpx.Response(
+                200,
+                json={"code": 0, "data": {"extract_result": [
+                    {"data_id": data_id, "state": "done", "full_zip_url": f"https://download.test/{data_id}.zip"}
+                    for data_id in result_ids[batch_id]
+                ]}},
+            )
+        if request.method == "GET" and request.url.host == "download.test":
+            return httpx.Response(200, content=_zip_bytes({"full.md": "# ok\n"}))
+        return httpx.Response(404)
+
+    original_client = httpx.Client
+    monkeypatch.setattr(
+        "backend.infrastructure.ingestion.mineru_api.httpx.Client",
+        lambda **kwargs: original_client(transport=httpx.MockTransport(handler), **kwargs),
+    )
+
+    settings = _settings(tmp_path, mineru_batch_size=1, mineru_concurrency=2,
+                         mineru_poll_interval_seconds=1, mineru_timeout_seconds=20)
+    converted = convert_pdfs_with_mineru(settings, source_dir=source_dir)
+
+    assert len(converted) == 4
+    manifest = load_mineru_manifest(tmp_path / "processed" / "mineru" / "manifest.json")
+    assert len(manifest["files"]) == 4
+    assert all(value["status"] == "done" for value in manifest["files"].values())
+
+
+def test_http_error_on_batch_creation_does_not_abort_the_run(
+    monkeypatch: pytest.MonkeyPatch,
+    tmp_path: Path,
+) -> None:
+    """A rate-limited / rejected batch must be recorded, not kill every batch behind it."""
+    source_dir = tmp_path / "raw"
+    source_dir.mkdir()
+    for name in ("a.pdf", "b.pdf", "c.pdf"):
+        (source_dir / name).write_bytes(name.encode())
+
+    rejected = {"done": False}
+    result_ids: dict[str, list[str]] = {}
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        if request.method == "POST":
+            if not rejected["done"]:
+                rejected["done"] = True
+                return httpx.Response(400, json={"code": -1, "msg": "rate limited"})
+            body = json.loads(request.content.decode("utf-8"))
+            batch_id = f"batch-{len(result_ids) + 1}"
+            result_ids[batch_id] = [str(item["data_id"]) for item in body["files"]]
+            return httpx.Response(
+                200,
+                json={"code": 0, "data": {"batch_id": batch_id,
+                                          "file_urls": [f"https://upload.test/{batch_id}"]}},
+            )
+        if request.method == "PUT":
+            return httpx.Response(200)
+        if request.method == "GET" and request.url.path.startswith("/api/v4/extract-results/batch/"):
+            batch_id = request.url.path.rsplit("/", 1)[-1]
+            return httpx.Response(
+                200,
+                json={"code": 0, "data": {"extract_result": [
+                    {"data_id": data_id, "state": "done",
+                     "full_zip_url": f"https://download.test/{data_id}.zip"}
+                    for data_id in result_ids[batch_id]
+                ]}},
+            )
+        if request.method == "GET" and request.url.host == "download.test":
+            return httpx.Response(200, content=_zip_bytes({"full.md": "# ok\n"}))
+        return httpx.Response(404)
+
+    original_client = httpx.Client
+    monkeypatch.setattr(
+        "backend.infrastructure.ingestion.mineru_api.httpx.Client",
+        lambda **kwargs: original_client(transport=httpx.MockTransport(handler), **kwargs),
+    )
+
+    settings = _settings(tmp_path, mineru_batch_size=1, mineru_concurrency=1,
+                         mineru_poll_interval_seconds=1, mineru_timeout_seconds=20)
+    converted = convert_pdfs_with_mineru(settings, source_dir=source_dir)
+
+    assert len(converted) == 2  # the two batches after the rejected one still ran
+    manifest = load_mineru_manifest(tmp_path / "processed" / "mineru" / "manifest.json")
+    statuses = sorted(value["status"] for value in manifest["files"].values())
+    assert statuses == ["done", "done", "failed"]
+    failed = json.loads((tmp_path / "processed" / "mineru" / "failed_batches.json").read_text(encoding="utf-8"))
+    assert len(failed) == 1
+
+
+def test_extraction_prunes_zip_and_returned_origin_pdf(
+    monkeypatch: pytest.MonkeyPatch,
+    tmp_path: Path,
+) -> None:
+    """The archive and MinerU's echo of the source PDF must not accumulate on disk."""
+    source_dir = tmp_path / "raw"
+    source_dir.mkdir()
+    (source_dir / "a.pdf").write_bytes(b"pdf-a")
+
+    result_ids: list[str] = []
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        if request.method == "POST":
+            body = json.loads(request.content.decode("utf-8"))
+            result_ids[:] = [str(item["data_id"]) for item in body["files"]]
+            return httpx.Response(200, json={"code": 0, "data": {
+                "batch_id": "batch-1", "file_urls": ["https://upload.test/a"]}})
+        if request.method == "PUT":
+            return httpx.Response(200)
+        if request.method == "GET" and request.url.path.startswith("/api/v4/extract-results/batch/"):
+            return httpx.Response(200, json={"code": 0, "data": {"extract_result": [
+                {"data_id": result_ids[0], "state": "done", "full_zip_url": "https://download.test/a.zip"}]}})
+        if request.method == "GET" and request.url.host == "download.test":
+            return httpx.Response(200, content=_zip_bytes({
+                "full.md": "# ok\n",
+                "abc_origin.pdf": "echoed-pdf",
+                "abc_content_list.json": "[]",
+            }))
+        return httpx.Response(404)
+
+    original_client = httpx.Client
+    monkeypatch.setattr(
+        "backend.infrastructure.ingestion.mineru_api.httpx.Client",
+        lambda **kwargs: original_client(transport=httpx.MockTransport(handler), **kwargs),
+    )
+
+    converted = convert_pdfs_with_mineru(_settings(tmp_path), source_dir=source_dir)
+
+    assert len(converted) == 1
+    out_dir = converted[0].parent
+    assert (out_dir / "full.md").exists()
+    assert not list(out_dir.glob("*.zip"))
+    assert not list(out_dir.glob("*_origin.pdf"))

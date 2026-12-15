@@ -204,6 +204,27 @@ API 层只处理 HTTP 相关问题：**接收请求、参数校验、依赖注�
 
 部署路径也已经和当前后端结构对齐：`Dockerfile` 直接复制 `backend/`、`scripts/`、`run_api.py` 等 backend-native 运行文件，容器启动命令也是 `uvicorn backend.api.app:app`；`docker-compose.yml` 则按 `backend + frontend` 当前结构组织联调环境，而不是旧单体目录布局。Milvus 不默认启动，但 compose 已提供 `milvus` profile：需要 Milvus 向量库时可启动 `milvus-etcd`、`milvus-minio`、`milvus-standalone`，并把 `VECTOR_BACKEND=milvus`；本机后端使用 `MILVUS_URI=http://localhost:19530`，compose 内后端使用 `MILVUS_URI=http://milvus-standalone:19530`。
 
+### 3.8 计划 v2 新增模块（R0–R7）
+
+v2 的模块按"离线建库 / 在线问答 / 评测"三段组织，全部通过 `Container` 装配，可选能力由 `backend/config/v2_features.py` 的环境开关控制（默认全关，异常时降级为原流程）。
+
+| 目录 | 职责 | 对应阶段 |
+|---|---|---|
+| `ingestion/corpus/` | 注册表、三级去重（sha256 / DOI / 标题）、LLM 筛选、解析状态 | R1 |
+| `ingestion/llm_extraction/` | 结构化抽取、程序化溯源校验、抽取稳定性、图表理解、LoRA 训练数据构造 | R2 / R2b / R7 |
+| `graph/` | 本体、实体消解（别名 → pymatgen 规范式 → 向量）、测量事实具体化（n 元事实）、构建与存储 | R3 |
+| `ml/` | 特征、按文献分组的数据集、模型对比、分位数预测、SHAP 解释 | R3b |
+| `eval/` | 抽取对齐与指标（strict/relaxed、每属性、每体系、条件准确率、去重投影、合并写法桶）；benchmark 运行、条件覆盖度、对抗不可答项、一致性统计（bootstrap CI / McNemar / Cohen κ） | R0 / R5 |
+| `tools/` | Text2Cypher（只读 + 护栏）、改性推荐 | R4 / R4b |
+
+离线入口集中在 `scripts/`：`build_corpus_registry.py`、`queue_mineru.py`、`extract_llm.py`、`build_kg.py`、`train_property_models.py`、`run_qa_eval.py`、`select_gold_papers.py`。
+
+**全量抽取的运行方式**：`run_full_extraction.py` 把 2136 篇主论文切成可续跑的小轮，每轮一个独立的 `extract_llm.py` 子进程和 run 目录；`supervise_extraction.sh` 在其被系统杀死后自动重起（配合 `caffeinate -i` 防休眠），直到剩余为 0。完成判定读 manifest 的 `paper_ids` 并扣除 `failed_papers`，因此零测量的论文不会被反复重跑，丢批次的论文会在下一轮自动补抽。抽取轮次台账在 `outputs/runs/full_extraction_rounds.jsonl`。
+
+**图谱与章节分析入口**：`backfill_years.py`（OpenAlex 批量补发表年份）→ `build_kg.py`（合并多个 run 建图）→ `kg_quality_sample.py`（分层 200 条三元组抽检 + Wilson CI，`--score` 回填计算）→ `analyze_kg.py`（第四章 7 类分析、≥8 张图，落 `outputs/figures/kg/<version>/`）。`make_benchmark_v2.py` 从金标准生成 R5 候选题；`--freeze` 要求逐行人工 `verified=1` 才写 dev/test jsonl。
+
+金标准与抽取评测是一条独立的离线链路：`validate_gold_drafts.py` 校验逐篇草稿 → `build_gold_measurements.py` 合并为 `data/gold/measurements.csv` → `flag_gold_rows.py` 生成人工复核清单 → `export_regex_baseline.py` 导出正则基线 → `eval_extraction.py` 产出 `metrics.json` / `per_property.csv` / `per_family.csv` / `errors.csv` → `run_r2_ablation.py` 汇总 A–D 消融表 → `summarize_errors.py` 做错误分类抽样。金标准的 `dev` / `test` 划分由 `data/gold/papers.csv` 决定；ADR-10 要求 test 只评一次，`run_r2_ablation.py` 对同一 split 的二次运行会拒绝（需显式 `--force`）。
+
 ## 四、技术选型说明
 
 ### 4.1 为什么使用 `Container` + `AppSettings`？
@@ -260,7 +281,7 @@ PDF files -> MinerU cloud API -> full.md -> existing Markdown loader -> chunking
 
 `backend/infrastructure/ingestion/loaders.py` remains responsible for parsing MinerU-style Markdown only. HTTP upload, polling, zip extraction, and conversion caching live in `backend/infrastructure/ingestion/mineru_api.py`.
 
-When `MINERU_ENABLED=false`, the pre-processing layer is skipped and the pipeline behaves as before. When `MINERU_ENABLED=true`, the backend uses `MINERU_API_TOKEN` and `MINERU_BATCH_SIZE` to batch local PDF files before indexing the generated Markdown. Upload/download URLs are deliberately excluded from the manifest; strict-mode exceptions are also sanitized before surfacing. Downloaded ZIP artifacts are streamed to disk and bounded by `MINERU_MAX_ZIP_DOWNLOAD_BYTES` before safe extraction, and extraction rejects path traversal plus excessive member count, member size, and total uncompressed size. Because this path uploads PDF files to MinerU cloud, it should only be enabled for documents that are allowed to leave the local machine.
+When `MINERU_ENABLED=false`, the pre-processing layer is skipped and the pipeline behaves as before. A batch whose polling times out no longer aborts the run: its `batch_id` is appended to `PROCESSED_DIR/mineru/failed_batches.json` and the remaining batches continue, so finished items can be fetched later with `scripts/recover_mineru_batch.py --batch-id <id>` without a second upload. That recovery script rebuilds `data_id` from the registry rather than the queue directory: a `data_id` is `<paper_id>_<60-char title slug>-<sha256[:12]>` after `_safe_stem`, which strips a trailing underscore, and the queue only holds symlinks for the current round, so queue-only lookups silently miss every earlier batch. When `MINERU_ENABLED=true`, the backend uses `MINERU_API_TOKEN` and `MINERU_BATCH_SIZE` to batch local PDF files before indexing the generated Markdown. Upload/download URLs are deliberately excluded from the manifest; strict-mode exceptions are also sanitized before surfacing. Batches are submitted concurrently (`MINERU_CONCURRENCY`, default 3) with parallel uploads inside each batch, because sequential submission made MinerU's server-side parallelism useless; manifest writes are locked and a batch that is rejected or rate-limited is recorded in `failed_batches.json` instead of aborting the run. After a successful extraction the downloaded archive and MinerU's echoed `*_origin.pdf` are pruned (`_prune_archives`); keeping them cost ~13 MB per paper (19.9 GB across 1.3 k papers). Downloaded ZIP artifacts are streamed to disk and bounded by `MINERU_MAX_ZIP_DOWNLOAD_BYTES` before safe extraction, and extraction rejects path traversal plus excessive member count, member size, and total uncompressed size. Because this path uploads PDF files to MinerU cloud, it should only be enabled for documents that are allowed to leave the local machine.
 
 ### 5.1.3 Source identity vs display name
 

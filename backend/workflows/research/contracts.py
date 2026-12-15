@@ -26,7 +26,6 @@ from backend.domain.chat import ResearchAnswer, TaskType
 from backend.domain.citation import Citation
 from backend.domain.trust import ClaimVerdict, TrustReport
 
-
 # ============================================================================
 # 研究计划草稿 - 规划阶段的输出
 # ============================================================================
@@ -212,10 +211,12 @@ class GraphRAGContext:
                             帮助 LLM 理解实体之间的宏观关系。
         graph_context: 图谱上下文的完整文本表示，包含实体关系路径和属性信息，
                        可直接拼入 LLM prompt 中作为背景知识。
+        evidence_documents: 原始图谱证据及其溯源元数据；不把社区摘要自动视为论文引用。
     """
     entities: list[str] = field(default_factory=list)
     community_summaries: list[str] = field(default_factory=list)
     graph_context: str = ""
+    evidence_documents: list[Document] = field(default_factory=list, compare=False, repr=False)
 
     def is_empty(self) -> bool:
         """
@@ -229,7 +230,8 @@ class GraphRAGContext:
         """
         has_entities = any(isinstance(value, str) and value.strip() for value in self.entities)
         has_summaries = any(isinstance(value, str) and value.strip() for value in self.community_summaries)
-        return not (has_entities or has_summaries or self.graph_context.strip())
+        has_evidence = any(document.page_content.strip() for document in self.evidence_documents)
+        return not (has_entities or has_summaries or self.graph_context.strip() or has_evidence)
 
     def to_payload(self) -> dict[str, Any]:
         """
@@ -238,11 +240,17 @@ class GraphRAGContext:
         返回:
             包含 entities、community_summaries 和 graph_context 的字典。
         """
-        return {
+        payload: dict[str, Any] = {
             "entities": list(self.entities),
             "community_summaries": list(self.community_summaries),
             "graph_context": self.graph_context,
         }
+        if self.evidence_documents:
+            payload["evidence_documents"] = [
+                {"page_content": document.page_content, "metadata": dict(document.metadata)}
+                for document in self.evidence_documents
+            ]
+        return payload
 
 
 # ============================================================================
@@ -542,6 +550,7 @@ class VerifierPort(Protocol):
         plan: ResearchPlanDraft,
         mode: str | None = None,
         mcp_observations: list[dict[str, Any]] | None = None,
+        allow_refinement: bool = True,
     ) -> VerificationOutcome:
         """
         对答案进行多维度验证，评估可信度并可能修订答案。
@@ -554,6 +563,7 @@ class VerifierPort(Protocol):
             mode:  验证模式（可选），控制验证的严格程度。
             mcp_observations: MCP 外部工具观测结果（可选），
                               可作为额外的验证证据来源。
+            allow_refinement: False 时仅评估当前答案及证据，不重检索或调用 Self-RAG 改写。
 
         返回:
             包含信任报告、可能的修订答案、CRAG/Self-RAG/LLM-Judge 结果的

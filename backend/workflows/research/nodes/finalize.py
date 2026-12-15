@@ -43,6 +43,10 @@ def make_finalize_node():
         trace_models = [ChatTrace.model_validate(item) for item in normalize_trace_payloads(state.get("traces"))]
         evidence_policy = state.get("evidence_policy") if isinstance(state.get("evidence_policy"), dict) else None
         final_result = dict(answer.result)
+        if state.get("answer_retry") is not None:
+            final_result["answer_retry"] = dict(state["answer_retry"])
+            final_result["verification_attempts"] = list(state.get("verification_attempts") or [])
+            final_result["retry_failure"] = dict(state.get("retry_failure") or {})
         final_answer = ResearchAnswer(
             task_type=TaskType(plan.task_type),
             plan=ChatPlan(

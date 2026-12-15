@@ -25,19 +25,26 @@ def describe_vectorstore_target(runtime: RetrievalRuntimeSettings) -> dict[str, 
 
 
 @lru_cache(maxsize=4)
-def build_embeddings(model_name: str, device: str) -> HuggingFaceEmbeddings:
-    return HuggingFaceEmbeddings(
+def build_embeddings(
+    model_name: str, device: str, max_seq_length: int | None = None
+) -> HuggingFaceEmbeddings:
+    embeddings = HuggingFaceEmbeddings(
         model_name=model_name,
         model_kwargs={'device': device},
         encode_kwargs={'normalize_embeddings': True},
     )
+    if max_seq_length is not None:
+        embeddings._client.max_seq_length = max_seq_length
+    return embeddings
 
 
 def _get_embeddings(runtime: RetrievalRuntimeSettings) -> HuggingFaceEmbeddings:
     provider = runtime.embedding_provider.strip().lower()
     if provider != 'huggingface':
         raise ValueError(f'Unsupported embedding provider for indexing: {runtime.embedding_provider}')
-    return build_embeddings(runtime.embedding_model, runtime.embedding_device)
+    return build_embeddings(
+        runtime.embedding_model, runtime.embedding_device, runtime.embedding_max_seq_length
+    )
 
 
 def load_vector_store(runtime: RetrievalRuntimeSettings) -> Any:

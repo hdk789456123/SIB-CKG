@@ -16,6 +16,7 @@ from urllib.parse import quote
 # 5. 导入应用配置类，包含 MySQL 连接参数和功能开关
 from backend.config.settings import AppSettings
 
+
 # 6. LangGraph MySQL 检查点工厂类
 # 职责：创建和管理 LangGraph 工作流的状态持久化检查点（Checkpointer）
 # 作用：保存和恢复 AI 工作流的中间状态，支持长期记忆和断点续传

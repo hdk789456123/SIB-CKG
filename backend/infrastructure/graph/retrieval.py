@@ -10,6 +10,7 @@ from langchain_core.documents import Document
 
 from backend.domain.cathode_taxonomy import CATHODE_FAMILY_ALIASES
 from backend.infrastructure.graph.builder import build_graph
+from backend.infrastructure.graph.entity_linking import link_query_entities, material_matches
 from backend.infrastructure.graph.loader import load_records
 
 if TYPE_CHECKING:
@@ -186,11 +187,11 @@ def _node_matches_query(
     family_match_terms: set[str],
 ) -> bool:
     node = graph.nodes[node_id]
-    node_label = _node_label_text(graph, node_id).lower()
+    raw_label = _node_label_text(graph, node_id)
+    node_label = raw_label.lower()
     node_type = _node_semantic_type(node)
-    lowered_entities = [entity.lower() for entity in query_entities if isinstance(entity, str)]
 
-    if any(entity and (entity in node_label or node_label in entity) for entity in lowered_entities):
+    if any(entity and material_matches(entity, raw_label) for entity in query_entities):
         return True
 
     if node_type == "family" and any(term in node_label or node_label in term for term in family_match_terms):
@@ -375,7 +376,9 @@ def retrieve_from_graph(
     if nx is None or graph.number_of_nodes() == 0:
         return [], [], []
 
-    query_entities = extract_query_entities(query)
+    query_entities = list(
+        dict.fromkeys([*extract_query_entities(query), *link_query_entities(query)])
+    )
     family_match_terms = _family_match_terms(query_entities)
     query_lower = query.lower()
 

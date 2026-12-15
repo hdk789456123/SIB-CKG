@@ -10,6 +10,7 @@ def test_parse_judge_payload_returns_claim_verdicts() -> None:
                 "verdict": "supported",
                 "evidence_ids": [1],
                 "reasoning": "Evidence[1] states this directly.",
+                "failure_type": "condition_mismatch",
             }
         ],
         "overall_confidence": 0.82,
@@ -24,6 +25,7 @@ def test_parse_judge_payload_returns_claim_verdicts() -> None:
             verdict="supported",
             evidence_ids=[1],
             reasoning="Evidence[1] states this directly.",
+            failure_type="condition_mismatch",
         )
     ]
 

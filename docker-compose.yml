@@ -117,7 +117,31 @@ services:
       start_period: 90s
     restart: unless-stopped
 
+  # 知识图谱 v2（计划 v2 R3）：`docker compose --profile kg up -d neo4j`，默认不启用。
+  # 密码只从 .env 的 NEO4J_PASSWORD 读取；端口只绑定本机，避免把图数据库暴露到局域网。
+  neo4j:
+    image: neo4j:5-community
+    container_name: sib-neo4j
+    profiles: ["kg"]
+    environment:
+      NEO4J_AUTH: neo4j/${NEO4J_PASSWORD:?set NEO4J_PASSWORD in .env}
+      NEO4J_server_memory_heap_max__size: 1G
+      NEO4J_server_memory_pagecache_size: 512M
+    ports:
+      - "127.0.0.1:7474:7474"
+      - "127.0.0.1:7687:7687"
+    volumes:
+      - neo4j_data:/data
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://localhost:7474 >/dev/null || exit 1"]
+      interval: 15s
+      timeout: 10s
+      retries: 10
+      start_period: 30s
+    restart: unless-stopped
+
 volumes:
   milvus_etcd:
   milvus_minio:
   milvus_data:
+  neo4j_data:

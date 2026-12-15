@@ -44,7 +44,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--no-llm",
         action="store_true",
-        help="强制使用关键词近似评分，不调用 LLM（速度快但精度低）",
+        help="仅禁用 LLM 评分；回答生成和验证仍可能调用 LLM",
     )
     parser.add_argument(
         "--llm",
@@ -79,8 +79,11 @@ def _print_summary(summary_dict: dict) -> None:
     print("  📊  RAGAS 评测报告")
     print("=" * 56)
     print(f"  检索模式        : {summary_dict['mode']}")
-    print(f"  评分方式        : {'LLM' if summary_dict['llm_used'] else '关键词近似（无 LLM）'}")
+    print(f"  评分方式        : {'LLM' if summary_dict['llm_used'] else '词面代理（仅评分不使用 LLM）'}")
     print(f"  评测问题数      : {summary_dict['total_questions']}")
+    if 'successful_questions' in summary_dict:
+        print(f"  成功 / 失败     : {summary_dict['successful_questions']} / {summary_dict['failed_questions']}")
+        print("  指标分母        : 成功题数；须同时报告失败数")
     print(f"  总耗时          : {summary_dict['elapsed_total_s']} s")
     print("-" * 56)
     print(f"  faithfulness      （忠实度）    : {summary_dict['faithfulness']:.4f}")
@@ -95,6 +98,9 @@ def _print_summary(summary_dict: dict) -> None:
         print("-" * 56)
         for i, row in enumerate(rows, 1):
             print(f"  [{i}] {row['question'][:50]}…")
+            if row.get('status') == 'error':
+                print(f"       ERROR: {row.get('error_type', 'unknown')}; 未评分")
+                continue
             print(f"       F={row['faithfulness']:.3f}  "
                   f"AR={row['answer_relevancy']:.3f}  "
                   f"CP={row['context_precision']:.3f}  "

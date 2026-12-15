@@ -11,6 +11,8 @@ def extract_records(documents: list[Document]) -> list[dict[str, Any]]:
     rows: list[dict[str, Any]] = []
     for document in documents:
         metadata = dict(document.metadata)
+        if metadata.get("numeric_use_allowed") is False or metadata.get("measurement_eligible") is False:
+            continue
         extracted = extract_metadata(document.page_content)
         row = {
             "modality": metadata.get("modality", "text"),

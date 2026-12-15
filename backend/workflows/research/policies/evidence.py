@@ -291,8 +291,9 @@ def _strict_local_evidence_sufficient(query: str, retrieved: RetrievedContext) -
 
     numbers = set(re.findall(r"\b\d+(?:\.\d+)?\b", normalized_query))
     exact_or_price_query = any(pattern in normalized_query for pattern in ("exact", "price", "usd", "kilogram"))
-    if exact_or_price_query and numbers and not numbers.issubset(set(re.findall(r"\b\d+(?:\.\d+)?\b", normalized_evidence))):
-        return False
+    if exact_or_price_query and numbers:
+        evidence_numbers = set(re.findall(r"\b\d+(?:\.\d+)?\b", normalized_evidence))
+        return numbers.issubset(evidence_numbers)
 
     return True
 

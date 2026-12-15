@@ -20,6 +20,9 @@ from backend.application.tasks.service import TasksService
 # 13. 导入应用配置类，包含所有系统配置项
 from backend.config.settings import AppSettings
 
+# 38. 导入研究工作流图定义
+from backend.config.v2_features import V2FeatureSettings
+
 # 14-19. 导入 AI 模型注册表
 # 这些注册表负责管理和创建不同类型的 AI 模型实例
 from backend.infrastructure.ai.chat_models import ChatModelRegistry
@@ -60,9 +63,8 @@ from backend.infrastructure.research.verification import (
 
 # 36-37. 导入检索和验证的运行时配置
 from backend.infrastructure.retrieval import RetrievalRuntimeSettings
+from backend.infrastructure.tools.factory import build_graph_query_tool, build_query_rewriter
 from backend.infrastructure.verification.runtime import VerificationRuntimeSettings
-
-# 38. 导入研究工作流图定义
 from backend.workflows.research.graph import ResearchWorkflow
 from backend.workflows.research.policies.evidence import EvidencePolicySettings
 
@@ -76,8 +78,15 @@ logger = logging.getLogger(__name__)
 class Container:
     # 42. 构造函数：接收可选的配置对象
     # 如果未提供配置，则创建默认的 AppSettings 实例
-    def __init__(self, settings: AppSettings | None = None) -> None:
+    def __init__(
+        self, settings: AppSettings | None = None, *, v2_features: V2FeatureSettings | None = None
+    ) -> None:
         self.settings = settings or AppSettings()
+        self._v2_features = v2_features
+
+    @cached_property
+    def v2_features(self) -> V2FeatureSettings:
+        return self._v2_features if self._v2_features is not None else V2FeatureSettings()
 
     # 43. @cached_property 装饰器说明：
     # - 第一次访问时计算属性值并缓存
@@ -218,6 +227,11 @@ class Container:
             mcp_runtime=self.mcp_runtime,
             evidence_policy_settings=self.evidence_policy_settings,
             checkpointer=checkpointer,
+            # 计划 v2 可选扩展：由 CORRECTIVE_RETRIEVAL_ENABLED / GRAPH_QUERY_ENABLED 控制，默认关闭
+            query_rewriter=build_query_rewriter(self.v2_features, self.chat_model_registry),
+            max_rewrites=self.v2_features.max_rewrites,
+            graph_query_tool=build_graph_query_tool(self.v2_features, self.settings),
+            answer_retry_enabled=self.v2_features.answer_retry_enabled,
         )
 
     # 60. 研究聊天服务（私有缓存属性）

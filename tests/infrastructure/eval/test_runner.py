@@ -62,7 +62,7 @@ def test_run_ragas_benchmark_builds_legacy_compatible_summary(tmp_path) -> None:
     assert summary.rows[0]["question"] == "NaFePO4 的容量是多少？"
     assert summary.rows[0]["answer"] == "NaFePO4 has 154 mAh/g"
     assert summary.rows[0]["ground_truth"] == "154 mAh/g"
-    assert set(summary.rows[0]) == {
+    assert set(summary.rows[0]) >= {
         "question",
         "answer",
         "ground_truth",
@@ -153,3 +153,64 @@ def test_run_ragas_benchmark_uses_unique_session_prefix_per_eval_run(tmp_path) -
     assert set(first_run_session_ids).isdisjoint(second_run_session_ids)
     assert all(session_id.startswith("eval::") for session_id in first_run_session_ids)
     assert all(session_id.startswith("eval::") for session_id in second_run_session_ids)
+
+
+def test_benchmark_archives_full_answer_and_exact_scored_evidence(tmp_path):
+    from backend.infrastructure.eval.runner import run_ragas_benchmark
+    from backend.workflows.research.contracts import GraphRAGContext
+
+    class LongWorkflow(FakeWorkflow):
+        def invoke_state(self, request):
+            state = super().invoke_state(request)
+            state["final_answer"].result["answer"] = "capacity " * 100
+            state["retrieved_context"] = RetrievedContext(
+                documents=[Document(page_content="evidence " * 200, metadata={"source_name": "P001"})],
+                graph_rag=GraphRAGContext(graph_context="material -> property"),
+            )
+            return state
+
+    summary = run_ragas_benchmark(records=[{"question": "capacity", "ground_truth": "evidence"}],
+        workflow=LongWorkflow(), runtime=FakeRuntime(tmp_path), mode=None, use_llm=False)
+    row = summary.rows[0]
+    assert row["answer"] == "capacity " * 100
+    assert row["contexts"] == [("evidence " * 200)[:800]]
+    assert row["retrieved_documents"][0] == {"page_content": "evidence " * 200, "metadata": {"source_name": "P001"}}
+    assert row["graph_context"] == "material -> property"
+    assert row["status"] == "ok"
+
+
+def test_workflow_failure_is_recorded_and_not_scored_as_empty_answer(tmp_path):
+    from backend.infrastructure.eval.runner import run_ragas_benchmark
+
+    class FailingWorkflow(FakeWorkflow):
+        def invoke_state(self, request):
+            if request.query == "fail":
+                raise RuntimeError("secret internal details")
+            return super().invoke_state(request)
+
+    summary = run_ragas_benchmark(records=[{"question": "NaFePO4"}, {"question": "fail"}],
+        workflow=FailingWorkflow(), runtime=FakeRuntime(tmp_path), mode=None, use_llm=False)
+    assert summary.total_questions == 2
+    assert summary.successful_questions == 1
+    assert summary.failed_questions == 1
+    assert summary.answer_relevancy == 1.0
+    assert summary.rows[1]["status"] == "error"
+    assert summary.rows[1]["error_type"] == "RuntimeError"
+    assert summary.rows[1]["faithfulness"] is None
+    assert "secret internal details" not in str(summary.rows)
+
+
+def test_benchmark_scores_summary_answers_and_preserves_structured_result(tmp_path):
+    from backend.infrastructure.eval.runner import run_ragas_benchmark
+
+    class SummaryWorkflow(FakeWorkflow):
+        def invoke_state(self, request):
+            state = super().invoke_state(request)
+            state["final_answer"].result = {"summary": "NaFePO4 has 154 mAh/g", "materials": ["NaFePO4"]}
+            return state
+
+    summary = run_ragas_benchmark(records=[{"question": "NaFePO4"}],
+        workflow=SummaryWorkflow(), runtime=FakeRuntime(tmp_path), mode=None, use_llm=False)
+    assert summary.rows[0]["answer"] == "NaFePO4 has 154 mAh/g"
+    assert summary.rows[0]["answer_result"]["materials"] == ["NaFePO4"]
+    assert summary.answer_relevancy == 1.0

@@ -1,0 +1,37 @@
+# LLaMA-Factory LoRA SFT config (plan v2, R7). Run on the lab GPU:
+#   llamafactory-cli train training/lora/config_qwen3_4b.yaml
+# Prepare train/val.jsonl and dataset_info.json first (CPU only, cached teacher outputs):
+#   python scripts/prepare_lora_data.py
+model_name_or_path: Qwen/Qwen3-4B
+stage: sft
+do_train: true
+do_eval: true
+finetuning_type: lora
+lora_rank: 32
+lora_alpha: 64
+lora_dropout: 0.05
+lora_target: all
+dataset: sib_extract
+dataset_dir: training/lora/data
+eval_dataset: sib_extract_val
+template: qwen3
+cutoff_len: 6144
+max_samples: 100000
+overwrite_cache: true
+preprocessing_num_workers: 8
+output_dir: training/lora/output/qwen3_4b_r32
+logging_steps: 10
+save_steps: 200
+plot_loss: true
+per_device_train_batch_size: 2
+per_device_eval_batch_size: 1
+eval_strategy: steps
+eval_steps: 200
+gradient_accumulation_steps: 8
+learning_rate: 1.0e-4
+num_train_epochs: 2.0
+lr_scheduler_type: cosine
+warmup_ratio: 0.05
+bf16: true
+val_size: 0.0  # use the separate PDF-grouped eval_dataset without a random batch split
+seed: 42

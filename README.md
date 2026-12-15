@@ -436,16 +436,316 @@ conda run --no-capture-output -n sib-rag-py311 python scripts/build_index.py --f
 
 ## ✅ 验证与测试
 
+### 可选材料实体回退
+
+查询侧材料向量回退默认关闭（`GRAPH_ENTITY_LINKING_ENABLED=false`）。它要求已配置 `GRAPH_V2_DIR`
+和现有本地绝对目录 `GRAPH_ENTITY_MODEL_PATH`，只在没有明确材料/家族/文献约束的描述性查询中惰性加载CPU模型，
+不下载权重；确定性匹配与原图证据保持优先。图谱或本地模型文件元数据变化会使缓存失效。
+已完成离线接线验收及已有本地 bge-small-en-v1.5 的 CPU 编码冒烟；固定 0.80 阈值下三条描述式查询均未命中。这只证明本地通路可运行，尚无真实检索质量结论；默认仍关闭。
+
+### 可选图像描述索引
+
+`FIGURE_INDEX_DIR` 默认不设置。它为图像检索通道增加独立的BM25/dense/hybrid候选，
+保留图注与模型描述的区别、图片SHA、样本编号、模型/提示版本及未人工审核标记。
+图中模型读数不能作为实验数值或自动实验记录。索引必须写到新目录；dense只接受已有绝对本地模型目录，
+在CPU上离线加载，不下载权重。长描述按模型token上限分窗编码，引用仍保存完整内容。
+
+```bash
+python scripts/build_figure_index.py --figures /absolute/path/figures.jsonl \
+  --registry data/processed/corpus_registry.jsonl --out-dir /absolute/path/new-index \
+  --local-model-dir /absolute/path/existing-local-model
+```
+
+若需要绑定抽检分母，还须同时提供`--candidate-catalog`、`--predictions`、`--figure-types`、`--run-manifest`。
+当前99图候选/105窗口只通过离线来源与检索通路核验，F017、100图人审和CLIP/VLM正式对照仍未完成；
+不代表替换CLIP或生产图谱已验收。详情见`docs/thesis_planning/2026-12-14-r2b-figure-index-contract.md`。
+
+### 构建侧材料近邻审核
+
+`scripts/material_merge_review.py` 为来源行图准备材料近邻候选，与上面的查询回退分开。
+它在CPU上使用已有本地编码器，绑定原图、模型和论文原文SHA；相似度不会直接触发合并。
+
+```bash
+python scripts/material_merge_review.py prepare \
+  --graph-dir /absolute/path/source-row-graph \
+  --registry data/processed/corpus_registry.jsonl \
+  --local-model-dir /absolute/path/existing-local-model \
+  --out-dir /absolute/path/new-review-directory
+```
+
+默认阈值0.90、每个来源最多3个同家族目标，先审核分数最高的100个达阈值候选。
+输出包含完整候选、空白审核表、原文入口和编码向量。`apply`另需显式人审授权、完整审核身份及原文支持，
+只生成新图副本并保留原测量身份/条件/引文；当前没有执行真实合并。
+详见`docs/thesis_planning/2026-12-14-r3-vector-merge-contract.md`。
+
+### 注册表绑定的检索快照与 BM25 基线
+
+论文解析目录不等于已建立检索索引。可以只读取本地解析结果，向新目录导出带论文、原文位置和SHA的检索片段：
+
+```bash
+python scripts/build_retrieval_corpus.py --out-dir /absolute/path/new-corpus \
+  --known-incomplete P2182
+```
+
+快照按当前筛选标签纳入研究、综述与计算论文，排除无关文献和重复项。它不下载模型、不调用API，
+也不写入默认向量库；已知不完整来源保持标记。该快照可以作为现有BM25检索输入。
+
+S0/S1 的新受控入口默认只检查本地输入，不构造生成客户端：
+
+```bash
+python scripts/run_simple_baselines.py \
+  --protocol outputs/audit/20261214-r5-simple-baselines/protocol.json \
+  --system s1 --out-dir /absolute/path/new-check
+```
+
+`s0_plan` 保留原计划的 qwen-plus；`s0_common` 与 `s1` 使用共同协议的 primary，
+两种S0分别命名，配置字符串未验证在线可用性。S1仅使用BM25和一次生成，不调用图谱、向量检索、
+重排、HyDE或核验器；无命中直接本地拒答。正式生成额外要求显式执行旗标、题库及来源绑定的人工审核声明，
+并须先获得费用授权。每题原子留存，末尾重验代码/输入/题库SHA，失败题不丢弃。当前只有本地和合成生成验证，
+无正式QA或检索质量结论；快照不代表dense/sparse/CLIP索引完成。
+详见 `docs/thesis_planning/2026-12-14-s0-s1-controlled-baseline-contract.md`。
+旧 `run_qa_eval.py` 仍保留历史接口，默认会生成回答，不承担正式受控实验入口。
+
+正式工作流实验前，可准备独立配置并核查绑定输入（不调用模型）：
+
+```bash
+python scripts/prepare_qa_workflows.py --protocol /absolute/path/protocol.json \
+  --out-dir /absolute/path/new-preparation
+```
+
+协议示例与9组候选在`outputs/audit/20261214-r5-workflow-protocol/`，合同见
+`docs/thesis_planning/2026-12-14-r5-workflow-protocol-contract.md`。S3只关闭图工具、保留GraphRAG；
+环境不能覆盖已编译配置。输出不会含凭据明文，模型目录/源文件记录SHA。
+这只是准备入口：统一稠密/稀疏索引正在CPU编码，全量资源尚未就绪；受控执行另见下节。
+S2源码身份与受控运行工程见后文；真实全量资源/模型验证、正式模型/输出协议冻结、正则数据消融与人审实验仍待完成。
+完整实体链接消融的独立图与受控接线已备，其正式实验仍未执行。
+
+### 正则结构化数据消融
+
+可以从同一原始文本快照生成独立正则图谱，并检查其是否能作为 S4 的数据替换对照：
+
+```bash
+python scripts/build_regex_ablation.py \
+  --common-protocol outputs/audit/20261214-r5-controlled-runtime/protocol.json \
+  --out-dir /absolute/path/new-regex-graph
+python scripts/run_controlled_qa.py \
+  --protocol /absolute/path/new-regex-graph/protocol.json \
+  --recipe regex_data --out-dir /absolute/path/new-check
+```
+
+只替换结构化测量/材料数据，模型、原始文本、索引和其他开关保持共同协议。
+候选保留原正则的块级最大值、第一条公式、条件搭配和去重规则，全部未核验、不用于训练。
+构建与默认检查不调用模型；正式消融仍须经过题库审核和费用授权。
+合同 `docs/thesis_planning/2026-12-14-regex-data-ablation-contract.md`。
+
+### S3/S4 受控资源检查与执行工程
+
+S0–S4 的受控入口现记录每次模型调用的开始和终态，包含规划、生成、评判、反思、
+HyDE、改写和 Text2Cypher 重试。逐题 `model_usage/q0001/c0001.json` 在请求前落盘，
+缺失用量保持未知，运行结束核对逐次记录与执行列表。可只读查看已有运行：
+
+```bash
+python scripts/summarize_model_usage.py --run-dir /absolute/path/controlled-run
+```
+
+这统计逻辑调用和响应报告的token，SDK内部HTTP重试与实际账单仍未核实；
+任一请求用量未知时不报告完整token总计，金额仍为null。
+合同 `docs/thesis_planning/2026-12-14-model-usage-ledger-contract.md`。
+
+受控图查询还逐行核对返回的测量、条件、引文与绑定图是否一致；缺列或伪造数值会失败，
+不能只凭模型返回了一个论文ID就获得来源资格。查询证据保留原始样品/公式和未审核标记，
+引用界面在收到对应标记时显示“正则抽取候选”“来源主张未审核”。
+这不替代原始数据的人工审核，也不证明查询条件正确或结果完整。合同
+`docs/thesis_planning/2026-12-14-graph-query-row-binding-contract.md`。
+
+固定配方已接原生工作流和共享评分器；默认只检查资源，不构造生成客户端或生成回答：
+
+```bash
+python scripts/run_controlled_qa.py \
+  --protocol outputs/audit/20261214-r5-controlled-runtime/protocol.json \
+  --recipe s3 --out-dir /absolute/path/new-check
+```
+
+早期真实S3/S4检查因完整索引manifest缺失退出2，无评分输出。2026-12-15全文索引已完成，来源/正则专用Neo4j已验收；后续须重新运行完整资源预检。S4要求真实专用Neo4j内容与绑定图完全相符；
+离线捕获导入行的验证不算真实数据库通过。显式引用只计回答使用的来源，组件降级留为失败题，逐题记录写入失败停止后续调用。
+实际生成另需显式执行旗标和题库审核声明，并先满足费用授权；工具不代签审核，声明不独立认证身份。
+嵌套已返回token已接逐次记录，缺失用量/内部HTTP重试/金额仍未知，不记0。
+人工/GPU门未授权，微调后置。本项最初35新增/当时全仓2717通过、6跳过，仅证明软件合同。
+说明：`docs/thesis_planning/2026-12-14-r5-controlled-runtime-contract.md`；报告：`outputs/audit/20261214-r5-controlled-runtime/REPORT.md`。
+
+### S2 公开版v0.5源码基线
+
+可以从本地Git导出真正的v0.5源码，再用隔离进程核对来源、编译原工作流并运行它的原始软件测试：
+
+```bash
+python scripts/freeze_s2_baseline.py --out-dir /absolute/path/new-s2-snapshot
+python scripts/probe_s2_baseline.py --snapshot /absolute/path/new-s2-snapshot \
+  --out-dir /absolute/path/new-s2-probe
+```
+
+默认锁定2026-09-19提交49c7089的335文件及完整Git树；不切换或修改当前工作区，已有目录拒绝覆盖。
+探测禁止模型构造和联网，原版49项工作流测试已通过；没有恢复旧私有模型/数据配置，
+也没有跑正式S2问答。不能用当前工作流关开关后改名替代它。
+合同：`docs/thesis_planning/2026-12-14-s2-historical-source-contract.md`。
+
+原版还需要旧式抽取输入。可将共同来源语料准备到新目录，再通过未修改的旧版BM25/GraphRAG做本地读取检查（禁止联网/模型构造）：
+
+```bash
+python scripts/prepare_s2_inputs.py --snapshot outputs/baselines/s2-public-v0.5-49c7089 \
+  --protocol outputs/audit/20261214-r5-controlled-runtime/protocol.json --out-dir /absolute/path/new-s2-inputs
+python scripts/probe_s2_inputs.py --inputs /absolute/path/new-s2-inputs --out-dir /absolute/path/new-s2-probe
+```
+
+实际完整文本为2136篇/256944片段；旧式图输入34942来源测量/1872篇有测量论文，原字段/条件/引文保留。
+旧版不读的字段和原键聚合单独列出，未改源码使其获得v2能力。这只完成共同输入/原生本地组件阶段，
+dense/Hybrid与原版问答的执行工程另见下述入口，真实资源及正式评测仍待验。说明：`docs/thesis_planning/2026-12-14-s2-input-compatibility-contract.md`；
+证据：`outputs/audit/20261214-r5-s2-inputs/REPORT.md`。没有恢复历史私有语料或模型配置。
+
+S2原生受控入口默认只检查资源，不生成回答：
+
+```bash
+python scripts/run_historical_qa.py \
+  --protocol outputs/audit/20261214-r5-s2-runtime/protocol.json --out-dir /absolute/path/new-s2-check
+```
+
+原版九节点/Planner/BM25/RRF/GraphRAG/Verify通过明确的共享存储、CPU重排和模型传输适配运行，
+冻结源码不改；接共同评分器/显式引用/逐题记录及后验检查。真实默认入口当前仍因全量索引缺失退出2。
+替身执行有独立名称，联调不算正式QA；真正生成须显式开关、来源绑定的人审声明及费用授权。
+说明：`docs/thesis_planning/2026-12-14-s2-controlled-runtime-contract.md`；报告：`outputs/audit/20261214-r5-s2-runtime/REPORT.md`。
+
+完整实体链接消融另有`no_entity_linking`配方，区别于仅关向量回退的`no_vector_entity_fallback`。
+它必须绑定独立的无材料归并来源图，查询也不做别名/公式归一化/向量链接；误用普通归并图会被资源检查拒绝。
+
+```bash
+python scripts/run_controlled_qa.py \
+  --protocol outputs/audit/20261214-r5-entity-ablation/protocol_unlinked.json \
+  --recipe no_entity_linking --out-dir /absolute/path/new-ablation-check
+```
+
+最终图保持34942条原来源测量，每条独立Material，原ID/条件/引文不改；材料sidecar丰富关系不参与。
+此为离线工程准备，实际检查仍因完整索引未就绪停止，无正式QA/消融分数。
+合同：`docs/thesis_planning/2026-12-14-full-entity-linking-ablation-contract.md`；报告：`outputs/audit/20261214-r5-entity-ablation/REPORT.md`。
+
+### 本地双路索引的断点构建
+
+已有本地BGE-M3完整权重时，可以向独立目录一次编码dense与sparse；只用CPU并阻断联网：
+
+```bash
+python scripts/build_bound_hybrid_index.py --corpus /absolute/path/frozen-corpus \
+  --local-model-dir /absolute/path/local-bge-m3 --out-dir /absolute/path/new-encoding
+```
+
+中断后使用相同参数加`--resume`，只计算未提交部分；输出目录中的STOP在当前分片结束后生效。
+语料、模型、代码或参数改变会拒绝恢复，不要覆盖旧合同。全量编码完成后才能独立落盘：
+
+```bash
+python scripts/materialize_bound_hybrid_index.py --encoding-dir /absolute/path/complete-encoding \
+  --out-dir /absolute/path/new-bound-index
+```
+
+显式BOUND_HYBRID_INDEX_DIR可接入该索引，默认关闭；BM25语料与两路模型必须匹配。
+当前真实256944片段任务仍在运行；工程fixture通过不等于全量索引或QA效果完成。
+进展、自动落盘/功能检查/文档收尾与边界见`docs/thesis_planning/2026-12-14-bound-index-progress.md`。
+
+### 研究结果复现（计划 v2）
+
+使用 **Python 3.11**，安装研究分析所需依赖：
+
+```bash
+python -m pip install -e '.[dev,research]'
+make status
+make assets
+```
+
+`status` 只读查询当前后处理版本下的研究论文抽取覆盖、剩余数与已记录费用。
+`assets` 不调用模型，复制已有数字账本、评测表、最新图谱统计和分析图、模型卡及解释图到
+`outputs/thesis/assets/<时间>/`；`manifest.json` 记录来源、SHA256和数字口径。
+旧 R2/test 结果保留为人工签字修订金标准之前的历史结果，快照不会把它们标为当前金标准的最终成绩。
+
+```bash
+make reproduce LORA_INPUT_SNAPSHOT=/absolute/path/to/input_snapshot.jsonl
+```
+
+`LORA_INPUT_SNAPSHOT` 必须指向已冻结的逐篇来源快照，含原始manifest/Markdown SHA、教师模型、
+提示词版本和各篇分批预算；入口从快照读取教师配置，禁止用全局分批设置代替精确回放。
+可用 `NIGHT_OUT=outputs/overnight/<新目录名>` 指定新运行目录；已存在目录和符号链接会被拒绝。
+缺失或无效快照会在任何阶段启动前退出。
+
+`reproduce` 使用现存本地解析、当前版本下逐篇完整成功的抽取输出和教师响应缓存，执行离线建图、
+图谱分析、性能模型训练、蒸馏数据准备及结果快照；无需模型API密钥，也不会下载或调用远端模型。
+缺失缓存不会自动补调。LoRA候选生成和独立来源审计先于四组性能模型；失败会停止后续模型任务。
+候选与来源审计分别保存在本次运行的 `lora_data/` 和 `lora_source_audit/`，
+来源通过不代表材料/条件语义认证或训练授权。总审计会重新核对文件、缓存和图谱选源。
+只有部分论文可用时，结果标为 preview，命令返回 **2**；
+没有数据或某阶段失败时同样不能视作复现完成。入口返回非零时不自动导出资产；若需保留preview快照，可另行显式运行 `make assets`。它不补做人工金标准裁决、三元组判定、
+benchmark审核、QA正式test、视觉模型实验或GPU训练。`outputs/overnight/latest.json`
+指向本次任务的`status.json`和各阶段日志。
+
+需要继续完整研究流水线时，先配置抽取模型服务，再显式运行：
+
+```bash
+make night LORA_INPUT_SNAPSHOT=/absolute/path/to/input_snapshot.jsonl \
+  NIGHT_ARGS='--concurrency 4 --per-round 40 --max-cost-cny 600'
+```
+
+这是有限任务：抽取按缓存续跑，受费用与失败重试限制，随后执行本地分析并保存状态。
+温和停止会等待当前抽取轮或本地阶段结束，阻止后续阶段：
+
+```bash
+touch outputs/runs/STOP_FULL_EXTRACTION
+```
+
+确认要继续后删除这个停止标记，再提供相同来源快照重新运行`make night`。不要同时启动多份任务。
+
+QA跑分需要明确给出已审核的题集和系统，默认只选dev；调用模型会产生费用：
+
+```bash
+make eval-qa BENCHMARK=data/benchmark/v2/dev.jsonl SYSTEM=workflow
+```
+
+正式test必须显式传入对应题集及`SPLIT=test`，并遵守文档中的冻结与单次评测约定。
+当前候选题表不等于已审核、可正式跑分的benchmark。
+新QA结果记录题集/评分合同/实际输入SHA、完整引用与已知token用量；缺失用量保留未知。
+每次运行写新目录并保存`run_manifest.json`，已有输出目录拒绝覆盖。
+对两套完整新结果可以离线复算并比较，不会调用模型：
+
+```bash
+python scripts/compare_qa_runs.py --benchmark /path/to/frozen-benchmark.jsonl \
+  --results-a /path/to/system-a.jsonl --results-b /path/to/system-b.jsonl \
+  --out-dir /path/to/new-comparison
+```
+
+比较拒绝缺题、变更参考或合同、重排和无法绑定的旧结果。旧文件保留作历史记录；
+同ID不代表同一道题。关键词rubric仍是代理指标，未完成人工校准不能当正式语义得分。
+`make extract`、`make eval-regex`和`make eval-extraction RUN=...`同样默认dev；
+显式选test时使用含split和时间戳的新目录，保留历史test结果。
+
 ```bash
 python -m pytest tests -q
 npm --prefix frontend run typecheck
 npm --prefix frontend run test:run
+NEXT_TELEMETRY_DISABLED=1 npm --prefix frontend run build
 ```
 
 补充说明：
 - 文档命令均对应当前仓库入口：后端从 `run_api.py` 启动，索引从 `scripts/build_index.py` 构建，不再使用旧 `src/` 路径命令。
 - 若未启用 MySQL / MCP / Milvus，系统会按当前实现走默认或 noop 路径，不阻塞基础问答链路。
+- CI 分别检查后端和前端。前端使用与 Compose 相同的 Node 22，按 `package-lock.json` 安装依赖，执行生产构建、类型检查和全部测试；构建先生成 Next 路由类型。工作流文件已配置不代表远端 CI 已运行。
 
 ## 📜 License
 
 This repository is released under the MIT License. See [`LICENSE`](LICENSE) for the complete terms.
+
+
+图谱分析默认只生成图表、CSV 和分析摘要，`make analyze-kg`、夜间任务和 `make reproduce` 均不登记论文数字。确需登记时显式运行 `python scripts/analyze_kg.py --version <版本> --update-ledger`；该操作会向 `outputs/thesis/numbers.csv` 追加记录。
+
+
+### 2026-12-15 graph aggregate provenance
+
+Fixed family statistics now retain complete measurement membership and separate units. Controlled evaluation additionally checks every returned member against the bound graph snapshot; ordinary application results are labelled as self-consistent query results without a complete snapshot claim. Graph-derived statistics use separate aggregate citations and do not automatically credit all contributing publications. Arithmetic/membership and native workflow fixture checks passed. On 2026-12-15, dedicated source and regex Neo4j instances also passed exact whole-graph, restart persistence, all-measurement projection, aggregate membership and fixed-template execution checks; model-generated query and domain QA evaluation remain pending. See `docs/thesis_planning/2026-12-15-graph-aggregate-provenance-contract.md`.
+
+
+本地实库（2026-12-15）：来源行图位于 `bolt://127.0.0.1:7687`，正则对照图位于独立的 `bolt://127.0.0.1:17687`；用户名 `neo4j`，密码仅存本地私有配置。两图全部43,493条测量、45个统计组及全部固定模板实库核对通过。全文索引位于 `outputs/indices/20261214-registry-bge-m3-v1/index/`（Chroma、紧凑稀疏数组与来源SQLite，256,944片段），未切换默认应用配置。详见 `docs/thesis_planning/2026-12-15-neo4j-live-validation.md`。
+
+
+AI辅助审核（2026-12-15）：三类受控QA入口接受显式AI审核声明，记录审核方法、逐题覆盖、来源SHA及中央登记，不将AI结果写成人工签字。统一位置表：`docs/thesis_planning/2026-12-15-ai-assisted-review-register.md`；协议：`docs/thesis_planning/2026-12-15-ai-assisted-review-contract.md`。R0第一轮70字段意见与分歧已保存，尚未改gold或冻结题库。

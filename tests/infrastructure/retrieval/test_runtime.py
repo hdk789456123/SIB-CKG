@@ -122,6 +122,49 @@ def test_runtime_includes_multimodal_fields() -> None:
     assert runtime.image_score_weight == 0.5
 
 
+def test_runtime_resolves_hyde_model_from_dedicated_then_fast_then_primary() -> None:
+    """HyDE is high-frequency and low-stakes: HYDE_MODEL > CHAT_FAST_MODEL > CHAT_PRIMARY_MODEL."""
+    dedicated = RetrievalRuntimeSettings.from_app_settings(
+        AppSettings(
+            _env_file=None,
+            chat_primary_provider="openai",
+            chat_primary_model="qwen4-max",
+            chat_fast_provider="openai",
+            chat_fast_model="qwen3.8-flash",
+            hyde_provider="",
+            hyde_model="hyde-small",
+        )
+    )
+    assert dedicated.hyde_model == "hyde-small"
+    assert dedicated.hyde_provider == "openai"
+
+    fast = RetrievalRuntimeSettings.from_app_settings(
+        AppSettings(
+            _env_file=None,
+            chat_primary_provider="openai",
+            chat_primary_model="qwen4-max",
+            chat_fast_provider="openai",
+            chat_fast_model="qwen3.8-flash",
+            hyde_provider="",
+            hyde_model="",
+        )
+    )
+    assert fast.hyde_model == "qwen3.8-flash"
+
+    primary = RetrievalRuntimeSettings.from_app_settings(
+        AppSettings(
+            _env_file=None,
+            chat_primary_provider="openai",
+            chat_primary_model="qwen4-max",
+            chat_fast_provider="",
+            chat_fast_model="",
+            hyde_provider="",
+            hyde_model="",
+        )
+    )
+    assert primary.hyde_model == "qwen4-max"
+
+
 def test_runtime_includes_graph_rag_fields() -> None:
     settings = AppSettings(
         project_root=Path("/tmp/sib"),
@@ -143,6 +186,28 @@ def test_runtime_graph_rag_fields_have_backward_compatible_defaults() -> None:
     assert fields["graph_retrieval_enabled"].default is True
     assert fields["graph_community_algorithm"].default == "louvain"
     assert fields["graph_retrieval_top_k"].default == 5
+    assert fields["graph_v2_dir"].default is None
+
+
+def test_graph_v2_path_is_opt_in_and_resolves_from_project_root(monkeypatch) -> None:
+    monkeypatch.delenv("GRAPH_V2_DIR", raising=False)
+    assert AppSettings(_env_file=None).graph_v2_dir is None
+    monkeypatch.setenv("GRAPH_V2_DIR", "data/kg/v2.0")
+    settings = AppSettings(_env_file=None, project_root=Path("/tmp/sib"))
+    runtime = RetrievalRuntimeSettings.from_app_settings(settings)
+    assert settings.graph_v2_dir == Path("data/kg/v2.0")
+    assert runtime.graph_v2_dir == Path("/tmp/sib/data/kg/v2.0")
+
+
+def test_figure_evidence_path_is_opt_in_and_resolves_from_project_root(monkeypatch) -> None:
+    monkeypatch.delenv("FIGURE_EVIDENCE_PATH", raising=False)
+    assert AppSettings(_env_file=None).figure_evidence_path is None
+    assert RetrievalRuntimeSettings.__dataclass_fields__["figure_evidence_path"].default is None
+    monkeypatch.setenv("FIGURE_EVIDENCE_PATH", "outputs/figures/run1/figures.jsonl")
+    settings = AppSettings(_env_file=None, project_root=Path("/tmp/sib"))
+    runtime = RetrievalRuntimeSettings.from_app_settings(settings)
+    assert settings.figure_evidence_path == Path("outputs/figures/run1/figures.jsonl")
+    assert runtime.figure_evidence_path == Path("/tmp/sib/outputs/figures/run1/figures.jsonl")
 
 
 def test_app_settings_rejects_non_positive_graph_retrieval_top_k() -> None:
@@ -158,3 +223,9 @@ def test_runtime_settings_is_frozen_and_slots_based() -> None:
 
     with pytest.raises((AttributeError, TypeError, FrozenInstanceError)):
         runtime.extra = "not-allowed"
+
+
+def test_runtime_preserves_explicit_embedding_sequence_length():
+    settings = AppSettings(_env_file=None, embedding_max_seq_length=1024)
+    runtime = RetrievalRuntimeSettings.from_app_settings(settings)
+    assert runtime.embedding_max_seq_length == 1024

@@ -14,6 +14,7 @@ class TaskType(StrEnum):
     COMPARISON = "comparison"
     SUMMARY = "summary"
     REPORT = "report"
+    QUANTITATIVE = "quantitative_query"
 
 
 class ChatPlan(BaseModel):

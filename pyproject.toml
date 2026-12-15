@@ -59,6 +59,17 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
+# Offline v2 graph construction, statistics and property prediction. Sparse embedding
+# remains separate because it loads a local transformer model; XGBoost is opt-in on macOS.
+research = [
+  "neo4j>=5.28,<6",
+  "scikit-learn>=1.8,<1.9",
+  "scipy>=1.17,<1.18",
+  "matplotlib>=3.11,<3.12",
+  "shap>=0.51,<0.52",
+]
+sparse = ["FlagEmbedding>=1.4,<1.5"]
+xgboost = ["xgboost>=3.2,<3.3"]
 # GraphRAG Leiden 社区发现算法（不装则自动降级为 Louvain）
 leiden = [
   "leidenalg>=0.10.0",

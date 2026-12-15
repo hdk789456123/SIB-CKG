@@ -5,6 +5,8 @@ import re
 import tomllib
 from pathlib import Path
 
+import pytest
+
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 BACKEND_AUDIT_PATH = PROJECT_ROOT / "docs/superpowers/2026-04-24-backend-latest-audit.txt"
 FRONTEND_AUDIT_PATH = PROJECT_ROOT / "docs/superpowers/2026-04-24-frontend-latest-audit.txt"
@@ -121,6 +123,10 @@ def _selected_frontend_version(spec: str) -> str:
     return spec.lstrip("^~")
 
 
+@pytest.mark.skipif(
+    not BACKEND_AUDIT_PATH.exists(),
+    reason="historical backend dependency audit snapshot was removed from the repository",
+)
 def test_backend_manifest_lower_bounds_match_backend_audit_snapshot() -> None:
     audit_versions = _backend_audit_versions()
     project_deps, dev_deps = _pyproject_dependency_map()
@@ -145,6 +151,10 @@ def test_backend_manifest_lower_bounds_match_backend_audit_snapshot() -> None:
     assert mismatches == {}
 
 
+@pytest.mark.skipif(
+    not FRONTEND_AUDIT_PATH.exists(),
+    reason="historical frontend dependency audit snapshot was removed from the repository",
+)
 def test_frontend_package_versions_match_frontend_audit_snapshot() -> None:
     audit_versions = _frontend_audit_versions()
     package = json.loads(FRONTEND_PACKAGE_PATH.read_text(encoding="utf-8"))

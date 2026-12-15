@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-15",
+  "batch": 0,
+  "state": "engineering_checkpoint_not_scientific_acceptance",
+  "tags": [
+    "gold-v1.0",
+    "r2-full-extraction",
+    "kg-v2.0"
+  ],
+  "gold_rows": 572,
+  "ai_review_register_id": "AI-R0-001",
+  "ai_assisted_gold_rows_1_based": [
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    213,
+    214,
+    337,
+    338,
+    348,
+    370,
+    371,
+    372,
+    373,
+    374,
+    375,
+    376,
+    377,
+    378,
+    379,
+    382,
+    383,
+    384,
+    429,
+    430,
+    431,
+    432,
+    433,
+    434,
+    435,
+    436,
+    445,
+    446,
+    449
+  ],
+  "full_test_command": "PATH=\"/opt/anaconda3/envs/sib-rag-py311/bin:$PATH\" python -m pytest -q",
+  "full_test_output_last_line": "2977 passed, 6 skipped in 85.55s (0:01:25)",
+  "python_313_targeted_test_output_last_line": "2 passed, 1 warning in 0.03s",
+  "ledger": {
+    "original_rows": 2076,
+    "main_rows": 113,
+    "detail_rows": 1965,
+    "moved_r3_reports_rows": 44,
+    "original_cell_changes": 0,
+    "added_budget_metadata_rows": 2,
+    "budget_cap_CNY": 800,
+    "vendor_billed_total_CNY": null
+  },
+  "files": {
+    "data/gold/measurements.csv": {
+      "bytes": 167446,
+      "sha256": "5d5b3272de95f5d3eef6a45141f07f0d0f3a72cac8217c628e538edec41024be"
+    },
+    "data/gold/materials.csv": {
+      "bytes": 106,
+      "sha256": "e13c231406a67c7e25104baa1a1817651cb80b28db8bca0bed2a81c236b5387d"
+    },
+    "data/gold/papers.csv": {
+      "bytes": 10828,
+      "sha256": "875b9ff7f0e2ccd8123b2826316183fd69de5f8a9a98940ced08945e5a6d1914"
+    },
+    "outputs/thesis/numbers.csv": {
+      "bytes": 22009,
+      "sha256": "01790402cc68a08b8a3aa5b24cf4e93bf06949309d6bc1875eece7636cdcd1ef"
+    },
+    "outputs/thesis/numbers_detail.csv": {
+      "bytes": 559303,
+      "sha256": "4c0e6961f497ec7e0b1c21653198de6d4264971cc935ea572acbc6b5627dbdc2"
+    },
+    "outputs/overnight/20261212-185906/selected_run/manifest.json": {
+      "bytes": 250672,
+      "sha256": "aeae326b2c72f5ceec228ee5ed43706a0a1bc11df378f8cd3007f8cd59ae200c"
+    },
+    "outputs/overnight/20261212-185906/selected_run/materials.jsonl": {
+      "bytes": 2406147,
+      "sha256": "a9c4f99f703f89dddc61b379f4089ff45ed1823059d9e8a36107338de967596d"
+    },
+    "outputs/overnight/20261212-185906/selected_run/predictions.jsonl": {
+      "bytes": 23770640,
+      "sha256": "0129ad51669e2c7685ef5d6efb2ae5db3e70570e164fe9b4ba92fd367f75cd3b"
+    },
+    "outputs/overnight/20261212-185906/selected_run/predictions_grounded.jsonl": {
+      "bytes": 22074007,
+      "sha256": "98180d88ad5c65fb617a86f0875bdffa82fb83e9eb3bba769a945ce094cb4c12"
+    },
+    "data/kg/v2.0/edges.jsonl": {
+      "bytes": 16815210,
+      "sha256": "2e3c2db6909b9cfa0a5891ddf79b7b8dad2073c0c358277ed432999623b55e71"
+    },
+    "data/kg/v2.0/graph.graphml": {
+      "bytes": 51498274,
+      "sha256": "8bc60fb1a49d77a31f369382bd8cc0aaf3ca4d53c09339cdd14da068d3377ef7"
+    },
+    "data/kg/v2.0/kg_stats.json": {
+      "bytes": 236505,
+      "sha256": "833f99e9420165a50f25db6639a9f668a5ad0b74c4a9335006880a2f58f414f0"
+    },
+    "data/kg/v2.0/nodes.jsonl": {
+      "bytes": 23822241,
+      "sha256": "5465f1bae06e11c442b650b84b93bedc33bd37d441bff07862f1b0d4b2063f03"
+    }
+  },
+  "audit_directories_changed": 0,
+  "env_changed": false,
+  "test_split_rerun": false,
+  "new_model_calls": 0,
+  "gpu_training_authorized": false,
+  "gpu_training_started": false
+}

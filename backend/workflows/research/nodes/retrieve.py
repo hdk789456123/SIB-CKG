@@ -11,18 +11,22 @@ def make_retrieve_node(retrieval_service: RetrieverPort):
         plan = cast(ResearchPlanDraft | None, state.get("plan_draft"))
         if plan is None:
             raise ValueError("Planner must run before retrieve.")
+        rewritten = state.get("retrieval_query")
         retrieved = retrieval_service.retrieve(
-            query=state["query"],
+            query=rewritten or state["query"],
             plan=plan,
             mode=state.get("mode"),
         )
         effective_mode = state.get("mode") or "default"
+        detail = f"mode={effective_mode}, documents={len(retrieved.documents)}"
+        if rewritten:
+            detail += ", rewritten=true"
         return {
             "retrieved_context": retrieved,
             "traces": append_trace(
                 state.get("traces"),
                 name="retrieve",
-                detail=f"mode={effective_mode}, documents={len(retrieved.documents)}",
+                detail=detail,
             )
         }
 

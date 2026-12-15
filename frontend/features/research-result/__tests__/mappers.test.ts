@@ -37,6 +37,17 @@ const sampleResponse: AgentResponse = {
 }
 
 describe('mapAgentResponseToContextSections', () => {
+  it('retains the unreviewed state for regex candidate citations', () => {
+    const sections = mapAgentResponseToContextSections({
+      ...sampleResponse,
+      citations: [{ source_title: 'Regex source', paper_id: 'P101',
+        data_origin: 'legacy_regex', claim_support: 'not_assessed',
+        grounding_status: '', training_eligible: false }],
+    })
+    expect(sections.citations.items[0].locationLabel).toContain('正则抽取候选')
+    expect(sections.citations.items[0].locationLabel).toContain('来源主张未审核')
+  })
+
   it('maps plan/citations/traces for right-side context panel', () => {
     const sections = mapAgentResponseToContextSections(sampleResponse)
 
@@ -128,6 +139,21 @@ describe('mapAgentResponseToContextSections', () => {
     expect(sections.citations.items).toEqual([])
     expect(sections.traces.summary).toEqual({ total: 0, completed: 0, warning: 0, pending: 0 })
     expect(sections.traces.items).toEqual([])
+  })
+
+  it('preserves graph evidence identifiers and figure restrictions in location labels', () => {
+    const sections = mapAgentResponseToContextSections({
+      ...sampleResponse,
+      citations: [{
+        source_title: 'NVP study', paper_id: 'P058', doi: '10.1234/nvp', chunk_id: 'P058:c1',
+        evidence_id: 'P058:e1', modality: 'figure', reading_confidence: 'low', numeric_use_allowed: false,
+      }],
+    })
+
+    expect(sections.citations.items[0].sourceName).toBe('NVP study')
+    expect(sections.citations.items[0].locationLabel).toBe(
+      'paper: P058 · chunk: P058:c1 · evidence: P058:e1 · DOI: 10.1234/nvp · 低置信度图像证据 · 不可作为实验数值',
+    )
   })
 
   it('normalizes modality, preserves citation anchors, and applies source/location fallbacks', () => {
@@ -231,6 +257,22 @@ describe('mapAgentResponseToContextSections', () => {
       'A 3D porous honeycomb carbon as Na-ion battery anode material',
     )
     expect(sections.citations.items[1].sourceName).toBe('raw-paper.pdf')
+  })
+
+  it('labels computed graph aggregates without manufacturing a paper identity', () => {
+    const sections = mapAgentResponseToContextSections({
+      ...sampleResponse,
+      citations: [{source_name: 'Graph statistics', modality: 'graph_aggregate', aggregate_id: 'a'.repeat(64),
+        aggregate_n: 100, aggregate_paper_count: 20, claim_support: 'not_assessed',
+        aggregate_complete_source_snapshot_bound: false}],
+    })
+    const item = sections.citations.items[0]
+    expect(item.locationLabel).toContain('图谱派生统计')
+    expect(item.locationLabel).toContain('100 条测量记录')
+    expect(item.locationLabel).toContain('20 篇来源')
+    expect(item.locationLabel).toContain('未绑定完整图快照')
+    expect(item.locationLabel).toContain('来源主张未审核')
+    expect(item.locationLabel).not.toContain('paper:')
   })
 
   it('maps trust section and clamps confidence score', () => {
