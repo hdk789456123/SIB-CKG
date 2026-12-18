@@ -14,7 +14,8 @@ dist/
 build/
 # Docker
 # 数据与模型（不入库）
-data/raw/
+data/raw/*
+!data/raw/sample_sib_ckg_cathodes.md
 data/processed/
 # 评测报告输出
 reports/
