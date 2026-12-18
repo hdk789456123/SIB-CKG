@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"quantitative_query\",\n  \"sub_tasks\": [\n    \"Extract NVP/NSC-75 capacity at 0.5C\",\n    \"Extract NVP/NSC-75 capacity at 100C\",\n    \"Calculate absolute difference\"\n  ],\n  \"retrieval_focus\": [\n    \"specific capacity values\",\n    \"rate performance data\",\n    \"NVP/NSC-75 sample metrics\",\n    \"source traceability\"\n  ],\n  \"expected_output_format\": \"numeric_difference\",\n  \"entities\": [\n    \"NVP/NSC-75\",\n    \"0.5C\",\n    \"100C\",\n    \"specific capacity\",\n    \"carbon dots\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 178,
+      "prompt_tokens": 351,
+      "total_tokens": 529,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 178
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 351
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-b86365ea-ce33-9cc4-aea3-3010ec6e4992"
+  }
+}

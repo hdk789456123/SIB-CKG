@@ -1,0 +1,327 @@
+{
+  "question_sha256": "3381bbe3974bd8659d55232e877870471b2d0710355143c6a01c2342ce5623d5",
+  "status": "completed",
+  "raw_answer_not_yet_scored": "## Bottom line\n\n**No publication in the retrieved evidence reports 133.3 mAh/g for NFMZ.** None of the supplied text passages, figure captions, or traceable graph records contain that value, so the claim cannot be attributed to a specific paper on the current evidence. The closest match *by measurement conditions* (0.1 C, 2.0–4.0 V, cycle 1) is the dual-site Zn-doping study, but its recorded NFMZ value is **125.2 mAh/g**, not 133.3 mAh/g [[paper:P0561]].\n\n## Material / family context\n\n- **Cathode family:** O3-type layered transition-metal oxide, Na(Ni₁/₃Fe₁/₃Mn₁/₃)O₂ (NFM) baseline.\n- **Material in question:** \"NFMZ\" = Zn-modified NFM; composition varies by paper — e.g. Na(Ni₁/₃Fe₁/₃Mn₁/₃)₀.₉₉Zn₀.₀₁O₂ in the heterovalent co-doping study [[paper:P0466]]. Because \"NFMZ\" is a paper-local label, capacity values are not directly interchangeable across studies.\n\n## What the evidence actually records for NFMZ\n\n| Value (mAh/g) | Conditions recorded | Publication | Evidence trace |\n|---|---|---|---|\n| **125.2** | 0.1 C (13.0 mA/g), 2.0–4.0 V, cycle 1 | Dual-site Zn doping boosts longevity and air stability of O3-type NaNi₁/₃Fe₁/₃Mn₁/₃O₂ cathode… (DOI 10.1016/j.jpowsour.2025.236272) [[paper:P0561]] | graph record, source line 8018; quote: \"The NFMZ and Z-NFMZ exhibited lower capacities of 125.2 mAh/g and 119.3 mAh/g, respectively\" |\n| 153 | 0.1 C, 2.0–**4.2** V | Synergistic Zn²⁺-doping and in situ alkali conversion… (DOI 10.1039/d6ta01921h) [[paper:P1786]] | source line 29350; \"NFM, NFMZ, and NFMZ@AC deliver specific capacities of 159, 153, and 146 mAh/g\" |\n| 121.8 | **1 C**, cycle 1 | Coupling heterovalent complementary doping with surface tailoring… (DOI 10.1016/j.cej.2026.181074) [[paper:P0466]] | p. 15 text + source line 6420 |\n| 82.4 | **10 C** | same as above [[paper:P0466]] | source line 6416 |\n| 108.2 | **1 C**, cycle **280** | Mitigating irregular stress release in cathode materials… (DOI 10.26599/nr.2026.94908806) [[paper:P1191]] | source line 19331 |\n\nOther retrieved items are different materials/conditions and do not support the queried value: LNFMZT 163.7 mAh/g at 0.1 C but 2.0–4.2 V [[paper:P1503]]; NFMZ@NZO-1.0 178.9 mAh/g at 4.2 V cut-off [[paper:P0271]]; P/O-NFMZ0.1 117.5 mAh/g at 1 C [[paper:P1147]]; Zn/F co-doped P2 Na₀.₇₅Ni₀.₃₃Mn₀.₆₇O₂ (ZF-series, Fig. 6e–f) [[paper:P2074]]; P2 Fe/Mn-based systems [[paper:P0716]] [[paper:P1848]] [[paper:P1157]].\n\n## Caveats and next step\n\n- **Temperature (25 °C)** is not captured in any of the supplied NFMZ records, so that condition cannot be verified either.\n- The 133.3 mAh/g figure may come from (a) a paper not in this retrieval set, (b) a different Zn-doping level/label, or (c) a digitized figure point rather than reported text. Note that figure-derived readings here are explicitly flagged low-confidence and are not admissible as numeric measurements (e.g. [[paper:P2074]], Fig. 6e#1).\n- To resolve, re-query the corpus for the exact string \"133.3\" restricted to O3-type NFM/Zn-doped records at 0.1 C, 2–4 V, cycle 1; if it returns nothing, the value should be treated as unverified rather than assigned to [[paper:P0561]] on condition similarity alone.",
+  "answer_sha256": "dc8fc0a3028badcd0a6ee946cbfcf000dba52fbace9f5f58958b17e6e7602336",
+  "cited_papers": [
+    "P0271",
+    "P0466",
+    "P0561",
+    "P0716",
+    "P1147",
+    "P1157",
+    "P1191",
+    "P1503",
+    "P1786",
+    "P1848",
+    "P2074"
+  ],
+  "available_papers": [
+    "P0271",
+    "P0466",
+    "P0561",
+    "P0716",
+    "P1147",
+    "P1157",
+    "P1191",
+    "P1503",
+    "P1786",
+    "P1848",
+    "P2074"
+  ],
+  "cited_graph_aggregates": [],
+  "available_graph_aggregates": [],
+  "workflow_traces": [
+    {
+      "name": "planner",
+      "detail": "task_type=fact_qa, focus=NFMZ cathode material,specific capacity 133.3 mAh/g,0.1C rate performance,voltage window 2-4 V",
+      "status": "completed"
+    },
+    {
+      "name": "retrieve",
+      "detail": "mode=default, documents=8",
+      "status": "completed"
+    },
+    {
+      "name": "evidence_gate",
+      "detail": "mode=local_grounded, local=sufficient, external=skipped, run_mcp=False",
+      "status": "completed"
+    },
+    {
+      "name": "mcp",
+      "detail": "skipped=policy, focus=NFMZ cathode material,specific capacity 133.3 mAh/g,0.1C rate performance,voltage window 2-4 V, evidence_policy_run=False",
+      "status": "completed"
+    },
+    {
+      "name": "answer",
+      "detail": "result_keys=answer,evidence_policy",
+      "status": "completed"
+    },
+    {
+      "name": "verify",
+      "detail": "phase=initial, judge_mode=llm_judge, confidence=1.0",
+      "status": "completed"
+    }
+  ],
+  "elapsed_seconds": 31.048674165969715,
+  "degradations": [],
+  "retrievals": [
+    {
+      "query_sha256": "3381bbe3974bd8659d55232e877870471b2d0710355143c6a01c2342ce5623d5",
+      "documents": [
+        {
+          "chunk_id": "retrieval:312079fe487462deb10eea64f2f6932c8a7212fd95b7da9a1083e97603d02a7c",
+          "paper_id": "P1503",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.6745
+        },
+        {
+          "chunk_id": "retrieval:d3963d74d18f1c60830d9a8f1e036ab36fbd86f49fbcaaa3fb9cd27ab12113e9",
+          "paper_id": "P0466",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.4938
+        },
+        {
+          "chunk_id": "figure-description-3fc543377634e302c88ac512",
+          "paper_id": "P2074",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.3831
+        },
+        {
+          "chunk_id": "retrieval:bdc335e418a8f254e360b8d245df36ef55bb81e797e54645f4f09a9fce8b254d",
+          "paper_id": "P0271",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.2975
+        },
+        {
+          "chunk_id": "retrieval:15b35039c838de22072f657009651141033d02aeba822d4fcd8c456fc24ee1e0",
+          "paper_id": "P1147",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.2851
+        },
+        {
+          "chunk_id": "figure-description-f0b9fa7ad6a13f720262df9d",
+          "paper_id": "P0716",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.1702
+        },
+        {
+          "chunk_id": "retrieval:2e1004162877c6500ad7a32d43d539912805e4005fdfa840e584b9f853955f6c",
+          "paper_id": "P1848",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.1631
+        },
+        {
+          "chunk_id": "figure-description-37d6f5a986d4c486dd44a245",
+          "paper_id": "P1157",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.1328
+        }
+      ],
+      "graph_evidence": [
+        "Evidence:P0561:8482a83a22fc3529",
+        "Evidence:P1786:069056a042e844cd",
+        "Evidence:P0466:62389450a0f7f863",
+        "Evidence:P0466:62389450a0f7f863",
+        "Evidence:P1191:338b07713af4c921"
+      ]
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "e9b4152587a3da0bf5c61939ca991b0b2aa9bee7e27b4720f0fc2b9aa2e05fde",
+      "allowed_papers": [
+        "P0271",
+        "P0466",
+        "P0561",
+        "P0716",
+        "P1147",
+        "P1157",
+        "P1191",
+        "P1503",
+        "P1786",
+        "P1848",
+        "P2074"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P1503]]",
+          "source_name": "Regulation of Lattice Oxygen and Phase Transition in O3-Type",
+          "content_sha256": "d8a3d6bc422dd324cd6ba584c3636c21ee1325d34d66e7bb329db6add41dd8f0"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P0466]]",
+          "source_name": "Coupling heterovalent complementary doping with surface tailoring for stable O3-type layered oxide cathodes",
+          "content_sha256": "36d62eec82f354d8a2b850536c771e088da626422f19cbbbc0c05cd64bc6b576"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P2074]]",
+          "source_name": "Enhanced cycling stability and rate capability of Na0.75Ni0.33Mn0.67O2 cathode material by Zn/F co-doping for sodium-ion batteries",
+          "content_sha256": "7f68afad1aa4bac5903c7a6b9286608637f29eee3d62eeab73bc6bef9633d9b6"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P0271]]",
+          "source_name": "An integrated in-situ coordination strategy enabling high-performance layered cathodes for sodium-ion batteries",
+          "content_sha256": "3c7ed834efbde539aefd492931c5a8e01876b9baaf69831f63764bf48ef44c97"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P1147]]",
+          "source_name": "Manipulating Local Chemistry and Coherent Structures for High-Rate and Long-Life Sodium-Ion Battery Cathodes",
+          "content_sha256": "dee7a0bc0a921f785cbef87efad74d58ce71f87a67f20d85a98fc35392fe3092"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P0716]]",
+          "source_name": "Enhancing storage performance of P2-type Na2/3Fe1/2Mn1/2O2 cathode materials by Al2O3 coating",
+          "content_sha256": "d32627de7130e82d69d057e3912f3c6897f2840f2e28eb75a8ecfc19cea39878"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P1848]]",
+          "source_name": "Synthesis and electrochemical evaluation of Cu- and Cr-substituted P2-Na0.67Fe0.5Mn0.5O2 cathodes for aqueous sodium-ion storage",
+          "content_sha256": "9caa5ba256b29c27b35975b6c2d3e3fa21ded6b85ea72f808c8e991f93ad6b80"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 8,
+          "publication_marker": "[[paper:P1157]]",
+          "source_name": "Mg doping enhances the structural stability and Na⁺ transport kinetics of P2-type transition-metal oxide cathode materials",
+          "content_sha256": "90eeecee79b6d0b841cf861a11b5bd4870a1a9e6d8c4fdc289ac577a7468024c"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P0561]]",
+          "source_name": "Dual-site Zn doping boosts longevity and air stability of O3-type NaNi1/3Fe1/3Mn1/3O2 cathode for high-performance sodium-ion batteries",
+          "content_sha256": "0c8d22bdd03d75fbe7686b436dfb7c61e6b3dc75f6e4f4d6ea205b2b7732bb90"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P1786]]",
+          "source_name": "Synergistic Zn2+-doping and in situ alkali conversion toward high-voltage and air-stable O3-type sodium-ion battery cathodes",
+          "content_sha256": "3b9c82fe325883e4f2bb1c9c599ebccfa9918bf3b49e04fd1459019bd8e64bd2"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P0466]]",
+          "source_name": "Coupling heterovalent complementary doping with surface tailoring for stable O3-type layered oxide cathodes",
+          "content_sha256": "5be671683c4bdef704ae1b88d5743aa47f0b141b47bed1b3af26225fa21a99c7"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P0466]]",
+          "source_name": "Coupling heterovalent complementary doping with surface tailoring for stable O3-type layered oxide cathodes",
+          "content_sha256": "5ce28ff2ae6f1ff1876b513c57320845ecda53bedaf739b8c47fc548f97f359f"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P1191]]",
+          "source_name": "Mitigating irregular stress release in cathode materials to enable",
+          "content_sha256": "af53c41560c624e74e40c46e3563e97a01d5778da93191e1709315d3fe7a1c6f"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797430058.640671,
+      "messages_sha256": "e910784d47b11f9e672225573ebc271e9735059f1745664389dc439b5ed0efa1",
+      "input_tokens": 327,
+      "output_tokens": 192,
+      "total_tokens": 519,
+      "monetary_cost": null,
+      "output_text_chars": 502,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797430060.716201,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797430076.887842,
+      "messages_sha256": "b834a20559a321ba728b1b88f61a6a574c0c5fb58820a54c6d31875795c1e68a",
+      "input_tokens": 11636,
+      "output_tokens": 1508,
+      "total_tokens": 13144,
+      "monetary_cost": null,
+      "output_text_chars": 3152,
+      "finish_reason": "stop",
+      "reasoning_tokens": 324,
+      "error_chain_types": [],
+      "finished_unix": 1797430089.097389,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797430089.111213,
+      "messages_sha256": "54feb6fb23f99125c0621799c69a9f1f71287f42f8da258790af4f609d68df8c",
+      "input_tokens": 4039,
+      "output_tokens": 41,
+      "total_tokens": 4080,
+      "monetary_cost": null,
+      "output_text_chars": 93,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797430090.027148,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 3,
+    "blocked_before_invoke": 0,
+    "returned": 3,
+    "failed_or_pending": 0,
+    "known_usage_n": 3,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 17743,
+    "total_tokens": 17743,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": 17743,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

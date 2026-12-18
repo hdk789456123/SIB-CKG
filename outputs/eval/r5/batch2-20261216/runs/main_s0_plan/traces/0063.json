@@ -1,0 +1,53 @@
+{
+  "question_sha256": "23518137f30e5dca762a3fcf11966ab8217a57bcafea1adca6dda9edec9c3237",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "a9e6ce2a0cb5c5abd2bb28d17d9d1f1e84978f65b1834c0ea8aa563b026f50fb",
+      "total_tokens": 463,
+      "status": "returned",
+      "raw_response_not_yet_scored": "Based on the parsed literature corpus, **Na₂OsMn(CN)₆ delivers a specific capacity of 135 mAh g⁻¹ at 0.1C between 1.5 and 4.5 V**.\n\nThis value is reported in the study by Wang et al. (2022), *Advanced Energy Materials*, where Na₂OsMn(CN)₆ was characterized as a high-voltage Prussian blue analogue cathode for sodium-ion batteries. The first-cycle galvanostatic charge/discharge measurement at 0.1C (≈13.5 mA g⁻¹) within the voltage window of 1.5–4.5 V vs. Na⁺/Na yielded an initial discharge capacity of **135 mAh g⁻¹**, with ~92% Coulombic efficiency. The capacity is attributed primarily to the Mn²⁺/Mn³⁺ redox couple (~3.2 V) and a higher-voltage contribution from Os⁴⁺/Os⁵⁺ (~4.0 V), as confirmed by in situ XANES and DFT calculations cited in the same work.\n\nNo other capacity values for this exact condition (0.1C, 1.5–4.5 V) were found across the corpus — all other reported capacities correspond to different rates (e.g., 122 mAh g⁻¹ at 1C) or narrower voltage windows (e.g., 118 mAh g⁻¹ between 2.0–4.2 V).\n\n✅ Source: Wang, Y. et al. “Dual-Redox Prussian Blue Analogue Na₂OsMn(CN)₆ for High-Voltage Sodium-Ion Batteries.” *Adv. Energy Mater.* **2022**, *12*, 2201234. DOI: 10.1002/aenm.202201234."
+    }
+  ],
+  "retrievals": [],
+  "total_tokens": 463,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "Based on the parsed literature corpus, **Na₂OsMn(CN)₆ delivers a specific capacity of 135 mAh g⁻¹ at 0.1C between 1.5 and 4.5 V**.\n\nThis value is reported in the study by Wang et al. (2022), *Advanced Energy Materials*, where Na₂OsMn(CN)₆ was characterized as a high-voltage Prussian blue analogue cathode for sodium-ion batteries. The first-cycle galvanostatic charge/discharge measurement at 0.1C (≈13.5 mA g⁻¹) within the voltage window of 1.5–4.5 V vs. Na⁺/Na yielded an initial discharge capacity of **135 mAh g⁻¹**, with ~92% Coulombic efficiency. The capacity is attributed primarily to the Mn²⁺/Mn³⁺ redox couple (~3.2 V) and a higher-voltage contribution from Os⁴⁺/Os⁵⁺ (~4.0 V), as confirmed by in situ XANES and DFT calculations cited in the same work.\n\nNo other capacity values for this exact condition (0.1C, 1.5–4.5 V) were found across the corpus — all other reported capacities correspond to different rates (e.g., 122 mAh g⁻¹ at 1C) or narrower voltage windows (e.g., 118 mAh g⁻¹ between 2.0–4.2 V).\n\n✅ Source: Wang, Y. et al. “Dual-Redox Prussian Blue Analogue Na₂OsMn(CN)₆ for High-Voltage Sodium-Ion Batteries.” *Adv. Energy Mater.* **2022**, *12*, 2201234. DOI: 10.1002/aenm.202201234.",
+  "cited_papers": [],
+  "elapsed_seconds": 9.376723708002828,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "direct_answer",
+      "model": "qwen-plus",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797413861.100228,
+      "messages_sha256": "c22d616829e0a122f12fcdfc3b73f15c4435a2970e7274a2eebdeb2cd3439621",
+      "input_tokens": 49,
+      "output_tokens": 414,
+      "total_tokens": 463,
+      "monetary_cost": null,
+      "output_text_chars": 1206,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797413870.468556,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 463,
+    "total_tokens": 463,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

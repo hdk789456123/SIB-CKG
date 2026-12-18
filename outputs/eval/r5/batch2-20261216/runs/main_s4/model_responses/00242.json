@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: not supported by the corpus\n\n**No specific capacity can be reported for Na₃Au₂(SO₄)₃ — this compound does not appear anywhere in the retrieved evidence, and no gold‑based sulfate cathode is documented in the parsed tables.**\n\n### Why the query cannot be grounded\n- The retrieved evidence covers three cathode families only: **NASICON phosphates** (Na₃V₂(PO₄)₃ and doped variants) [[paper:P2289]] [[paper:P2305]], **Mn‑based polyanionic phosphates** (Na₃MnTi(PO₄)₃, Na₃MnZr(PO₄)₃, etc.) [[paper:P068]], and **layered oxides** (O3/P2 Na–Ni–Fe–Mn–O) [[paper:P1607]] [[paper:P1729]] [[paper:P0627]].\n- **No sulfate (SO₄) polyanionic entries** and **no Au‑containing compositions** occur in any of the retrieved tables or text. Au³⁺/Au redox is not a reported SIB cathode couple in this corpus; the formula is most likely a transcription error for a NASICON/polyanion analogue (e.g., Na₃V₂(PO₄)₃ or an Fe/Mn sulfate).\n- No entry in the retrieved evidence uses the exact **1.5–4.5 V** window at 0.1 C.\n\n### Closest documented entries (for reference only — *not* the queried material)\n| Family | Material | Window (V) | Capacity @ rate | Evidence |\n|---|---|---|---|---|\n| Mn‑based NASICON‑type phosphate | Na₃MnTi(PO₄)₃ (Mn⁴⁺/³⁺/²⁺, Ti⁴⁺/³⁺) | 1.5–4.3 | 170 mAh g⁻¹ @ 0.1 C | [[paper:P068]], p. 5, comparison table |\n| Mn‑based phosphate (V‑doped) | Na₃Mn₀.₉₅V₀.₀₅Ti(PO₄)₃ | 1.5–4.3 | 133.6 mAh g⁻¹ @ 0.1 C | [[paper:P068]], p. 5, table |\n| Cr‑doped NASICON | Na₃V₁.₅Cr₀.₅(PO₄)₃ | 1.0–4.2 | 163.2 mAh g⁻¹ @ 0.1 C | [[paper:P2289]], p. 33, table |\n| Cr‑doped NASICON | Na₃V₁.₆Cr₀.₄(PO₄)₃ | 2.5–4.1 | 115 mAh g⁻¹ @ 0.1 C | [[paper:P2289]], p. 33, table |\n\n### Recommended next step\nConfirm the intended formula (e.g., Na₃V₂(PO₄)₃, Na₂Fe₂(SO₄)₃, or Na₃MnTi(PO₄)₃) and the voltage window; a targeted re‑retrieval on sulfate/alluaudite cathodes would be needed, since the current corpus slice contains no sulfate‑family records.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

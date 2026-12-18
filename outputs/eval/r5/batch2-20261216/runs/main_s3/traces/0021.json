@@ -1,0 +1,355 @@
+{
+  "question_sha256": "34353b70f82e8fd8364672915c9e8032c95e5ca3a49b98929bff228a41a45e20",
+  "status": "operational_error",
+  "raw_answer_not_yet_scored": "我没有在本地知识库和外部补充检索中找到足够可靠的证据，因此不建议直接给出结论。\n\n你可以尝试：\n1. 换用更具体的材料名、化学式或关键词；\n2. 检查 data/raw 是否已加入相关论文；\n3. 重新运行 PDF 审计和索引构建；\n4. 如需探索性回答，可显式开启 answer_with_warning / ALLOW_UNGROUNDED_ANSWER。\n\n问题：In the paper titled “A synergistic Li/Zr co-doping: An effective lattice modulation strategy for stable O3-type sodium-ion battery cathodes”, what specific capacity is reported for the sample NFML at 1C, between 2 and 4 V, after 300 cycles, at 25 °C?\nReturn only one JSON object with exactly the key \"record\". Its value must have exactly these keys: \"material\" (the exact reported sample label as a nonempty string), \"property\" (a canonical property name), \"value\" (a finite JSON number), \"unit\" (a unit string), and \"conditions\" (an object of finite JSON numbers). Use only conditions requested by the question and explicitly supported by the evidence; do not invent unknown conditions or use null. Canonical property units are: specific_capacity: mAh/g; capacity_retention: %; average_voltage: V; initial_coulombic_efficiency: %; energy_density: Wh/kg; diffusion_coefficient: cm2/s. The only allowed condition keys and their fixed units are: current_density_mA_g (mA/g), c_rate (C), voltage_low_V (V), voltage_high_V (V), cycle_number (nonnegative integer cycles), temperature_C (degrees Celsius). Return at least one explicit condition. If the requested record cannot be established, respond with a plain refusal.\n证据策略：evidence insufficient and ungrounded answer disabled",
+  "error_type": "SystemOperationalError",
+  "failure_code": "required_component_degraded",
+  "elapsed_seconds": 75.64246929204091,
+  "degradations": [
+    {
+      "component": "query_rewriter",
+      "code": "ineffective_rewrite",
+      "error_type": null
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "34353b70f82e8fd8364672915c9e8032c95e5ca3a49b98929bff228a41a45e20",
+      "documents": [
+        {
+          "chunk_id": "retrieval:d166fb55a18ae2688a232b857a8fc08b540f1f38abea2692818f7d33cad03301",
+          "paper_id": "P1309",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.9869
+        },
+        {
+          "chunk_id": "retrieval:894a4970dc285f3b54502db4fe90d735ba203b5ca99f30e48679bdc5d3a1b00d",
+          "paper_id": "P1909",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.9653
+        },
+        {
+          "chunk_id": "retrieval:d50d84ec99f88d902b916a569291f6e9d5bb51525b1705ae1e7372dc10e36099",
+          "paper_id": "P2054",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.9543
+        },
+        {
+          "chunk_id": "retrieval:c816856d34357999cb40a453e927b55e1bba69302c307309c17f109bbd8a1e8e",
+          "paper_id": "P0363",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.9537
+        },
+        {
+          "chunk_id": "retrieval:7591dd3b0da0db73cf901fcd18daf110e89388245032652803a966277dfba328",
+          "paper_id": "P1432",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.9396
+        },
+        {
+          "chunk_id": "retrieval:e7c04244e031cf4160f77464c5384d9ef13e020eda8d61553eb079d729148495",
+          "paper_id": "P0343",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.8966
+        },
+        {
+          "chunk_id": "retrieval:7eaa7e97bdb0995f606b9af38b99ad71eabf9b2c89472b27515b2d15ef207612",
+          "paper_id": "P0316",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.8943
+        },
+        {
+          "chunk_id": "retrieval:629e4334998336dd4fa5a1d40142e2038c7bad19cab6c888d5f6e36a8689b877",
+          "paper_id": "P0486",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.8918
+        },
+        {
+          "chunk_id": "figure-description-3fc543377634e302c88ac512",
+          "paper_id": "P2074",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.8835
+        },
+        {
+          "chunk_id": "figure-description-a1d488d0cb87ad8ee09ff966",
+          "paper_id": "P2286",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.6795
+        },
+        {
+          "chunk_id": "figure-description-fb8e09db8db5b1fc1a19616e",
+          "paper_id": "P2110",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.614
+        },
+        {
+          "chunk_id": "figure-description-c8e684c5506ea1b970b69d99",
+          "paper_id": "P1157",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.5353
+        }
+      ],
+      "graph_evidence": []
+    },
+    {
+      "query_sha256": "74b74afc946ebf4346b3f07c9acc4d35ec16298b42d54c9d3a0f3885e21d3da5",
+      "documents": [
+        {
+          "chunk_id": "retrieval:56c2b7589005abc3c3e725b837d4a7dd312c5fe2ba9028efe950c56c6b10e4fb",
+          "paper_id": "P0209",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.9988
+        },
+        {
+          "chunk_id": "retrieval:2b432ad2fa124b9cc9a7e6dd1585a9a993327d7a67dcc5e3b68aa14363c142f6",
+          "paper_id": "P0209",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.9988
+        },
+        {
+          "chunk_id": "retrieval:1355da05c6e7ba656a8268422234f1d369fbbf5930abddb7a5cb49742086221c",
+          "paper_id": "P1092",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.949
+        },
+        {
+          "chunk_id": "retrieval:1e883fcdba13f064b8af367301f9f009ed67c3fac8b36bc51c41eaad99a74445",
+          "paper_id": "P1092",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.9467
+        },
+        {
+          "chunk_id": "retrieval:8e12d921dc5cb8ddbabbf6271d5e694f5cb8367a49bf6fa083cd37a42e2f28eb",
+          "paper_id": "P0209",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.8064
+        },
+        {
+          "chunk_id": "retrieval:e9bf029ce727b4da3e63f63c40f06b4a040f8037860ac88b3a8376d6363a62bd",
+          "paper_id": "P1820",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.7938
+        },
+        {
+          "chunk_id": "figure-description-0d285a063643f801f00477c0",
+          "paper_id": "P0912",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.1452
+        },
+        {
+          "chunk_id": "figure-description-3fc543377634e302c88ac512",
+          "paper_id": "P2074",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0771
+        },
+        {
+          "chunk_id": "figure-description-a014a7a81461d2486c267ca7",
+          "paper_id": "P2221",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0484
+        },
+        {
+          "chunk_id": "figure-description-be478eed9d7079498eee5bbc",
+          "paper_id": "P0631",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0217
+        }
+      ],
+      "graph_evidence": []
+    },
+    {
+      "query_sha256": "ac2ce5989b9e9b4eba5fd9b59820ed6ffffb96c84a09d0849a519229779cc57f",
+      "documents": [
+        {
+          "chunk_id": "retrieval:d166fb55a18ae2688a232b857a8fc08b540f1f38abea2692818f7d33cad03301",
+          "paper_id": "P1309",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.9923
+        },
+        {
+          "chunk_id": "figure-description-3fc543377634e302c88ac512",
+          "paper_id": "P2074",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.9695
+        },
+        {
+          "chunk_id": "retrieval:e7c04244e031cf4160f77464c5384d9ef13e020eda8d61553eb079d729148495",
+          "paper_id": "P0343",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.9686
+        },
+        {
+          "chunk_id": "retrieval:894a4970dc285f3b54502db4fe90d735ba203b5ca99f30e48679bdc5d3a1b00d",
+          "paper_id": "P1909",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.9636
+        },
+        {
+          "chunk_id": "retrieval:432d3f510c474ba61f19b089858f1667e28760e0b38f24eee6ebefc4181c87f9",
+          "paper_id": "P0347",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.9601
+        },
+        {
+          "chunk_id": "retrieval:7b0d26c883d1ab026e0cd58706ad3c7fa7adb0467d6f3e174b4a94f8b9ef29e7",
+          "paper_id": "P1636",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.9578
+        },
+        {
+          "chunk_id": "figure-description-c8e684c5506ea1b970b69d99",
+          "paper_id": "P1157",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.9118
+        },
+        {
+          "chunk_id": "figure-description-fb8e09db8db5b1fc1a19616e",
+          "paper_id": "P2110",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.8952
+        },
+        {
+          "chunk_id": "figure-description-e39d65c9eff38373d2cb4e74",
+          "paper_id": "P2286",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.8786
+        },
+        {
+          "chunk_id": "retrieval:49e85aea03834526dced59289b603362b03f5103a974ab16bad52d914f7c3d5d",
+          "paper_id": "P1134",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.8278
+        }
+      ],
+      "graph_evidence": []
+    }
+  ],
+  "generations": [],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797426877.524693,
+      "messages_sha256": "68560ced184fae490912c157a2f135f92e023fb8741413be6b1909444a8d8e8c",
+      "input_tokens": 553,
+      "output_tokens": 162,
+      "total_tokens": 715,
+      "monetary_cost": null,
+      "output_text_chars": 421,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797426879.151458,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "query_rewrite",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797426906.197698,
+      "messages_sha256": "d907bf318f0560d52964b10de493cc7b216d5fc6fef41829267e5ca042e30ec0",
+      "input_tokens": 668,
+      "output_tokens": 39,
+      "total_tokens": 707,
+      "monetary_cost": null,
+      "output_text_chars": 128,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797426907.322997,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "query_rewrite",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797426921.1046379,
+      "messages_sha256": "f4a14b602f2f93a680c5a0ed0479a4aa0029d21669c1bbf886ff9f4b54b32d69",
+      "input_tokens": 708,
+      "output_tokens": 39,
+      "total_tokens": 747,
+      "monetary_cost": null,
+      "output_text_chars": 128,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797426922.030855,
+      "error_type": null
+    },
+    {
+      "position": 4,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797426952.9416692,
+      "messages_sha256": "6d7d3dcc0a74ab802e0fd7f12723fc87b481a6992a2e1e7c818057e5418e0894",
+      "input_tokens": 3159,
+      "output_tokens": 45,
+      "total_tokens": 3204,
+      "monetary_cost": null,
+      "output_text_chars": 113,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797426954.166461,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 4,
+    "blocked_before_invoke": 0,
+    "returned": 4,
+    "failed_or_pending": 0,
+    "known_usage_n": 4,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 5373,
+    "total_tokens": 5373,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": 5373,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

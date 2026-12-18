@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer\n\n**Absolute difference ≈ 44.8 mAh g⁻¹** (122.6 − 77.8 = 44.8).\n\n## Material and context\n\n- **Cathode family:** Prussian blue analogue (PBA) — sodium iron hexacyanoferrate, Na_xFe[Fe(CN)₆] (FeHCF), with high-spin Fe(N) and low-spin Fe(C) redox sites.\n- **Material:** C‑FeHCF, synthesized by a citric-acid-assisted solvothermal route to enhance Fe^LS(C) electrochemical activity [[paper:P099]].\n- **Voltage window for both measurements:** 2.0–4.0 V.\n\n## The two reported measurements (rate-capability series, Fig. 4A, p. 6)\n\n| C-rate | Current density | Reported specific capacity |\n|---|---|---|\n| 0.1 C | 10 mA g⁻¹ | 122.6 mAh g⁻¹ |\n| 50 C | 5000 mA g⁻¹ | 77.8 mAh g⁻¹ |\n\nSource text: \"the C‑FeHCF cathode occupies a superior rate performance of 122.6, 121, 121.6, 119.8, 115.7, 110.2, 102.2, and 77.8 mAh g⁻¹ at 0.1, 0.5, 1, 2, 5, 10, 20, and 50 C, respectively\" (p. 6, Fig. 4A) [[paper:P099]].\n\n**Comparison only:** the 0.1 C value is 44.8 mAh g⁻¹ higher than the 50 C value (the 50 C value is ~63.5% of the 0.1 C value; the abstract separately quotes \"ca. 68.5% capacity retention at 50 C,\" a differently referenced retention figure) [[paper:P099]]. These are two distinct reported data points at different current densities; no causal attribution is made here.\n\n## Disambiguation note\n\nDo not confuse the whole-electrode capacities above with the Fe^LS(C)-only contribution reported in the same paper: 50.81 mAh g⁻¹ at 0.1 C vs 33.62 mAh g⁻¹ at 50 C (41.35% and 43.21% of total, respectively), whose difference is 17.19 mAh g⁻¹ [[paper:P099]]. The question's total-capacity comparison uses 122.6 and 77.8 mAh g⁻¹.\n\n## Evidence trace\n\n- Publication: P099, DOI 10.1002/cey2.314 [[paper:P099]].\n- 0.1 C point: source line 5266, `Evidence:P099:7ed2f45752ced0ed`, measurement `Measurement:source:680217fc…d1ef` (conditions: 10 mA g⁻¹, 0.1 C, 2.0–4.0 V); grounding_status = pass, claim_support = not_assessed.\n- 50 C point: retrieved text record (5000 mA g⁻¹, 50 C, 2.0–4.0 V), same sentence, p. 6 / Fig. 4A [[paper:P099]].\n- Arithmetic (122.6 − 77.8) is a derived calculation from these two reported values, not a value stated in the paper.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

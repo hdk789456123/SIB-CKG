@@ -1,0 +1,53 @@
+{
+  "question_sha256": "557f2d7ece0f5dfc003ee72218bd12032d6afdf7a2bfe7a6074d604d04c366b0",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "0d6e098b2d1ae8acd68f8cd2f64bb73349604bc7f717ca4452be871c0908257d",
+      "total_tokens": 1372,
+      "status": "returned",
+      "raw_response_not_yet_scored": "I can't reliably establish that record. I don't have verified access to the specific capacity value reported for the NVP (y = 0) sample at 1C between 2.75 and 4.2 V after 50 cycles in that paper, and providing a number would risk fabricating data. I'd recommend checking the cycling-performance figure/text of the original article for the exact value."
+    }
+  ],
+  "retrievals": [],
+  "total_tokens": 1372,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "I can't reliably establish that record. I don't have verified access to the specific capacity value reported for the NVP (y = 0) sample at 1C between 2.75 and 4.2 V after 50 cycles in that paper, and providing a number would risk fabricating data. I'd recommend checking the cycling-performance figure/text of the original article for the exact value.",
+  "cited_papers": [],
+  "elapsed_seconds": 14.471851374953985,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "direct_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797510719.6714282,
+      "messages_sha256": "f536ec3aa7d19f6cce8b7a5d1c0cf748d6acc7f413b7795768faf9de210f2ae1",
+      "input_tokens": 324,
+      "output_tokens": 1048,
+      "total_tokens": 1372,
+      "monetary_cost": null,
+      "output_text_chars": 351,
+      "finish_reason": "stop",
+      "reasoning_tokens": 962,
+      "error_chain_types": [],
+      "finished_unix": 1797510734.138125,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 1372,
+    "total_tokens": 1372,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

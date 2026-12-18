@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Identify material with gamma=0.75 and 90% retention at 100 cycles\",\n    \"Locate specific publication reporting these metrics\",\n    \"Extract supporting figure or table evidence\"\n  ],\n  \"retrieval_focus\": [\n    \"capacity retention data for gamma=0.75\",\n    \"voltage range 2.75-3.8 V cycling results\",\n    \"publication metadata and source traceability\"\n  ],\n  \"expected_output_format\": \"citation_with_evidence\",\n  \"entities\": [\n    \"gamma=0.75\",\n    \"90% capacity retention\",\n    \"100 cycles\",\n    \"2.75-3.8 V\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 188,
+      "prompt_tokens": 319,
+      "total_tokens": 507,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 188
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 319
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-c8a688c2-490c-9c01-a6ec-d71b789b6b8e"
+  }
+}

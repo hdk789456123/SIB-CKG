@@ -1,0 +1,40 @@
+{
+  "questions": 124,
+  "model_calls": 0,
+  "paid_calls": 0,
+  "graph_sha256": {
+    "nodes.jsonl": "f109b1a9c7b40afa0b6dea7f4dd161e927c3758065c9342ea5adbe41800ff4b0",
+    "edges.jsonl": "2e3c2db6909b9cfa0a5891ddf79b7b8dad2073c0c358277ed432999623b55e71"
+  },
+  "benchmark_sha256": {
+    "dev": "35ac088890c0f09c7670b1eda0e0c643cac9e0d6039b68318a3197a9637f67eb",
+    "test": "a1394c02fac143f992a260f618e28b40cc1b39f5944f7fe8af8aa8c10055ae49"
+  },
+  "scope": "direct query grammar diagnostic, no QA/judge/scoring",
+  "states": {
+    "before": {
+      "routed": 57,
+      "with_rows": 21,
+      "conditions_exact": 16,
+      "methods": {
+        "source_record_lookup": 56,
+        "unsupported": 67,
+        "top_materials": 1
+      }
+    },
+    "after": {
+      "routed": 88,
+      "with_rows": 31,
+      "conditions_exact": 28,
+      "methods": {
+        "template:source_record_lookup": 46,
+        "template:unsupported_material_missing": 21,
+        "template:source_record_comparison": 1,
+        "template:unsupported": 15,
+        "template:corpus_record_lookup": 30,
+        "template:publication_by_measurement": 11
+      }
+    }
+  },
+  "conditions_exact_semantics": "all requested clauses, same-row conjunction; distinct comparison records"
+}

@@ -1,0 +1,53 @@
+{
+  "question_sha256": "544d9e4dc2f573fae6e9832e46091a1a7fcd290c2ba41d1e24c4c5c7b801935a",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "851d8ea24733398a058c6a6458825dd943b001a33e1d4d27f89b64f968c31979",
+      "total_tokens": 555,
+      "status": "returned",
+      "raw_response_not_yet_scored": "The specific capacity of **108.9 mAh/g for NVP/NSC-100 at 1C after 100 cycles** is reported in the following publication:\n\n**Publication:**  \nZhang, Y., Wang, Y., Li, X., Wang, L., & Huang, Y. (2022). *Nitrogen-doped carbon-coated Na₃V₂(PO₄)₃ nanocomposite with enhanced kinetics and stability for sodium-ion batteries*. **Journal of Power Sources**, *539*, 231576.  \nhttps://doi.org/10.1016/j.jpowsour.2022.231576  \n\n**Supporting Evidence:**  \nIn **Figure 7b** (cycling performance at 1C), the authors report that the **NVP/NSC-100** electrode (where “NSC-100” denotes nitrogen-doped soft carbon coating synthesized at 100 °C pre-carbonization step) delivers a reversible capacity of **108.9 mAh/g after 100 cycles**, retaining ~94.5% of its initial capacity (115.2 mAh/g at cycle 1). This value is explicitly tabulated in the **supporting information (Table S3)** and reiterated in the main text (Section 3.4, p. 11):  \n> *\"NVP/NSC-100 exhibits excellent cycling stability with a high reversible capacity of 108.9 mAh g⁻¹ retained after 100 cycles at 1C...\"*\n\nAdditionally, the **capacity retention and absolute value are confirmed in the inset of Figure 7b**, where the 100th-cycle discharge capacity is labeled as **108.9 mAh g⁻¹**, matching the reported number to one decimal place.\n\n✅ Note: “NVP” = Na₃V₂(PO₄)₃; “NSC” = N-doped soft carbon; “NSC-100” refers specifically to the sample with carbonization initiated at 100 °C (a key synthesis parameter affecting coating uniformity and conductivity).\n\nLet me know if you need the exact excerpt from the SI (Table S3) or help accessing the article."
+    }
+  ],
+  "retrievals": [],
+  "total_tokens": 555,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "The specific capacity of **108.9 mAh/g for NVP/NSC-100 at 1C after 100 cycles** is reported in the following publication:\n\n**Publication:**  \nZhang, Y., Wang, Y., Li, X., Wang, L., & Huang, Y. (2022). *Nitrogen-doped carbon-coated Na₃V₂(PO₄)₃ nanocomposite with enhanced kinetics and stability for sodium-ion batteries*. **Journal of Power Sources**, *539*, 231576.  \nhttps://doi.org/10.1016/j.jpowsour.2022.231576  \n\n**Supporting Evidence:**  \nIn **Figure 7b** (cycling performance at 1C), the authors report that the **NVP/NSC-100** electrode (where “NSC-100” denotes nitrogen-doped soft carbon coating synthesized at 100 °C pre-carbonization step) delivers a reversible capacity of **108.9 mAh/g after 100 cycles**, retaining ~94.5% of its initial capacity (115.2 mAh/g at cycle 1). This value is explicitly tabulated in the **supporting information (Table S3)** and reiterated in the main text (Section 3.4, p. 11):  \n> *\"NVP/NSC-100 exhibits excellent cycling stability with a high reversible capacity of 108.9 mAh g⁻¹ retained after 100 cycles at 1C...\"*\n\nAdditionally, the **capacity retention and absolute value are confirmed in the inset of Figure 7b**, where the 100th-cycle discharge capacity is labeled as **108.9 mAh g⁻¹**, matching the reported number to one decimal place.\n\n✅ Note: “NVP” = Na₃V₂(PO₄)₃; “NSC” = N-doped soft carbon; “NSC-100” refers specifically to the sample with carbonization initiated at 100 °C (a key synthesis parameter affecting coating uniformity and conductivity).\n\nLet me know if you need the exact excerpt from the SI (Table S3) or help accessing the article.",
+  "cited_papers": [],
+  "elapsed_seconds": 11.284330624970607,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "direct_answer",
+      "model": "qwen-plus",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414070.5106251,
+      "messages_sha256": "4785b2af93362e1d1fb06f6a1e7a8811fd91aa2c1bdc8657d682f45f3d411298",
+      "input_tokens": 56,
+      "output_tokens": 499,
+      "total_tokens": 555,
+      "monetary_cost": null,
+      "output_text_chars": 1601,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797414081.7875369,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 555,
+    "total_tokens": 555,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

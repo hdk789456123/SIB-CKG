@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Locate the paper titled “NASICON-type air-stable and all-climate cathode for sodium-ion batteries with low cost and high-power density”.\",\n    \"Identify the sample labeled NFPP-E.\",\n    \"Extract the reported capacity retention for NFPP-E under the conditions: 0.2C, voltage range 1.9–4.1 V, after 250 cycles.\",\n    \"Verify the value from figures or text describing cycling performance.\"\n  ],\n  \"retrieval_focus\": [\n    \"capacity retention\",\n    \"NFPP-E\",\n    \"0.2C cycling performance\",\n    \"1.9–4.1 V voltage window\",\n    \"250 cycles\",\n    \"cycling curves or figure captions\"\n  ],\n  \"expected_output_format\": \"answer\",\n  \"entities\": [\n    \"NASICON-type air-stable and all-climate cathode for sodium-ion batteries with low cost and high-power density\",\n    \"NFPP-E\",\n    \"sodium-ion batteries\",\n    \"capacity retention\",\n    \"0.2C\",\n    \"1.9 V\",\n    \"4.1 V\",\n    \"250 cycles\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 7658,
+      "prompt_tokens": 662,
+      "total_tokens": 8320,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 7365,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 292
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 662
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-2de7732c-da3f-9038-ab7b-f347b325d09f"
+  }
+}

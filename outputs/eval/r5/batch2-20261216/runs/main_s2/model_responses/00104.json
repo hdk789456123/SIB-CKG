@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Locate parsed literature evidence mentioning Na4MnIr(PO4)3 electrochemical performance.\",\n    \"Identify passages, tables, or figures reporting specific capacity at 0.1C.\",\n    \"Confirm the voltage window is 1.5-4.5 V.\",\n    \"Extract the reported specific capacity value and units.\",\n    \"Return the answer with traceable corpus evidence.\"\n  ],\n  \"retrieval_focus\": [\n    \"Na4MnIr(PO4)3\",\n    \"specific capacity\",\n    \"0.1C\",\n    \"1.5-4.5 V\",\n    \"electrochemical performance\",\n    \"charge-discharge capacity\",\n    \"source page/table/figure traceability\"\n  ],\n  \"expected_output_format\": \"answer\",\n  \"entities\": [\n    \"Na4MnIr(PO4)3\",\n    \"sodium-ion battery cathode\",\n    \"specific capacity\",\n    \"0.1C\",\n    \"1.5-4.5 V\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 1678,
+      "prompt_tokens": 424,
+      "total_tokens": 2102,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 1417,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 260
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 424
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-49388841-5ff4-9ee6-abe7-d4aad4cdb66b"
+  }
+}

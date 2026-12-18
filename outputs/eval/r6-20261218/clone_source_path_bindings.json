@@ -1,0 +1,551 @@
+{
+  "review_entry": "AI-R6-002",
+  "snapshot_sha256": "720c8d40ba9e4f07439e92b4545adbaaa4f616621915f532d027913d8b114b9a",
+  "reason": "validate_snapshot_selected_sources requires actual resolved original source_manifest identity, not only identical bytes; input-only links preserve the frozen contract without changing code, snapshot, or evidence",
+  "input_links": [
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261212-185907_r2_full_corpus_integrity_01",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261212-185907_r2_full_corpus_integrity_01",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261212-185907_r2_full_corpus_integrity_01",
+      "files_sha256": {
+        "manifest.json": "113a46e97b024aad9e8b036fabca5d741c8f231b4d5f5dd2a3cae739851e0ee2",
+        "materials.jsonl": "a67deae281291b46688ad349c26e33d489ac7881bf3561cbc74ac542630127b3",
+        "predictions.jsonl": "39acfbc89debd9ef5087fcc47e4de827d1cac51f1df123ce051a9767ce98308b",
+        "predictions_grounded.jsonl": "a8a5cbe4f7e2aebf2aabbe3c05df5c4eb1af6f64973969db53712fc2c04a5654"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261212-190948_r2_full_corpus_integrity_02",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261212-190948_r2_full_corpus_integrity_02",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261212-190948_r2_full_corpus_integrity_02",
+      "files_sha256": {
+        "manifest.json": "f46ccd57fafb5c27e15c0ff9a5a780828407c23cea7370d8fa428be11240a828",
+        "materials.jsonl": "50990f598c3b184c9b7992e7284d630680f279eca5e1b6bef643ab3286ddba67",
+        "predictions.jsonl": "4cf8687d6ba700ba1b43cf08760d84d8ae1de37e3f3ba21df2f89a948dfd2a66",
+        "predictions_grounded.jsonl": "f1e02af381af168400aff457d13a4de8d365fd128af2b25f743529585a0fd143"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261212-191048_r2_full_corpus_cached_integrity",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261212-191048_r2_full_corpus_cached_integrity",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261212-191048_r2_full_corpus_cached_integrity",
+      "files_sha256": {
+        "manifest.json": "61a55d74acdc6757322df9cb276dec2fdce9b7ae42907d91c1bf206c6251c2dc",
+        "materials.jsonl": "a1cc31f1804dae5cd6ee32c7719487cc74c27718ba15f1743c21220fb556b68e",
+        "predictions.jsonl": "2304ad2039b4e3195b83c131471e968363fbe359987afede17e469ae2f5672e7",
+        "predictions_grounded.jsonl": "423b87c775206883c289755da51e3f214ef9dad964972ac954f52b6b07e79245"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261212-193728_r2_full_corpus_timeout_repaired",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261212-193728_r2_full_corpus_timeout_repaired",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261212-193728_r2_full_corpus_timeout_repaired",
+      "files_sha256": {
+        "manifest.json": "e579137c566fd0a4e23dbe007b36e89ffc0897337287585888adb51bf9365dc9",
+        "materials.jsonl": "12756cf04add37818b6c16605195101e15290226fc0b515f43f1b9c49e5db7ba",
+        "predictions.jsonl": "5147e5bb57ca9ab1c73c5500858dfc38bc2e96de37aeac883071f9347d9f189f",
+        "predictions_grounded.jsonl": "371138a2eb509507995da39e50ae183168723d115f837d1c8673410104dbf7ee"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261212-193753_r2_full_corpus_integrity_04",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261212-193753_r2_full_corpus_integrity_04",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261212-193753_r2_full_corpus_integrity_04",
+      "files_sha256": {
+        "manifest.json": "60b22e17306dffa6add5055a9874d5c3d2260a8c1eaeaef267b0833950782da8",
+        "materials.jsonl": "65e96f50bfa32892e2616efe95f2d4ed4fcf6089e0774dee87bae66937f4bc55",
+        "predictions.jsonl": "2d6f5fb4d4eeb8da501581cc8341eddb0206bfb3997ae1ca418fa4b5a9f88010",
+        "predictions_grounded.jsonl": "22c41d05ba6110921053d2096e1afb801f3c0603498426457bcd4f4e8c0aa0d5"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261212-194523_r2_full_corpus_integrity_05",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261212-194523_r2_full_corpus_integrity_05",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261212-194523_r2_full_corpus_integrity_05",
+      "files_sha256": {
+        "manifest.json": "5ddacb4f64bcc9b953176b81ac190af177228fcd4b86793e86905210024f8c46",
+        "materials.jsonl": "39cd03da7805f71023c0cdce3b26d12a823c8eaa9fbe17f3a77166cf049dd91f",
+        "predictions.jsonl": "aa72c21fdad54a5adcbb4fea9d094ab76ea78025a907772fb13affcdd0312c4c",
+        "predictions_grounded.jsonl": "0a38a257bae84374fc37c47659de0c02e698b49e94e627b9064ca26a6d9a4f29"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261212-194841_r2_full_corpus_capacity_repair",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261212-194841_r2_full_corpus_capacity_repair",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261212-194841_r2_full_corpus_capacity_repair",
+      "files_sha256": {
+        "manifest.json": "de4ee9fec3e37c0e3ecab5d9632cab0ace7ead771acd2e3cb017707d22fb6dfe",
+        "materials.jsonl": "8398c0e52fb35f362da0e635c5893616618d00752dabdb5a4edc51f01bef2f5e",
+        "predictions.jsonl": "58f9b558d320c50e99fb40ea3e9283be907be86c0a4ca6a0933c7c2218791d65",
+        "predictions_grounded.jsonl": "0b0805c7bb4d8f06684be18cd51650a55621c662509d44e6473fe6ec2f68c840"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261212-195459_r2_full_corpus_integrity_06",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261212-195459_r2_full_corpus_integrity_06",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261212-195459_r2_full_corpus_integrity_06",
+      "files_sha256": {
+        "manifest.json": "8c983079642939dc6d34fa850b9463decefbf50f5bc1397de49a37c24a6189f7",
+        "materials.jsonl": "072c9565c540910aed709bc0a857e03173d925929b6be19257e7bf4f4cbf32f0",
+        "predictions.jsonl": "8346cb21ca2c7c0af5d655635948a2277d1b09750ae5bbad378c57f6a514e7ca",
+        "predictions_grounded.jsonl": "c0f48fc316ad879912cb9c9da560fcc70a2b9ef1e19260c046e371d7f1c4409d"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261212-195505_r2_full_corpus_capacity_repair_remaining",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261212-195505_r2_full_corpus_capacity_repair_remaining",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261212-195505_r2_full_corpus_capacity_repair_remaining",
+      "files_sha256": {
+        "manifest.json": "1adbd4196d16c3cd47c2b837918ffa7f311159203f1c475d046e472a29e67b79",
+        "materials.jsonl": "2bf3231cf1f8865b086d6dc0b43080c64c27bbb1e82122310006f36a6e68c86e",
+        "predictions.jsonl": "0b6a9bd6044445765556b07b54af5efa2a89e28152a508e4cd18836cb0b34039",
+        "predictions_grounded.jsonl": "fa67fec6d87503d96b195301bffba5f298192ecbc2e5dd664eaf3b3d2707290b"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261212-200733_r2_full_corpus_integrity_07",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261212-200733_r2_full_corpus_integrity_07",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261212-200733_r2_full_corpus_integrity_07",
+      "files_sha256": {
+        "manifest.json": "9bd6123d031184c842f42d594668be88657b922291a6d43043e82e6e4119ea1e",
+        "materials.jsonl": "5f9573d3fc463ff8304671b793ed9f3e2a621465d80ad6c9f38b3a9931121789",
+        "predictions.jsonl": "ff6ac1abdb63fec1416be47e7e21836fb48ceff31e991047ed88566553d8e666",
+        "predictions_grounded.jsonl": "51c21ba324a667a04d8c4caa4837d2f9094f6b5d2c88310a7af07bbf09f1344f"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261212-201925_r2_full_corpus_integrity_08",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261212-201925_r2_full_corpus_integrity_08",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261212-201925_r2_full_corpus_integrity_08",
+      "files_sha256": {
+        "manifest.json": "24daa5a62b9de47ade40392d52d27f1849b10fe333def73d4887974b1cb28cae",
+        "materials.jsonl": "0ecced46af2d0ea550bd2654336bc3c74f9a8a85f89b098b2beefb5c1497004e",
+        "predictions.jsonl": "471725871519334ebadd82e08696c072f2bc969d7e31c2c6b38235b33c6a7b63",
+        "predictions_grounded.jsonl": "3c0dd2268904dc2e429c2fb15e5ef0bd3926852261d0c14c4395d9b8e19c6bff"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261212-203233_r2_full_corpus_integrity_09",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261212-203233_r2_full_corpus_integrity_09",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261212-203233_r2_full_corpus_integrity_09",
+      "files_sha256": {
+        "manifest.json": "13e5f257fd28084b6a440094f0428579218b00c52ecb76184c7cdb185e85df02",
+        "materials.jsonl": "d7b926beb0e16dbc3b2d338ad628bb4b81094ae695cb6c2bf3e35e805e502575",
+        "predictions.jsonl": "8caa4decadd393c175b3590642809524205e485f0443c65224459696614bc572",
+        "predictions_grounded.jsonl": "8d32cbfb5751eeeef66072f21a39bac5d281685669ed557b1e6961b2f8910392"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261212-204344_r2_full_corpus_integrity_10",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261212-204344_r2_full_corpus_integrity_10",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261212-204344_r2_full_corpus_integrity_10",
+      "files_sha256": {
+        "manifest.json": "43521df95bfbc93e70d16c7714b58f7dfcadf3d2dc9e1030712f521ea9399fa5",
+        "materials.jsonl": "5033ae8e4cbea4f3d0ef7cb221a2a6ec3fa84c8e7e46b85403e20c694e6d0206",
+        "predictions.jsonl": "b45b9ba18ce806213dbd6cbd897d2e27e6c93fa499c312be727eadce656c9b0f",
+        "predictions_grounded.jsonl": "6ea8e9c0f6861c5561d8e482458730015eeb4c38fdcbc2bb08ede360e6543e72"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261212-205612_r2_full_corpus_integrity_11",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261212-205612_r2_full_corpus_integrity_11",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261212-205612_r2_full_corpus_integrity_11",
+      "files_sha256": {
+        "manifest.json": "03b041c27d8ab8f61b303dc5ae64fa0e46039701313d0e67c7c1400b4450a0b5",
+        "materials.jsonl": "e93522142d7eade9a0e9d89800e82a021c653b22712382d2112d1b0c2b5ed5ac",
+        "predictions.jsonl": "842299f75cb0a53da622b44001813270087068181cc631a3fe248f0ad43b388f",
+        "predictions_grounded.jsonl": "493f82da4773d88f44382394ba9f2b2aaa539a21d209f8c739d400a18e77182f"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261212-211013_r2_full_corpus_integrity_12",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261212-211013_r2_full_corpus_integrity_12",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261212-211013_r2_full_corpus_integrity_12",
+      "files_sha256": {
+        "manifest.json": "722960a17e7438ed01e9e5a7eb299abfaea9c17b443bed3356e4a6e7d404a0fa",
+        "materials.jsonl": "d03e01d13777bd2c40c55ac3bcf0ddb1ce2a6192f77248eb8975cf0f47a5b5dc",
+        "predictions.jsonl": "daeebe9413edfc144e5636dc58a8a5bded4ede4a1aa2f28de31522bbe7a8fe51",
+        "predictions_grounded.jsonl": "4bce4753063b480619bcfb4b580d64d2053e3c2c70654a17a91189db1e0aa178"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261212-212253_r2_full_corpus_integrity_13",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261212-212253_r2_full_corpus_integrity_13",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261212-212253_r2_full_corpus_integrity_13",
+      "files_sha256": {
+        "manifest.json": "0a2950446e4f2240f84d503ea01dde3a2996edd2d8a9e1c607d7d5d28e725b99",
+        "materials.jsonl": "a3a50e696cadb149cda53c2db25d761d151aff97de65c6190c34e3c6121611a4",
+        "predictions.jsonl": "4fe7b7721eb84eeaccbe633d7436eddf44e72b3f7be0ad8c3709a28e6555c350",
+        "predictions_grounded.jsonl": "e597d92d28a303a55e57932155433a4f994839d4927851e3b95845c59020f308"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261212-213430_r2_full_corpus_integrity_14",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261212-213430_r2_full_corpus_integrity_14",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261212-213430_r2_full_corpus_integrity_14",
+      "files_sha256": {
+        "manifest.json": "680265d914213160c397022ac264218ce25b07d77abaab4693baeb49e08def26",
+        "materials.jsonl": "f8b5a1a73e1d37c5c9b886f4b0808224208a0b8b5216aa61a5efcb055e0498f6",
+        "predictions.jsonl": "2f9fcb5752307a8a645cf1e518d15406abf92d90428f2d7f1ca3bddf50348ea3",
+        "predictions_grounded.jsonl": "594ba5248b87b6223dcd6c86d57fa06640baa53741dc61415c06beb52692ab5c"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261212-214811_r2_full_corpus_integrity_15",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261212-214811_r2_full_corpus_integrity_15",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261212-214811_r2_full_corpus_integrity_15",
+      "files_sha256": {
+        "manifest.json": "57d6fb085d79f76f804e58d74be275ee66fb3994e4582ee63422aca5efd267d7",
+        "materials.jsonl": "e913721342c3db901222151332c28cf094f52a7fba311d14c5d80fd53c6d53e2",
+        "predictions.jsonl": "2bcf014496560a44f6f7c15d85dcadb165d43fbaf9eaa0754e117181656ad689",
+        "predictions_grounded.jsonl": "8258ce1fe0eae0b812053eb1274f3c5b07f49464a277e712a5776125dba9f76b"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261212-220329_r2_full_corpus_integrity_16",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261212-220329_r2_full_corpus_integrity_16",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261212-220329_r2_full_corpus_integrity_16",
+      "files_sha256": {
+        "manifest.json": "b1a0eefee4a02233c0f8975a075f8a157cd42ffcd0fb5da0121ea1f9971cb886",
+        "materials.jsonl": "5b3a756721998629746c2bbd5288d5616ea3d624e5d236cbeb2f62d84e7c63ae",
+        "predictions.jsonl": "505a8ff8cc94c5a57ddef810f811e9d1a7fbb58f8ab21d84503b20d5118df8a1",
+        "predictions_grounded.jsonl": "c0eb30764931a635a8cedd2bdc46b72e4e39a1ba4460c6c778e989e641f8c862"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261212-221603_r2_full_corpus_integrity_17",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261212-221603_r2_full_corpus_integrity_17",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261212-221603_r2_full_corpus_integrity_17",
+      "files_sha256": {
+        "manifest.json": "b0cc5aaffa3753198d022d841e8e026bc6578bb40968c7593cb5dca4f2b7e554",
+        "materials.jsonl": "d6b8dffc415db0bfbaf89161c77baec23fba125fc62d82cdc65760c71958e7b5",
+        "predictions.jsonl": "45de9ed9586de3daead6f94ec915ec18d1f17b20ba43fe1fec0f8f07f470fd1c",
+        "predictions_grounded.jsonl": "9bc73a838502ff12716061bef541d8385868e4917d71b606fd1f5c8b9873bfbd"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261212-222842_r2_full_corpus_integrity_18",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261212-222842_r2_full_corpus_integrity_18",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261212-222842_r2_full_corpus_integrity_18",
+      "files_sha256": {
+        "manifest.json": "0dbd82e5bb5b09dfe2c7d5bab9617ce14c47f4b76b076957cb49d5e79053f80a",
+        "materials.jsonl": "c17d9a10abafcb74b69dd2bac58a0c1429352965583c813635d43bca45587178",
+        "predictions.jsonl": "92f2d40d0717cfc1c8f9b24471260edb7246fe798771a93149c408ce89d8ff85",
+        "predictions_grounded.jsonl": "35fd3ccb1cc141b6e4f4caeffffc5e37602d38f63a3cd77c5aa9dae757827679"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261212-224003_r2_full_corpus_integrity_19",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261212-224003_r2_full_corpus_integrity_19",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261212-224003_r2_full_corpus_integrity_19",
+      "files_sha256": {
+        "manifest.json": "e4c3fc7ac6373b943d99790a35014993742ea03e2f81b8b1fc337a65511dd37d",
+        "materials.jsonl": "d326ac42c8be0c6ecf92376ff584be5c02764e221e2b02788691539193904bc9",
+        "predictions.jsonl": "bac64c9dd7e60fd6a723e2cb52b93214d4f7c5f73d4d6e86062e567106c3c14c",
+        "predictions_grounded.jsonl": "7b9bbfdd6c48928df15e5e91844d5eb20ce414778f9f4b0c35aade488bbcafce"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261212-225145_r2_full_corpus_integrity_20",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261212-225145_r2_full_corpus_integrity_20",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261212-225145_r2_full_corpus_integrity_20",
+      "files_sha256": {
+        "manifest.json": "146f8651e2a2bea57ed0838b0784dc0730db9d110b48398a98695944e4887628",
+        "materials.jsonl": "ae0ed52b935ad27404e23b0a9e8a4dbf9f907ae33b1d69fb4ad58c0a917be847",
+        "predictions.jsonl": "662e880bf365902c0f03e65dce46b711b20b3b0a12eb5484369362e5ee36bfa6",
+        "predictions_grounded.jsonl": "1e21c4bbd2cd3d947ba65b5928e1649f12a7b91770f82874f8b10abd8680d6f2"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261212-230415_r2_full_corpus_integrity_21",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261212-230415_r2_full_corpus_integrity_21",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261212-230415_r2_full_corpus_integrity_21",
+      "files_sha256": {
+        "manifest.json": "ec893ef4bef28533eee0e7e1614b30dc068313a5558526ed89736c0dee6add2d",
+        "materials.jsonl": "0e27418ae53a8bc78bba1b6f0d7e9fd89b65b6eb7deb67e91b35147bc3a5c08f",
+        "predictions.jsonl": "dbfda52f1d75cbd74921d58558c32906176d61ad543db1601bac2d5dce549be4",
+        "predictions_grounded.jsonl": "f46365a53f77cb428d4387aa8fceab83b337626786731239f547f002ebb09a78"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261212-231636_r2_full_corpus_integrity_22",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261212-231636_r2_full_corpus_integrity_22",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261212-231636_r2_full_corpus_integrity_22",
+      "files_sha256": {
+        "manifest.json": "8e2054edc1f75341c28ef56af81954e1f992809dbf8d22bbcef49eb195e0fa5c",
+        "materials.jsonl": "2b6ba1b5f6aeb6d3e919e04579f30ffe540536c4a4a227c11a91ee03c59ba9ef",
+        "predictions.jsonl": "21a593e05e28bcb0b546e974d04ff4c002f6e2efb3034ea866f4c69692e3e5c6",
+        "predictions_grounded.jsonl": "b9f615f21758693988c86d6528e666ade3b2335e3eba04912282734115e0840b"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261212-233003_r2_full_corpus_integrity_23",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261212-233003_r2_full_corpus_integrity_23",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261212-233003_r2_full_corpus_integrity_23",
+      "files_sha256": {
+        "manifest.json": "fb68de8c5b229abff1d78e3576498276488168591a8d694e938fe0b8a439f914",
+        "materials.jsonl": "09f0012c343982f7a1040b125aa963643f68c7ad74c3e17a0c1722f73e7d8331",
+        "predictions.jsonl": "5adcbbee485d3cfdceae13c8fcbfdecab852e009fc6e9c61683fd1e0cc91ec9d",
+        "predictions_grounded.jsonl": "2e06d4c88bb641ffe845ace23a3e56183ba3c810f51177bb731948313c44fb54"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261212-234301_r2_full_corpus_integrity_24",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261212-234301_r2_full_corpus_integrity_24",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261212-234301_r2_full_corpus_integrity_24",
+      "files_sha256": {
+        "manifest.json": "e47a2817688ce214fb908b4c4210e7e1e841631cb9c65be825e12c213c0c8b91",
+        "materials.jsonl": "4359fdc1d537c56240cb56dee22032f77197a52694c982668c403eaea7bf17fe",
+        "predictions.jsonl": "dd4fcea11e04af85e5fb4611be379c1f29ceb7c3889bc233522bd0753512a8d6",
+        "predictions_grounded.jsonl": "a8e3c00aeca9055169c752f61c11561d10444044911d6b864624af14fcbd4831"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261212-235510_r2_full_corpus_integrity_25",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261212-235510_r2_full_corpus_integrity_25",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261212-235510_r2_full_corpus_integrity_25",
+      "files_sha256": {
+        "manifest.json": "1970a112e2d5eb6a125b4355276396fc909772ba3a3186c5f1da20704423b610",
+        "materials.jsonl": "1c9d30cd1e32961220d8045e62e4e84776672790ba3639437203fd58b930a8cd",
+        "predictions.jsonl": "f74fb7890acfda37fd1fe0b59fcdeef20f7def0fe5438ed2c6d37a5af5c69e7a",
+        "predictions_grounded.jsonl": "21245760b88146a615e387e2acb361047bb7c3255fccefdba93ee5b6ae04d392"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261213-000608_r2_full_corpus_integrity_26",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261213-000608_r2_full_corpus_integrity_26",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261213-000608_r2_full_corpus_integrity_26",
+      "files_sha256": {
+        "manifest.json": "33ca66de1d25639de83aaa106e57024f576c8cd3a8da55b4389de3753da58420",
+        "materials.jsonl": "5edd5cdd565b232f7ea5e3f26f4fc0eefacdb0f07adcc055f3262f2650b32215",
+        "predictions.jsonl": "a21793cfec3c88b5844cb638b83b099a768e3fd8c8e2e87c17e56feef6228259",
+        "predictions_grounded.jsonl": "da2f72daa64e59482576731fbe9bcb739721528ec1b491acab29092c962aadb4"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261213-001753_r2_full_corpus_integrity_27",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261213-001753_r2_full_corpus_integrity_27",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261213-001753_r2_full_corpus_integrity_27",
+      "files_sha256": {
+        "manifest.json": "8083d137e3ccd7f746526b44a4eac21cb0e19e060bd57eda95813f1fc1b0afb3",
+        "materials.jsonl": "89a4fd04ae0f0b0ada5464da31a972526be0a570b1d41c13195311a6d8b7922e",
+        "predictions.jsonl": "60bbe1335e6565ea85e0b7ee7bdef31d295ee7ac8f52163711e42d4aa6234790",
+        "predictions_grounded.jsonl": "c57e6aefd7412cf58cfd1727000dd6b27b323ea71b115c7253225c9b28c02a53"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261213-003205_r2_full_corpus_integrity_28",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261213-003205_r2_full_corpus_integrity_28",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261213-003205_r2_full_corpus_integrity_28",
+      "files_sha256": {
+        "manifest.json": "cb8c8dfffec05625d2d12be1f63365bd48248d29ed5abf7617fb536ed0015ebb",
+        "materials.jsonl": "b2bed7cfc6c2525d805c3540b8be05eab8550d8b64c47993755b05e0253e27ee",
+        "predictions.jsonl": "bd1b66875b2260a3b485bd9657897df246928d0a4b988745cc138142d6c92b2e",
+        "predictions_grounded.jsonl": "2b6c9ca84823e5c429b30f33072ee29214a98a96d412988d09e97701a0bce3ec"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261213-004431_r2_full_corpus_integrity_29",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261213-004431_r2_full_corpus_integrity_29",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261213-004431_r2_full_corpus_integrity_29",
+      "files_sha256": {
+        "manifest.json": "a6fc7b1ea4da0c17ea5c3a70118dd443bd8e4055bb5918dc8b0ac2493fa48772",
+        "materials.jsonl": "75111f791d69f6523c60e4635f71917333155c64b5fd577624918646e983f1a2",
+        "predictions.jsonl": "0ab1df25fc20fdf131dc3e4b4885dafaef858422b3a2cfc28b1a41dc81e23071",
+        "predictions_grounded.jsonl": "dc042a5737d17b7f883cbbb3e9bab6f470d0cc071916cca2abc1668640e3e0ba"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261213-005500_r2_full_corpus_integrity_30",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261213-005500_r2_full_corpus_integrity_30",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261213-005500_r2_full_corpus_integrity_30",
+      "files_sha256": {
+        "manifest.json": "6d950fc3445cd0a80b0f6d0ad7aa2a418e8612c112aaa38a429fbdde5cc81c63",
+        "materials.jsonl": "cccdc02c460b9256b3655fbe12197cc81ecd79e0282bd60766416375b5efe22b",
+        "predictions.jsonl": "bc1d8dedb3e3dd8f4d12b55be90b9779757373d40c8a23a82f14d114e922ec7e",
+        "predictions_grounded.jsonl": "4f57dfca7b689f80ce209f2295bd12f2783120fb4ac004676cd9a5865bad17d5"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261213-010727_r2_full_corpus_integrity_31",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261213-010727_r2_full_corpus_integrity_31",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261213-010727_r2_full_corpus_integrity_31",
+      "files_sha256": {
+        "manifest.json": "d0b053e663917df812df83e0a54405086250f1389719b15c9e5d70bb8779bfeb",
+        "materials.jsonl": "8bf4c511c7f4eb27d7c2de1ae94171ae06e243ac4782213d6de64ffc0c83db44",
+        "predictions.jsonl": "1e9e1a36b44babf85bcc2ceb9322de2e6b7c6da4e88427b8d3937592e3cdc980",
+        "predictions_grounded.jsonl": "d7f4d30de1ab128252fa306b166887fce60cc7376f9530db4f8cbf8f757f697a"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261213-012106_r2_full_corpus_integrity_32",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261213-012106_r2_full_corpus_integrity_32",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261213-012106_r2_full_corpus_integrity_32",
+      "files_sha256": {
+        "manifest.json": "9b4bf88187caa1fd68cbd5f397f99325b65e8cfeef4ea6563e76326b8c20c10a",
+        "materials.jsonl": "edc84ccc45780a24a22f42d3f644f81c509d5dca9850dc47344dc911b4e4c4a0",
+        "predictions.jsonl": "be36443d2e08b74052999b33016bdcd8661f1f590ab651d88687c155255a69eb",
+        "predictions_grounded.jsonl": "c41cf25f477a010fd491d5b33dde20639aebb4d9690dbbabe0b40bceeae33e06"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261213-013504_r2_full_corpus_integrity_33",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261213-013504_r2_full_corpus_integrity_33",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261213-013504_r2_full_corpus_integrity_33",
+      "files_sha256": {
+        "manifest.json": "56cc911ee00ffcfc6c82aabd0fd6fc36258ca561e36eb87544114089664cd30d",
+        "materials.jsonl": "d1239012982bc41a98362f7f346d1ae74672805ddf025e38063d845ab7b44a63",
+        "predictions.jsonl": "c0c695ce8b56edda9d27531a5e5c2e9ed7f8cf35ff180ce77a7a84bfea96ea4a",
+        "predictions_grounded.jsonl": "5e97436f1f54a7949b156d160566a42a50e43cb34e1831e1af975f42b67de31f"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261213-014608_r2_full_corpus_integrity_34",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261213-014608_r2_full_corpus_integrity_34",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261213-014608_r2_full_corpus_integrity_34",
+      "files_sha256": {
+        "manifest.json": "89beab59b1b3ec929043fd43e41dc62fac210aeda9929c22c38ea226bb317f89",
+        "materials.jsonl": "cbdc6b034ddc05097359b0ee1d495c992ad921f74ed237e8d5480dfca4ed3f66",
+        "predictions.jsonl": "f60560330c1b100eea1d347d2db03d2cd303bf34316428eac9b3baafb9fa42d7",
+        "predictions_grounded.jsonl": "16e99a8e6d7eb4d1f9db754e7f4df52955d98377f722550f28dc77595ad71506"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261213-015715_r2_full_corpus_integrity_35",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261213-015715_r2_full_corpus_integrity_35",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261213-015715_r2_full_corpus_integrity_35",
+      "files_sha256": {
+        "manifest.json": "567dc53173654e800947de0a92b6d46fb272569829e9231523b10830dabf15bb",
+        "materials.jsonl": "1bf7ad97759f49ad258128e5202109edf09d87489044ab354a2e4672ecb511f7",
+        "predictions.jsonl": "a10c6202537fbbebc368dcf72ba71460691901ee1552d3e4b0bdb918d3f82bdb",
+        "predictions_grounded.jsonl": "3c8353ad43101722de9146daa120b99ae68a4fe939e4e1ace9ca0be424ade952"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261213-021222_r2_full_corpus_integrity_36",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261213-021222_r2_full_corpus_integrity_36",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261213-021222_r2_full_corpus_integrity_36",
+      "files_sha256": {
+        "manifest.json": "336fbfebe06eb158434bb2bab942b203007354d3e077e47ac7d53093c8ee2e5b",
+        "materials.jsonl": "c1bec8c988f777834562ebe1a32b11f3fe5ed6d4308d583bc84672d94402cc80",
+        "predictions.jsonl": "6d4532d0d3bbd000ca39933a373165294b9e5c84ae3c17f47ac415101c499123",
+        "predictions_grounded.jsonl": "f7bc18dd0d84ea054c6b24d67c9e99d4aaaf7195fbe78e4be641e9e6f028a2db"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261213-022557_r2_full_corpus_integrity_37",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261213-022557_r2_full_corpus_integrity_37",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261213-022557_r2_full_corpus_integrity_37",
+      "files_sha256": {
+        "manifest.json": "5c0b18e4653216c9395aad9184b4690a731cbb4b9beec529b6b344954f5ab54c",
+        "materials.jsonl": "09478011fdd6af51df0b92db4f3adc2cca5561f4311761a6ce34040458ccfe7f",
+        "predictions.jsonl": "cdd74139ec1523c57ffe7fd4c2b12c4f03a4bc65ea8b14f207fa87383fb1b6e0",
+        "predictions_grounded.jsonl": "9f449b26762d3d2b125c68c2e4942ff5109c6fb60a68bd9fa846e942ab83959c"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261213-023919_r2_full_corpus_integrity_38",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261213-023919_r2_full_corpus_integrity_38",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261213-023919_r2_full_corpus_integrity_38",
+      "files_sha256": {
+        "manifest.json": "d8c90c369aff9fef99823389f19fa444113240b5723424ade42812aa2d7c11b4",
+        "materials.jsonl": "eac846183f0a5413f861f7ac9a173802856bd65d125c466d01863aa20b8dd6bd",
+        "predictions.jsonl": "c31ca863ed6b91c94a67a819dc55165db87ebc18022908846ab1437e9d140dd6",
+        "predictions_grounded.jsonl": "3e73a5f0c35f38bea4f3fa5b49792859f1cc42d6b1f7a65c1744de45795d93f9"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261213-024914_r2_full_corpus_integrity_39",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261213-024914_r2_full_corpus_integrity_39",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261213-024914_r2_full_corpus_integrity_39",
+      "files_sha256": {
+        "manifest.json": "214ea208b57fa6f625e67f89b6224c4c3fcc8db141494d7fd06d43fbb5462cd7",
+        "materials.jsonl": "ab616508df35195f4420ed69cb226eab2cfa066500c1bc57a75b6c1b1485e449",
+        "predictions.jsonl": "c0999982017369cc5acc03fde00a757b772b8bb22c088aff058d0543cfab500d",
+        "predictions_grounded.jsonl": "aeaa13074eafdccd6942778154ac6b271d0eded9a6240a6b74818f6508555d28"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261213-024944_r2_full_corpus_p0543_smallbatch_once",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261213-024944_r2_full_corpus_p0543_smallbatch_once",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261213-024944_r2_full_corpus_p0543_smallbatch_once",
+      "files_sha256": {
+        "manifest.json": "8db0f1ccbadc5a15dd04d37c6644e9e2c65faa1417e9ceb3718a50bb2dcc15c4",
+        "materials.jsonl": "d8952364bf59b958bdb1503c511d288637c34eac9eb51bc22423d0d12778b0bb",
+        "predictions.jsonl": "59779d0faf39bb2093a6e886eb71874982b078c6dd710d301888b757a2ac6158",
+        "predictions_grounded.jsonl": "59779d0faf39bb2093a6e886eb71874982b078c6dd710d301888b757a2ac6158"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261213-030210_r2_full_corpus_integrity_40",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261213-030210_r2_full_corpus_integrity_40",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261213-030210_r2_full_corpus_integrity_40",
+      "files_sha256": {
+        "manifest.json": "993a6dbeaff4f7bf8ca3d5c77ff89e89d3b62856fbc79f1da1e58573aa1ca23d",
+        "materials.jsonl": "474d5053ef38c9fc1782c1309f7faf71b5489c4d17c6ab1a46b885f790dc7265",
+        "predictions.jsonl": "4c70dc9fa14732075333720d2de85d9853b73685b239723bb9d40bb18b7e98f9",
+        "predictions_grounded.jsonl": "3c378a5c714da0386e979fbab357dcd96065b03c9b07ef9b37020fd53fd033d1"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261213-031420_r2_full_corpus_integrity_41",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261213-031420_r2_full_corpus_integrity_41",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261213-031420_r2_full_corpus_integrity_41",
+      "files_sha256": {
+        "manifest.json": "cdbcbb360e393c2c35a0cea56dfbbe57ae63e0a15dd8899e82913d5048137b1f",
+        "materials.jsonl": "b8568f4915304ce3b3481a27f194266cc30dc2be50237e613cbccec1ea663ce4",
+        "predictions.jsonl": "a0b1be51c05f09323468fcfabc95376b9efaa94a62abf0d24cd4c2cbb9fd7e8d",
+        "predictions_grounded.jsonl": "0bd4270030717a8089cf73d61b05a257d860b1ad8964de5e970882120dd26940"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261213-032530_r2_full_corpus_integrity_42",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261213-032530_r2_full_corpus_integrity_42",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261213-032530_r2_full_corpus_integrity_42",
+      "files_sha256": {
+        "manifest.json": "e561c2dce07d069f98418947771d049aa7fbf064bb06a96e0360fedb4ddd8214",
+        "materials.jsonl": "53d1e81bbddc7b4f4f747682e177a6f2ab39c473a20c951d8846a27a6c99f6a9",
+        "predictions.jsonl": "d6b37e2d0751f3db62b78d53b6ba412fcc4fdcdc0da820e991b97164ae817db5",
+        "predictions_grounded.jsonl": "327656ccaf46059ac6bb656d099d02fbaf4630e892fd9afd67c460a51c40df0d"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261213-033829_r2_full_corpus_integrity_43",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261213-033829_r2_full_corpus_integrity_43",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261213-033829_r2_full_corpus_integrity_43",
+      "files_sha256": {
+        "manifest.json": "59b90f9cb552eaa0ff6c4188289c18a1d9518b07c3fd2ab13e0262fda7e4ae73",
+        "materials.jsonl": "33dc583edd2d5687509cdda923c8e76a813c3bfb18b3d7b62e399c6f81295822",
+        "predictions.jsonl": "8e115552122c57c52d5a3c597e7587c26f6c8aecde5961ce9aedfe23295cac23",
+        "predictions_grounded.jsonl": "79423d2d9ebbdb6cd5939edf597e38aabfbd512f5e9904be0f383e74e0029be1"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261213-034750_r2_full_corpus_integrity_44",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261213-034750_r2_full_corpus_integrity_44",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261213-034750_r2_full_corpus_integrity_44",
+      "files_sha256": {
+        "manifest.json": "e91b7b6646dcc3eebaadbedebf7107f6851fd8e16b19125e6eae8ce46d6148cc",
+        "materials.jsonl": "264b1401217e44ad8307d997d88b260a13df745ee01ae5f2ae3e9042a4cbd91d",
+        "predictions.jsonl": "07d6ec9349799f8bc1ffae7f090a4674388e5852b920dde9f55463eb0bfbf9c7",
+        "predictions_grounded.jsonl": "8ef9a9ef20bb01814cbfa0f7cfef3069a3be70e5d9cd92b676e938f693ddb2c8"
+      }
+    },
+    {
+      "clone_input": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/runs/20261213-035935_r2_full_corpus_integrity_45",
+      "resolves_to": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/runs/20261213-035935_r2_full_corpus_integrity_45",
+      "preserved_clone_copy": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-frozen-input-clones/20261213-035935_r2_full_corpus_integrity_45",
+      "files_sha256": {
+        "manifest.json": "41dac8f95d0cc0f19c750844ccad7d358e0b97529e4fecb37fc133877d650c2a",
+        "materials.jsonl": "5139b2c9c5dcc9e541ceacfab38e34004db6f4225ff822bb38a85bf294991fe4",
+        "predictions.jsonl": "d3e433336e5505d8f6dff5fe936c327f2e5486df3c4eba3a0dd6247e098eab7c",
+        "predictions_grounded.jsonl": "c3307c5a555d50848b85b7639ebd191e634202913d8c5351404699d9df8c403b"
+      }
+    }
+  ],
+  "link_count": 49,
+  "original_writes_allowed": false,
+  "original_input_bytes_changed": 0,
+  "production_code_changed": 0,
+  "clone_source_copy_retained": true
+}

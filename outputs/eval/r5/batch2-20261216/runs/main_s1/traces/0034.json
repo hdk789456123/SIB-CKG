@@ -1,0 +1,111 @@
+{
+  "question_sha256": "4cf0c6763b1817c4f6d76a03de3cefe3d88a844263110e45e04c5390dead0975",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "e16eed3eabbf020a647b4269c385c8373626f38049f2273d511916ce93388c50",
+      "total_tokens": 2002,
+      "status": "returned",
+      "raw_response_not_yet_scored": "I cannot answer this question. The only excerpt from the cited paper [E1] contains just its title, with no electrochemical data, and none of the other excerpts report a capacity retention value for a CoHCF sample at 25 °C. Without supporting evidence, I cannot establish the requested record."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "4cf0c6763b1817c4f6d76a03de3cefe3d88a844263110e45e04c5390dead0975",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:1cd383d3de898f2ccbf2907acd840dd7eeeeb9aafdffef53343c7e75bd0df2b9",
+          "paper_id": "P083",
+          "page": 1,
+          "text_sha256": "216b01b433f8949f4daf791a875d4294c6abba9b61f90044d13a5887b2fc1263",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:12bddb66f3bebf1f1ac49fd2eeb9eb05b01a539b39e6a63bfa1cecd8e125b02e",
+          "paper_id": "P0918",
+          "page": 6,
+          "text_sha256": "a5ed1d3ecc58d6453f882df2088d97b6f46070bb58ab7327205ecf9711de849d",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:1894f770e635c9540edf7ce2fa4544985e5e0479b301a48c14f58a7512a43e28",
+          "paper_id": "P0593",
+          "page": 6,
+          "text_sha256": "2ec450d322e1e00b0ad55b7454523c8fbe0d5002e8b8ccbefbcfe725ab4d06d4",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:6314f17e45d8f1e89e9e778625ae03da93403bc77cbd19550718e3a81f33ba47",
+          "paper_id": "P2030",
+          "page": 1,
+          "text_sha256": "3794866cf24b5fb03103155fa85171366760485627e23f186cbc464146d859db",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:9a5bee8a450b00d80523d8b03eb0e238de4d434886872bbcdd9ab8f782d90744",
+          "paper_id": "P1351",
+          "page": 8,
+          "text_sha256": "02014cd1aafd01020dced7aa41fd9d6aca5122aa5d843ee09d852256e303a098",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:1b0039b7111daeb533bbd7b2a43c473b31219adbb765b8e8d4a84d627115c09d",
+          "paper_id": "P1641",
+          "page": 7,
+          "text_sha256": "76d922ac9424d269d41208f4224f1f2f0838d9a3a9cce51cbdcb291601ec90ef",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "7eb90465752821297f68aecd0163ec1f8e6e80c1a0bcf6db53c567f0cc1a6bff",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 2002,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "I cannot answer this question. The only excerpt from the cited paper [E1] contains just its title, with no electrochemical data, and none of the other excerpts report a capacity retention value for a CoHCF sample at 25 °C. Without supporting evidence, I cannot establish the requested record.",
+  "cited_papers": [
+    "P083"
+  ],
+  "elapsed_seconds": 5.71429158304818,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414514.007125,
+      "messages_sha256": "5f0a6e7438f7d2fe490a6f4710b1b49ffbe880c542c57d21034f2b8ad2ca652d",
+      "input_tokens": 1871,
+      "output_tokens": 131,
+      "total_tokens": 2002,
+      "monetary_cost": null,
+      "output_text_chars": 292,
+      "finish_reason": "stop",
+      "reasoning_tokens": 66,
+      "error_chain_types": [],
+      "finished_unix": 1797414516.924772,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 2002,
+    "total_tokens": 2002,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

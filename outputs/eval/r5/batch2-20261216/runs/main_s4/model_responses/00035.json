@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Locate paper 'P2-type Na0.6Mg0.2Cu0.1Mn0.7O2...'\",\n    \"Find capacity vs cycle number plot for NMMO\",\n    \"Extract value at 50 cycles, 0.2C, 1.5-4.4V\"\n  ],\n  \"retrieval_focus\": [\n    \"Figure: Capacity retention or cycling performance\",\n    \"Text: Specific capacity values at 0.2C\",\n    \"Experimental section: Voltage window and C-rate\"\n  ],\n  \"expected_output_format\": \"json_record\",\n  \"entities\": [\n    \"Na0.6Mg0.2Cu0.1Mn0.7O2\",\n    \"NMMO\",\n    \"Sodium-ion battery cathode\",\n    \"Specific capacity\",\n    \"Cycling stability\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 221,
+      "prompt_tokens": 563,
+      "total_tokens": 784,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 221
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 563
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-bc78ddac-6fe5-95d6-b60d-41d5204f1459"
+  }
+}

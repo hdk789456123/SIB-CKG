@@ -1,0 +1,35 @@
+{
+  "generations": [
+    [
+      {
+        "text": "**I cannot answer this question from the retrieved excerpts.**\n\nThe excerpts do not report an absolute specific capacity (in mAh g⁻¹) for C‑FeHCF at either 0.1 C or 50 C, so the absolute difference between those two measurements cannot be computed.\n\nWhat the excerpts do provide:\n- A discharge capacity of 122.6 mAh g⁻¹ with 87.3% capacity retention **at 10 C over 1000 cycles** — a different rate and a cycling measurement, not the 0.1 C or 50 C rate values requested [E5][E6].\n- At 50 C, a **capacity retention of 63.5% relative to 0.1 C** [E6] (the abstract elsewhere states ca. 68.5% capacity retention at 50 C [E2]). These are relative percentages, not absolute capacities, and the 0.1 C reference capacity itself is not given.\n\nBecause a percentage retention cannot be converted into an absolute capacity difference without the missing 0.1 C baseline value, the requested numerical difference is unsupported by the available evidence.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 357,
+      "prompt_tokens": 1527,
+      "total_tokens": 1884,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 104,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 1527
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen4-max",
+    "system_fingerprint": null,
+    "id": "chatcmpl-57a4fd93-cb6c-9946-a7a5-2781b3b60a70"
+  }
+}

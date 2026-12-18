@@ -1,0 +1,112 @@
+{
+  "question_sha256": "474387b3a01516dd4c64e7d2fe60e6d175a0a2704484ced9d9f41df1a50798a0",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "2582cf2107932122b79b26d1ea07f5c6637992d4ef23c0e8021422904cb0714b",
+      "total_tokens": 2073,
+      "status": "returned",
+      "raw_response_not_yet_scored": "I cannot answer this question. None of the retrieved excerpts [E1]–[E6] concern the paper “Multivalent Cation Incorporated into Manganese‐Iron Based NASICON Cathodes for High Voltage Sodium‐Ion Batteries” or report any energy density for a sample labeled NMFPP at 1 C, 1.7–4.3 V, and 25 °C. The available evidence is insufficient to establish the requested record."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "474387b3a01516dd4c64e7d2fe60e6d175a0a2704484ced9d9f41df1a50798a0",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:12bddb66f3bebf1f1ac49fd2eeb9eb05b01a539b39e6a63bfa1cecd8e125b02e",
+          "paper_id": "P0918",
+          "page": 6,
+          "text_sha256": "a5ed1d3ecc58d6453f882df2088d97b6f46070bb58ab7327205ecf9711de849d",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:8ad35ca6a3e74eb63161aa08332c8469f83cdec981ff3e2f82b3d693704893e3",
+          "paper_id": "P1582",
+          "page": 7,
+          "text_sha256": "e72c011695fa7ce968a24fffa345ab9bc0c404743cb7c10527ccdd2356471717",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:a2d96250646c731b207e6aca0f8eaf3f0cc6cb0332030a1d1803b7820a67b2d6",
+          "paper_id": "P1710",
+          "page": 7,
+          "text_sha256": "ba3e8912acf2be25e73b5d028066242c804828c24bcbc4ec371d5aecf53e8a27",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:6314f17e45d8f1e89e9e778625ae03da93403bc77cbd19550718e3a81f33ba47",
+          "paper_id": "P2030",
+          "page": 1,
+          "text_sha256": "3794866cf24b5fb03103155fa85171366760485627e23f186cbc464146d859db",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:d9fd33288b6b1cdf9e0caa4804ba4ea1deda80bc93a2636714a7ecc2e0388345",
+          "paper_id": "P0924",
+          "page": 6,
+          "text_sha256": "751d5d59b71db9e7894b24ccf826c78527fdd30f523e8f9d775ed84f0a565e2b",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:b23106729ba5cae2ce43aef452f9a977b177ff2053544fa499c07fa3def5c2a6",
+          "paper_id": "P0593",
+          "page": 6,
+          "text_sha256": "90480ee8e523a8adc4b0349724bd6e54dd790957859736faf6a8e5a7922f07c3",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "894c16a9c1a8eeecd8039da4981f17ca453eaed8dd7c4d86325797f1c13ea677",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 2073,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "I cannot answer this question. None of the retrieved excerpts [E1]–[E6] concern the paper “Multivalent Cation Incorporated into Manganese‐Iron Based NASICON Cathodes for High Voltage Sodium‐Ion Batteries” or report any energy density for a sample labeled NMFPP at 1 C, 1.7–4.3 V, and 25 °C. The available evidence is insufficient to establish the requested record.",
+  "cited_papers": [
+    "P0918",
+    "P0593"
+  ],
+  "elapsed_seconds": 6.014653833000921,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414562.4022841,
+      "messages_sha256": "d069f05bad99b4136d9897e752b2c5d703c42846f0cec23f5b28fff5d22ab1a2",
+      "input_tokens": 1965,
+      "output_tokens": 108,
+      "total_tokens": 2073,
+      "monetary_cost": null,
+      "output_text_chars": 364,
+      "finish_reason": "stop",
+      "reasoning_tokens": 13,
+      "error_chain_types": [],
+      "finished_unix": 1797414564.730701,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 2073,
+    "total_tokens": 2073,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer\n\n**Absolute difference = 12 mAh g⁻¹** (117 − 105).\n\n## Material and family\n- **Cathode family:** NASICON-type sodium vanadium oxy-fluorophosphate (Na-rich, Ni-substituted).\n- **Formula:** Na₃.₂Ni₀.₂V₁.₈(PO₄)₂F₂O.\n\n## Reported measurements (same rate-capability sweep, 2.5–4.5 V vs Na⁺/Na, Na half-cell, room temperature)\n\n| Condition | Reported discharge specific capacity |\n|---|---|\n| 0.1C (C/10), 2.5–4.5 V | 117 mAh g⁻¹ |\n| 5C, 2.5–4.5 V | 105 mAh g⁻¹ |\n| **Absolute difference** | **12 mAh g⁻¹** |\n\nSource text: \"the cell was cycled between 2.5 and 4.5 V versus Na⁺/Na while increasing the C rate from C/10 to 5C … delivered the discharge capacities of 117, 117, 116, 113, 110, and 105 mAh g⁻¹ at the rates of C/10, C/5, C/3, 1C, 2C, and 5C, respectively\" (p. 4, Figure 2d) [[paper:P064]].\n\n## Comparison note\nThis is a descriptive comparison of two reported data points within one sequential rate-capability test; the 12 mAh g⁻¹ gap (≈10.3% of the 0.1C value) is stated as reported, and no causal effect of C-rate is inferred here. Both points come from the same cell/sweep, so they are not independent replicates.\n\n## Evidence trace\n- Text: [[paper:P064]], p. 4, Figure 2d rate-capability paragraph (DOI: 10.1002/advs.202301091).\n- Graph records: `Measurement:source:282b15382dda…` (source_line 5006; specific_capacity = 117.0 mAh/g; c_rate = 0.1; 2.5–4.5 V) and the 5C record (specific_capacity = 105.0 mAh/g; c_rate = 5.0; 2.5–4.5 V), both from evidence_id `Evidence:P064:d35d6cd4fef65df1`, sample_key `0eb7a64f6883280c4379a85d`; claim_support = not_assessed [[paper:P064]].\n- Arithmetic: |117 − 105| = 12 mAh g⁻¹ (derived from the two cited values; no aggregate marker supplied).",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

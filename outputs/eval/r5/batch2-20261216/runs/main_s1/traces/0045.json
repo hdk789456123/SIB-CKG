@@ -1,0 +1,111 @@
+{
+  "question_sha256": "e332d0f850dd93cdbeb8e6b2e3c6a1deeeced522e858a4f15f19294bda5ea3c8",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "0f282d078748101240457797f34090fb1aa30c05882981d136756389b883341f",
+      "total_tokens": 1864,
+      "status": "returned",
+      "raw_response_not_yet_scored": "I cannot answer this question from the provided excerpts.\n\nThe excerpts do not report either of the two required measurements for C‑FeHCF:\n\n- No specific capacity value is given for a measurement at 0.1 C in the 2–4 V window after 1 cycle.\n- No specific capacity value is given for a measurement at 10 C after 1 cycle. The only 10 C figure provided is a discharge capacity of 122.6 mAh g⁻¹ with 87.3% capacity retention at 10 C **over 1000 cycles** [E6], which is a different measurement condition (and [E2] likewise reports only the ~87.3% retention over 1000 cycles at 10 C).\n\nOther capacity figures in the excerpts refer to different conditions as well (e.g., 101.8 mAh g⁻¹ after 400 cycles with 83.0% retention [E4]), so they cannot substitute for the requested first-cycle values. Without both reported numbers, the absolute difference cannot be computed without inventing data."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "e332d0f850dd93cdbeb8e6b2e3c6a1deeeced522e858a4f15f19294bda5ea3c8",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:881440627b7d6bee5e6068fa5268332391307b53ae496de6e5eba5cb33f632db",
+          "paper_id": "P099",
+          "page": 1,
+          "text_sha256": "dd0ad07a9085501822b0ec35eaaaa74f4fb379454b01c48463804944ab90bd75",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:12669033c8051dd25bb9cf3cc08bd27910d6a850748137ca6eec874aff3e037a",
+          "paper_id": "P099",
+          "page": 1,
+          "text_sha256": "06e817e9fa69c236d4affdcb521277c170a9002c06f24424a22db90dec40cc3d",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:b8cf46195295e3408b8f0f09666ffb0c5832b53dd8eaec3c83222dc13275c7e5",
+          "paper_id": "P099",
+          "page": 2,
+          "text_sha256": "54859314515f9b7555ac45e546fc3a460a2ab3beb6c5383f7ed9e8f842111405",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:f1c8a9f8056c331d1857cd3f307caa5069a67e23f4366c49e44fdc32e9f0c549",
+          "paper_id": "P099",
+          "page": 4,
+          "text_sha256": "cda3ee032123a51db09bd018a67338bda706c73b0e931ea62b1501efe954ce68",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:0b2dad25787ffb0054e01cb412f636d6705cce01134dfea24eb58142f9d21fc6",
+          "paper_id": "P099",
+          "page": 11,
+          "text_sha256": "44568448a7eaebe14ad638476b244f9d4dc36f8a2f9e3b2bad02af4f63841b90",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:d5448927493f249d1ebff6747e80c1495f0105b20013150fc419e480854921d4",
+          "paper_id": "P099",
+          "page": 10,
+          "text_sha256": "43d4077229c80f64338dacb074977565eae0ad2d6e05874170a1dbe1198f70f7",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "1cd2142eb705bbc6203dda230a45511f772d89ea1b99a0e521a6a23e1d562889",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 1864,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "I cannot answer this question from the provided excerpts.\n\nThe excerpts do not report either of the two required measurements for C‑FeHCF:\n\n- No specific capacity value is given for a measurement at 0.1 C in the 2–4 V window after 1 cycle.\n- No specific capacity value is given for a measurement at 10 C after 1 cycle. The only 10 C figure provided is a discharge capacity of 122.6 mAh g⁻¹ with 87.3% capacity retention at 10 C **over 1000 cycles** [E6], which is a different measurement condition (and [E2] likewise reports only the ~87.3% retention over 1000 cycles at 10 C).\n\nOther capacity figures in the excerpts refer to different conditions as well (e.g., 101.8 mAh g⁻¹ after 400 cycles with 83.0% retention [E4]), so they cannot substitute for the requested first-cycle values. Without both reported numbers, the absolute difference cannot be computed without inventing data.",
+  "cited_papers": [
+    "P099"
+  ],
+  "elapsed_seconds": 6.046352625009604,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414578.170416,
+      "messages_sha256": "6e7d0767952f94cb6d5af3065644308abdda958d6bd40a75ab534a43dc7d06da",
+      "input_tokens": 1512,
+      "output_tokens": 352,
+      "total_tokens": 1864,
+      "monetary_cost": null,
+      "output_text_chars": 883,
+      "finish_reason": "stop",
+      "reasoning_tokens": 110,
+      "error_chain_types": [],
+      "finished_unix": 1797414582.8562438,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 1864,
+    "total_tokens": 1864,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

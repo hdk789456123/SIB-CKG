@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: not supported by the retrieved corpus\n\n**No value can be reported.** None of the eight retrieved passages (text or tables) contains the composition **Na₀.₇TlMnO₂**, nor any Na–Tl–Mn–O layered cathode, and none reports a 0.1 C capacity measured in a **1.5–4.5 V** window for a Ti/Tl-substituted Na₀.₇MnO₂-type phase. Reporting a number here would be unsupported.\n\n### Evidence check (what the corpus actually covers)\n\n| Retrieved item | Material / window / rate | Match to query? |\n|---|---|---|\n| P2 high-Na cathodes, p. 6–7 | N0.8LFNMO: 101.2 mAh g⁻¹ at 0.1 C, **2.5–4.3 V**; 69.6 mAh g⁻¹ at 10 C; N0.67LFNMO: 86.3 mAh g⁻¹ initial [[paper:P1450]] | No — different composition and window |\n| Ribbon-superstructure comparison table, p. 4 | Na₀.₇₈Ni₀.₂₃Mn₀.₆₉O₂: 138 mAh g⁻¹ at **0.1 C, 2.0–4.5 V**; Na₂/₃Ni₁/₃Mn₂/₃O₂: 161 mAh g⁻¹ (5 mA g⁻¹, 2.0–4.5 V) [[paper:P1729]] | No — 0.1 C rate matches, composition/window do not |\n| P2 Ni–Fe–Mn table, p. 5 | NaNi₀.₃₃Fe₀.₃₃Mn₀.₃₃O₂: 123 mAh g⁻¹, **1.5–4.5 V**, 100 mA g⁻¹ [[paper:P1395]] | Window matches only; different family (O3 Ni–Fe–Mn) |\n| Multiscale engineering table, p. 20 | Na₀.₇Mg₀.₁₅Li₀.₁Mn₀.₇₅O₂: 266 mAh g⁻¹, 1.5–4.6 V, 10 mA g⁻¹ [[paper:P1258]] | Na₀.₇Mn-based, but Mg/Li-substituted, not Tl/Ti |\n| O3 Ni–Mn doping table, p. 12 | Li/Cu/Ti- and Ca/Cu/Zn/Ti-doped O3 phases, 2–4.2/2–4.3 V [[paper:P1012]] | No |\n| Symmetric-cell table, p. 16 | Na₀.₆₆Li₀.₂Mn₀.₅Ti₀.₅O₂ (61 mAh g⁻¹, 0.6–3.2 V); Na₀.₅Ni₀.₂₅Mn₀.₆₀Ti₀.₁₅O₂ (62 mAh g⁻¹, 1–2.5 V) [[paper:P1782]] | Ti–Mn layered oxides, but low-voltage/anode-side windows, not 1.5–4.5 V |\n\n### Two caveats before re-querying\n\n1. **Formula ambiguity:** \"Tl\" (thallium) is not a reported substituent in any retrieved record; the intended phase is likely a **Ti-substituted P2 Na₀.₇MnO₂** (e.g., Na₀.₇Ti₀.₃Mn₀.₇O₂-type) or an OCR-mangled formula. Thallium-based Na-layered cathodes are not represented in this corpus at all.\n2. **Window/rate pairing:** the only 0.1 C entries retrieved use 2.0–4.5 V or 2.5–4.3 V [[paper:P1729]] [[paper:P1450]]; the only 1.5–4.5 V entry is rate-specified as 100 mA g⁻¹, not C-rate [[paper:P1395]]. Neither can be transferred to the queried material.\n\n### To resolve\nRetrieve the primary report for the exact composition (confirm Tl vs. Ti and the Na stoichiometry) with its galvanostatic charge–discharge figure specifying 1 C definition (mA g⁻¹) and the 1.5–4.5 V cutoffs; only then can a first-cycle discharge capacity at 0.1 C be cited.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

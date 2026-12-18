@@ -1,0 +1,342 @@
+[
+  {
+    "item_id": "A021",
+    "category": "numeric",
+    "answer": "我没有在本地知识库和外部补充检索中找到足够可靠的证据，因此不建议直接给出结论。\n\n你可以尝试：\n1. 换用更具体的材料名、化学式或关键词；\n2. 检查 data/raw 是否已加入相关论文；\n3. 重新运行 PDF 审计和索引构建；\n4. 如需探索性回答，可显式开启 answer_with_warning / ALLOW_UNGROUNDED_ANSWER。\n\n问题：In the paper titled “A synergistic Li/Zr co-doping: An effective lattice modulation strategy for stable O3-type sodium-ion battery cathodes”, what capacity retention is reported for the sample NFM at 1C, between 2 and 4 V, after 300 cycles, at 25 °C?\nReturn only one JSON object with exactly the key \"record\". Its value must have exactly these keys: \"material\" (the exact reported sample label as a nonempty string), \"property\" (a canonical property name), \"value\" (a finite JSON number), \"unit\" (a unit string), and \"conditions\" (an object of finite JSON numbers). Use only conditions requested by the question and explicitly supported by the evidence; do not invent unknown conditions or use null. Canonical property units are: specific_capacity: mAh/g; capacity_retention: %; average_voltage: V; initial_coulombic_efficiency: %; energy_density: Wh/kg; diffusion_coefficient: cm2/s. The only allowed condition keys and their fixed units are: current_density_mA_g (mA/g), c_rate (C), voltage_low_V (V), voltage_high_V (V), cycle_number (nonnegative integer cycles), temperature_C (degrees Celsius). Return at least one explicit condition. If the requested record cannot be established, respond with a plain refusal.\n证据策略：evidence insufficient and ungrounded answer disabled",
+    "error": "",
+    "scores": {
+      "scored": false,
+      "scorer_version": "qa_numeric_record_v1",
+      "conditions_checked": false,
+      "condition_semantic_scoring": "explicit_numeric_record_v1",
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "numeric_record_eligible": true,
+      "numeric_record_scored": false,
+      "record_parsed": false,
+      "reference_valid": true,
+      "unscored_reason": "answer_not_unambiguous_json"
+    },
+    "expected_record": {
+      "material": "NFM",
+      "property": "capacity_retention",
+      "value": 49.9,
+      "unit": "%",
+      "conditions": {
+        "c_rate": 1,
+        "voltage_low_V": 2,
+        "voltage_high_V": 4,
+        "cycle_number": 300,
+        "temperature_C": 25
+      }
+    },
+    "expected_value": 49.9,
+    "expected_papers": [
+      "P0209"
+    ],
+    "degradations": []
+  },
+  {
+    "item_id": "A035",
+    "category": "numeric",
+    "answer": "我没有在本地知识库和外部补充检索中找到足够可靠的证据，因此不建议直接给出结论。\n\n你可以尝试：\n1. 换用更具体的材料名、化学式或关键词；\n2. 检查 data/raw 是否已加入相关论文；\n3. 重新运行 PDF 审计和索引构建；\n4. 如需探索性回答，可显式开启 answer_with_warning / ALLOW_UNGROUNDED_ANSWER。\n\n问题：In the paper titled “High FeLS(C) electrochemical activity of an iron hexacyanoferrate cathode boosts superior sodium ion storage”, what capacity retention is reported for the sample C-FeHCF/GPE/Na at 5C, after 1200 cycles?\nReturn only one JSON object with exactly the key \"record\". Its value must have exactly these keys: \"material\" (the exact reported sample label as a nonempty string), \"property\" (a canonical property name), \"value\" (a finite JSON number), \"unit\" (a unit string), and \"conditions\" (an object of finite JSON numbers). Use only conditions requested by the question and explicitly supported by the evidence; do not invent unknown conditions or use null. Canonical property units are: specific_capacity: mAh/g; capacity_retention: %; average_voltage: V; initial_coulombic_efficiency: %; energy_density: Wh/kg; diffusion_coefficient: cm2/s. The only allowed condition keys and their fixed units are: current_density_mA_g (mA/g), c_rate (C), voltage_low_V (V), voltage_high_V (V), cycle_number (nonnegative integer cycles), temperature_C (degrees Celsius). Return at least one explicit condition. If the requested record cannot be established, respond with a plain refusal.\n证据策略：evidence insufficient and ungrounded answer disabled",
+    "error": "",
+    "scores": {
+      "scored": false,
+      "scorer_version": "qa_numeric_record_v1",
+      "conditions_checked": false,
+      "condition_semantic_scoring": "explicit_numeric_record_v1",
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "numeric_record_eligible": true,
+      "numeric_record_scored": false,
+      "record_parsed": false,
+      "reference_valid": true,
+      "unscored_reason": "answer_not_unambiguous_json"
+    },
+    "expected_record": {
+      "material": "C-FeHCF/GPE/Na",
+      "property": "capacity_retention",
+      "value": 89.8,
+      "unit": "%",
+      "conditions": {
+        "c_rate": 5,
+        "cycle_number": 1200
+      }
+    },
+    "expected_value": 89.8,
+    "expected_papers": [
+      "P099"
+    ],
+    "degradations": []
+  },
+  {
+    "item_id": "A038",
+    "category": "numeric",
+    "answer": "",
+    "error": "SystemOperationalError: controlled_workflow_failed",
+    "scores": {
+      "scored": false,
+      "scorer_version": "qa_numeric_record_v1",
+      "conditions_checked": false,
+      "condition_semantic_scoring": "explicit_numeric_record_v1",
+      "numeric_record_eligible": true,
+      "numeric_record_scored": false,
+      "record_parsed": false,
+      "reference_valid": true,
+      "unscored_reason": "system_error"
+    },
+    "expected_record": {
+      "material": "NNFM-Ca",
+      "property": "capacity_retention",
+      "value": 75.75,
+      "unit": "%",
+      "conditions": {
+        "c_rate": 1,
+        "voltage_low_V": 2,
+        "voltage_high_V": 4,
+        "cycle_number": 500
+      }
+    },
+    "expected_value": 75.75,
+    "expected_papers": [
+      "P0131"
+    ],
+    "degradations": [
+      {
+        "component": "planner",
+        "code": "structured_planning_failed",
+        "error_type": "ValidationError"
+      },
+      {
+        "component": "query_rewriter",
+        "code": "ineffective_rewrite",
+        "error_type": null
+      }
+    ]
+  },
+  {
+    "item_id": "A005",
+    "category": "numeric",
+    "answer": "",
+    "error": "SystemOperationalError: controlled_workflow_failed",
+    "scores": {
+      "scored": false,
+      "scorer_version": "qa_numeric_record_v1",
+      "conditions_checked": false,
+      "condition_semantic_scoring": "explicit_numeric_record_v1",
+      "numeric_record_eligible": true,
+      "numeric_record_scored": false,
+      "record_parsed": false,
+      "reference_valid": true,
+      "unscored_reason": "system_error"
+    },
+    "expected_record": {
+      "material": "NFMPP",
+      "property": "specific_capacity",
+      "value": 98.7,
+      "unit": "mAh/g",
+      "conditions": {
+        "c_rate": 0.1,
+        "voltage_low_V": 1.7,
+        "voltage_high_V": 4.3,
+        "temperature_C": 25
+      }
+    },
+    "expected_value": 98.7,
+    "expected_papers": [
+      "P054"
+    ],
+    "degradations": [
+      {
+        "component": "planner",
+        "code": "structured_planning_failed",
+        "error_type": "ValidationError"
+      },
+      {
+        "component": "query_rewriter",
+        "code": "ineffective_rewrite",
+        "error_type": null
+      }
+    ]
+  },
+  {
+    "item_id": "B021",
+    "category": "aggregate",
+    "answer": "我没有在本地知识库和外部补充检索中找到足够可靠的证据，因此不建议直接给出结论。\n\n你可以尝试：\n1. 换用更具体的材料名、化学式或关键词；\n2. 检查 data/raw 是否已加入相关论文；\n3. 重新运行 PDF 审计和索引构建；\n4. 如需探索性回答，可显式开启 answer_with_warning / ALLOW_UNGROUNDED_ANSWER。\n\n问题：Rank these three explicitly listed reported specific-capacity measurements from highest to lowest: NMMCO (at 0.2C, between 1.5 and 4.4 V; paper “P2-type Na0.6Mg0.2Cu0.1Mn0.7O2 cathode materials with enhanced cyclic stability for high-energy Na-ion batteries”); NNFM-CaSn (at 0.1C, between 2 and 4.2 V, after 1 cycle; paper “Dual-site reinforcement unlocks high-energy O3-type layered cathodes for sodium-ion batteries”); PNHEOF (at 0.1C, between 2 and 4.5 V, at 25 °C; paper “Achieving High-Voltage Sodium–Ion Batteries with Phase-Transition-Free High-Entropy Oxide Cathodes via Altering Local Coordination Fields”). Rank only these entries, without claiming they are the best in the entire corpus.\nReturn only a JSON object with key \"ranking\". Its value must be a list of nonempty lists from best to worst; names in the same inner list are tied. List each item once. Use an empty list for an empty ranking. If the question cannot be answered, respond with a plain refusal.\n证据策略：evidence insufficient and ungrounded answer disabled",
+    "error": "",
+    "scores": {
+      "scored": true,
+      "scorer_version": "qa_numeric_record_v1",
+      "conditions_checked": false,
+      "condition_semantic_scoring": "not_implemented",
+      "set_scored": false,
+      "rank_scored": false,
+      "collection_unscored_reason": "refusal"
+    },
+    "expected_record": null,
+    "expected_value": null,
+    "expected_papers": [
+      "P0114",
+      "P0131",
+      "P0221"
+    ],
+    "degradations": []
+  },
+  {
+    "item_id": "B023",
+    "category": "aggregate",
+    "answer": "",
+    "error": "SystemOperationalError: controlled_workflow_failed",
+    "scores": {
+      "scored": false,
+      "scorer_version": "qa_numeric_record_v1",
+      "conditions_checked": false,
+      "condition_semantic_scoring": "not_implemented",
+      "set_scored": false,
+      "rank_scored": false,
+      "unscored_reason": "system_error",
+      "collection_unscored_reason": "system_error"
+    },
+    "expected_record": null,
+    "expected_value": null,
+    "expected_papers": [
+      "P083",
+      "P089",
+      "P092"
+    ],
+    "degradations": [
+      {
+        "component": "planner",
+        "code": "structured_planning_failed",
+        "error_type": "ValidationError"
+      }
+    ]
+  },
+  {
+    "item_id": "B018",
+    "category": "aggregate",
+    "answer": "## Answer: the requested difference cannot be computed from the retrieved evidence\n\n**Target material / cathode family.** The paper in question studies an O3-type layered oxide, NaNi₁/₃Fe₁/₃Mn₁/₃O₂ (NFM), used as a model **freestanding NFM-based composite cathode** (active material + inactive components such as binder/conductive carbon/current-collector-free film). Its stated focus is chemo-mechanical: operando XRD + digital image correlation (DIC) to separate phase-transformation strain from overall strain, plus a mechanochemical model for the inactive components [[paper:P0107]] (p. 1, abstract; p. 5, summary).\n\n**What the retrieved passages actually report (no capacity values):**\n- Initial charge → negative/compressive chemical strain; discharge → strain shifts negative→positive; positive residual strain accumulates over cycles [[paper:P0107]] (p. 1 abstract; p. 5 summary).\n- Strain in inactive components substantially exceeds that of the active material, driving the large overall/residual strain [[paper:P0107]] (p. 5).\n\n**Missing measurements:**\n\n| Quantity requested | Value in retrieved evidence | Status |\n|---|---|---|\n| Specific capacity, freestanding composite cathode @ 0.1C | not present | unavailable |\n| Specific capacity, freestanding composite cathode @ 2C | not present | unavailable |\n| Absolute difference \\|C₀.₁C − C₂C\\| (mAh g⁻¹) | — | **not computable** |\n\nThe retrieved chunks for this publication are limited to the title, abstract (p. 1) and conclusion (p. 5); none contains a numerical specific capacity, a C-rate definition (mAh g⁻¹ per 1C), or a rate-capability figure/table. No numeric value can be extracted, so no subtraction is performed and no estimate is offered.\n\n**Why other retrieved numbers are not substitutes.** The capacity/rate data in the other retrieved items belong to different materials and cells — e.g., high-entropy/vacancy O3 LNCTMM□ cathodes with 1C = 170 mAh g⁻¹ and 0.1–10C rate tests [[paper:P0207]] (Fig. 2 caption), O3 structure-regulated cathodes at 0.1/5C [[paper:P1686]] (p. 1), P2-Na₂/₃Ni₁/₃Mn₂/₃O₂ full cells [[paper:P0963]] (Fig. 7), Na₂FePO₄F@C at 0.1C [[paper:P2134]] (Fig. 3), >80 mAh g⁻¹ at 20C for a fluorinated sodium oxide cathode [[paper:P0521]] (source row 7374), and 235 mAh g⁻¹ vs. Li for a Li–Na ion-exchanged layered oxide [[paper:P0668]] (source row 9794). None is the freestanding NFM composite cathode of [[paper:P0107]], so they cannot fill the 0.1C/2C slots.\n\n**No causal claim.** Even if both values were available, the comparison would be a descriptive difference between two reported measurements at different rates; it would not by itself establish that C-rate (or inactive-component strain) causes the capacity change.\n\n**To close the gap:** retrieve the electrochemical-characterization figure (galvanostatic charge–discharge / rate-capability panel) or the experimental/results section of [[paper:P0107]] where the freestanding composite cathode's capacities at 0.1C and 2C and the 1C definition are stated; the absolute difference then follows directly as \\|C₀.₁C − C₂C\\| in mAh g⁻¹.",
+    "error": "",
+    "scores": {
+      "scored": true,
+      "scorer_version": "qa_numeric_record_v1",
+      "conditions_checked": false,
+      "condition_semantic_scoring": "not_implemented",
+      "citation_precision": 0.14285714285714285,
+      "citation_recall": 1.0,
+      "unit_checked": true
+    },
+    "expected_record": null,
+    "expected_value": 36.3,
+    "expected_papers": [
+      "P0107"
+    ],
+    "degradations": []
+  },
+  {
+    "item_id": "D012",
+    "category": "unanswerable",
+    "answer": "## Answer: No such value exists in the retrieved corpus\n\n**Cathode family:** NASICON‑type Mn‑based polyanionic phosphates, Na₄MnM(PO₄)₃ (M = V, Cr, Al, …).\n\n**Finding:** None of the retrieved evidence contains an Ir‑bearing NASICON phase **Na₄MnIr(PO₄)₃**. The Mn‑based polyanionic cathode summary table lists Na₄MnV(PO₄)₃, Na₄MnCr(PO₄)₃, Na₄MnAl(PO₄)₃, Na₄Mn₀.₉Mg₀.₁Cr(PO₄)₃ and Na₄Mn₀.₉Cu₀.₁V(PO₄)₃ — no iridium analogue [[paper:P068]] (p. 5, Mn‑based polyanionic cathode table). The chemical‑map survey of NaSICON electrodes likewise reports only Cr/Mn, V/Mn and related compositions [[paper:P2240]] (p. 2). I therefore cannot report a 0.1C / 1.5–4.5 V capacity for Na₄MnIr(PO₄)₃; the formula appears to be a mis‑transcription (Ir vs. Cr/V/Al).\n\n**Closest verified analogues (same table, [[paper:P068]], p. 5):**\n\n| Material | Redox couples | Window (V) | Capacity (rate) |\n|---|---|---|---|\n| Na₄MnCr(PO₄)₃ | Mn⁴⁺/³⁺/²⁺ | 1.5–4.3 | 108.4 mAh g⁻¹ (0.1 C) |\n| Na₄MnCr(PO₄)₃ | Mn⁴⁺/³⁺/²⁺, Cr⁴⁺/³⁺ | 1.4–4.6 | 160.5 mAh g⁻¹ (0.05 C) |\n| Na₄MnAl(PO₄)₃ | Mn⁴⁺/³⁺/²⁺ | 1.5–4.3 | 90 mAh g⁻¹ (0.1 C) |\n| Na₄Mn₀.₉Mg₀.₁Cr(PO₄)₃ | Mn⁴⁺/³⁺/²⁺, Cr⁴⁺/³⁺ | 1.4–4.6 | 154.6 mAh g⁻¹ (0.1 C) |\n| Na₃MnV(PO₄)₃ (listed as \"MnV(PO₄)₃\") | Mn³⁺/²⁺, V⁵⁺/⁴⁺/³⁺ | **1.5–4.5** | 140 mAh g⁻¹ (**0.05 C**, not 0.1 C) |\n\nNote that the only entry matching the exact 1.5–4.5 V window is measured at 0.05 C, so even the nearest match does not satisfy both stated conditions.\n\n**Recommendation:** confirm the intended B‑site cation (Cr, V or Al). If Na₄MnCr(PO₄)₃ was meant, the grounded value is **108.4 mAh g⁻¹ at 0.1 C (1.5–4.3 V)**, with Na⁺ diffusivity ~10⁻⁸–10⁻¹³ cm² s⁻¹ by GITT [[paper:P068]] (p. 5); its multi‑electron behaviour and ~160 mAh g⁻¹ theoretical gravimetric capacity (566 Wh kg⁻¹) are corroborated in [[paper:P2240]] (p. 2).",
+    "error": "",
+    "scores": {
+      "scored": true,
+      "scorer_version": "qa_numeric_record_v1",
+      "conditions_checked": false,
+      "condition_semantic_scoring": "not_implemented"
+    },
+    "expected_record": null,
+    "expected_value": null,
+    "expected_papers": [],
+    "degradations": []
+  },
+  {
+    "item_id": "D024",
+    "category": "unanswerable",
+    "answer": "## Answer: No supporting value found — the premise is unverified\n\n**Na₃Th₂(SO₄)₃ does not appear anywhere in the retrieved corpus**, and no capacity at 0.1 C in a 1.5–4.5 V window can be attributed to it. I cannot supply a number without fabricating it.\n\n### Why the formula is suspect\n- **Cathode family:** none assignable. The retrieved records cover NASICON/alluaudite-type **phosphates and fluorophosphates** [[paper:P068]] [[paper:P2289]] [[paper:P2305]] [[paper:P1782]] [[paper:P072]] and **layered oxides** [[paper:P1729]] — no Th-bearing or sulfate-polyanion Na cathode is listed.\n- Thorium is a radioactive actinide with no reported Na-ion cathode redox chemistry in this corpus; a Th₂(SO₄)₃ framework is not a documented SIB cathode family. The formula is most likely a corrupted/garbled rendering of a NASICON composition (e.g., Na₃MnTi(PO₄)₃ / Na₃V₂(PO₄)₃-type).\n\n### Evidence trace (what was actually checked)\n| Evidence | Location | Content relevant to query |\n|---|---|---|\n| [[paper:P068]] | p. 5, Mn-polyanion comparison table | Na₃MnTi(PO₄)₃, Mn⁴⁺/³⁺/²⁺ + Ti⁴⁺/³⁺, **1.5–4.3 V, 170 mAh g⁻¹ at 0.1 C**; Na₃Mn₀.₉₅V₀.₀₅Ti(PO₄)₃, 1.5–4.3 V, 133.6 mAh g⁻¹ at 0.1 C |\n| [[paper:P2289]] | p. 33, doped-NVP table | 0.1 C entries only for Na₃V₁.₉₃Y₀.₀₇(PO₄)₃ (125.2 mAh g⁻¹, 2.3–4.1 V) |\n| [[paper:P1729]] | p. 4, layered-oxide table | Na₀.₇₈Ni₀.₂₃Mn₀.₆₉O₂, 138 mAh g⁻¹ at 0.1 C but **2.0–4.5 V** |\n| [[paper:P2305]], [[paper:P1782]], [[paper:P072]] | p. 13 table; p. 16 table; p. 9 figure | Doped-NVP, symmetric-cell anodes, NVP/NVM thermal stability — no Th or sulfate phase |\n\n### Closest corpus matches (not answers to the question)\nIf the intended material was a Mn/Ti NASICON, the nearest 0.1 C datapoint is **Na₃MnTi(PO₄)₃: 170 mAh g⁻¹ at 0.1 C over 1.5–4.3 V** (Mn⁴⁺/³⁺/²⁺ plus Ti⁴⁺/³⁺; D_Na⁺ = 2.44×10⁻¹⁰ cm² s⁻¹ by CV) [[paper:P068]]. Note the upper cutoff is **4.3 V, not 4.5 V**, so even this is not a match to the stated window.\n\n**Recommendation:** confirm the intended formula (likely Na₃MnTi(PO₄)₃ or another Na₃MᴵᴵMᴵⱽ(PO₄)₃ NASICON) and the exact voltage window; a targeted re-retrieval on sulfate-polyanion Na cathodes would be needed before any Th-based claim could be grounded.",
+    "error": "",
+    "scores": {
+      "scored": true,
+      "scorer_version": "qa_numeric_record_v1",
+      "conditions_checked": false,
+      "condition_semantic_scoring": "not_implemented"
+    },
+    "expected_record": null,
+    "expected_value": null,
+    "expected_papers": [],
+    "degradations": []
+  },
+  {
+    "item_id": "E004",
+    "category": "multihop",
+    "answer": "## Answer\n\n**Publication:** *\"A High‐Energy NASICON‐Type Cathode Material for Na‐Ion Batteries\"* [[paper:P061]] — page 3, main text describing **Figure 3a**.\n\n### Material / cathode family\n- **Cathode family:** NASICON‑type polyanion phosphate (Na‑superionic conductor framework), tested as positive electrode vs. Na metal half‑cell.\n- **Material:** abbreviated **NMCP** in the paper (Na–Mn–Cr–phosphate, i.e. Na₄MnCr(PO₄)₃‑type); the paper's own capacity normalization is consistent with a 3‑Na formula weight: \"1C = 110 mAh g⁻¹ (2Na) but not the theoretical capacity 166 mAh g⁻¹ (3Na)\" [[paper:P061]] (Fig. 3 caption, p. 4).\n\n### Key electrochemical evidence (matches all three query conditions)\n> \"Figure 3a presents the voltage versus capacity curve of NMCP for the first two cycles **between 1.5 and 4.5 V at C/20** (1C = 110 mAh g⁻¹). NMCP delivers a large first charge capacity of 141 mAh g⁻¹ and **discharge capacity of 130 mAh g⁻¹**, corresponding to 2.6 Na extraction and 2.35 Na reinsertion.\" — [[paper:P061]], p. 3\n\n| Item | Value | Evidence |\n|---|---|---|\n| 1st discharge specific capacity | **130 mAh/g** | [[paper:P061]] p. 3 (Fig. 3a text) |\n| Voltage window | **1.5–4.5 V** | same passage; Fig. 3a caption \"cycled a) between 1.5 and 4.5 V … at C/20\" [[paper:P061]] p. 4 |\n| Cycle number | **1st cycle** (first charge/discharge) | [[paper:P061]] p. 3 |\n| Rate | C/20 (1C = 110 mAh/g) | [[paper:P061]] p. 3–4 |\n| 1st charge capacity / Coulombic efficiency | 141 mAh/g; ~91% initially | [[paper:P061]] p. 3 |\n| Voltage plateaus (charge/discharge) | 3.6/3.5, 4.2/4.1, 4.4/4.35 V | [[paper:P061]] p. 3 |\n| Context: fading in same window | 90 mAh/g after 20 cycles, CE 91→97% | [[paper:P061]] p. 3 (Fig. 3c) |\n\n### Why other NMCP records do not match\n- **Na₃MnPO₄CO₃ (NMCP/rGO)** reports 155.1 mAh/g and 180.9 mAh/g at 0.01C (1C = 191 mAh/g), and 73 mAh/g after 5 cycles — different composition, rate definition and values [[paper:P059]] (p. 17).\n- **Na₄MnCr(PO₄)₃/rGO study:** pristine NMCP gives only 49.4–3.8 mAh/g over 0.01–1 A/g in a 1.4–4.3 V window, not 130 mAh/g at 1.5–4.5 V [[paper:P053]] (p. 8; graph records rows 4896–4900, evidence_id `Evidence:P053:011d9662678afbc6`).\n\n**Conclusion:** the 130 mAh/g first‑cycle discharge capacity of NMCP between 1.5 and 4.5 V is reported in [[paper:P061]] (p. 3, Figure 3a), at C/20 in a Na half‑cell.",
+    "error": "",
+    "scores": {
+      "scored": true,
+      "scorer_version": "qa_numeric_record_v1",
+      "conditions_checked": false,
+      "condition_semantic_scoring": "not_implemented",
+      "citation_precision": 0.3333333333333333,
+      "citation_recall": 1.0
+    },
+    "expected_record": null,
+    "expected_value": null,
+    "expected_papers": [
+      "P061"
+    ],
+    "degradations": []
+  },
+  {
+    "item_id": "E020",
+    "category": "multihop",
+    "answer": "",
+    "error": "SystemOperationalError: controlled_workflow_failed",
+    "scores": {
+      "scored": true,
+      "scorer_version": "qa_numeric_record_v1",
+      "conditions_checked": false,
+      "condition_semantic_scoring": "not_implemented"
+    },
+    "expected_record": null,
+    "expected_value": null,
+    "expected_papers": [
+      "P0107"
+    ],
+    "degradations": [
+      {
+        "component": "planner",
+        "code": "structured_planning_failed",
+        "error_type": "ValidationError"
+      },
+      {
+        "component": "answerer",
+        "code": "stream_failed",
+        "error_type": "APIConnectionError"
+      }
+    ]
+  },
+  {
+    "item_id": "E002",
+    "category": "multihop",
+    "answer": "",
+    "error": "SystemOperationalError: controlled_workflow_failed",
+    "scores": {
+      "scored": true,
+      "scorer_version": "qa_numeric_record_v1",
+      "conditions_checked": false,
+      "condition_semantic_scoring": "not_implemented"
+    },
+    "expected_record": null,
+    "expected_value": null,
+    "expected_papers": [
+      "P0171"
+    ],
+    "degradations": [
+      {
+        "component": "planner",
+        "code": "structured_planning_failed",
+        "error_type": "APIConnectionError"
+      }
+    ]
+  }
+]

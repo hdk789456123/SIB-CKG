@@ -4,10 +4,10 @@ Draws 200 (Measurement)-[SUPPORTED_BY]->(Evidence) triples from the built graph,
 stratified by material family, and writes two files:
 
 * ``outputs/kg_quality/<version>/sample.csv``  — the audit sheet (fill in ``correct``
-  column: 1 / 0 / ? for each row, then re-run with ``--score`` to get precision ± CI).
+  column: 1 / 0 for each row, then re-run with ``--score`` to get precision ± CI).
 * ``outputs/kg_quality/<version>/sample_stats.json`` — stratum counts and coverage.
 
-Scoring (after human annotation):
+Scoring (review method must be disclosed; AI review is not human annotation):
 
     python scripts/kg_quality_sample.py --score --version v2.0
 
@@ -193,9 +193,27 @@ def _score(sample_path: Path, version: str) -> int:
     if n == 0:
         print("No judged rows yet (fill in the 'correct' column: 1 or 0).")
         return 1
+    if n != len(rows):
+        print(f"incomplete_review: judged={n} total={len(rows)}")
+        return 1
     precision = correct / n
     low, high = _wilson_ci(correct, n)
     print(f"kg_triple_precision={precision:.4f}  n={n}  CI95=[{low:.4f}, {high:.4f}]")
+    strata = {}
+    for family in sorted({row.get("family", "unknown") for row in judged}):
+        subset = [row for row in judged if row.get("family", "unknown") == family]
+        k = sum(row["correct"] == "1" for row in subset)
+        lo, hi = _wilson_ci(k, len(subset))
+        strata[family] = {"correct": k, "n": len(subset), "precision": k / len(subset),
+                          "ci95_low": lo, "ci95_high": hi}
+        print(f"family={family} correct={k}/{len(subset)} precision={k / len(subset):.4f} CI95=[{lo:.4f}, {hi:.4f}]")
+    methods = dict(Counter(row.get("review_method", "unspecified") for row in judged))
+    report = {"correct": correct, "n": n, "precision": precision, "ci95_low": low,
+              "ci95_high": high, "strata": strata, "review_methods": methods,
+              "sample_sha256": hashlib.sha256(sample_path.read_bytes()).hexdigest(),
+              "scope": "fixed stratified sample, unweighted; not a self-weighted population estimate"}
+    (sample_path.parent / "score.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n")
+    print("review_methods=" + json.dumps(methods, ensure_ascii=False))
 
     append_numbers(
         NUMBERS_CSV,

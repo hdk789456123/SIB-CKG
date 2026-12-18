@@ -1,0 +1,757 @@
+[
+  {
+    "group": "main_s2",
+    "id": "A006",
+    "category": "numeric",
+    "position": 5,
+    "answer": "无法根据所提供证据确定该记录。",
+    "scores": {
+      "scored": false,
+      "scorer_version": "qa_numeric_record_v1",
+      "conditions_checked": false,
+      "condition_semantic_scoring": "explicit_numeric_record_v1",
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "numeric_record_eligible": true,
+      "numeric_record_scored": false,
+      "record_parsed": false,
+      "reference_valid": true,
+      "unscored_reason": "answer_not_unambiguous_json"
+    },
+    "error": "",
+    "diagnostics": [],
+    "model_errors": []
+  },
+  {
+    "group": "main_s2",
+    "id": "A028",
+    "category": "numeric",
+    "position": 21,
+    "answer": "无法确定。",
+    "scores": {
+      "scored": false,
+      "scorer_version": "qa_numeric_record_v1",
+      "conditions_checked": false,
+      "condition_semantic_scoring": "explicit_numeric_record_v1",
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "numeric_record_eligible": true,
+      "numeric_record_scored": false,
+      "record_parsed": false,
+      "reference_valid": true,
+      "unscored_reason": "answer_not_unambiguous_json"
+    },
+    "error": "",
+    "diagnostics": [],
+    "model_errors": []
+  },
+  {
+    "group": "main_s2",
+    "id": "A048",
+    "category": "numeric",
+    "position": 35,
+    "answer": "",
+    "scores": {
+      "scored": false,
+      "scorer_version": "qa_numeric_record_v1",
+      "conditions_checked": false,
+      "condition_semantic_scoring": "explicit_numeric_record_v1",
+      "numeric_record_eligible": true,
+      "numeric_record_scored": false,
+      "record_parsed": false,
+      "reference_valid": true,
+      "unscored_reason": "system_error"
+    },
+    "error": "SystemOperationalError: historical_workflow_failed",
+    "diagnostics": [
+      {
+        "component": "model",
+        "code": "provider_failed",
+        "error_type": "LengthFinishReasonError"
+      },
+      {
+        "component": "model",
+        "code": "remote_dependency_failed"
+      },
+      {
+        "component": "backend.infrastructure.research.planning",
+        "code": "native_warning"
+      },
+      {
+        "component": "dense",
+        "code": "provider_failed",
+        "error_type": "SystemOperationalError"
+      },
+      {
+        "component": "model",
+        "code": "remote_dependency_failed"
+      },
+      {
+        "component": "backend.infrastructure.research.planning",
+        "code": "native_warning"
+      },
+      {
+        "component": "dense",
+        "code": "remote_dependency_failed"
+      }
+    ],
+    "model_errors": [
+      {
+        "component": "historical_fast",
+        "error_type": "LengthFinishReasonError",
+        "finish_reason": "length"
+      }
+    ]
+  },
+  {
+    "group": "main_s2",
+    "id": "A044",
+    "category": "numeric",
+    "position": 32,
+    "answer": "",
+    "scores": {
+      "scored": false,
+      "scorer_version": "qa_numeric_record_v1",
+      "conditions_checked": false,
+      "condition_semantic_scoring": "explicit_numeric_record_v1",
+      "numeric_record_eligible": true,
+      "numeric_record_scored": false,
+      "record_parsed": false,
+      "reference_valid": true,
+      "unscored_reason": "system_error"
+    },
+    "error": "SystemOperationalError: historical_workflow_failed",
+    "diagnostics": [
+      {
+        "component": "backend.infrastructure.research.verification",
+        "code": "native_warning"
+      },
+      {
+        "component": "model",
+        "code": "provider_failed",
+        "error_type": "SystemOperationalError"
+      },
+      {
+        "component": "backend.infrastructure.research.verification",
+        "code": "native_warning"
+      },
+      {
+        "component": "model",
+        "code": "remote_dependency_failed"
+      },
+      {
+        "component": "backend.infrastructure.research.verification",
+        "code": "native_warning"
+      }
+    ],
+    "model_errors": []
+  },
+  {
+    "group": "main_s2",
+    "id": "B012",
+    "category": "aggregate",
+    "position": 50,
+    "answer": "The supplied evidence is insufficient to compute the requested absolute difference. The excerpt from [[paper:P054]] mentions 58.2 mAh g−1 in a sentence involving rates of 1 and 10 C, but it does not provide a verifiable 0.1 C specific capacity for NMFPPNb-2 under 1.7–4.3 V at 25 °C. Therefore, the absolute difference between the 0.1 C and 10 C reported capacities cannot be confirmed from the provided evidence. A value of 42.9 mAh g−1 would result only if an unverified 0.1 C capacity of 101.1 mAh g−1 were accepted, but that value is not supported by the supplied excerpt.",
+    "scores": {
+      "scored": true,
+      "scorer_version": "qa_numeric_record_v1",
+      "conditions_checked": false,
+      "condition_semantic_scoring": "not_implemented",
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "unit_checked": true
+    },
+    "error": "",
+    "diagnostics": [],
+    "model_errors": []
+  },
+  {
+    "group": "main_s2",
+    "id": "B006",
+    "category": "aggregate",
+    "position": 46,
+    "answer": "The supplied evidence does not provide the target paper’s 0.1 C and 5 C specific-capacity values for Na4MnV(PO4)3/C within 2.5–3.8 V, so the absolute difference cannot be calculated from the available evidence. Related evidence gives only an initial capacity around 100 mAh g−1 for Na4MnV(PO4)3 [[paper:P2199]] and 156 mAh g−1 after raising the cutoff to 4.3 V [[paper:P2168]]; neither is the requested 0.1 C vs 5 C comparison. If the two requested measurements were available, their difference would be a descriptive comparison of reported values under different test conditions, not evidence that the higher rate caused a lower capacity.",
+    "scores": {
+      "scored": true,
+      "scorer_version": "qa_numeric_record_v1",
+      "conditions_checked": false,
+      "condition_semantic_scoring": "not_implemented",
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "unit_checked": true
+    },
+    "error": "",
+    "diagnostics": [],
+    "model_errors": []
+  },
+  {
+    "group": "main_s2",
+    "id": "B009",
+    "category": "aggregate",
+    "position": 48,
+    "answer": "The absolute difference cannot be computed from the supplied evidence. For NNFM-CaTi, the supplied text reports a 5C discharge capacity of 120.99 mAh g−1 and 5C capacity retention of 82.56% over 300 cycles [[paper:P0131]], but it does not explicitly tie the 120.99 mAh g−1 value to the 2.0–4.2 V window in the retrieved passage. The supplied evidence also does not include a 10C specific-capacity value for NNFM-CaTi in the 2.0–4.2 V window. Therefore, without the 10C value and confirmation that the 5C value is for the requested voltage window, the absolute difference |C_5C − C_10C| cannot be calculated. Values for other materials, such as NFMCT at 10C (95.2 mAh g−1, 2.0–4.3 V) [[paper:P1821]] or LCNFM (87.5 mAh g−1 at 5C and 78.0 mAh g−1 at 10C) [[paper:P1865]], must not be substituted for NNFM-CaTi.",
+    "scores": {
+      "scored": true,
+      "scorer_version": "qa_numeric_record_v1",
+      "conditions_checked": false,
+      "condition_semantic_scoring": "not_implemented",
+      "citation_precision": 0.3333333333333333,
+      "citation_recall": 1.0,
+      "unit_checked": true
+    },
+    "error": "",
+    "diagnostics": [],
+    "model_errors": []
+  },
+  {
+    "group": "main_s2",
+    "id": "D021",
+    "category": "unanswerable",
+    "position": 70,
+    "answer": "Using the provided evidence, no specific capacity can be reported for Na2XeMn(CN)6 at 0.1C between 1.5 and 4.5 V. The supplied corpus contains no entry for that formula and no source reporting such a measurement. The closest PBA table entries are Mn-based hexacyanometallates: Na1.72Mn[Fe(CN)6]0.99·2.0H2O with 134 mA h g-1 at 6 mA g-1 and plateaus at 3.27/3.57 V, and R-Na1.89Mn[Fe(CN)6]0.97 with 150 mA h g-1 at 15 mA g-1 and a 3.5 V plateau [[paper:P087]]; these are not stated as 0.1C or within 1.5–4.5 V. The only supplied 0.1C / 1.5–4.5 V capacity is for a layered oxide, P2-Na0.67Ni0.11Cu0.22Mn0.67O2 (NNCM), which delivers 157.8 mA h g-1 at 0.1C in that voltage window [[paper:P1064]], but it is a different chemistry and must not be attributed to Na2XeMn(CN)6.",
+    "scores": {
+      "scored": true,
+      "scorer_version": "qa_numeric_record_v1",
+      "conditions_checked": false,
+      "condition_semantic_scoring": "not_implemented"
+    },
+    "error": "",
+    "diagnostics": [],
+    "model_errors": []
+  },
+  {
+    "group": "main_s2",
+    "id": "D020",
+    "category": "unanswerable",
+    "position": 69,
+    "answer": "## Bottom line\n\nThe supplied evidence does not contain a capacity for Na₃Au₂(SO₄)₃ at 0.1C between 1.5 and 4.5 V, nor does it contain a record of that formula. Therefore, no specific mAh g⁻¹ value can be reported from the parsed literature evidence provided.\n\n## Evidence check\n\nThe retrieved sources cover NASICON phosphates and layered oxides: [[paper:P2289]], [[paper:P068]], [[paper:P2305]], [[paper:P1607]], [[paper:P1729]], and [[paper:P0627]]. None of the supplied excerpts mentions Na₃Au₂(SO₄)₃ or a gold-bearing sulfate cathode.\n\n## Closest supported condition match, not an answer for the target material\n\nA visible 0.1C polyanionic entry is Na₃V₁.₅Cr₀.₅(PO₄)₃: 163.2 mAh g⁻¹ at 0.1C, 1.0–4.2 V, with 87.5% retention after 1000 cycles at 1C [[paper:P2289]]. This is not Na₃Au₂(SO₄)₃ and does not use the requested 1.5–4.5 V window.\n\n## To resolve\n\nConfirm the intended formula or provide the source document reporting Na₃Au₂(SO₄)₃. The 0.1C, 1.5–4.5 V capacity can then be extracted with page/table identifiers.",
+    "scores": {
+      "scored": true,
+      "scorer_version": "qa_numeric_record_v1",
+      "conditions_checked": false,
+      "condition_semantic_scoring": "not_implemented"
+    },
+    "error": "",
+    "diagnostics": [],
+    "model_errors": []
+  },
+  {
+    "group": "main_s2",
+    "id": "E009",
+    "category": "multihop",
+    "position": 87,
+    "answer": "Based on the retrieved evidence, no publication can be confirmed to report 133.3 mAh g−1 for NFMZ under the stated conditions (0.1 C, 2–4 V, first cycle, 25 °C). The closest relevant publication is [[paper:P0466]], but it reports at 0.1 C: NFMMZ 142.2 mAh g−1 and NFM 133.9 mAh g−1, not NFMZ; it also reports NFMZ initial capacity 121.8 mAh g−1 at 1 C, not 0.1 C. [[paper:P0271]] reports NFMZ@NZO-1.0 at 178.9 mAh g−1 versus a primitive sample at 172.0 mAh g−1 at a 4.2 V cutoff, not the requested 2–4 V first-cycle condition. Other retrieved sources do not provide the value: [[paper:P1147]] reports P/O-NFMZ0.1 initial capacity 117.5 mAh g−1 at 1 C after three-cycle activation; [[paper:P1309]] reports NFMC1 112.19 mAh g−1 at 1 C within 2.0–4.1 V; [[paper:P0733]] reports pristine NNM 164.96 mAh g−1 at 0.1 C and lower doped initial capacities. Therefore the specific 133.3 mAh g−1 attribution remains unconfirmed by the retrieved evidence.",
+    "scores": {
+      "scored": true,
+      "scorer_version": "qa_numeric_record_v1",
+      "conditions_checked": false,
+      "condition_semantic_scoring": "not_implemented",
+      "citation_precision": 0.0,
+      "citation_recall": 0.0
+    },
+    "error": "",
+    "diagnostics": [],
+    "model_errors": []
+  },
+  {
+    "group": "main_s2",
+    "id": "E011",
+    "category": "multihop",
+    "position": 89,
+    "answer": "**Publication:** *\"Boosting the interfacial dynamics and thermodynamics in polyanion cathode by carbon dots for ultrafast-charging sodium ion batteries\"* [[paper:P069]] reports the requested value.\n\nThe retrieved excerpt states: \"The cycling performance of the NVP/NSC electrodes at the rate of 1C is displayed in Fig. S10,† and the specific discharge capacities of 106.5, 115.2 and 108.9 mA h g−1 after 100 cycles are exhibited by NVP/NSC-50, NVP/NSC-75, and NVP/NSC-100, respectively.\" [[paper:P069]]\n\nThe same excerpt states 1C = 117 mA g−1. Thus the 106.5 mA h g−1 value is for NVP/NSC-50 at 1C after 100 cycles in Fig. S10. The retrieved excerpt does not supply an author list, journal, year, DOI, or page. A different material label, NVP@NSC, appears in the article titled *\"Nanostructured coating strategies of cathode for improved sodium ion battery performance\"* and is reported with 113.0 mA h g−1 at 1C and 82.1% retention after 5000 cycles at 50C [[paper:P1278]].",
+    "scores": {
+      "scored": true,
+      "scorer_version": "qa_numeric_record_v1",
+      "conditions_checked": false,
+      "condition_semantic_scoring": "not_implemented",
+      "citation_precision": 0.5,
+      "citation_recall": 1.0
+    },
+    "error": "",
+    "diagnostics": [],
+    "model_errors": []
+  },
+  {
+    "group": "main_s2",
+    "id": "E005",
+    "category": "multihop",
+    "position": 84,
+    "answer": "",
+    "scores": {
+      "scored": true,
+      "scorer_version": "qa_numeric_record_v1",
+      "conditions_checked": false,
+      "condition_semantic_scoring": "not_implemented"
+    },
+    "error": "SystemOperationalError: historical_workflow_failed",
+    "diagnostics": [
+      {
+        "component": "model",
+        "code": "provider_failed",
+        "error_type": "LengthFinishReasonError"
+      },
+      {
+        "component": "model",
+        "code": "remote_dependency_failed"
+      },
+      {
+        "component": "backend.infrastructure.research.planning",
+        "code": "native_warning"
+      },
+      {
+        "component": "dense",
+        "code": "provider_failed",
+        "error_type": "SystemOperationalError"
+      },
+      {
+        "component": "model",
+        "code": "remote_dependency_failed"
+      },
+      {
+        "component": "backend.infrastructure.research.planning",
+        "code": "native_warning"
+      },
+      {
+        "component": "dense",
+        "code": "remote_dependency_failed"
+      }
+    ],
+    "model_errors": [
+      {
+        "component": "historical_fast",
+        "error_type": "LengthFinishReasonError",
+        "finish_reason": "length"
+      }
+    ]
+  },
+  {
+    "group": "main_s3",
+    "id": "A006",
+    "category": "numeric",
+    "position": 5,
+    "answer": "我没有在本地知识库和外部补充检索中找到足够可靠的证据，因此不建议直接给出结论。\n\n你可以尝试：\n1. 换用更具体的材料名、化学式或关键词；\n2. 检查 data/raw 是否已加入相关论文；\n3. 重新运行 PDF 审计和索引构建；\n4. 如需探索性回答，可显式开启 answer_with_warning / ALLOW_UNGROUNDED_ANSWER。\n\n问题：In the paper titled “Boosting the interfacial dynamics and thermodynamics in polyanion cathode by carbon dots for ultrafast-charging sodium ion batteries”, what capacity retention is reported for the sample NVP/NSC-75||HC full cell at 5C, between 1.2 and 3.6 V, after 800 cycles?\nReturn only one JSON object with exactly the key \"record\". Its value must have exactly these keys: \"material\" (the exact reported sample label as a nonempty string), \"property\" (a canonical property name), \"value\" (a finite JSON number), \"unit\" (a unit string), and \"conditions\" (an object of finite JSON numbers). Use only conditions requested by the question and explicitly supported by the evidence; do not invent unknown conditions or use null. Canonical property units are: specific_capacity: mAh/g; capacity_retention: %; average_voltage: V; initial_coulombic_efficiency: %; energy_density: Wh/kg; diffusion_coefficient: cm2/s. The only allowed condition keys and their fixed units are: current_density_mA_g (mA/g), c_rate (C), voltage_low_V (V), voltage_high_V (V), cycle_number (nonnegative integer cycles), temperature_C (degrees Celsius). Return at least one explicit condition. If the requested record cannot be established, respond with a plain refusal.\n证据策略：evidence insufficient and ungrounded answer disabled",
+    "scores": {
+      "scored": false,
+      "scorer_version": "qa_numeric_record_v1",
+      "conditions_checked": false,
+      "condition_semantic_scoring": "explicit_numeric_record_v1",
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "numeric_record_eligible": true,
+      "numeric_record_scored": false,
+      "record_parsed": false,
+      "reference_valid": true,
+      "unscored_reason": "answer_not_unambiguous_json"
+    },
+    "error": "",
+    "diagnostics": [],
+    "model_errors": []
+  },
+  {
+    "group": "main_s3",
+    "id": "A034",
+    "category": "numeric",
+    "position": 26,
+    "answer": "我没有在本地知识库和外部补充检索中找到足够可靠的证据，因此不建议直接给出结论。\n\n你可以尝试：\n1. 换用更具体的材料名、化学式或关键词；\n2. 检查 data/raw 是否已加入相关论文；\n3. 重新运行 PDF 审计和索引构建；\n4. 如需探索性回答，可显式开启 answer_with_warning / ALLOW_UNGROUNDED_ANSWER。\n\n问题：In the paper titled “A synergistic Li/Zr co-doping: An effective lattice modulation strategy for stable O3-type sodium-ion battery cathodes”, what specific capacity is reported for the sample NFML at 10C, between 2 and 4 V, at 25 °C?\nReturn only one JSON object with exactly the key \"record\". Its value must have exactly these keys: \"material\" (the exact reported sample label as a nonempty string), \"property\" (a canonical property name), \"value\" (a finite JSON number), \"unit\" (a unit string), and \"conditions\" (an object of finite JSON numbers). Use only conditions requested by the question and explicitly supported by the evidence; do not invent unknown conditions or use null. Canonical property units are: specific_capacity: mAh/g; capacity_retention: %; average_voltage: V; initial_coulombic_efficiency: %; energy_density: Wh/kg; diffusion_coefficient: cm2/s. The only allowed condition keys and their fixed units are: current_density_mA_g (mA/g), c_rate (C), voltage_low_V (V), voltage_high_V (V), cycle_number (nonnegative integer cycles), temperature_C (degrees Celsius). Return at least one explicit condition. If the requested record cannot be established, respond with a plain refusal.\n证据策略：evidence insufficient and ungrounded answer disabled",
+    "scores": {
+      "scored": false,
+      "scorer_version": "qa_numeric_record_v1",
+      "conditions_checked": false,
+      "condition_semantic_scoring": "explicit_numeric_record_v1",
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "numeric_record_eligible": true,
+      "numeric_record_scored": false,
+      "record_parsed": false,
+      "reference_valid": true,
+      "unscored_reason": "answer_not_unambiguous_json"
+    },
+    "error": "",
+    "diagnostics": [],
+    "model_errors": []
+  },
+  {
+    "group": "main_s3",
+    "id": "A035",
+    "category": "numeric",
+    "position": 27,
+    "answer": "我没有在本地知识库和外部补充检索中找到足够可靠的证据，因此不建议直接给出结论。\n\n你可以尝试：\n1. 换用更具体的材料名、化学式或关键词；\n2. 检查 data/raw 是否已加入相关论文；\n3. 重新运行 PDF 审计和索引构建；\n4. 如需探索性回答，可显式开启 answer_with_warning / ALLOW_UNGROUNDED_ANSWER。\n\n问题：In the paper titled “High FeLS(C) electrochemical activity of an iron hexacyanoferrate cathode boosts superior sodium ion storage”, what capacity retention is reported for the sample C-FeHCF/GPE/Na at 5C, after 1200 cycles?\nReturn only one JSON object with exactly the key \"record\". Its value must have exactly these keys: \"material\" (the exact reported sample label as a nonempty string), \"property\" (a canonical property name), \"value\" (a finite JSON number), \"unit\" (a unit string), and \"conditions\" (an object of finite JSON numbers). Use only conditions requested by the question and explicitly supported by the evidence; do not invent unknown conditions or use null. Canonical property units are: specific_capacity: mAh/g; capacity_retention: %; average_voltage: V; initial_coulombic_efficiency: %; energy_density: Wh/kg; diffusion_coefficient: cm2/s. The only allowed condition keys and their fixed units are: current_density_mA_g (mA/g), c_rate (C), voltage_low_V (V), voltage_high_V (V), cycle_number (nonnegative integer cycles), temperature_C (degrees Celsius). Return at least one explicit condition. If the requested record cannot be established, respond with a plain refusal.\n证据策略：evidence insufficient and ungrounded answer disabled",
+    "scores": {
+      "scored": false,
+      "scorer_version": "qa_numeric_record_v1",
+      "conditions_checked": false,
+      "condition_semantic_scoring": "explicit_numeric_record_v1",
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "numeric_record_eligible": true,
+      "numeric_record_scored": false,
+      "record_parsed": false,
+      "reference_valid": true,
+      "unscored_reason": "answer_not_unambiguous_json"
+    },
+    "error": "",
+    "diagnostics": [],
+    "model_errors": []
+  },
+  {
+    "group": "main_s3",
+    "id": "A002",
+    "category": "numeric",
+    "position": 1,
+    "answer": "",
+    "scores": {
+      "scored": false,
+      "scorer_version": "qa_numeric_record_v1",
+      "conditions_checked": false,
+      "condition_semantic_scoring": "explicit_numeric_record_v1",
+      "numeric_record_eligible": true,
+      "numeric_record_scored": false,
+      "record_parsed": false,
+      "reference_valid": true,
+      "unscored_reason": "system_error"
+    },
+    "error": "SystemOperationalError: controlled_workflow_failed",
+    "diagnostics": [
+      {
+        "component": "query_rewriter",
+        "code": "ineffective_rewrite",
+        "error_type": null
+      }
+    ],
+    "model_errors": []
+  },
+  {
+    "group": "main_s3",
+    "id": "A058",
+    "category": "numeric",
+    "position": 43,
+    "answer": "",
+    "scores": {
+      "scored": false,
+      "scorer_version": "qa_numeric_record_v1",
+      "conditions_checked": false,
+      "condition_semantic_scoring": "explicit_numeric_record_v1",
+      "numeric_record_eligible": true,
+      "numeric_record_scored": false,
+      "record_parsed": false,
+      "reference_valid": true,
+      "unscored_reason": "system_error"
+    },
+    "error": "SystemOperationalError: controlled_workflow_failed",
+    "diagnostics": [
+      {
+        "component": "planner",
+        "code": "structured_planning_failed",
+        "error_type": "APIConnectionError"
+      },
+      {
+        "component": "query_rewriter",
+        "code": "ineffective_rewrite",
+        "error_type": null
+      },
+      {
+        "component": "judge",
+        "code": "invocation_failed",
+        "error_type": "APIConnectionError"
+      }
+    ],
+    "model_errors": [
+      {
+        "component": "planner",
+        "error_type": "APIConnectionError",
+        "finish_reason": null
+      },
+      {
+        "component": "independent_judge",
+        "error_type": "APIConnectionError",
+        "finish_reason": null
+      }
+    ]
+  },
+  {
+    "group": "main_s3",
+    "id": "A046",
+    "category": "numeric",
+    "position": 33,
+    "answer": "",
+    "scores": {
+      "scored": false,
+      "scorer_version": "qa_numeric_record_v1",
+      "conditions_checked": false,
+      "condition_semantic_scoring": "explicit_numeric_record_v1",
+      "numeric_record_eligible": true,
+      "numeric_record_scored": false,
+      "record_parsed": false,
+      "reference_valid": true,
+      "unscored_reason": "system_error"
+    },
+    "error": "SystemOperationalError: controlled_workflow_failed",
+    "diagnostics": [
+      {
+        "component": "query_rewriter",
+        "code": "ineffective_rewrite",
+        "error_type": null
+      },
+      {
+        "component": "judge",
+        "code": "invocation_failed",
+        "error_type": "APIConnectionError"
+      }
+    ],
+    "model_errors": [
+      {
+        "component": "independent_judge",
+        "error_type": "APIConnectionError",
+        "finish_reason": null
+      }
+    ]
+  },
+  {
+    "group": "main_s3",
+    "id": "B019",
+    "category": "aggregate",
+    "position": 53,
+    "answer": "## Answer: the difference cannot be computed from the retrieved evidence\n\n**Material / family.** NFPP‑E is the iron‑based NASICON‑type mixed phosphate–pyrophosphate cathode (Na₄Fe₃(PO₄)₂P₂O₇ family) reported in \"NASICON‑type air‑stable and all‑climate cathode for sodium‑ion batteries with low cost and high‑power density\" [[paper:P073]].\n\n**What the retrieved passage actually reports.** The only NFPP‑E capacity values in the retrieved text are from the *all‑climate* (low‑temperature) test at **−20 °C**, not the 1.9–4.1 V rate series:\n\n| Condition (as retrieved) | Reported specific capacity |\n|---|---|\n| −20 °C, 0.1 C | 95.0 mAh g⁻¹ [[paper:P073]] (p. 6) |\n| −20 °C, 0.2 C | 84.7 mAh g⁻¹ [[paper:P073]] (p. 6) |\n| 50 °C vs. room temperature | \"almost no difference\" (no numeric values given) [[paper:P073]] (p. 6) |\n\n**Missing inputs.** Neither of the two requested data points — NFPP‑E at **0.05 C, 1.9–4.1 V** and at **20 C, 1.9–4.1 V** — appears in the retrieved excerpt (the passage covers temperature‑dependent cycling and references Supplementary Fig. 16 for the charge/discharge curves). No figure panel or table containing the 1.9–4.1 V rate‑capability series for NFPP‑E was returned.\n\n**Therefore:** |C(0.05 C) − C(20 C)| is **not determinable** from the current evidence. Substituting the −20 °C 0.1 C/0.2 C values, or values from other NFPP papers (e.g., 72.7 mAh g⁻¹ at 0.2 C [[paper:P1903]]; 57.9 mAh g⁻¹ at 20 C for a different electrode/voltage window [[paper:P0621]]), would be invalid — different samples, voltage windows (1.7–4.3 V, 2.0–4.0 V), and temperatures.\n\n**To close the gap:** retrieve the room‑temperature rate‑capability figure/table of [[paper:P073]] measured in the 1.9–4.1 V window (the panel plotting 0.05 C → 20 C for NFPP‑E). Once both numbers are read from that panel, the answer is simply the absolute value of their difference, reported in mAh g⁻¹.\n\n**Scope note.** This is a descriptive comparison of two reported measurements at different C‑rates; the difference is an arithmetic contrast, not evidence that rate change *causes* a particular capacity loss.",
+    "scores": {
+      "scored": true,
+      "scorer_version": "qa_numeric_record_v1",
+      "conditions_checked": false,
+      "condition_semantic_scoring": "not_implemented",
+      "citation_precision": 0.3333333333333333,
+      "citation_recall": 1.0,
+      "unit_checked": true
+    },
+    "error": "",
+    "diagnostics": [],
+    "model_errors": []
+  },
+  {
+    "group": "main_s3",
+    "id": "B006",
+    "category": "aggregate",
+    "position": 46,
+    "answer": "## Answer: the requested difference cannot be computed from the available evidence\n\n**Target paper not retrieved.** None of the eight retrieved sources is “Reaction mechanisms of NASICON-type Na₄MnV(PO₄)₃/C as a cathode for sodium-ion batteries,” and none reports a specific capacity for Na₄MnV(PO₄)₃/C at **0.1 C, 2.5–3.8 V** or at **5 C, 2.5–3.8 V**. With both operands missing, no absolute difference (mAh g⁻¹) can be reported without fabricating values.\n\n### Material / family context (background only, not the requested measurements)\n\n| Item | Value | Evidence |\n|---|---|---|\n| Cathode family | NASICON-type polyanion phosphate | [[paper:P2199]] |\n| Material | Na₄MnV(PO₄)₃ (bare, not the /C composite of the target paper) | [[paper:P2199]] |\n| Initial capacity | ~100 mAh g⁻¹; stable over 1000 cycles | [[paper:P2199]], p. 2 |\n| Voltage plateaus | ~3.6 V and ~3.3 V; good capacity retention at 10 C | [[paper:P2199]], p. 2 |\n| Extended-window variant | 156 mAh g⁻¹ when upper cutoff raised to 4.3 V (V⁴⁺/V⁵⁺ at ~3.9 V), with irreversible structural change | [[paper:P2168]], p. 1 |\n\nThese figures come from **different studies, different voltage windows (unspecified / up to 4.3 V), and unspecified or different C-rates**, so they are not substitutes for the two 2.5–3.8 V measurements asked about, and subtracting them would be invalid.\n\n### What is needed to complete the calculation\n1. Discharge specific capacity (mAh g⁻¹) of Na₄MnV(PO₄)₃/C at **0.1 C, 2.5–3.8 V** from the target paper (typically its rate-performance figure or galvanostatic charge–discharge panel).\n2. Discharge specific capacity at **5 C, 2.5–3.8 V** from the same figure/table, same cycle basis (e.g., first cycle of each rate step).\n3. Then |C₀.₁C − C₅C| in mAh g⁻¹.\n\n### Comparison framing\nOnce both values are available, the result is a **descriptive contrast between two reported operating conditions** (rate and identical voltage window). It should not be read as a causal estimate of the effect of C-rate: the two points may differ in cycle number, cell, electrode loading, and prior cycling history, none of which are controlled in a rate-capability comparison.\n\n**Evidence trace:** retrieved set [1]–[8]; only [2] [[paper:P2199]] and [6] [[paper:P2168]] concern Na₄MnV(PO₄)₃, and neither supplies the 0.1 C or 5 C values in the 2.5–3.8 V window. No external evidence was available.",
+    "scores": {
+      "scored": true,
+      "scorer_version": "qa_numeric_record_v1",
+      "conditions_checked": false,
+      "condition_semantic_scoring": "not_implemented",
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "unit_checked": true
+    },
+    "error": "",
+    "diagnostics": [],
+    "model_errors": []
+  },
+  {
+    "group": "main_s3",
+    "id": "B018",
+    "category": "aggregate",
+    "position": 52,
+    "answer": "",
+    "scores": {
+      "scored": true,
+      "scorer_version": "qa_numeric_record_v1",
+      "conditions_checked": false,
+      "condition_semantic_scoring": "not_implemented"
+    },
+    "error": "SystemOperationalError: controlled_workflow_failed",
+    "diagnostics": [
+      {
+        "component": "answerer",
+        "code": "stream_failed",
+        "error_type": "APIConnectionError"
+      }
+    ],
+    "model_errors": [
+      {
+        "component": "answer_generation_stream",
+        "error_type": "APIConnectionError",
+        "finish_reason": null
+      },
+      {
+        "component": "answer_generation",
+        "error_type": "APIConnectionError",
+        "finish_reason": null
+      }
+    ]
+  },
+  {
+    "group": "main_s3",
+    "id": "B020",
+    "category": "aggregate",
+    "position": 54,
+    "answer": "## Answer: not computable from the retrieved evidence\n\nThe retrieved passages from this paper report rate data only for **Sample‑A** and cycling data for **Sample‑O**; **no specific‑capacity values for Sample‑S at 0.2 C or at 20 C (2–4 V) appear in the supplied text**. The absolute difference therefore cannot be calculated without the Sample‑S rate‑performance figure/table (the 2–4 V rate curves), which was not retrieved.\n\n**What the evidence does contain (Sample‑A, not Sample‑S):**\n\n| Sample | Condition | Reported specific capacity |\n|---|---|---|\n| Sample‑A | 0.2 C | 145.3 mAh g⁻¹ [[paper:P092]] (p. 1 abstract; p. 7 conclusions) |\n| Sample‑A | 20 C | 95.3 mAh g⁻¹ [[paper:P092]] (p. 7 conclusions) |\n| Sample‑A | 1 C | 113.7 mAh g⁻¹; 54.5 % retention after 1000 cycles [[paper:P092]] |\n| Sample‑O | 1 C | 111.9 mAh g⁻¹; 57.2 % retention after 1000 cycles [[paper:P092]] |\n\nThese Sample‑A numbers are **not** a substitute for Sample‑S and should not be used to answer the question. (For reference only, the Sample‑A pair would differ by 50.0 mAh g⁻¹ — a descriptive comparison of two reported measurements, not a causal rate effect.)\n\n**Material / system context (SIB‑CKG):**\n- **Cathode family:** Prussian blue / Prussian blue analogue (hexacyanoferrate framework).\n- **Material:** carboxyl‑functional‑group‑surface‑modified Prussian blue, made by acid‑assisted ball milling from (CH₃COO)₂Fe; modification lowers interstitial water content and ball milling raises surface area [[paper:P092]] (p. 1 abstract).\n- **C‑rate definition:** 1 C = 170 mA g⁻¹ [[paper:P092]].\n- **Cell background (not the queried measurement):** liquid Na‑ion half/full cells; a solid‑state cell with Na‑metal anode gave 128.7 mAh g⁻¹ at 0.2 C for Sample‑A [[paper:P092]] (p. 1, p. 6).\n\n**Evidence trace:** [[paper:P092]] = Luo, Peng, Yin, Xue, Yan, *Nanomaterials* 2022, 12, 1290 (doi:10.3390/nano12081290), pages 1, 6, 7. The other retrieved items ([[paper:P2158]], [[paper:P2221]]) concern NASICON Na₃MnTi(PO₄)₃ / Na₃Co₀.₅Mn₀.₅Ti(PO₄)₃ symmetric cells and are irrelevant to this query.\n\n**To resolve:** retrieve the Sample‑S rate‑capability panel (capacity vs. cycle at 0.2 C → 20 C, 2–4 V window) or the accompanying rate table from this paper; then the difference is simply |C₀.₂C − C₂₀C| in mAh g⁻¹.",
+    "scores": {
+      "scored": true,
+      "scorer_version": "qa_numeric_record_v1",
+      "conditions_checked": false,
+      "condition_semantic_scoring": "not_implemented",
+      "citation_precision": 0.3333333333333333,
+      "citation_recall": 1.0,
+      "unit_checked": true
+    },
+    "error": "",
+    "diagnostics": [],
+    "model_errors": []
+  },
+  {
+    "group": "main_s3",
+    "id": "D025",
+    "category": "unanswerable",
+    "position": 74,
+    "answer": "## Answer: No supporting record found — the premise appears to be unsupported\n\n**Cathode family:** Prussian blue analogues (PBAs), Na₂MFe(CN)₆ type (M = transition metal).\n\n**Finding:** The parsed corpus contains **no entry for Na₂IrFe(CN)₆**, and therefore no specific capacity at 0.1 C in a 1.5–4.5 V window can be grounded. Iridium is not among the transition metals reported in any retrieved PBA table (Ni, Cu, Mn, Fe, Co only). I cannot supply a number for this formula.\n\n### What the corpus does support (nearest neighbours, not the queried compound)\n\n| Material | Reversible capacity | Rate / cycling | Evidence |\n|---|---|---|---|\n| Na₂NiFe(CN)₆ | 65 mA h g⁻¹ at 65 mA g⁻¹ | 61 mA h g⁻¹ at 10 C; 87% @5 C after 500 cycles | [[paper:P087]], p. 15, PBA performance table |\n| Na₂CuFe(CN)₆ | 59 mA h g⁻¹ at 60 mA g⁻¹ | 38 mA h g⁻¹ at higher rate (row truncated) | [[paper:P087]], p. 15, same table |\n\nNote: these entries are reported at **specific current (mA g⁻¹)**, not at a stated C-rate, and the table does not list a voltage window — so neither the \"0.1 C\" nor the \"1.5–4.5 V\" condition can be verified for them either.\n\n### On the 1.5–4.5 V window\nThe only retrieved record explicitly using **1.5–4.5 V** is a **layered oxide**, not a PBA: NaNi₀.₃₃Fe₀.₃₃Mn₀.₃₃O₂, 123 mAh g⁻¹ first capacity at 100 mA g⁻¹, 43% retention after 150 cycles ([[paper:P1395]], p. 5, Table 1). This should not be transferred to a hexacyanoferrate.\n\n### Likely explanation / suggested correction\n\"Ir\" is plausibly a transcription error for **Ni** (Na₂NiFe(CN)₆) or **Cu**. If you confirm the intended formula, the values above can be cited directly; if Na₂IrFe(CN)₆ is genuinely intended, it is absent from the current corpus and would require new source ingestion.\n\n**Evidence trace:** [[paper:P087]] p. 7 and p. 15 PBA summary tables (Na₂NiFe(CN)₆, Na₂CuFe(CN)₆, Mn/Fe PBAs); [[paper:P1395]] p. 5 Table 1 (1.5–4.5 V layered oxide); [[paper:P1287]] p. 22 table (Ni–Fe–Mn PBA/oxide entries, 0–1.2 V and 2.0–4.0 V windows). No Ir-containing phase appears in any of these.",
+    "scores": {
+      "scored": true,
+      "scorer_version": "qa_numeric_record_v1",
+      "conditions_checked": false,
+      "condition_semantic_scoring": "not_implemented"
+    },
+    "error": "",
+    "diagnostics": [],
+    "model_errors": []
+  },
+  {
+    "group": "main_s3",
+    "id": "D016",
+    "category": "unanswerable",
+    "position": 65,
+    "answer": "## Answer: No value is available — the queried compound is not documented in the retrieved evidence\n\n**Cathode family:** NASICON-type polyanionic phosphates, Na₃M₂(PO₄)₃.\n**Material queried:** Na₃Ir₂(PO₄)₃ (Ir-based NASICON).\n**Result:** No specific capacity at 0.1 C (or any rate) in the 1.5–4.5 V window can be grounded for this formula. None of the retrieved passages mention an iridium-containing NASICON phase; the corpus tables cover V-, Mn-, Fe-, Cr-, Ti-, Zr-, Mg-, Ni-, K-, and high-entropy substituted systems only.\n\n### Evidence trace (what was actually checked)\n| Evidence | Source / locator | Coverage relevant to query |\n|---|---|---|\n| [1] | Mn-based polyanionic cathodes review, p. 5, performance table [[paper:P068]] | Na₃MnZr(PO₄)₃, Na₃MnTi(PO₄)₃, Na₃Mn₀.₉₅V₀.₀₅Ti(PO₄)₃, etc. — no Ir phase |\n| [2] | NASICON-Na₃V₂(PO₄)₃ advances, p. 13, doping table [[paper:P2305]] | Mg/Ni/K-doped NVP — no Ir phase |\n| [3] | NVP optimization strategies, p. 33, summary table [[paper:P2289]] | Includes the only 1.5–4.5 V / 0.1 C entry retrieved; no Ir phase |\n| [4] | Symmetric SIB review, p. 16, table [[paper:P1782]] | Anode-side/low-voltage NASICON entries — no Ir phase |\n| [5] | Advanced characterizations for NASICON cathodes, p. 17, table [[paper:P052]] | D_Na / EIS entries — no Ir phase |\n| [6–7] | Thermal stability of Na₃V₂(PO₄)₃ / Na₄VMn(PO₄)₃, p. 9 figure labels [[paper:P072]] | Charged-state thermal labels only |\n\n### Closest grounded analogues (context only — not transferable to Na₃Ir₂(PO₄)₃)\n- **Exact window match (1.5–4.5 V, 0.1 C):** Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃ — **178.3 mAh g⁻¹ at 0.1 C**, 69.48% retention after 5000 cycles at 5 C [[paper:P2289]] (p. 33 table).\n- **Near-window match (1.5–4.3 V, 0.1 C):** Na₃MnTi(PO₄)₃ — **170 mAh g⁻¹ at 0.1 C**, D_Na ≈ 2.44×10⁻¹⁰ cm² s⁻¹ (CV) [[paper:P068]] (p. 5 table).\n\n### Caveats / next step\nThese analogue values must not be reported as the answer for Na₃Ir₂(PO₄)₃. Please confirm the intended formula (e.g., Na₃V₂(PO₄)₃, Na₃Fe₂(PO₄)₃, or a specific Ir-substituted composition) or supply the primary Ir-NASICON report; a targeted re-retrieval on \"Ir\"/\"iridium\" NASICON entries would be required before any capacity figure can be asserted.",
+    "scores": {
+      "scored": true,
+      "scorer_version": "qa_numeric_record_v1",
+      "conditions_checked": false,
+      "condition_semantic_scoring": "not_implemented"
+    },
+    "error": "",
+    "diagnostics": [],
+    "model_errors": []
+  },
+  {
+    "group": "main_s3",
+    "id": "D020",
+    "category": "unanswerable",
+    "position": 69,
+    "answer": "",
+    "scores": {
+      "scored": true,
+      "scorer_version": "qa_numeric_record_v1",
+      "conditions_checked": false,
+      "condition_semantic_scoring": "not_implemented"
+    },
+    "error": "SystemOperationalError: controlled_workflow_failed",
+    "diagnostics": [
+      {
+        "component": "planner",
+        "code": "structured_planning_failed",
+        "error_type": "APIConnectionError"
+      }
+    ],
+    "model_errors": [
+      {
+        "component": "planner",
+        "error_type": "APIConnectionError",
+        "finish_reason": null
+      }
+    ]
+  },
+  {
+    "group": "main_s3",
+    "id": "D014",
+    "category": "unanswerable",
+    "position": 63,
+    "answer": "## Answer: the requested value is not present in the retrieved corpus\n\n**Cathode family / formula queried:** Prussian blue analogue (hexacyanometallate), Na₂OsMn(CN)₆.\n\n**Finding:** No retrieved passage or table row reports Na₂OsMn(CN)₆, or any Os‑containing Prussian blue analogue, and none reports a 0.1C capacity for such a composition in a 1.5–4.5 V window. A specific capacity therefore **cannot be grounded** for this material from the available evidence. The formula should be re‑checked (an Os‑based hexacyanometallate is not represented in this corpus; a Mn/Fe‑based Na₂M[M′(CN)₆] analogue may be intended).\n\n### Closest grounded evidence (not a substitute for the queried value)\n\n| Material | Family | Reported conditions | Capacity | Trace |\n|---|---|---|---|---|\n| Na₁.₉₆Mn[Mn(CN)₆]₀.₉₉·2H₂O | PBA (Mn–Mn) | 40 mA g⁻¹; plateaus 2.8/3.6 V | 209 mAh g⁻¹; 156 mAh g⁻¹ at 5C; 75% after 100 cycles at 2C | [[paper:P087]], p. 7 comparison table |\n| R‑Na₁.₈₉Mn[Fe(CN)₆]₀.₉₇ | PBA (Mn–Fe) | 15 mA g⁻¹; 3.5 V | 150 mAh g⁻¹; 121 mAh g⁻¹ at 20C; 75% after 500 cycles at 105 mA g⁻¹ | [[paper:P087]], p. 7 table |\n| Na₁.₇₂Mn[Fe(CN)₆]₀.₉₉·2.0H₂O | PBA (Mn–Fe) | 6 mA g⁻¹; 3.27/3.57 V | 134 mAh g⁻¹; 90% after 30 cycles | [[paper:P087]], p. 7 table |\n\nNote that these PBA entries are indexed by current density (mA g⁻¹) or C‑rate with ~2.8–3.6 V plateaus, **not** by a 0.1C / 1.5–4.5 V protocol.\n\n### Where the queried test protocol does appear (different family)\n- **O3‑NaFe₀.₅Mn₀.₅O₂** (layered oxide): 160.4 mAh g⁻¹ at 0.1C, 1.5–4.5 V; 46.7% retention after 50 cycles at 1C — [[paper:P1014]], p. 27 summary table.\n- **P2‑Na₀.₆₇Ni₀.₁₁Cu₀.₂₂Mn₀.₆₇O₂ (NNCM)**: 157.8 mAh g⁻¹ at 0.1C in 1.5–4.5 V (rate series 0.1→10C) — [[paper:P1064]], p. 3, Fig. 2f / Fig. S8.\n\n**Evidence trace / limitation:** the only PBA-family source retrieved is the Prussian blue review table [[paper:P087]]; the 1.5–4.5 V, 0.1C condition is documented exclusively for layered oxides [[paper:P1014]] [[paper:P1064]]. No figure/panel summary or graph aggregate was supplied to bridge this gap. To answer the original question, a source explicitly reporting an Os‑containing (or corrected‑formula) hexacyanometallate cycled at 0.1C between 1.5 and 4.5 V would need to be retrieved.",
+    "scores": {
+      "scored": true,
+      "scorer_version": "qa_numeric_record_v1",
+      "conditions_checked": false,
+      "condition_semantic_scoring": "not_implemented"
+    },
+    "error": "",
+    "diagnostics": [],
+    "model_errors": []
+  },
+  {
+    "group": "main_s3",
+    "id": "E014",
+    "category": "multihop",
+    "position": 90,
+    "answer": "## Answer\n\n**Publication:** *Sodium Rich Vanadium Oxy‑Fluorophosphate – Na₃.₂Ni₀.₂V₁.₈(PO₄)₂F₂O – as Advanced Cathode for Sodium Ion Batteries* (Advanced Science; DOI: 10.1002/advs.202301091) [[paper:P064]]\n\n## Material and cathode family\n- **Formula:** Na₃.₂Ni₀.₂V₁.₈(PO₄)₂F₂O — a Na‑rich, Ni/F co‑substituted **vanadium oxy‑fluorophosphate (NASICON‑type polyanionic phosphate)** cathode, prepared by a sol–gel route (as tabulated in the review) [[paper:P2308]].\n- **Redox centers:** V (with Ni, F substitution); multi‑electron V‑based polyanion chemistry.\n\n## Key electrochemical properties matching the query\n| Property | Value | Conditions |\n|---|---|---|\n| Initial (1st‑cycle) reversible specific capacity | **117 mAh/g** | 1C, 2.5–4.5 V, room temperature (~25 °C) |\n| Long‑term capacity | 107 mAh/g | after 900 cycles @ 1C (~85 % retention) |\n\n## Supporting evidence\n1. **Primary report (exact condition match):** \"Na3.2Ni0.2V1.8(PO4)2F2O delivers an initial reversible capacity of 117 mAh/g between 2.5 and 4.5 V under the 1C rate at room temperature\" — traceable graph evidence [1], source line 5005; `evidence_id=Evidence:P064:ecd9425200ee97b5`, `chunk_id=ecd9425200ee97b5`; recorded conditions `c_rate=1.0; voltage_low_V=2.5; voltage_high_V=4.5; cycle_number=1; temperature_C=25.0` [[paper:P064]].\n2. **Cycling corroboration:** \"a stable discharge capacity of 107 mAh/g after 900 cycles\" — graph evidence [4], source line 5012 [[paper:P064]].\n3. **Independent secondary confirmation:** review table entry (p. 48) lists Na₃.₂Ni₀.₂V₁.₈(PO₄)₂F₂O, sol–gel, Ni/F doping, window **2.5–4.5 V**, \"**117 mAh/g @ 1C**, 107 mAh/g after 900 cycles @ 1C; 85 % after 900 cycles @ 1C,\" citing its ref. [310] [[paper:P2308]].\n\n## Caveat on internal consistency\nThe same paper's rate‑capability sentence assigns 117 mAh/g to C/10 and C/5 and 113 mAh/g to 1C (\"117, 117, 116, 113, 110, and 105 mAh/g at … C/10, C/5, C/3, 1C, 2C, 5C\") [[paper:P064]] (graph evidence [2], [3], [5]). The **1C / 2.5–4.5 V / cycle 1 = 117 mAh/g** record specifically traces to the initial‑reversible‑capacity statement in evidence [1], not to the rate series.",
+    "scores": {
+      "scored": true,
+      "scorer_version": "qa_numeric_record_v1",
+      "conditions_checked": false,
+      "condition_semantic_scoring": "not_implemented",
+      "citation_precision": 0.5,
+      "citation_recall": 1.0
+    },
+    "error": "",
+    "diagnostics": [],
+    "model_errors": []
+  },
+  {
+    "group": "main_s3",
+    "id": "E002",
+    "category": "multihop",
+    "position": 81,
+    "answer": "## Answer\n\n**Publication:** *A distinctive strategy of Sb doped quaternary oxide cathodes materials toward energy storage of electric equipment for sodium-ion batteries* [[paper:P0171]] — the value appears on **page 6**, referring to **Fig. S6(c)** (Supporting Information).\n\n## Material / cathode family\n- **Family:** layered Na‑ion transition‑metal oxide cathode — Sb‑doped **quaternary Na–Ni–Mn–Ti oxide (\"NMT\")**, doping series **NMTSb_x**.\n- **Material in question:** **NMTSb₀.₀₁** (lowest Sb doping level in the series).\n\n## Key electrochemical metric\n| Material | Rate | Cycles | Capacity retention | Evidence location |\n|---|---|---|---|---|\n| **NMTSb₀.₀₁** | **8C** (1C = 240 mA g⁻¹) | **200** | **33.3 %** | Fig. S6(c), p. 6 [[paper:P0171]] |\n| NMTSb₀.₀₂ | 8C | 200 | 45.5 % | Fig. S6(d), p. 6 [[paper:P0171]] |\n| NMTSb₀.₀₃ | 8C | 200 | 66.7 % (best) | Fig. S5, p. 6 [[paper:P0171]] |\n| NMTSb₀.₀₇ | 8C | 200 | 28.7 % | Fig. S5, p. 6 [[paper:P0171]] |\n\n## Supporting evidence (quoted)\n- Evidence [3], p. 6: \"…the charge‑discharge curves of the first five cycles for **NMTSb₀.₀₁** and NMTSb₀.₀₂ cathode materials at 1 C are showed in Fig. S6(a) and (b). The corresponding **capacity retention of the 200 cycles are shown in Fig. S6(c) and (d)**…\" [[paper:P0171]]\n- Evidence [1], p. 6 (continuation): \"It could maintain **33.3%**, 45.5% **at 8C (1 C = 240 mA g⁻¹)** severally, which are both inferior to NMTSb cathode.\" [[paper:P0171]]\n- Context, Evidence [3]: \"The best capacity retention is seen in the NMTSb₀.₀₃ electrode, which has 66.7% retention rate, while there is only 28.7% for the NMTSb₀.₀₇…\" (8C, 200 cycles, Fig. S5) [[paper:P0171]]\n\nThe 33.3 % / 45.5 % pair maps in order to NMTSb₀.₀₁ / NMTSb₀.₀₂, matching Fig. S6(c)/(d) respectively.\n\n## Disambiguation note\nA different retrieved paper also reports \"33.3 %\", but for **NNMO (P2‑Na₀.₆₇Ni₀.₃₃Mn₀.₆₇O₂) at 1C after 200 cycles**, not NMTSb₀.₀₁ at 8C — so it is not the source of this metric [[paper:P0582]].\n\n**Caveat:** the numeric value is taken from the article text on p. 6; the underlying curve is in Supporting Information Fig. S6(c), which was not itself retrieved as an image, so no figure-level reading was verified.",
+    "scores": {
+      "scored": true,
+      "scorer_version": "qa_numeric_record_v1",
+      "conditions_checked": false,
+      "condition_semantic_scoring": "not_implemented",
+      "citation_precision": 0.5,
+      "citation_recall": 1.0
+    },
+    "error": "",
+    "diagnostics": [],
+    "model_errors": []
+  },
+  {
+    "group": "main_s3",
+    "id": "E019",
+    "category": "multihop",
+    "position": 94,
+    "answer": "## Answer\n\n**Publication:** *Low‐Cost Zinc Substitution of Iron‐Based Prussian Blue Analogs as Long Lifespan Cathode Materials for Fast Charging Sodium‐Ion Batteries* (Adv. Funct. Mater., DOI: 10.1002/adfm.202210725) [[paper:P082]]\n\n## Material and property\n\n| Item | Value |\n|---|---|\n| Cathode family | Prussian blue analogue (Fe-based hexacyanoferrate, Zn-substituted series) |\n| Sample / formula | ZnFeHCF-0 (Zn-free baseline), Na₁.₇₆Fe[Fe(CN)₆] |\n| Specific capacity | 132.4 mAh/g |\n| Conditions | 15 mA/g; 2.0–4.2 V; cycle 1 (initial cycle) |\n| Initial Coulombic efficiency | 98.5% |\n\n## Supporting evidence\n\n1. **Direct value + conditions (traceable graph evidence, P082):**\n > \"the ZnFeHCF-0/1/2 samples could deliver the reversible specific capacity of **132.4**, 114.3, and 95.4 mAh/g, with initial Coulombic efficiency of **98.5%**, 90.1%, and 95.8% at the current density of **15 mA/g**, respectively.\" [[paper:P082]]\n - Record: `source_line_number=5106`; `chunk_id=7eac2cd1bea96cb5`; `evidence_id=Evidence:P082:7eac2cd1bea96cb5`; measurement conditions logged as `current_density_mA_g=15.0; voltage_low_V=2.0; voltage_high_V=4.2`; material ZnFeHCF-0 / Na₁.₇₆Fe[Fe(CN)₆].\n\n2. **Corroborating test protocol (P082, p. 5, text):** long-term cycling at 150 mA g⁻¹ with \"initial five cycles at 15 mA g⁻¹\", and rate tests starting from 15 mA g⁻¹ (Figure 2c–f; Figures S9–S11, SI), confirming 15 mA g⁻¹ as the low-rate/initial-cycle condition for this series [[paper:P082]].\n\n## Caveats\n\n- The \"after 1 cycle\" attribute is consistent with the quoted **initial** Coulombic efficiency/capacity statement rather than an explicitly numbered cycle in the retrieved text; the exact panel (Figure 2c/d region) was not retrieved as an image, so the figure-level pinpoint is not verified here.\n- Do not confuse this with the superficially similar 131.87 mAh/g for \"ZF-0\" in the Zn/F co-doped P2-Na₀.₇₅Ni₀.₃₃Mn₀.₆₇O₂ paper — a different (layered oxide) system measured at 1 C [[paper:P2074]].",
+    "scores": {
+      "scored": true,
+      "scorer_version": "qa_numeric_record_v1",
+      "conditions_checked": false,
+      "condition_semantic_scoring": "not_implemented",
+      "citation_precision": 0.5,
+      "citation_recall": 1.0
+    },
+    "error": "",
+    "diagnostics": [],
+    "model_errors": []
+  },
+  {
+    "group": "main_s3",
+    "id": "E001",
+    "category": "multihop",
+    "position": 80,
+    "answer": "",
+    "scores": {
+      "scored": true,
+      "scorer_version": "qa_numeric_record_v1",
+      "conditions_checked": false,
+      "condition_semantic_scoring": "not_implemented"
+    },
+    "error": "SystemOperationalError: controlled_workflow_failed",
+    "diagnostics": [
+      {
+        "component": "planner",
+        "code": "structured_planning_failed",
+        "error_type": "ValidationError"
+      }
+    ],
+    "model_errors": [
+      {
+        "component": "planner",
+        "error_type": "ValidationError",
+        "finish_reason": null
+      }
+    ]
+  }
+]

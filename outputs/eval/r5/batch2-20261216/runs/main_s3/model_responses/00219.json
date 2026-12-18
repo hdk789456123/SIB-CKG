@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: not supported by the corpus\n\n**No specific capacity can be reported for \"Na₂XeMn(CN)₆\" — this formula does not appear anywhere in the retrieved evidence, and it is not a chemically valid Prussian blue analogue (PBA).** Xenon is a noble gas and does not occupy the hexacyanometallate B-site (which requires a transition metal such as Fe, Mn, Co, Ni to coordinate six CN⁻ ligands). The formula is most likely a transcription error for a Na-rich Mn-based PBA, e.g. Na₂Mn[Mn(CN)₆] or Na₂Mn[Fe(CN)₆].\n\n### Cathode family\nPrussian blue analogues (NaₓM[M′(CN)₆]₁₋ᵧ·nH₂O), the hexacyanometallate framework family — distinct from the layered-oxide entries that dominate the rest of the retrieved set.\n\n### Closest grounded match (Mn–Mn PBA)\n| Material | Redox plateaus | Low-rate capacity | Rate | Cycling |\n|---|---|---|---|---|\n| Na₁.₉₆Mn[Mn(CN)₆]₀.₉₉·2H₂O | 2.8 V / 3.6 V | **209 mA h g⁻¹ at 40 mA g⁻¹** | 156 mA h g⁻¹ at 5C | 75% after 100 cycles at 2C |\n\nEvidence trace: summary table, p. 7, \"Prussian Blue Cathode Materials for Sodium‐Ion Batteries and Other Ion Batteries\" [[paper:P087]]. Note this is reported at a **current density (40 mA g⁻¹), not a C-rate**, and the table gives no 1.5–4.5 V window for this entry — so it cannot be substituted for the requested 0.1C / 1.5–4.5 V condition.\n\n### Why the requested test condition cannot be matched\nThe only retrieved 0.1C data explicitly measured over **1.5–4.5 V** belongs to a *layered oxide*, not a PBA: P2-Na₀.₆₇Ni₀.₁₁Cu₀.₂₂Mn₀.₆₇O₂ (NNCM) delivers **157.8 mA h g⁻¹ at 0.1C** (Fig. 2f / Fig. S8) [[paper:P1064]]. Other 0.1C values in the corpus use narrower windows (1.5–4.0 V): NMO 184.0, NMO-K 189.9, NMO-Ce 168.3, NMO-KCe 176.7 mA h g⁻¹ [[paper:P1251]]; NaNi₀.₅Mn₀.₅O₂ 118.7 mA h g⁻¹ over 1.5–4 V [[paper:P0374]]. None of these are the queried compound.\n\n### Recommended next step\nConfirm the intended formula (likely Na₂Mn[Mn(CN)₆] or Na₂Mn[Fe(CN)₆]) and re-query; if a 0.1C / 1.5–4.5 V figure is required, the primary source for the Na₁.₉₆Mn[Mn(CN)₆]₀.₉₉ entry (ref. [39] within [[paper:P087]]) would need to be retrieved, since the review table reports only mA g⁻¹-based rates.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

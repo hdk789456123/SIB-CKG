@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: not supported by the retrieved corpus\n\n**Query target:** Na₀.₄₄TlO₂ (as written), specific capacity at 0.1 C, 1.5–4.5 V.\n\n**Finding:** No passage, table row, or figure in the retrieved evidence reports a compound formulated as Na₀.₄₄TlO₂, and none reports a 0.1 C capacity for any Na₀.₄₄–Tl/Ti–O phase in a 1.5–4.5 V window. The requested value therefore **cannot be grounded** in the current evidence set.\n\n### Closest evidence (analogues only — not the queried material)\n\n| Family | Material | Reported capacity / rate | Voltage window | Trace |\n|---|---|---|---|---|\n| Tunnel-type Na₀.₄₄MnO₂-related | Na₀.₄₄[Mn₀.₄₄Ti₀.₅₆]O₂ | 110 mAh g⁻¹ @ 0.1 C; 286 Wh kg⁻¹; ~2.6 V avg | **1.5–3.8 V** (not 4.5 V) | [[paper:P2105]], p. 7, comparison table (ref. [41] therein) |\n| Tunnel-type Na₀.₄₄MnO₂ | Na₀.₄₄MnO₂ (aqueous full cells) | ~45 mAh g⁻¹ (5 C); 70 (3 C); 50 (10 C); 42 (1 C) | aqueous 1 M Na₂SO₄ cells, window not stated as 1.5–4.5 V | [[paper:P1867]], p. 13, cathode/anode comparison table |\n| Tunnel-type, Cu-substituted | Na₀.₄₄Mn₀.₉₅Cu₀.₀₅O₂ | 33.1 mAh g⁻¹ (5 C), 99.5–100 % over 2000 cycles | aqueous full cell (NTP/C anode) | [[paper:P1867]], p. 13, same table |\n\n### Why these do not answer the question\n- The only 0.1 C figure for a Na₀.₄₄ tunnel oxide is **110 mAh g⁻¹**, but it belongs to the **Ti-substituted** composition Na₀.₄₄[Mn₀.₄₄Ti₀.₅₆]O₂ and is measured over **1.5–3.8 V**, so both the formula and the upper cutoff differ from the query [[paper:P2105]].\n- Na₀.₄₄MnO₂ entries in the corpus are **aqueous full-cell rate data (1–10 C)**, not 0.1 C half-cell data in 1.5–4.5 V; anode/electrolyte details (NTP, Na₂SO₄) are background only [[paper:P1867]].\n- Other retrieved tables cover O3/P2 layered oxides and polyanionic compounds, none matching Na₀.₄₄TlO₂ [[paper:P1729]] [[paper:P0477]] [[paper:P1782]].\n\n### Recommended next step\nConfirm the intended formula. If \"Tl\" is an OCR/typo artifact for **Ti** (i.e., Na₀.₄₄[Mn₀.₄₄Ti₀.₅₆]O₂) or for **Na₀.₄₄MnO₂**, re-query with the corrected formula and the exact cutoff pair; a targeted retrieval of the primary source cited as ref. [41] in [[paper:P2105]] would be needed to verify any 1.5–4.5 V, 0.1 C measurement.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

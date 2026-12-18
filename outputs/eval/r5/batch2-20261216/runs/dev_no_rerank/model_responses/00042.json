@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: No corpus evidence for Na₃Th₂(PO₄)₃ — the formula cannot be verified\n\n**Family:** NASICON-type polyanionic phosphate cathodes (Na₃M₂(PO₄)₃ framework), the family covered by all retrieved sources.\n\n**Finding:** None of the retrieved tables or text contain a thorium-bearing NASICON phase \"Na₃Th₂(PO₄)₃.\" Th (thorium) does not appear as a redox-active or dopant cation in any of the compiled NASICON composition tables [[paper:P2289]] [[paper:P2305]] [[paper:P068]] [[paper:P1782]]. **No specific capacity at 0.1 C in 1.5–4.5 V can be reported for this formula**, and none should be inferred.\n\n### Closest matching entries in the corpus (for disambiguation, not substitution)\n\n| Material | Voltage window | Capacity / rate | Evidence |\n|---|---|---|---|\n| Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃ (high-entropy NASICON) | **1.5–4.5 V** | **178.3 mAh g⁻¹ at 0.1 C**; 69.48% retention after 5000 cycles at 5 C | [[paper:P2289]], p. 33, doping/composition table (ref. [126] therein) |\n| Na₃MnTi(PO₄)₃ (Mn⁴⁺/³⁺/²⁺ + Ti⁴⁺/³⁺) | 1.5–4.3 V | 170 mAh g⁻¹ at 0.1 C | [[paper:P068]], p. 5, Mn-based polyanion table |\n| Na₃Mn₀.₉₅V₀.₀₅Ti(PO₄)₃ | 1.5–4.3 V | 133.6 mAh g⁻¹ at 0.1 C | [[paper:P068]], p. 5, same table |\n\nThe only entry matching **both** the stated 0.1 C rate and the exact **1.5–4.5 V** window is the Ti-containing high-entropy phase Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃ (178.3 mAh g⁻¹) [[paper:P2289]]. If \"Na₃Th₂(PO₄)₃\" is a transcription error for a Ti-substituted NASICON (e.g., Na₃Ti₂(PO₄)₃ or Na₃MnTi(PO₄)₃), please confirm the intended formula — the corpus supports the entries above but does not license assigning any of them to the queried composition.\n\n### Evidence trace\n- [[paper:P2289]] \"Optimization Strategies of Na₃V₂(PO₄)₃ Cathode Materials for Sodium-Ion Batteries,\" p. 33 composition/doping table (evidence [3], [6]) — sole 1.5–4.5 V / 0.1 C match.\n- [[paper:P068]] \"Manganese-based polyanionic cathodes for sodium-ion batteries,\" p. 5 table (evidence [7]) — Ti-containing NASICONs at 1.5–4.3 V, 0.1 C.\n- [[paper:P2305]] p. 13 table and [[paper:P1782]] p. 16 table (evidence [5], [1]) — searched; no Th-containing phase.\n- [[paper:P072]] p. 9 (evidence [2], [4]) — thermal-stability figure labels only (Na₃V₂(PO₄)₃-3.8 V; Na₄VMn(PO₄)₃-4.5 V); no capacity data relevant to the query.\n\n**Confidence:** High that the queried formula is absent from the parsed corpus; the reported values above are explicitly labeled as nearest-match candidates, not as an answer for Na₃Th₂(PO₄)₃.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

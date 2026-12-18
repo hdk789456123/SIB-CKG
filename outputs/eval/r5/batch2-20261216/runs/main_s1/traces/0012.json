@@ -1,0 +1,116 @@
+{
+  "question_sha256": "82c055a9bbf1d5da488a99c09038ab92996cb895eaa2cdff4bca2996476e30c2",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "7e8dcf2f8a60781040f7f9bc3e5143997c54e421dca31d7484605c0e1a5a4db9",
+      "total_tokens": 2139,
+      "status": "returned",
+      "raw_response_not_yet_scored": "I cannot answer this question from the provided excerpts. The only excerpt from the target paper [E2] contains just its title, with no electrochemical data, and none of the other excerpts [E1], [E3], [E4], [E5], [E6] report a specific capacity for a CoHCF sample at 0.2C and 25 °C. Therefore the requested record cannot be established."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "82c055a9bbf1d5da488a99c09038ab92996cb895eaa2cdff4bca2996476e30c2",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:12bddb66f3bebf1f1ac49fd2eeb9eb05b01a539b39e6a63bfa1cecd8e125b02e",
+          "paper_id": "P0918",
+          "page": 6,
+          "text_sha256": "a5ed1d3ecc58d6453f882df2088d97b6f46070bb58ab7327205ecf9711de849d",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:1cd383d3de898f2ccbf2907acd840dd7eeeeb9aafdffef53343c7e75bd0df2b9",
+          "paper_id": "P083",
+          "page": 1,
+          "text_sha256": "216b01b433f8949f4daf791a875d4294c6abba9b61f90044d13a5887b2fc1263",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:6314f17e45d8f1e89e9e778625ae03da93403bc77cbd19550718e3a81f33ba47",
+          "paper_id": "P2030",
+          "page": 1,
+          "text_sha256": "3794866cf24b5fb03103155fa85171366760485627e23f186cbc464146d859db",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:1894f770e635c9540edf7ce2fa4544985e5e0479b301a48c14f58a7512a43e28",
+          "paper_id": "P0593",
+          "page": 6,
+          "text_sha256": "2ec450d322e1e00b0ad55b7454523c8fbe0d5002e8b8ccbefbcfe725ab4d06d4",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:e88f60a37d3dafe4fe49e23e688649e2e00f1fb803b01eb5940fba138c051bdb",
+          "paper_id": "P1659",
+          "page": 8,
+          "text_sha256": "b49be8b1209e9b13354490f68ede18a93a06994f8fb87c79b8f1befaf3de8c21",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:1b0039b7111daeb533bbd7b2a43c473b31219adbb765b8e8d4a84d627115c09d",
+          "paper_id": "P1641",
+          "page": 7,
+          "text_sha256": "76d922ac9424d269d41208f4224f1f2f0838d9a3a9cce51cbdcb291601ec90ef",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "72d86e788aa348f464a166952efb1652a5e9d7a62f9c9c5adbe16afdd42c07a7",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 2139,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "I cannot answer this question from the provided excerpts. The only excerpt from the target paper [E2] contains just its title, with no electrochemical data, and none of the other excerpts [E1], [E3], [E4], [E5], [E6] report a specific capacity for a CoHCF sample at 0.2C and 25 °C. Therefore the requested record cannot be established.",
+  "cited_papers": [
+    "P083",
+    "P0918",
+    "P2030",
+    "P0593",
+    "P1659",
+    "P1641"
+  ],
+  "elapsed_seconds": 5.161569125019014,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414377.174599,
+      "messages_sha256": "3358732597655de3560b0d56fccff1bde77c86ccf0f04d021d0aa0ce87b4b52d",
+      "input_tokens": 2023,
+      "output_tokens": 116,
+      "total_tokens": 2139,
+      "monetary_cost": null,
+      "output_text_chars": 335,
+      "finish_reason": "stop",
+      "reasoning_tokens": 25,
+      "error_chain_types": [],
+      "finished_unix": 1797414379.623519,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 2139,
+    "total_tokens": 2139,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

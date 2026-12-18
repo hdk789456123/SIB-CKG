@@ -1,0 +1,95 @@
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 32488.86it/s]
+Loading weights:   0%|          | 0/393 [00:00<?, ?it/s]Loading weights: 100%|██████████| 393/393 [00:00<00:00, 27095.61it/s]
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 66863.98it/s]
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 27485.07it/s]
+{"group": "dev_regex_data", "finished": 1, "items": 19, "item_id": "A015", "known_CNY": 30.585691, "projected_CNY": 262.6597, "unknown_usage": 72}
+{"group": "dev_regex_data", "finished": 2, "items": 19, "item_id": "A017", "known_CNY": 30.593831, "projected_CNY": 262.5224, "unknown_usage": 72}
+Structured planner failed; falling back to heuristic plan.
+Traceback (most recent call last):
+  File "/Users/houdengke/Downloads/develop/sib_ckg/backend/infrastructure/research/planning.py", line 131, in plan
+    response = invoke_structured_observed(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/houdengke/Downloads/develop/sib_ckg/backend/infrastructure/ai/model_usage.py", line 222, in invoke_structured_observed
+    result = runnable.invoke(messages)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/sib-rag-py311/lib/python3.11/site-packages/langchain_core/runnables/base.py", line 3155, in invoke
+    input_ = context.run(step.invoke, input_, config, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/sib-rag-py311/lib/python3.11/site-packages/langchain_core/runnables/base.py", line 3881, in invoke
+    output = {
+             ^
+  File "/opt/anaconda3/envs/sib-rag-py311/lib/python3.11/site-packages/langchain_core/runnables/base.py", line 3882, in <dictcomp>
+    key: future.result()
+         ^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/sib-rag-py311/lib/python3.11/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/sib-rag-py311/lib/python3.11/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/opt/anaconda3/envs/sib-rag-py311/lib/python3.11/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/sib-rag-py311/lib/python3.11/site-packages/langchain_core/runnables/base.py", line 3865, in _invoke_step
+    return context.run(
+           ^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/sib-rag-py311/lib/python3.11/site-packages/langchain_core/runnables/base.py", line 5695, in invoke
+    return self.bound.invoke(
+           ^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/sib-rag-py311/lib/python3.11/site-packages/langchain_core/language_models/chat_models.py", line 455, in invoke
+    self.generate_prompt(
+  File "/opt/anaconda3/envs/sib-rag-py311/lib/python3.11/site-packages/langchain_core/language_models/chat_models.py", line 1198, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/sib-rag-py311/lib/python3.11/site-packages/langchain_core/language_models/chat_models.py", line 1005, in generate
+    self._generate_with_cache(
+  File "/opt/anaconda3/envs/sib-rag-py311/lib/python3.11/site-packages/langchain_core/language_models/chat_models.py", line 1310, in _generate_with_cache
+    result = self._generate(
+             ^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/sib-rag-py311/lib/python3.11/site-packages/langchain_openai/chat_models/base.py", line 1658, in _generate
+    raise e
+  File "/opt/anaconda3/envs/sib-rag-py311/lib/python3.11/site-packages/langchain_openai/chat_models/base.py", line 1628, in _generate
+    response = raw_response.parse()
+               ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/sib-rag-py311/lib/python3.11/site-packages/openai/_legacy_response.py", line 139, in parse
+    parsed = self._options.post_parser(parsed)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/sib-rag-py311/lib/python3.11/site-packages/openai/resources/chat/completions/completions.py", line 185, in parser
+    return _parse_chat_completion(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/sib-rag-py311/lib/python3.11/site-packages/openai/lib/_parsing/_completions.py", line 146, in parse_chat_completion
+    "parsed": maybe_parse_content(
+              ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/sib-rag-py311/lib/python3.11/site-packages/openai/lib/_parsing/_completions.py", line 196, in maybe_parse_content
+    return _parse_content(response_format, message.content)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/sib-rag-py311/lib/python3.11/site-packages/openai/lib/_parsing/_completions.py", line 245, in _parse_content
+    return cast(ResponseFormatT, model_parse_json(response_format, content))
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/sib-rag-py311/lib/python3.11/site-packages/openai/_compat.py", line 178, in model_parse_json
+    return model.model_validate_json(data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/sib-rag-py311/lib/python3.11/site-packages/pydantic/main.py", line 782, in model_validate_json
+    return cls.__pydantic_validator__.validate_json(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pydantic_core._pydantic_core.ValidationError: 1 validation error for PlanSchema
+sub_tasks.0
+  String should have at most 80 characters [type=string_too_long, input_value="Locate paper 'A water-st...r sodium-ion batteries'", input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_too_long
+{"group": "dev_regex_data", "finished": 3, "items": 19, "item_id": "A023", "known_CNY": 30.600312, "projected_CNY": 263.2055, "unknown_usage": 73}
+{"group": "dev_regex_data", "finished": 4, "items": 19, "item_id": "A025", "known_CNY": 30.607843, "projected_CNY": 263.0675, "unknown_usage": 73}
+{"group": "dev_regex_data", "finished": 5, "items": 19, "item_id": "A037", "known_CNY": 30.61769, "projected_CNY": 262.9319, "unknown_usage": 73}
+{"group": "dev_regex_data", "finished": 6, "items": 19, "item_id": "A045", "known_CNY": 30.627332, "projected_CNY": 262.796, "unknown_usage": 73}
+{"group": "dev_regex_data", "finished": 7, "items": 19, "item_id": "A056", "known_CNY": 30.635057, "projected_CNY": 262.6582, "unknown_usage": 73}
+{"group": "dev_regex_data", "finished": 8, "items": 19, "item_id": "A057", "known_CNY": 30.643639, "projected_CNY": 262.5213, "unknown_usage": 73}
+{"group": "dev_regex_data", "finished": 9, "items": 19, "item_id": "B014", "known_CNY": 30.739527, "projected_CNY": 262.4717, "unknown_usage": 73}
+{"group": "dev_regex_data", "finished": 10, "items": 19, "item_id": "C003", "known_CNY": 30.866692, "projected_CNY": 262.4534, "unknown_usage": 73}
+{"group": "dev_regex_data", "finished": 11, "items": 19, "item_id": "D003", "known_CNY": 30.962974, "projected_CNY": 262.4041, "unknown_usage": 73}
+{"group": "dev_regex_data", "finished": 12, "items": 19, "item_id": "D004", "known_CNY": 31.061572, "projected_CNY": 262.3572, "unknown_usage": 73}
+{"group": "dev_regex_data", "finished": 13, "items": 19, "item_id": "D005", "known_CNY": 31.151858, "projected_CNY": 262.302, "unknown_usage": 73}
+{"group": "dev_regex_data", "finished": 14, "items": 19, "item_id": "D006", "known_CNY": 31.270206, "projected_CNY": 262.2749, "unknown_usage": 73}
+{"group": "dev_regex_data", "finished": 15, "items": 19, "item_id": "D007", "known_CNY": 31.363853, "projected_CNY": 262.223, "unknown_usage": 73}
+{"group": "dev_regex_data", "finished": 16, "items": 19, "item_id": "D008", "known_CNY": 31.458204, "projected_CNY": 262.1719, "unknown_usage": 73}
+{"group": "dev_regex_data", "finished": 17, "items": 19, "item_id": "D009", "known_CNY": 31.547052, "projected_CNY": 262.1152, "unknown_usage": 73}
+{"group": "dev_regex_data", "finished": 18, "items": 19, "item_id": "D010", "known_CNY": 31.623663, "projected_CNY": 262.0463, "unknown_usage": 73}
+{"group": "dev_regex_data", "finished": 19, "items": 19, "item_id": "E018", "known_CNY": 31.811163, "projected_CNY": 262.0883, "unknown_usage": 73}
+{"status": "completed_with_operational_errors", "out_dir": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/eval/r5/batch2-20261216/runs/dev_regex_data"}

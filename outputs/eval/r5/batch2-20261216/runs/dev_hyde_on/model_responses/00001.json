@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Identify sample with gamma=1 in NASICON-Na3+yV2-yMny(PO4)3 paper\",\n    \"Extract specific capacity at 1C, 2.75-4.2V, after 50 cycles\"\n  ],\n  \"retrieval_focus\": [\n    \"Figure showing cycling performance or rate capability for gamma=1\",\n    \"Text describing electrochemical properties of Mn-substituted samples\",\n    \"Table summarizing capacities at different C-rates and cycle counts\"\n  ],\n  \"expected_output_format\": \"JSON object with key 'record'\",\n  \"entities\": [\n    \"NASICON-Na3+yV2-yMny(PO4)3\",\n    \"gamma=1\",\n    \"specific capacity\",\n    \"1C\",\n    \"50 cycles\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 209,
+      "prompt_tokens": 569,
+      "total_tokens": 778,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 209
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 569
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-1e21e55b-0c15-9d2e-8775-5f4e9726cda0"
+  }
+}

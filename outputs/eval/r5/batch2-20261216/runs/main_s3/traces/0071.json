@@ -1,0 +1,235 @@
+{
+  "question_sha256": "16f6b5a355b5a985083c2ea72ef2a4b18404706b7eaa122f8bef32eca8781b0e",
+  "status": "operational_error",
+  "raw_answer_not_yet_scored": "## Answer: no exact match in the retrieved corpus\n\nThe parsed evidence contains **no entry for \"Na₀.₄₄TlO₂\"** (thallium-containing tunnel oxide), and no record measured at **0.1 C over 1.5–4.5 V** for any Na₀.₄₄T*O₂ composition. The formula in the query is most plausibly a transcription variant of a **Ti-substituted tunnel-type Na₀.₄₄MnO₂**, for which the corpus does have a 0.1 C value — but in a narrower voltage window.\n\n### Closest grounded record\n\n| Item | Value |\n|---|---|\n| Cathode family | Tunnel-type (Na₀.₄₄MnO₂-type) layered/tunnel manganese oxide, Ti-substituted |\n| Formula | Na₀.₄₄[Mn₀.₄₄Ti₀.₅₆]O₂ |\n| Specific capacity | **110 mAh g⁻¹ at 0.1 C** |\n| Voltage window | **1.5–3.8 V** (not 1.5–4.5 V) |\n| Average potential | ~2.6 V vs Na⁺/Na |\n| Energy density | 286 Wh kg⁻¹ |\n\nEvidence trace: comparison table, p. 7, \"LiMPO₄ and derived NaMPO₄ (M = Mn, Fe, Mg)…\" [[paper:P2105]] (row citing ref. [41] therein).\n\n### Why the 1.5–4.5 V condition cannot be confirmed\n- The only 1.5–4.5 V row in that same table is **NaFePO₄: 135 mAh g⁻¹ at 0.2 C, 2.4 V, 324 Wh kg⁻¹** — a different family (polyanionic olivine) and a different rate [[paper:P2105]].\n- Other retrieved tables list 2.0–4.5 V layered oxides (e.g., Na₀.₇₈Ni₀.₂₃Mn₀.₆₉O₂, 138 mAh g⁻¹ at 0.1 C) and Na₀.₄₄MnO₂-based aqueous full cells, none of which correspond to Na₀.₄₄TlO₂ or to a 1.5–4.5 V tunnel-oxide test [[paper:P1729]] [[paper:P1867]].\n\n### Recommendation\nIf the intended material is Na₀.₄₄[Mn₀.₄₄Ti₀.₅₆]O₂, the corpus-supported figure is **110 mAh g⁻¹ at 0.1 C (1.5–3.8 V)** [[paper:P2105]]; the 1.5–4.5 V specification should be verified against the primary source before being recorded in SIB-CKG. If a genuine Tl-containing phase is intended, no supporting measurement exists in the current retrieved set, and the value should be left as \"not reported\" rather than inferred.",
+  "error_type": "SystemOperationalError",
+  "failure_code": "required_component_degraded",
+  "elapsed_seconds": 28.860650082933716,
+  "degradations": [
+    {
+      "component": "planner",
+      "code": "structured_planning_failed",
+      "error_type": "APIConnectionError"
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "16f6b5a355b5a985083c2ea72ef2a4b18404706b7eaa122f8bef32eca8781b0e",
+      "documents": [
+        {
+          "chunk_id": "retrieval:ca9202b0ab1508fd73006bb37f56682f0491a395e5fa57ec42413bb01d249c34",
+          "paper_id": "P2105",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.9665
+        },
+        {
+          "chunk_id": "retrieval:0dfe4ad9c5675a955968ec6cc1d44ccf1dc4d4d61c3a1a7c60bd678f37924b73",
+          "paper_id": "P0636",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.5668
+        },
+        {
+          "chunk_id": "retrieval:28b2723cb61bd60480ac473b30bc036f539ca26b5dda6e31413d590439113581",
+          "paper_id": "P0477",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.4363
+        },
+        {
+          "chunk_id": "retrieval:44ba032416c85d75761c94275999932f522ab9d201b675186864e1d29c7d6203",
+          "paper_id": "P1729",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.3514
+        },
+        {
+          "chunk_id": "retrieval:f1e166c446f041678cd9f124317a08c7c36bc3b3d86030965653d6eafae24351",
+          "paper_id": "P1867",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.2475
+        },
+        {
+          "chunk_id": "retrieval:125a41c0cd103d6df89bec6db8ccb21ff478323f5019b22612446bdb992c7be5",
+          "paper_id": "P1782",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.1904
+        },
+        {
+          "chunk_id": "retrieval:7ca912e80903442a5cadfd4ea52a37b6b5073e5881c2e7017a8f0d775c46e76c",
+          "paper_id": "P2262",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.0021
+        },
+        {
+          "chunk_id": "retrieval:e015002db37e9e095421b81a1bbd5fdcbba5238b092a313874207b8ddef727e8",
+          "paper_id": "P2008",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.0003
+        }
+      ],
+      "graph_evidence": []
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "e4817283b0fe1ae1ad9821f2b20ca42d672a88ffa28717020bd358e848aa3596",
+      "allowed_papers": [
+        "P0477",
+        "P0636",
+        "P1729",
+        "P1782",
+        "P1867",
+        "P2008",
+        "P2105",
+        "P2262"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P2105]]",
+          "source_name": "LiMPO4 and derived NaMPO4 (M&nbsp;=&nbsp;Mn, Fe, Mg) with excellent electrochemical properties for lithium/sodium ion batteries",
+          "content_sha256": "5c02bea882880da411e6a5a75d3e3d4f6da5be0088f0311efc1555d1e0ffd279"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P0636]]",
+          "source_name": "Eliminating high-voltage phase transitions and oxygen loss in O3-type sodium layered cathodes via reversible solid-solution and anionic-redox chemistry",
+          "content_sha256": "e9297d8af23e46617ac868e8495d045c83f3f2d9893456ae2028c65db136fe2f"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P0477]]",
+          "source_name": "Critical review on cathode electrolyte interphase towards stabilization for sodium-ion batteries",
+          "content_sha256": "ce56ba402b046fed08b97f9e0f937681db2e46e5a88df983a93e2690a06d6195"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P1729]]",
+          "source_name": "Suppressing oxygen redox in layered oxide cathode of sodium-ion batteries with ribbon superstructure and solid-solution behavior",
+          "content_sha256": "c58a1450076cab24f819f96d111e901ad38ac9fafb818982987df625c9fdb2af"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P1867]]",
+          "source_name": "The electrochemical performance of Cu",
+          "content_sha256": "edbb93db21d76d8bc3d6bd4ac6bad4e4ede8a394f6e5d7c179f76fcac781ac75"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P1782]]",
+          "source_name": "Symmetric sodium-ion batteries-materials, mechanisms, and prospects",
+          "content_sha256": "b5b4e946f34346e7f1170b6ccaaaa36932f03ec7fdf2decbb14082b6802f35ab"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P2262]]",
+          "source_name": "studies of NaCoPO4 as an efﬁcient",
+          "content_sha256": "1ea9f550843d6bac0b08fdb6166b59ff7b6b516ee64eaa7e22e2f6415fdf8b2a"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 8,
+          "publication_marker": "[[paper:P2008]]",
+          "source_name": "Unravelling the structure-stability interplay of O3-type layered sodium cathode materials via precision spacing engineering",
+          "content_sha256": "e6a0906112938b7fc0ba4d3686c0151abe4695210a0fbeeb2e4375cd3cc0fae6"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "failed",
+      "started_unix": 1797429573.537539,
+      "messages_sha256": "e31ab45587bbbbaea35c7a9d020c2ac8a3d49ec0cea83227653ec840703f2b51",
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "monetary_cost": null,
+      "output_text_chars": null,
+      "finish_reason": null,
+      "reasoning_tokens": null,
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "finished_unix": 1797429573.540046,
+      "error_type": "APIConnectionError"
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797429586.818942,
+      "messages_sha256": "005389715e2c2cb80355d1072f628222b89f8b6f60105f2f1c0dcc720b749b68",
+      "input_tokens": 4859,
+      "output_tokens": 1138,
+      "total_tokens": 5997,
+      "monetary_cost": null,
+      "output_text_chars": 1858,
+      "finish_reason": "stop",
+      "reasoning_tokens": 425,
+      "error_chain_types": [],
+      "finished_unix": 1797429594.7747798,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797429594.786558,
+      "messages_sha256": "b824fbc69e0cf4fbed02a5fb9bf3c23da5f63a5dc86cafdf856ff8a4c58f0445",
+      "input_tokens": 3560,
+      "output_tokens": 43,
+      "total_tokens": 3603,
+      "monetary_cost": null,
+      "output_text_chars": 100,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797429602.6920698,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 3,
+    "blocked_before_invoke": 0,
+    "returned": 2,
+    "failed_or_pending": 1,
+    "known_usage_n": 2,
+    "unknown_usage_n": 1,
+    "known_total_tokens": 9600,
+    "total_tokens": null,
+    "all_returned_usage_observed": false,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": null,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

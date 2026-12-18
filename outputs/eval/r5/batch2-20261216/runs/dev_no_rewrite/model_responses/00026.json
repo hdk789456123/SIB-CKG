@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: Not supported by the corpus\n\n**No record of `Na3Th2(PO4)3` exists in the retrieved evidence.** None of the parsed NASICON/polyanionic cathode tables contain a thorium-bearing phosphate, so no specific capacity at 0.1 C in a 1.5–4.5 V window can be reported for this formula.\n\nTwo reasons to treat the query formula as likely erroneous rather than merely un-retrieved:\n\n- **Charge balance fails:** Na₃Th₂(PO₄)₃ with Th⁴⁺ gives +11 against −9 from three PO₄³⁻; the NASICON Na₃M₂(PO₄)₃ end-member requires M³⁺ (or mixed-valence equivalents such as Mn²⁺/Ti⁴⁺).\n- **Chemistry mismatch:** Th is not a redox-active, battery-relevant transition metal in any SIB cathode family represented in this corpus (V-, Mn-, Ti-, Fe-, Cr-based NASICON).\n\n## Closest grounded entries (for reference, not as an answer for Th)\n\n| Family | Material | Window (V) | Capacity @ rate | Source |\n|---|---|---|---|---|\n| Mn/Ti NASICON | Na₃MnTi(PO₄)₃ (Mn⁴⁺/³⁺/²⁺, Ti⁴⁺/³⁺) | 1.5–4.3 | 170 mAh g⁻¹ @ 0.1 C | Table, p. 5 [[paper:P068]] |\n| Mn/Ti NASICON (V-doped) | Na₃.₂MnTi₀.₈V₀.₂(PO₄)₃ | 1.5–4.4 | 172.5 mAh g⁻¹ @ 50 mA g⁻¹ | Table, p. 33 [[paper:P2289]] |\n| High-entropy NASICON | Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃ | **1.5–4.5** | **178.3 mAh g⁻¹ @ 0.1 C** (69.48% retention, 5000 cycles @ 5 C) | Table, p. 33 [[paper:P2289]] |\n| Mn/Zr NASICON | Na₃MnZr(PO₄)₃ | 2.5–4.3 | 105 mAh g⁻¹ @ 0.1 C | Table, p. 5 [[paper:P068]] |\n\nThe only entry matching the exact stated conditions (**0.1 C, 1.5–4.5 V**) is Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃ at 178.3 mAh g⁻¹ [[paper:P2289]] — but this is a different composition and must not be substituted for the queried formula.\n\n## Evidence trace\n- [1] *Manganese-based polyanionic cathodes for sodium-ion batteries*, p. 5, composition/redox/window/capacity table [[paper:P068]] — scanned; no Th phase.\n- [3][4] *Optimization Strategies of Na₃V₂(PO₄)₃ Cathode Materials*, p. 33, doped-NASICON performance table [[paper:P2289]] — scanned; no Th phase.\n- [2] NASICON-Na₃V₂(PO₄)₃ advances review, p. 13 table [[paper:P2305]]; [5] symmetric-cell table, p. 16 [[paper:P1782]]; [6][7] thermal-stability figure labels, p. 9 [[paper:P072]] — none contain Th.\n\n## Recommendation\nConfirm the intended formula. If \"Th\" is a transcription error for **Ti**, the closest well-documented analogue is Na₃MnTi(PO₄)₃ (170 mAh g⁻¹ at 0.1 C, 1.5–4.3 V) [[paper:P068]]; note that pure Na₃Ti₂(PO₄)₃ is a low-voltage (~2.1 V) NASICON typically used as an anode, so it would not be characterized as a 1.5–4.5 V cathode. A targeted re-retrieval on the corrected formula is advised before any capacity value is entered into SIB-CKG.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

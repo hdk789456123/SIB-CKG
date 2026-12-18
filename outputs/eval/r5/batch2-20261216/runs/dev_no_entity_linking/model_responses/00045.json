@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Bottom line\n\n**No value can be reported.** The parsed corpus contains no evidence for an osmium-based Prussian blue analogue \"Na₂OsFe(CN)₆,\" and therefore no specific capacity at 0.1 C in a 1.5–4.5 V window can be grounded. The premise of the question appears to be unsupported (likely a formula error or a non-existent compound).\n\n## What the corpus actually contains\n\n**Cathode family: Prussian blue analogues (hexacyanoferrates).** The most relevant source is the Prussian blue review, whose performance tables (p. 7) enumerate only **Mn-, Fe-, and Co-based** hexacyanoferrates/hexacyanomanganates — e.g.:\n\n| Material | Reported capacity |\n|---|---|\n| Na₁.₃₂Mn[Fe(CN)₆]₀.₈₃·3.5H₂O | 109 mAh g⁻¹ at 50 mA g⁻¹ |\n| R-Na₁.₈₉Mn[Fe(CN)₆]₀.₉₇ | 150 mAh g⁻¹ at 15 mA g⁻¹ |\n| Na₁.₉₆Mn[Mn(CN)₆]₀.₉₉·2H₂O | 209 mAh g⁻¹ at 40 mA g⁻¹ |\n| Na₀.₆₁Fe[Fe(CN)₆]₀.₉₄·□₀.₀₆·2.79H₂O | 170 mAh g⁻¹ at 25 mA g⁻¹ |\n| Na₁.₆₃Fe[Fe(CN)₆]₀.₈₉·□₀.₁₁ | 150 mAh g⁻¹ at 25 mA g⁻¹ |\n\nNo Os-containing entry appears, and these PBA entries are reported against redox plateaus (~2.6–3.6 V) and current densities/C-rates, **not** a 1.5–4.5 V window [[paper:P087]].\n\n**Where \"1.5–4.5 V at 0.1 C\" does appear: layered oxides, not PBAs.** The layered Mn-based oxide comparison table (p. 27) lists O3-NaFe₀.₅Mn₀.₅O₂ at **160.4 mAh g⁻¹, 0.1 C, 1.5–4.5 V** (46.7% retention after 50 cycles at 1 C) [[paper:P1014]]. A 1.5–4.5 V window is also listed for NaNi₀.₃₃Fe₀.₃₃Mn₀.₃₃O₂ (123 mAh g⁻¹ at 100 mA g⁻¹) [[paper:P1395]]. These are layered-oxide values and must **not** be transferred to a Prussian blue formula.\n\n## Evidence trace and caveat\n\n- Searched family: Prussian blue analogues — [[paper:P087]] (p. 7 performance tables, two retrieved segments).\n- Cross-checked voltage-window/C-rate matches — [[paper:P1014]] (p. 27 table), [[paper:P1395]] (p. 5, Table 1).\n- Remaining retrieved items concern layered-oxide rate capability and CEI/electrolyte background and contain no Os chemistry [[paper:P0985]] [[paper:P2087]] [[paper:P1456]] [[paper:P0477]].\n\n**Recommendation:** confirm the intended formula. If a Mn/Fe/Co Prussian blue analogue was meant (e.g., Na₂MnFe(CN)₆ or Na₂FeFe(CN)₆), re-query with that composition; note also that PBAs are typically cycled ~2.0–4.0/4.2 V, so a 1.5–4.5 V protocol would itself be unusual for this family and should be verified against the primary source.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Short answer\n\n**No value can be confirmed for \"Na₃AuV(PO₄)₃\" — that formula does not appear anywhere in the retrieved corpus.** The closest documented composition is the NASICON cathode **Na₃VAl(PO₄)₃**, which delivers **88 mAh g⁻¹ at 0.1 C** [[paper:P0659]]. However, the retrieved table fragment does **not** confirm a 1.5–4.5 V window for that entry, so the query's voltage condition is unverified.\n\n## Evidence trace\n\n| Item | Finding | Source |\n|---|---|---|\n| Family | NASICON-type Na₃V₂(PO₄)₃ (NVP) with V-site substitution (Al³⁺, Cr³⁺, etc.) | [[paper:P2289]], [[paper:P0659]] |\n| Nearest formula match | `Na₃VAl(PO₄)₃` → **88 (0.1 C)**; adjacent columns 71 and 96.2 (10 C, 1000th cycle) | \"Emerging high-entropy strategy…\", p. 17, comparison table [[paper:P0659]] |\n| Sibling entry | `Na₃VCr(PO₄)₃` → 81 (0.1 C); 71; 91.13 (10 C, 1000th) | same table, p. 17 [[paper:P0659]] |\n| Voltage window check | The only **2.0–4.5 V** rowspan in that fragment is bound to `Na₃V₁.₉(Ca,Mg,Al,Cr,Mn)₀.₁(PO₄)₂F₃` / `Na₃V₂(PO₄)₂F₃` (118.5 and 107.4 mAh g⁻¹ at 0.1 C) — **not** to the Al/Cr-substituted phosphates, whose window cell was truncated by rowspan | p. 17 table [[paper:P0659]] |\n| Other windows surveyed | Cr-substituted NVP entries are listed at 1.0–4.4, 1.0–4.2, 1.5–4.4, 2.5–4.1 V; **no 1.5–4.5 V entry** appears | \"Optimization Strategies of Na₃V₂(PO₄)₃…\", p. 33, dopant/capacity table [[paper:P2289]] |\n\n## Interpretation and caveats\n\n- **Formula issue:** Au (gold) substitution on the V site is not represented in any retrieved record; \"Au\" is most plausibly a transcription error for **Al** (Na₃VAl(PO₄)₃ ↔ Na₃AlV(PO₄)₃). This is an inference, not corpus-confirmed identity.\n- **Window issue:** 1.5–4.5 V cannot be attached to the 88 mAh g⁻¹ figure from the available fragment. Reporting \"88 mAh g⁻¹ at 0.1 C, 1.5–4.5 V\" would over-claim; only the **0.1 C rate and 88 mAh g⁻¹ magnitude** are directly supported [[paper:P0659]].\n- **Column semantics:** the \"71\" and \"96.2 (10 C, 1000th)\" values follow the capacity column; the header row was not captured, so 71 is likely a higher-rate capacity and 96.2 a retention percentage — treat both as provisional.\n\n## Recommended next step\n\nRe-query the corpus for the exact strings `Na3VAl(PO4)3`, `Na3AlV(PO4)3`, and the full header/rowspan of the p. 17 table in [[paper:P0659]] to recover the voltage-window cell, and confirm whether an Au-containing NASICON is genuinely reported before assigning any capacity to \"Na₃AuV(PO₄)₃\".",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

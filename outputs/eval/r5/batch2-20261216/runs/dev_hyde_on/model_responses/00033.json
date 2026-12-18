@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: not determinable from the retrieved evidence\n\nThe target publication — **“A water-stable high-voltage P3-type cathode for sodium-ion batteries”** — is not among the retrieved sources, and no retrieved passage reports the NCMT//hard-carbon full-cell rate series (2C value and the 0.1C recovery point) needed for the subtraction. I therefore cannot give a numeric difference without fabricating values.\n\n### What the evidence does contain (near-misses, not substitutes)\n\n| Evidence | Material / cell | Reported values | Why it does not answer the query |\n|---|---|---|---|\n| [3] “Bi-directional local lattice modulation enables O3-type”, p.20 [[paper:P0301]] | **O3-type** NCMT vs. NCMTZSn₀.₀₂, **half-cell** rate test | NCMTZSn₀.₀₂: 96.8 mAh g⁻¹ at 5C; **149.2 mAh g⁻¹ on return to 0.1C** (94.1% of initial); NCMT <55 mAh g⁻¹ at 5C | Wrong paper and wrong phase family (O3, not P3); the 149.2 mAh g⁻¹ recovery point belongs to the Sn-doped variant, not NCMT; no 2C value and no hard-carbon full cell |\n| [8] “Synergistic Vacancy Engineering… P2-Type Sodium Cathodes”, p.9, Fig. 5c–d [[paper:P1783]] | **P2-type** NCMT//HC vs. NLCMT//HC full cells, 1.9–4.4 V, anode:cathode mass ratio 1:1.2 | NCMT//HC initial discharge **85.2 mAh g⁻¹ at 0.1C**; NLCMT//HC 152.1 mAh g⁻¹ at 0.1C | Different paper/phase (P2); this is the *initial* 0.1C point, not the post-rate recovery point, and no 2C capacity for NCMT//HC is given |\n\nOther retrieved items concern unrelated cathodes (NNMC-2%Ti//HC [[paper:P0545]], Fe-doped P2 [[paper:P0347]], NCM2//HC [[paper:P0764]], NFMO-Al₂O₃ [[paper:P0716]], NASICON symmetric cell [[paper:P2221]], P2/O3 fraction study [[paper:P0492]]) and carry no NCMT//HC rate data.\n\n### Evidence trace / what is needed\n- **Cathode family of interest:** layered Na–Co–Mn–Ti oxide (NCMT), **P3-type** in the queried work; hard carbon is background anode only.\n- **Required data point pair:** from the NCMT//hard-carbon full-cell rate-capability panel of the P3 water-stable paper — (i) discharge specific capacity at **2C**, and (ii) discharge specific capacity at the **0.1C step after the rate series** (recovery point).\n- **Computation once available:** |C₀.₁C,recovery − C₂C| in mAh g⁻¹ (cathode-mass basis, as the paper defines it).\n\nIf you can supply the rate-performance figure/text from that P3 paper (or its paper ID), I can extract both points and return the absolute difference.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

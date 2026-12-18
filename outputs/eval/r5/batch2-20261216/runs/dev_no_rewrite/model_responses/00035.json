@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: the requested value is not supported by the retrieved corpus\n\n**Query target:** Na₀.₆₇IrO₂ (an Ir-based layered oxide, nominally P2/P3-type Na‑iridate), specific capacity at 0.1 C, 1.5–4.5 V.\n\n**Finding:** None of the eight retrieved passages contains Na₀.₆₇IrO₂ or any iridium-bearing cathode. The retrieved tables cover Mn-, Ni-, Fe-, Co-, Cu-, Li-, Mg-, V-based layered oxides and polyanionic compounds only — e.g. the comparison tables in [[paper:P1729]] (p. 4), [[paper:P1014]] (p. 27), [[paper:P1258]] (p. 20), and [[paper:P1395]] (p. 5, Table 1). Therefore **no grounded mAh g⁻¹ figure at 0.1 C / 1.5–4.5 V can be reported for Na₀.₆₇IrO₂** from this evidence set, and I will not substitute an unsourced number.\n\n### Closest evidence actually present (same voltage window / rate, different chemistry — not a proxy for the Ir phase)\n\n| Family | Material | Window | Capacity | Rate | Evidence |\n|---|---|---|---|---|---|\n| O3 layered Mn-based | NaFe₀.₅Mn₀.₅O₂ | 1.5–4.5 V | 160.4 mAh g⁻¹ | 0.1 C | [[paper:P1014]], p. 27 comparison table |\n| P2 layered Ni/Fe/Mn | NaNi₀.₃₃Fe₀.₃₃Mn₀.₃₃O₂ | 1.5–4.5 V | 123 mAh g⁻¹ (first) | 100 mA g⁻¹ | [[paper:P1395]], p. 5, Table 1 |\n| P2 layered Ni/Mn | Na₀.₇₈Ni₀.₂₃Mn₀.₆₉O₂ | 2.0–4.5 V | 138 mAh g⁻¹ | 0.1 C | [[paper:P1729]], p. 4 comparison table |\n\nThese entries confirm that the corpus does index 0.1 C / 1.5–4.5 V metrics, but only for 3d-transition-metal layered oxides; they cannot be transferred to an Ir⁴⁺/Ir⁵⁺ redox system.\n\n### Evidence trace / gap\n- Retrieval channels returned dense/hybrid table hits keyed on \"0.1 C\" and \"1.5–4.5 V\", not on the Ir composition — a composition-match failure rather than a confirmed absence in the full corpus.\n- No external evidence and no graph aggregates were supplied, so no cross-check is available.\n\n### Suggested next step\nRe-query with composition-anchored terms (\"Na0.67IrO2\", \"NaIrO2\", \"iridate\", \"P3 Na–Ir–O\", \"Ir-based layered oxide\") or retrieve the primary Na–Ir–O electrochemistry paper directly; the 0.1 C / 1.5–4.5 V capacity should be read from its galvanostatic charge–discharge figure or performance table before being entered into SIB-CKG.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

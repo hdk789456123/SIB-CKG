@@ -1,0 +1,111 @@
+{
+  "question_sha256": "5ba41dd022976ee6ca84d15a10c80a19736b54f7e0986015addf16e7596ed687",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "889489812d66b23bd946759591be1c3372f51cd2ed74fe5179bc333ccdcd6693",
+      "total_tokens": 2718,
+      "status": "returned",
+      "raw_response_not_yet_scored": "I can't answer this from the provided excerpts. None of them report a specific capacity (in mAh/g) for the Na3.2Ni0.2V1.8(PO4)2F2O||hard carbon full cell at 1C between 2.8 and 4.2 V after 500 cycles. The excerpts only give an 85% capacity retention after 500 cycles for the presodiated hard carbon full cell [E2], and an initial reversible capacity of 117 mAh/g at 1C between 2.5 and 4.5 V for the half-cell material [E4] — neither matches the requested conditions or property. Therefore the requested record cannot be established."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "5ba41dd022976ee6ca84d15a10c80a19736b54f7e0986015addf16e7596ed687",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:4c50f70fcc61429a9a7efb5850068dce6c236b8b7d462977cf1146a53d6f196a",
+          "paper_id": "P064",
+          "page": 6,
+          "text_sha256": "302417b7fb28f7b10b31647e1416d0577e9f9613db6fea65469f529018d79990",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:94749b8c5928aaa0be67fbcaf71c3de5fe9ae529c77e4def42f0fd90b5d07f08",
+          "paper_id": "P064",
+          "page": 1,
+          "text_sha256": "b2b8e4c1574608dbd2c66f3595873a79f28d42ecb9fe12bf21a5f006c7cd394d",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:6ad2c0273189b6e6a24abb9a46ac65be6cd66c2cfdcf218644e5321452075fdb",
+          "paper_id": "P064",
+          "page": 4,
+          "text_sha256": "4f638c9fb38210caeedfef53393ed1d0a25534d66ed22987ee55117ee97550be",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:d60aa6e1f1fdcaa73ef6ad1b5f1c3ed145c3daaa2984ea57da56c3025c9b8514",
+          "paper_id": "P064",
+          "page": 1,
+          "text_sha256": "035f7bd9d98beb5dfdb80cde4e6e283c228de1cdb77cf6f2a23b6cf46bba652e",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:e6508c16938b5524181ce73a63ee954a989cf9cc005668c54a260601f7a775bb",
+          "paper_id": "P064",
+          "page": 1,
+          "text_sha256": "afe1ef8850548f36ddaf78cc31a131c5ff7bdfe4ed5fb8b866adafb9d5f4520b",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:d9a09635818ac6b8f39ee5fd220f902b2bb0ec57b2e08b4bc191d4e98a5c4e0f",
+          "paper_id": "P0487",
+          "page": 3,
+          "text_sha256": "85f7b7650e1ffe52e8e3a715e752721c65f06270272bc2cc42b809e493bad3c3",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "a3df2e8c254d757f6454be2095a28123040b94683ad4e6e5f8d07137cbed61f3",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 2718,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "I can't answer this from the provided excerpts. None of them report a specific capacity (in mAh/g) for the Na3.2Ni0.2V1.8(PO4)2F2O||hard carbon full cell at 1C between 2.8 and 4.2 V after 500 cycles. The excerpts only give an 85% capacity retention after 500 cycles for the presodiated hard carbon full cell [E2], and an initial reversible capacity of 117 mAh/g at 1C between 2.5 and 4.5 V for the half-cell material [E4] — neither matches the requested conditions or property. Therefore the requested record cannot be established.",
+  "cited_papers": [
+    "P064"
+  ],
+  "elapsed_seconds": 6.658221875084564,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414454.9558022,
+      "messages_sha256": "dda55bfa6a0658b0cd73b4956ca559968aade7dfe2bb22f0be2b59dd2e8fa213",
+      "input_tokens": 2392,
+      "output_tokens": 326,
+      "total_tokens": 2718,
+      "monetary_cost": null,
+      "output_text_chars": 531,
+      "finish_reason": "stop",
+      "reasoning_tokens": 170,
+      "error_chain_types": [],
+      "finished_unix": 1797414458.770445,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 2718,
+    "total_tokens": 2718,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

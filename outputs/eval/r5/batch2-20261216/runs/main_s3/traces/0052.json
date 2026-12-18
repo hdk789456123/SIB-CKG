@@ -1,0 +1,372 @@
+{
+  "question_sha256": "685170df2dfd3ce5e10a03f6c3fcc388377c0c94ebbde33af5869c295871d953",
+  "status": "operational_error",
+  "error_type": "APIConnectionError",
+  "failure_code": "uncaught_workflow_error",
+  "elapsed_seconds": 29.33736200002022,
+  "degradations": [
+    {
+      "component": "answerer",
+      "code": "stream_failed",
+      "error_type": "APIConnectionError"
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "685170df2dfd3ce5e10a03f6c3fcc388377c0c94ebbde33af5869c295871d953",
+      "documents": [
+        {
+          "chunk_id": "retrieval:64fac0dc879668bc407e09095c7873350d995f821c9dd640c8b76283a74a0871",
+          "paper_id": "P1916",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.8784
+        },
+        {
+          "chunk_id": "retrieval:2ac9f1abe78094602bec2dd9af4ae481dab022843b099648f12d35607c0d6926",
+          "paper_id": "P1947",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.8594
+        },
+        {
+          "chunk_id": "retrieval:746c630fc27b4fe7353b6cff69b14cdada09b779d68181416a2b84c068f5f9c5",
+          "paper_id": "P1416",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.5229
+        },
+        {
+          "chunk_id": "retrieval:3bdac9749777c39388067aea8c7d0a609fa0db73075febb1eb624ae73eb03306",
+          "paper_id": "P0207",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.4458
+        },
+        {
+          "chunk_id": "retrieval:788dea1c35a605d1994093b0d0e6d9c54ee9f91d45c8d301d47d760cf9a508ef",
+          "paper_id": "P1686",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.3442
+        },
+        {
+          "chunk_id": "retrieval:ce5b6bf70479275f67c0f823c19eeed29514de06c45a1ae2986325dc0ef109b7",
+          "paper_id": "P1479",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.108
+        },
+        {
+          "chunk_id": "figure-description-4443d81c2ab31b3df10b25f9",
+          "paper_id": "P2158",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0725
+        },
+        {
+          "chunk_id": "figure-description-0db1323fb6a50d643dbac00f",
+          "paper_id": "P2141",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0658
+        },
+        {
+          "chunk_id": "retrieval:4f4d40a9ee34c02240f5174e3c4960ef5db07a42d3e38f0875c6823010f74ea4",
+          "paper_id": "P0255",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.0422
+        },
+        {
+          "chunk_id": "figure-description-be478eed9d7079498eee5bbc",
+          "paper_id": "P0631",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0211
+        }
+      ],
+      "graph_evidence": []
+    },
+    {
+      "query_sha256": "9ebbfca4670dfb00ecb27d7e0c6d55a79671438722406c4621db550c95b5e32e",
+      "documents": [
+        {
+          "chunk_id": "retrieval:8fdc6526dfcae7b07c69d52a6260554a4de767d87f1b27f5bbe017f10c152cd9",
+          "paper_id": "P0107",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.9956
+        },
+        {
+          "chunk_id": "retrieval:382d6daa71cc19a9a2dde3118589fce3336ffa223810b3aa1918e35794bbc54a",
+          "paper_id": "P0107",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.9505
+        },
+        {
+          "chunk_id": "retrieval:51a60dc21578c72b86b74e1419c353663a88bd64db8a830ba81d6f568abcc5fc",
+          "paper_id": "P0107",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.892
+        },
+        {
+          "chunk_id": "retrieval:870ea9f12d7226a10405e2223892ba4e2ec6883ae50530facd4137b9eac56735",
+          "paper_id": "P1536",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.8912
+        },
+        {
+          "chunk_id": "retrieval:4d6c8154ca2ebe0ee1c7c1536bde311ce2a76b14d4257f3f2226bbd6d4016c35",
+          "paper_id": "P2134",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.6942
+        },
+        {
+          "chunk_id": "retrieval:644b4f967f4681cf022d403f1bd91906f21c9cc5793e8a172e5c4c4f7ad152b9",
+          "paper_id": "P0739",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.6585
+        },
+        {
+          "chunk_id": "retrieval:cdab81d0b97391f7016a9e95e8407f012462692d648f0e6f3c1db5ca98d8cc75",
+          "paper_id": "P2276",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.4705
+        },
+        {
+          "chunk_id": "retrieval:788dea1c35a605d1994093b0d0e6d9c54ee9f91d45c8d301d47d760cf9a508ef",
+          "paper_id": "P1686",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.4173
+        },
+        {
+          "chunk_id": "figure-description-4443d81c2ab31b3df10b25f9",
+          "paper_id": "P2158",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.1203
+        },
+        {
+          "chunk_id": "figure-description-49a5d4a72addb55c1c73bfa9",
+          "paper_id": "P2134",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0687
+        },
+        {
+          "chunk_id": "figure-description-be478eed9d7079498eee5bbc",
+          "paper_id": "P0631",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0117
+        }
+      ],
+      "graph_evidence": [
+        "Evidence:P0521:94c4664111ba0a86",
+        "Evidence:P0668:750161e145c0812a"
+      ]
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "2c48a28b12003b006d773138883beae590f32e1101f253a7765984e67ba5fbd3",
+      "allowed_papers": [
+        "P0107",
+        "P0521",
+        "P0668",
+        "P0739",
+        "P1536",
+        "P1686",
+        "P2134",
+        "P2276"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P0107]]",
+          "source_name": "Dissecting the chemical strain in inactive components of sodium-ion battery cathodes",
+          "content_sha256": "76b2f892c506b360a927ebdab4a0a20771a4ad20a5abde7e9923d04e39d4e6a5"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P0107]]",
+          "source_name": "Dissecting the chemical strain in inactive components of sodium-ion battery cathodes",
+          "content_sha256": "ee7ac1c64eb2232d6df78ac0464a85880ea33638eb7219e66dfb26ad3b98bf98"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P0107]]",
+          "source_name": "Dissecting the chemical strain in inactive components of sodium-ion battery cathodes",
+          "content_sha256": "319360cbc0521ec235d03f2ad4015eed44cb29b1c08f4d61558421c4b9d65ec2"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P1536]]",
+          "source_name": "Review of cathode materials for sodium-ion batteries",
+          "content_sha256": "3af9d09c3a29cc25a733dfcd939a1412dd777e86c0a13703bdc2d6f50f035a96"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P2134]]",
+          "source_name": "Realizing a High‐Performance Na‐Storage Cathode by Tailoring Ultrasmall Na2FePO4F Nanoparticles with Facilitated Reaction Kinetics",
+          "content_sha256": "55a967109d71635423cbdc5e75eb42b18c7cefeb03ce07365d878eadf4f8c49d"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P0739]]",
+          "source_name": "Enhancing the structural stability and strength of P2-type layered oxide sodium ion battery cathodes by Zn/F dual-site doping",
+          "content_sha256": "77f9639ed787ba8320db52357bd56ed90510d522c1ecbc774f478f879a8ff325"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P2276]]",
+          "source_name": "Recognition of V3+/V4+/V5+ Multielectron Reactions in Na3V(PO4)2: A Potential High Energy Density Cathode for Sodium-Ion Batteries",
+          "content_sha256": "e2173d595ee28de27b8846e02522af9e70f1266e0e5bd7a1dcfcee091170d5db"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 8,
+          "publication_marker": "[[paper:P1686]]",
+          "source_name": "Structure regulation of O3-type layered cathode materials enables high-capacity and long-cycling sodium-ion batteries",
+          "content_sha256": "5d40376c0f01b03679adaafdae27ff1f4136eebcb4738fcbf0cd21af7da384b4"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P0521]]",
+          "source_name": "Deep fluorination-driven fast-charge and high-capacity sodium oxide cathode",
+          "content_sha256": "5165088b748e421e1fcdaf8db6e6f8dbc3990776b4d05cd2bb7209352573bbcd"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P0668]]",
+          "source_name": "Energy-Transfer-Modulated Structural Evolution during Lithium–Sodium Ion Exchange in Layered Oxide Cathodes",
+          "content_sha256": "1eeb744d51e23a971e0fd11c9e337cbab21bc8376e6d1c8f40d64bfc4c711d5d"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797428956.218643,
+      "messages_sha256": "40a74a43eae7166adf29c58a49768429a1a405faf920f6cad5c8c05474143384",
+      "input_tokens": 335,
+      "output_tokens": 193,
+      "total_tokens": 528,
+      "monetary_cost": null,
+      "output_text_chars": 688,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797428962.4255092,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "query_rewrite",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797428975.745354,
+      "messages_sha256": "4928509d1c5857a3d9afe59d6a02fbc6579d5dc67f802dc3fe50074fa8d4e305",
+      "input_tokens": 232,
+      "output_tokens": 31,
+      "total_tokens": 263,
+      "monetary_cost": null,
+      "output_text_chars": 172,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797428976.626965,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "failed",
+      "started_unix": 1797428986.258045,
+      "messages_sha256": "335d4a11909e77d18ab1978df031ea254f7045f2bf627f878eabe007369cad1d",
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "monetary_cost": null,
+      "output_text_chars": null,
+      "finish_reason": null,
+      "reasoning_tokens": null,
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "finished_unix": 1797428986.2697861,
+      "error_type": "APIConnectionError"
+    },
+    {
+      "position": 4,
+      "component": "answer_generation",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "failed",
+      "started_unix": 1797428986.271934,
+      "messages_sha256": "335d4a11909e77d18ab1978df031ea254f7045f2bf627f878eabe007369cad1d",
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "monetary_cost": null,
+      "output_text_chars": null,
+      "finish_reason": null,
+      "reasoning_tokens": null,
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "finished_unix": 1797428986.2738261,
+      "error_type": "APIConnectionError"
+    }
+  ],
+  "usage_summary": {
+    "invocations": 4,
+    "blocked_before_invoke": 0,
+    "returned": 2,
+    "failed_or_pending": 2,
+    "known_usage_n": 2,
+    "unknown_usage_n": 2,
+    "known_total_tokens": 791,
+    "total_tokens": null,
+    "all_returned_usage_observed": false,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": null,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

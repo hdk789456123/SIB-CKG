@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: not supported by the retrieved corpus\n\n**No value can be reported.** None of the retrieved passages reports a specific capacity for a Na₃Au₂(PO₄)₂F₃ phase at 0.1 C in a 1.5–4.5 V window, and no retrieved record matches that formula at all.\n\n### Formula caveat (likely OCR corruption)\n\"Au\" (gold) in a sodium fluorophosphate NASICON-type framework is almost certainly a mis-parse of **V**, i.e. **Na₃V₂(PO₄)₂F₃ (NVPF)** — the well-known fluorophosphate cathode family. No Au-based polyanionic cathode appears anywhere in the retrieved evidence, so the query should be treated as an NVPF question pending confirmation against the source PDF.\n\n### Closest retrieved evidence (does **not** match the asked conditions)\n\n| Material | Family | Voltage window | Capacity / rate | Source |\n|---|---|---|---|---|\n| Na₃V₂(PO₄)₂F₃ | Fluorophosphate (NASICON-related) | 0.5–4 V, avg. 2.7 V | 53 (mAh g⁻¹), 400 cycles / 10 C | Symmetric sodium-ion batteries, p. 16, table [[paper:P1782]] |\n| Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃ | High-entropy NASICON phosphate (not fluorophosphate) | **1.5–4.5 V** | **178.3 mAh g⁻¹ at 0.1 C**; 69.48% after 5000 cycles at 5 C | Optimization Strategies of Na₃V₂(PO₄)₃, p. 33, table [[paper:P2289]] |\n\nKey point on evidence trace:\n- The only NVPF entry retrieved is from a **symmetric/full-cell** comparison table (0.5–4 V, 10 C), not a half-cell 0.1 C measurement in 1.5–4.5 V [[paper:P1782]].\n- The only retrieved row that simultaneously matches **1.5–4.5 V and 0.1 C** belongs to a *different* material (a Cr/Ti/Fe-substituted Na₃V₂(PO₄)₃-type NASICON), so its 178.3 mAh g⁻¹ must **not** be attributed to Na₃V₂(PO₄)₂F₃ [[paper:P2289]].\n- Other retrieved tables cover Mn-based polyanionic NASICONs (e.g. Na₃MnTi(PO₄)₃, 170 mAh g⁻¹ at 0.1 C, 1.5–4.3 V) [[paper:P068]] and layered oxides [[paper:P0367]] [[paper:P1381]] — none is the queried fluorophosphate.\n\n### What is needed to answer\nA source passage/table row explicitly listing **Na₃V₂(PO₄)₂F₃** (or the intended Au-free formula) with the **1.5–4.5 V** window and **0.1 C** rate. Recommended next step: re-query the corpus for \"Na3V2(PO4)2F3 / NVPF / sodium vanadium fluorophosphate + 0.1 C + 1.5–4.5 V\", and verify the chemical formula in the original document to resolve the Au/V parsing error before any capacity value is ingested into SIB-CKG.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

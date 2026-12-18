@@ -1,0 +1,284 @@
+{
+  "question_sha256": "d4217b2171157b9e266964318064078a26106d0826e1a36fb192258337c4bb9a",
+  "status": "completed",
+  "raw_answer_not_yet_scored": "## Answer: the difference cannot be computed from the retrieved evidence\n\n**Material / family.** NFPP‑E is the iron‑based NASICON‑type mixed phosphate–pyrophosphate cathode (Na₄Fe₃(PO₄)₂P₂O₇ family) reported in \"NASICON‑type air‑stable and all‑climate cathode for sodium‑ion batteries with low cost and high‑power density\" [[paper:P073]].\n\n**What the retrieved passage actually reports.** The only NFPP‑E capacity values in the retrieved text are from the *all‑climate* (low‑temperature) test at **−20 °C**, not the 1.9–4.1 V rate series:\n\n| Condition (as retrieved) | Reported specific capacity |\n|---|---|\n| −20 °C, 0.1 C | 95.0 mAh g⁻¹ [[paper:P073]] (p. 6) |\n| −20 °C, 0.2 C | 84.7 mAh g⁻¹ [[paper:P073]] (p. 6) |\n| 50 °C vs. room temperature | \"almost no difference\" (no numeric values given) [[paper:P073]] (p. 6) |\n\n**Missing inputs.** Neither of the two requested data points — NFPP‑E at **0.05 C, 1.9–4.1 V** and at **20 C, 1.9–4.1 V** — appears in the retrieved excerpt (the passage covers temperature‑dependent cycling and references Supplementary Fig. 16 for the charge/discharge curves). No figure panel or table containing the 1.9–4.1 V rate‑capability series for NFPP‑E was returned.\n\n**Therefore:** |C(0.05 C) − C(20 C)| is **not determinable** from the current evidence. Substituting the −20 °C 0.1 C/0.2 C values, or values from other NFPP papers (e.g., 72.7 mAh g⁻¹ at 0.2 C [[paper:P1903]]; 57.9 mAh g⁻¹ at 20 C for a different electrode/voltage window [[paper:P0621]]), would be invalid — different samples, voltage windows (1.7–4.3 V, 2.0–4.0 V), and temperatures.\n\n**To close the gap:** retrieve the room‑temperature rate‑capability figure/table of [[paper:P073]] measured in the 1.9–4.1 V window (the panel plotting 0.05 C → 20 C for NFPP‑E). Once both numbers are read from that panel, the answer is simply the absolute value of their difference, reported in mAh g⁻¹.\n\n**Scope note.** This is a descriptive comparison of two reported measurements at different C‑rates; the difference is an arithmetic contrast, not evidence that rate change *causes* a particular capacity loss.",
+  "answer_sha256": "5fb78f687cdacabfce070835c890346b18a2677a145c5b4459241dc87a05a566",
+  "cited_papers": [
+    "P0621",
+    "P073",
+    "P1903"
+  ],
+  "available_papers": [
+    "P0621",
+    "P073",
+    "P1546",
+    "P1806",
+    "P1903",
+    "P2158",
+    "P2186"
+  ],
+  "cited_graph_aggregates": [],
+  "available_graph_aggregates": [],
+  "workflow_traces": [
+    {
+      "name": "planner",
+      "detail": "task_type=quantitative_query, focus=Figure showing rate performance of NFPP-E,Table listing specific capacities at different C-rates,Text describing electrochemical testing conditions",
+      "status": "completed"
+    },
+    {
+      "name": "retrieve",
+      "detail": "mode=default, documents=10",
+      "status": "completed"
+    },
+    {
+      "name": "evidence_gate",
+      "detail": "mode=local_grounded, local=sufficient, external=skipped, run_mcp=False",
+      "status": "completed"
+    },
+    {
+      "name": "mcp",
+      "detail": "skipped=policy, focus=Figure showing rate performance of NFPP-E,Table listing specific capacities at different C-rates,Text describing electrochemical testing conditions, evidence_policy_run=False",
+      "status": "completed"
+    },
+    {
+      "name": "answer",
+      "detail": "result_keys=answer,evidence_policy",
+      "status": "completed"
+    },
+    {
+      "name": "verify",
+      "detail": "phase=initial, judge_mode=llm_judge, confidence=1.0",
+      "status": "completed"
+    }
+  ],
+  "elapsed_seconds": 31.36186516599264,
+  "degradations": [],
+  "retrievals": [
+    {
+      "query_sha256": "d4217b2171157b9e266964318064078a26106d0826e1a36fb192258337c4bb9a",
+      "documents": [
+        {
+          "chunk_id": "retrieval:cea19d22e472b0fa45713d711f98356fdcf80844e5ebcb45bb2ae912b00f9916",
+          "paper_id": "P073",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.8869
+        },
+        {
+          "chunk_id": "retrieval:efc7e1ec7659a39bf881ae1bd9f66b359261f076575019294f3893a34072e5a5",
+          "paper_id": "P1806",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.6865
+        },
+        {
+          "chunk_id": "retrieval:d5de662c9d48c4ee039b1aa6661f3c8ae88b5bd36e530e481b799ad992f58cba",
+          "paper_id": "P1546",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.5473
+        },
+        {
+          "chunk_id": "retrieval:50c721d28148134a2271be13a6152e66f8260037ba7f0f4801d8c18eaaa0be65",
+          "paper_id": "P0621",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.3773
+        },
+        {
+          "chunk_id": "retrieval:d8f102794864b2035ce7e330d274a104770959744c410937a6f231766bd2b523",
+          "paper_id": "P1903",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.3379
+        },
+        {
+          "chunk_id": "retrieval:94b23857fc235658c835d8cc797112b9dda59997d4d9bc59b6e27688b161c688",
+          "paper_id": "P2186",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.2191
+        },
+        {
+          "chunk_id": "retrieval:8912ba4eba1a1a0d92c08760855fe9a9a4b1b12fcf2a4a3c496dc8bebb04b546",
+          "paper_id": "P2186",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.1578
+        },
+        {
+          "chunk_id": "figure-description-4443d81c2ab31b3df10b25f9",
+          "paper_id": "P2158",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0789
+        },
+        {
+          "chunk_id": "figure-description-49a5d4a72addb55c1c73bfa9",
+          "paper_id": "P2134",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0699
+        },
+        {
+          "chunk_id": "figure-description-be478eed9d7079498eee5bbc",
+          "paper_id": "P0631",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0482
+        }
+      ],
+      "graph_evidence": []
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "c3e576a4103af736a45424714c998dfd37ea452bd0c68376bdac7bb16d657b47",
+      "allowed_papers": [
+        "P0621",
+        "P073",
+        "P1546",
+        "P1806",
+        "P1903",
+        "P2158",
+        "P2186"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P073]]",
+          "source_name": "NASICON-type air-stable and all-climate cathode for sodium-ion batteries with low cost and high-power density",
+          "content_sha256": "17d583e3a0e5871ea536afa5c36b682149e556e22e6228b2baa27a8e377d2e76"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P1806]]",
+          "source_name": "Synergistic dual-metal modulation enables high-energy",
+          "content_sha256": "2a421836470f6af1fb76f09de6b77d23616b7a1d7d329d7148ca72e1b1661f56"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P1546]]",
+          "source_name": "Robust iron-based cathode for ultralong-lasting Na-ion battery with a wide operation-temperature",
+          "content_sha256": "e995674beec568c8bab4745f9dd691765342d66dd362060324f5e779963fcee6"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P0621]]",
+          "source_name": "Electrode-level coexistence with an iron-based polyanion stabilizes",
+          "content_sha256": "a2633cb1c9875cd8d91d2af8995d9d16432d8777523c00a687c82765f33ffc61"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P1903]]",
+          "source_name": "Towards advanced Fe-based phosphates cathode with ultra-fast redox reaction kinetics and suppressed voltage hysteresis",
+          "content_sha256": "bcb549d67870f632d8998c0a7ccff42c45c6da5a5b0d9b27c68610a8e3a08fd6"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P2186]]",
+          "source_name": "“One stone two birds” design for hollow spherical Na4Fe3(PO4)2P2O7/C cathode enabled high‐performance sodium‐ion batteries from iron rust",
+          "content_sha256": "3fd194e95005684d98fe2e6b6f567c2739bcd493d736dd2f2dc26d384cc50d4a"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P2186]]",
+          "source_name": "“One stone two birds” design for hollow spherical Na4Fe3(PO4)2P2O7/C cathode enabled high‐performance sodium‐ion batteries from iron rust",
+          "content_sha256": "7282c392fb55cd7015c003d21216fe18899fd7bbf7f1a49bfe286bd4b7a4a1cc"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 8,
+          "publication_marker": "[[paper:P2158]]",
+          "source_name": "An Aqueous Symmetric Sodium‐Ion Battery with NASICON‐Structured Na3MnTi(PO4)3",
+          "content_sha256": "85ec6c680a9ae734827267971657212dd42dca4d204bcb12993eea42b43486b5"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797428986.405859,
+      "messages_sha256": "44f348ff8ecdd034fcd421ded031af14ed81ff3340869ed716bbafd8489325f1",
+      "input_tokens": 366,
+      "output_tokens": 186,
+      "total_tokens": 552,
+      "monetary_cost": null,
+      "output_text_chars": 600,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797428988.3078358,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797429004.869837,
+      "messages_sha256": "ca33bcd926671cecd37fd2614e63752ced4857e04d21f4a0279744022f3122ea",
+      "input_tokens": 5150,
+      "output_tokens": 1048,
+      "total_tokens": 6198,
+      "monetary_cost": null,
+      "output_text_chars": 2102,
+      "finish_reason": "stop",
+      "reasoning_tokens": 375,
+      "error_chain_types": [],
+      "finished_unix": 1797429017.182086,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797429017.199032,
+      "messages_sha256": "43121cee3b86531942a2933ad3234a6dbeb482ea328ff5089c421feba505eb9c",
+      "input_tokens": 2679,
+      "output_tokens": 41,
+      "total_tokens": 2720,
+      "monetary_cost": null,
+      "output_text_chars": 91,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797429018.091375,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 3,
+    "blocked_before_invoke": 0,
+    "returned": 3,
+    "failed_or_pending": 0,
+    "known_usage_n": 3,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 9470,
+    "total_tokens": 9470,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": 9470,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

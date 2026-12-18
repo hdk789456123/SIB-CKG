@@ -1,0 +1,94 @@
+{
+  "n": 19,
+  "accuracy": 0.1111,
+  "accuracy_ci95": [
+    0.0,
+    0.2778
+  ],
+  "by_category": {
+    "aggregate": {
+      "n": 1,
+      "accuracy": 0.0
+    },
+    "multihop": {
+      "n": 1,
+      "accuracy": 0.0
+    },
+    "numeric": {
+      "n": 8,
+      "accuracy": 0.0
+    },
+    "unanswerable": {
+      "n": 8,
+      "accuracy": 0.25
+    },
+    "mechanism": {
+      "n": 1,
+      "reporting": "qualitative_only"
+    }
+  },
+  "errors": 0,
+  "latency_p50_s": 14.332,
+  "latency_p95_s": 92.806,
+  "result_schema_version": "qa_bound_result_v1",
+  "system_name": "s0_common_native_edc8f26808c7",
+  "token_usage": {
+    "known_n": 19,
+    "unknown_n": 0,
+    "known_total_tokens": 30254,
+    "total_tokens": 30254,
+    "monetary_cost": null
+  },
+  "refusal_precision": 1.0,
+  "refusal_recall": 0.25,
+  "citation_precision": 0.0,
+  "citation_recall": 0.0,
+  "accuracy_definition": "declared quantitative categories only; qualitative cases excluded from every quality rate",
+  "scorer_version": "qa_numeric_record_v1",
+  "condition_semantic_scoring": "partial_explicit_numeric_record_v1",
+  "scored_n": 10,
+  "unscored_n": 8,
+  "scoring_coverage": 0.5556,
+  "scored_accuracy": 0.2,
+  "unscored_reasons": {
+    "answer_not_unambiguous_json": 8
+  },
+  "benchmark_content_sha256": "ee74f38ea9563b6ba8d760371e6c4b514f3d5b6034642d822b396b29da0011d2",
+  "benchmark_contract_sha256": "38c5ddbe5aad912c8ec74d5cd15b58f0dc09ab75fb12f0e9c077a50410fe09a5",
+  "benchmark_items_n": 19,
+  "benchmark_contract_version": "benchmark_v2_scoring_fields_v1",
+  "benchmark_hash_canonicalization": "json_utf8_sorted_keys_compact_v1",
+  "benchmark_invalid_nonfinite_values_tagged": false,
+  "numeric_record_metrics": {
+    "eligible_n": 8,
+    "valid_reference_n": 8,
+    "parsed_n": 0,
+    "scored_n": 0,
+    "unscored_n": 8,
+    "scoring_coverage": 0.0,
+    "reference_coverage": 1.0,
+    "parse_coverage": 0.0,
+    "correct_n": 0,
+    "accuracy": 0.0,
+    "scored_accuracy": null,
+    "accuracy_denominator": "eligible_n",
+    "field_accuracy_denominator": "scored_n",
+    "accuracy_definition": "exact record success over all eligible records; unscored records are non-success",
+    "conditions_checked_n": 0,
+    "condition_semantic_scoring": "explicit_numeric_record_v1",
+    "legacy_numeric_n": 0,
+    "unscored_reasons": {
+      "answer_not_unambiguous_json": 8
+    },
+    "value_accuracy": null,
+    "unit_accuracy": null,
+    "property_accuracy": null,
+    "material_accuracy": null,
+    "conditions_accuracy": null
+  },
+  "conditions_checked_n": 0,
+  "condition_scoring_coverage": 0.0,
+  "all_conditions_checked": false,
+  "quantitative_n": 18,
+  "qualitative_n": 1
+}

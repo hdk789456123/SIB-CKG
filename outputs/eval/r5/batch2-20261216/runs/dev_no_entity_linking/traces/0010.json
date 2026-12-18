@@ -1,0 +1,265 @@
+{
+  "question_sha256": "daa516290a09fadefaaba89b6f4d693bd8bff868c12bf20512e6eca70e218024",
+  "status": "completed",
+  "raw_answer_not_yet_scored": "## Answer\n\n**Cathode family / material:** Prussian blue analogue (PBA) — manganese hexacyanoferrate (MnHCF), surface-modified by an in-situ-polymerized PEDOT layer; best composite = **MnHCF@PEDOT-20** [[paper:P089]].\n\n### Mechanisms the authors attribute to the PEDOT coating\n\nThe paper's concluding statement lists four functions of the \"tightly bound PEDOT surface layer\" [[paper:P089]] (p. 5):\n\n| Mechanism | Attributed effect |\n|---|---|\n| **Boosted electronic conduction** | Conductive polymer shell compensates MnHCF's poor intrinsic conductivity; explicitly named as the reason for the improved rate capability (\"might be ascribed to the promotion in electronic conduction of the electrode materials caused by tightly integrated PEDOT coating\") [[paper:P089]] (p. 4) |\n| **Enhanced capacitive storage** | Extra fast, surface/capacitive Na-storage contribution supporting high-rate operation [[paper:P089]] (pp. 1, 5) |\n| **Suppressed phase transition** | Stabilizes the MnHCF framework during (de)sodiation, mitigating a listed cause of capacity fade [[paper:P089]] (pp. 1, 5) |\n| **Inhibited side reactions + transition-metal (Mn/Fe) dissolution** | Protective barrier at the cathode/electrolyte interface; the abstract frames the result as a \"synergistic effect of the inhibited Mn/Fe dissolution, suppressed phase transition, and improved capacitive storage\" [[paper:P089]] (pp. 1, 5) |\n\n**Mapping to the two performance claims**\n- *Rate capability* → mainly electronic-conduction enhancement by the tightly integrated coating, plus the added capacitive storage contribution [[paper:P089]] (pp. 4–5).\n- *Long cycle life* → mainly structural/interfacial protection: suppressed phase transition, inhibited side reactions, and inhibited Mn/Fe dissolution [[paper:P089]] (pp. 1, 5).\n\nThe authors frame these as the counter-measures to the four failure causes they identify for bare MnHCF: poor intrinsic conductivity, phase transition, side reactions, and transition-metal dissolution [[paper:P089]] (p. 1).\n\n### Supporting electrochemical metrics (MnHCF@PEDOT-20)\n- 147.9 mA h g⁻¹ at 0.1C; 95.2 mA h g⁻¹ at 10C; 90.2 mA h g⁻¹ at 20C [[paper:P089]] (p. 5).\n- 74.4 mA h g⁻¹ retained (**78.2%**) after **1000 cycles at 10C**; operation also demonstrated at **−10 °C** [[paper:P089]] (p. 5).\n- Rate performance reported to exceed most state-of-the-art MnHCF electrodes (comparison in Table S1); EIS is used as supporting characterization, though the retrieved text does not give the fitted resistance values [[paper:P089]] (p. 4).\n\n### Evidence trace / limits\n- Primary: [[paper:P089]], p. 1 (abstract), p. 4 (rate discussion + Table S1/EIS mention), p. 5 (conclusion mechanism list and metrics).\n- Retrieved items [[paper:P2177]], [[paper:P2203]], [[paper:P2234]] concern other PBA systems (Ni-doped MnHCF synthesis, monoclinic Na₂Fe₂(CN)₆·2H₂O, InHCF aqueous) and were **not** used to support any mechanism claim here.\n- Caveat: the retrieved excerpts state the mechanisms qualitatively; quantitative deconvolution (e.g., b-value/capacitive fraction, ex-situ XRD phase evidence, ICP dissolution data) is not contained in the supplied text and would require the full paper/SI.",
+  "answer_sha256": "a6d9ff79dfccff1ab3ac6ad12373b17fa8f4d548ba292f11cdfdd04c7de72520",
+  "cited_papers": [
+    "P089",
+    "P2177",
+    "P2203",
+    "P2234"
+  ],
+  "available_papers": [
+    "P089",
+    "P2177",
+    "P2203",
+    "P2234"
+  ],
+  "cited_graph_aggregates": [],
+  "available_graph_aggregates": [],
+  "workflow_traces": [
+    {
+      "name": "planner",
+      "detail": "task_type=fact_qa, focus=Mechanistic discussion sections,Cycling stability analysis,Rate capability explanation",
+      "status": "completed"
+    },
+    {
+      "name": "retrieve",
+      "detail": "mode=default, documents=8",
+      "status": "completed"
+    },
+    {
+      "name": "evidence_gate",
+      "detail": "mode=local_grounded, local=sufficient, external=skipped, run_mcp=False",
+      "status": "completed"
+    },
+    {
+      "name": "mcp",
+      "detail": "skipped=policy, focus=Mechanistic discussion sections,Cycling stability analysis,Rate capability explanation, evidence_policy_run=False",
+      "status": "completed"
+    },
+    {
+      "name": "answer",
+      "detail": "result_keys=answer,evidence_policy",
+      "status": "completed"
+    },
+    {
+      "name": "verify",
+      "detail": "phase=initial, judge_mode=llm_judge, confidence=1.0",
+      "status": "completed"
+    }
+  ],
+  "elapsed_seconds": 27.034071250003763,
+  "degradations": [],
+  "retrievals": [
+    {
+      "query_sha256": "daa516290a09fadefaaba89b6f4d693bd8bff868c12bf20512e6eca70e218024",
+      "documents": [
+        {
+          "chunk_id": "retrieval:00655d2852aea146bc48b3d2093b194ed8327cfb0c2aa887a4c1bd623a5dd799",
+          "paper_id": "P089",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.8045
+        },
+        {
+          "chunk_id": "retrieval:040d2929418a630d7ead5abb2ef043dc4d64242101a49881a2d04258fa079806",
+          "paper_id": "P089",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.7794
+        },
+        {
+          "chunk_id": "retrieval:10f474dd963717a8e38a774b7c48cb250fa5be2e63d5989bf94a64e51ea4f4a8",
+          "paper_id": "P089",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.6793
+        },
+        {
+          "chunk_id": "retrieval:28da4e9df1fd22cd96ffe3d5c404f420f355db2e20f3934e7db0005ea9aca109",
+          "paper_id": "P089",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.4539
+        },
+        {
+          "chunk_id": "figure-description-4be6a0a2fc16c320d40b8ecf",
+          "paper_id": "P2177",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.2028
+        },
+        {
+          "chunk_id": "figure-description-421c36eeaedfb09a6882968c",
+          "paper_id": "P2203",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0244
+        },
+        {
+          "chunk_id": "figure-description-38a2ab7b1bd4f7526ea9e480",
+          "paper_id": "P2234",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0068
+        },
+        {
+          "chunk_id": "figure-description-6523f3e8d38def6046fc08c5",
+          "paper_id": "P2234",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0066
+        }
+      ],
+      "graph_evidence": []
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "99452c6987e8fd7c4148f15b800e7a2c5955be76d86346048cb63ddd2eb015f0",
+      "allowed_papers": [
+        "P089",
+        "P2177",
+        "P2203",
+        "P2234"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P089]]",
+          "source_name": "Manganese hexacyanoferrate reinforced by PEDOT coating towards high-rate and long-life sodium-ion battery cathode",
+          "content_sha256": "d36cd76e4e8b7ffedb06cfae0ef34b18f42ca656b2ef42a1d9f4a82e6bd9b8f1"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P089]]",
+          "source_name": "Manganese hexacyanoferrate reinforced by PEDOT coating towards high-rate and long-life sodium-ion battery cathode",
+          "content_sha256": "48410b5f27932f7b0e37ad4e20f44a84e492bf79497631cf08053a68ed3e4fd5"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P089]]",
+          "source_name": "Manganese hexacyanoferrate reinforced by PEDOT coating towards high-rate and long-life sodium-ion battery cathode",
+          "content_sha256": "120e374ac314d070e2aac251cebd480ff5914a16dc40fb7fb9dd45955f7a1c2c"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P089]]",
+          "source_name": "Manganese hexacyanoferrate reinforced by PEDOT coating towards high-rate and long-life sodium-ion battery cathode",
+          "content_sha256": "f0646dc38211368d11f3361bc84a3aef0b16c4e39d079892ab886f3ea6d0ef97"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P2177]]",
+          "source_name": "Improving Sodium Manganese Hexacyanoferrate with Optimized Synthesis Conditions, Effective Drying, and Small Amounts of Nickel",
+          "content_sha256": "78d971fdb651fd5aced211e9a696298eeedaf84cb5cf68bac0599d6c037face3"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P2203]]",
+          "source_name": "Monoclinic Sodium Iron Hexacyanoferrate Cathode and Non-Flammable Glyme-Based Electrolyte for Inexpensive Sodium-Ion Batteries",
+          "content_sha256": "6600e90a6da1a392771c8f95f8b8216327be09721bdfb79bf99514216874ca69"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P2234]]",
+          "source_name": "High voltage and superior cyclability of indium hexacyanoferrate cathodes for aqueous Na-ion batteries enabled by superconcentrated NaClO4 electrolytes",
+          "content_sha256": "6e01a4af6a7b900483fda1c1fb40f60229ee430170380525404b32966de88d79"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 8,
+          "publication_marker": "[[paper:P2234]]",
+          "source_name": "High voltage and superior cyclability of indium hexacyanoferrate cathodes for aqueous Na-ion batteries enabled by superconcentrated NaClO4 electrolytes",
+          "content_sha256": "bc3e1e5f95f05156eab92a0e95fe41a791f031447cda698ac7e5d2453a6c3fc9"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797513410.8251488,
+      "messages_sha256": "83db7758393d3d5bfb70214085bbeabb947d23fb2e2ecf26bb0d9b20a5d158e4",
+      "input_tokens": 326,
+      "output_tokens": 153,
+      "total_tokens": 479,
+      "monetary_cost": null,
+      "output_text_chars": 525,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797513412.8121312,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797513425.4814699,
+      "messages_sha256": "ae9da031e9fdef70be85d728153531c5e312a43cb62edcd68a9e92b41127a42d",
+      "input_tokens": 8536,
+      "output_tokens": 1162,
+      "total_tokens": 9698,
+      "monetary_cost": null,
+      "output_text_chars": 3180,
+      "finish_reason": "stop",
+      "reasoning_tokens": 255,
+      "error_chain_types": [],
+      "finished_unix": 1797513437.153761,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797513437.168798,
+      "messages_sha256": "40db3ae6abf96ef4e06d042121e8a223425f7a5102718ca405fdb1acce4cc698",
+      "input_tokens": 3476,
+      "output_tokens": 31,
+      "total_tokens": 3507,
+      "monetary_cost": null,
+      "output_text_chars": 79,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797513437.843044,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 3,
+    "blocked_before_invoke": 0,
+    "returned": 3,
+    "failed_or_pending": 0,
+    "known_usage_n": 3,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 13684,
+    "total_tokens": 13684,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": 13684,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

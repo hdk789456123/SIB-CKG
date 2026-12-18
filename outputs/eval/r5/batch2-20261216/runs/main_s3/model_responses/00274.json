@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Identify publication reporting 117 mAh/g for Na3.2Ni0.2V1.8(PO4)2F2O\",\n    \"Verify conditions: 1C, 2.5-4.5 V, after 1 cycle\",\n    \"Extract citation and supporting evidence location\"\n  ],\n  \"retrieval_focus\": [\n    \"specific capacity values\",\n    \"material composition matching\",\n    \"electrochemical testing conditions\",\n    \"source traceability (page/figure)\"\n  ],\n  \"expected_output_format\": \"citation_with_evidence\",\n  \"entities\": [\n    \"Na3.2Ni0.2V1.8(PO4)2F2O\",\n    \"117 mAh/g\",\n    \"1C\",\n    \"2.5-4.5 V\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 213,
+      "prompt_tokens": 337,
+      "total_tokens": 550,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 213
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 337
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-05428ce9-b7f5-90ba-bc52-c88dd69bd26a"
+  }
+}

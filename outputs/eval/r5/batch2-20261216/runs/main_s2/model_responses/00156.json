@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Search the parsed literature corpus for Na2IrFe(CN)6 or closely related sodium iron hexacyanoferrate Prussian blue analog cathode materials.\",\n    \"Identify electrochemical measurements reported at 0.1C within the voltage window 1.5-4.5 V.\",\n    \"Extract the specific capacity value and units, distinguishing initial charge capacity, discharge capacity, or reversible capacity if specified.\",\n    \"Verify the material formula, sodium content, voltage window, and C-rate to avoid confusion with K/Na mixed analogs or different Ir/Fe compositions.\",\n    \"Return the capacity with traceable evidence such as paper title, page, figure, table, or supporting text.\"\n  ],\n  \"retrieval_focus\": [\n    \"Na2IrFe(CN)6\",\n    \"sodium iron hexacyanoferrate\",\n    \"Prussian blue analog\",\n    \"specific capacity\",\n    \"0.1C\",\n    \"1.5-4.5 V\",\n    \"voltage window\",\n    \"charge capacity\",\n    \"discharge capacity\",\n    \"cathode material\",\n    \"sodium-ion battery\",\n    \"galvanostatic charge-discharge\",\n    \"capacity retention\"\n  ],\n  \"expected_output_format\": \"answer with numeric specific capacity, units, voltage window, C-rate, and traceable source citation\",\n  \"entities\": [\n    \"Na2IrFe(CN)6\",\n    \"Ir\",\n    \"Fe\",\n    \"CN\",\n    \"Prussian blue analog\",\n    \"sodium-ion battery cathode\",\n    \"0.1C\",\n    \"1.5-4.5 V\",\n    \"specific capacity\",\n    \"galvanostatic charge-discharge\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 942,
+      "prompt_tokens": 422,
+      "total_tokens": 1364,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 522,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 419
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 422
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-25b33c8d-bad1-956c-a978-86943f6347ba"
+  }
+}

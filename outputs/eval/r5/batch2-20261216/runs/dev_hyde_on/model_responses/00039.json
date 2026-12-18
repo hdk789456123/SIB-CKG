@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: not supported by the retrieved corpus\n\n**No value can be reported.** None of the retrieved passages contains a compound formulated as Na₂PtMn(CN)₆, nor any 0.1C capacity measured in a 1.5–4.5 V window for a hexacyanometalate (Prussian blue analogue, PBA). Reporting a number here would be fabrication.\n\n### Evidence trace (what was actually checked)\n\n| Check | Result |\n|---|---|\n| PBA family coverage | The PBA review table (p. 7) lists Na₁.₃₂Mn[Fe(CN)₆]₀.₈₃·3.5H₂O, Na₁.₇₂Mn[Fe(CN)₆]₀.₉₉·2.0H₂O, R-Na₁.₈₉Mn[Fe(CN)₆]₀.₉₇, Na₁.₉₆Mn[Mn(CN)₆]₀.₉₉·2H₂O, Na₁.₆₀Co[Fe(CN)₆]₀.₉₀ — **no Pt-containing framework**, and rates are quoted in mA g⁻¹ or ≥2C, not 0.1C/1.5–4.5 V [[paper:P087]] |\n| 0.1C @ 1.5–4.5 V hits | All belong to **layered oxides**, not PBAs (see below) |\n\n### Closest grounded data (different families — do not substitute)\n\n- **PBA, Mn–Mn hexacyanide:** Na₁.₉₆Mn[Mn(CN)₆]₀.₉₉·2H₂O — 209 mAh g⁻¹ at 40 mA g⁻¹, 156 mAh g⁻¹ at 5C, 75% retention after 100 cycles at 2C; plateaus 2.8/3.6 V (review table, p. 7) [[paper:P087]].\n- **Layered oxide, exact 0.1C / 1.5–4.5 V condition:** O3-NaFe₀.₅Mn₀.₅O₂ — 160.4 mAh g⁻¹ at 0.1C (summary table, p. 27) [[paper:P1014]]; P2-Na₀.₆₇Ni₀.₁₁Cu₀.₂₂Mn₀.₆₇O₂ (NNCM) — 157.8 mAh g⁻¹ at 0.1C, 1.5–4.5 V (Fig. 2f) [[paper:P1064]]; 0.5%PMAA-AN@NLNM coated layered oxide — 182.4 mAh g⁻¹ at 0.1C, 1.5–4.5 V (Fig. 4b, p. 5) [[paper:P1192]].\n\n### Two flags on the query itself\n\n1. **Formula plausibility:** Pt is not a standard C-coordinated metal in Na-ion PBA cathodes; the intended species is most likely Na₂Mn[Mn(CN)₆] / Na₂Mn[Fe(CN)₆]-type (Mn- or Fe-based PBA). Please confirm the formula.\n2. **Voltage-window mismatch:** 1.5–4.5 V vs Na⁺/Na is characteristic of layered-oxide testing; PBA data in this corpus are reported around 2.8–3.6 V plateaus with current-density-based rates [[paper:P087]]. The condition set may have been transposed from a layered-oxide record.\n\n**Next step:** re-query the corpus with the corrected formula (e.g., \"Na₂Mn[Fe(CN)₆]\", \"Na₂Mn[Mn(CN)₆]\") or supply the source paper so the 0.1C figure can be extracted verbatim.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

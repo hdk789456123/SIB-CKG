@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: Not supported by the retrieved corpus\n\n**No specific capacity value for Na₂OsMn(CN)₆ at 0.1 C in 1.5–4.5 V can be verified from the parsed evidence.** No retrieved passage or table contains an osmium-based hexacyanometallate, and no Os–Mn Prussian blue analogue (PBA) entry appears anywhere in the supplied text/table excerpts.\n\n### Evidence trace\n\n| Check | What the corpus actually shows | Source |\n|---|---|---|\n| Os-containing PBA (Na₂OsMn(CN)₆) | Absent. The PBA comparison table lists only Fe-, Mn-, Co-hexacyanometallates, e.g. Na₁.₉₆Mn[Mn(CN)₆]₀.₉₉·2H₂O (2.8/3.6 V, **209 mA h g⁻¹ at 40 mA g⁻¹**, 156 mA h g⁻¹ at 5 C, 75% after 100 cycles at 2 C) and R-Na₁.₈₉Mn[Fe(CN)₆]₀.₉₇ (150 mA h g⁻¹ at 15 mA g⁻¹) — rates given in mA g⁻¹/C, not the queried condition | [[paper:P087]] p. 7, PBA performance table |\n| 1.5–4.5 V window at 0.1 C | This window/rate combination in the corpus belongs to **layered oxides**, not PBAs: P2-Na₀.₆₇Ni₀.₁₁Cu₀.₂₂Mn₀.₆₇O₂ (NNCM) gives 157.8 mA h g⁻¹ at 0.1 C in 1.5–4.5 V | [[paper:P1064]] p. 3, Fig. 2f / Fig. S8 |\n| 1.5–4.5 V, 0.1 C (tabulated) | O3-NaFe₀.₅Mn₀.₅O₂: 160.4 mA h g⁻¹, 0.1 C, 1.5–4.5 V (46.7% retention after 50 cycles at 1 C) | [[paper:P1014]] p. 27, layered Mn-based oxide summary table |\n\n### Interpretation / caveat\n- **Cathode family:** the queried formula belongs to Prussian blue analogues (Na-rich hexacyanometallates, Mn on the N-coordinated site). The only PBA evidence available is the review-level table in [[paper:P087]], which does not cover Os substitution.\n- **Likely premise mismatch:** the 1.5–4.5 V vs. Na⁺/Na window at 0.1 C is characteristic of the layered-oxide entries above ([[paper:P1064]], [[paper:P1014]]); PBAs in this corpus are cycled around ~2.8–3.6 V plateaus and reported at mA g⁻¹ or C-rates without that window.\n- **Do not substitute:** the 209 mA h g⁻¹ value for Na₁.₉₆Mn[Mn(CN)₆]₀.₉₉·2H₂O [[paper:P087]] is a different composition and test condition and must not be attributed to Na₂OsMn(CN)₆.\n\n**Recommended next step:** re-query the corpus for \"Os\", \"osmium\", \"Na2OsMn(CN)6\", or \"hexacyanoosmate\" (full text + tables), or supply the primary source reporting this compound; otherwise this data point should be recorded as *unverified / not in corpus* rather than filled with an inferred number.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

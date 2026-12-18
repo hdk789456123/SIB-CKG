@@ -1,0 +1,113 @@
+{
+  "question_sha256": "d05a6a83e80bff44af306bbbbe9bfc8f8dd0905680673bda64afa3dd8d4147ef",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "2473aa19559e59044b7df525975d9fb56a484773c3f2770199241d40ff497dcf",
+      "total_tokens": 1832,
+      "status": "returned",
+      "raw_response_not_yet_scored": "**Publication:** *Enhancing reversible Na‑ion intercalation by introducing K‑ions into layered vanadyl phosphate for sodium‑ion battery cathodes* [E1].\n\n**Supporting evidence:** This source reports the initial (first‑cycle) galvanostatic charge/discharge results, stating that KVOP delivered initial charge and discharge capacities of 163 and 120 mAh g⁻¹, \"being higher than those of NaVOP (147 mAh g⁻¹ for charging and 89 mAh g⁻¹ for discharging)\" [E1]. Thus the 89 mAh/g value corresponds to NaVOP's first‑cycle discharge capacity in this publication.\n\n**Caveat on the stated conditions:** The retrieved excerpts do not specify the cycling voltage window (2–4.3 V) for this measurement; [E1] only mentions a sloping discharge plateau between 3.3–3.9 V with an average voltage of 3.5 V. I therefore cannot confirm the \"between 2 and 4.3 V\" condition from the available evidence. None of the other excerpts ([E2]–[E6]) report a capacity value for NaVOP."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "d05a6a83e80bff44af306bbbbe9bfc8f8dd0905680673bda64afa3dd8d4147ef",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:7c2b6e35723d714a210ebe7f63ebd57e162d65f80c918193666648cf8aa90f2b",
+          "paper_id": "P079",
+          "page": 6,
+          "text_sha256": "e83542388d0ae534453098f348b153513b11b8fd8dd2aaf90487aa14298d49ec",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:61d88d710f325cfd22c25ec0ce943701775d2ecd2457e3f8382ab2bf1f11916b",
+          "paper_id": "P1082",
+          "page": 15,
+          "text_sha256": "70622250dde520fb0b61aeff7871ccb0f98c8efee57d06c9c431abaf9040e5fb",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:d0c96342b8197c76c678b608018e24cc43e6ac33c80b318b8245316441f52d70",
+          "paper_id": "P0813",
+          "page": 1,
+          "text_sha256": "00c2545670855da55acc2602a46bf62f2558bb6f3e31931b17d1791e11d66036",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:0679ccb4528cccde065ffc3942b498bdb764d04a4e8a5fd7fce1fc3b4ff1b57f",
+          "paper_id": "P0934",
+          "page": 1,
+          "text_sha256": "1a91918ec47617f4425c0d708fdd35fb8a63198bf4baae7166a1c8d6f6cf300b",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:0a46a12ff3157cd9693e3692a99b8f630caf3cb3808f557f36c1b01377268202",
+          "paper_id": "P0943",
+          "page": 1,
+          "text_sha256": "09de838ecf5d5709557f9ca9d9828e763d64dd387d0685b3871a73f8719e63f7",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:f1b762338294ac49039f9d46528b613f7029e75cad9c9646768207c268724cc3",
+          "paper_id": "P0167",
+          "page": 3,
+          "text_sha256": "14900ee2ca2a3a607f616c098877aad3c6d9bfcb78f8fe51e3ca7bbecef7ffbd",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "a7519590bc020edef9b794ad89fc436c67d9dc697b833b7d6c7d2bcf5333bda5",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 1832,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "**Publication:** *Enhancing reversible Na‑ion intercalation by introducing K‑ions into layered vanadyl phosphate for sodium‑ion battery cathodes* [E1].\n\n**Supporting evidence:** This source reports the initial (first‑cycle) galvanostatic charge/discharge results, stating that KVOP delivered initial charge and discharge capacities of 163 and 120 mAh g⁻¹, \"being higher than those of NaVOP (147 mAh g⁻¹ for charging and 89 mAh g⁻¹ for discharging)\" [E1]. Thus the 89 mAh/g value corresponds to NaVOP's first‑cycle discharge capacity in this publication.\n\n**Caveat on the stated conditions:** The retrieved excerpts do not specify the cycling voltage window (2–4.3 V) for this measurement; [E1] only mentions a sloping discharge plateau between 3.3–3.9 V with an average voltage of 3.5 V. I therefore cannot confirm the \"between 2 and 4.3 V\" condition from the available evidence. None of the other excerpts ([E2]–[E6]) report a capacity value for NaVOP.",
+  "cited_papers": [
+    "P079",
+    "P1082",
+    "P0167"
+  ],
+  "elapsed_seconds": 5.702976499916986,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414839.609498,
+      "messages_sha256": "eeb7c46e775ef1a9ad552f36f3021be2016db6461ec0e6c244419a67720e4ab4",
+      "input_tokens": 1409,
+      "output_tokens": 423,
+      "total_tokens": 1832,
+      "monetary_cost": null,
+      "output_text_chars": 953,
+      "finish_reason": "stop",
+      "reasoning_tokens": 166,
+      "error_chain_types": [],
+      "finished_unix": 1797414844.393804,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 1832,
+    "total_tokens": 1832,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

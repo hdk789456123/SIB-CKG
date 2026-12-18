@@ -1,0 +1,115 @@
+{
+  "question_sha256": "9fc2cf96829b5478ae3a72af1302838fb245b41291181671122de02a8c5a49c7",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "7898fe6c13bf9e236bfb912dbe05814cd9edfb8eb3f50688b0568b35d0eeec56",
+      "total_tokens": 2292,
+      "status": "returned",
+      "raw_response_not_yet_scored": "I cannot answer this question from the retrieved excerpts.\n\nNone of the provided excerpts mention a material designated \"NMFPPNb-3,\" nor do any report a capacity retention of 77.1 % under the specified conditions (5C, 1.7–4.3 V, 1000 cycles, 25 °C). The only 77.1 % figure appearing in the excerpts belongs to a different material and different test conditions (a Na₀.₇₂ layered oxide after 100 cycles at 60 °C) [E5], so it does not support the claim in the question. The other excerpts report different retention values for different materials (e.g., 82.4 %/92.1 % for NVP-based cathodes [E2], 80.43 % for an O3-type high-entropy oxyfluoride [E3], ~91.2 % for a symmetric full cell [E4], and 59.3 % for an O3-type Ni/Fe/Mn oxide [E6]).\n\nTo identify the publication reporting 77.1 % for NMFPPNb-3 under those conditions, an excerpt from that specific source would be needed."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "9fc2cf96829b5478ae3a72af1302838fb245b41291181671122de02a8c5a49c7",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:fdec7304d38f29f75fcc44ad28056ce7a2900216e09acce69027f442a507841b",
+          "paper_id": "P1773",
+          "page": 5,
+          "text_sha256": "54d6a43b6c0253f772e0a2c91f130581fac709243cabfe018c547997ebeb1c56",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:1435cb65443f10637e7a278117cfb64a9c440b9749e0b4d0fdaf2217b19605cb",
+          "paper_id": "P2190",
+          "page": 7,
+          "text_sha256": "eac4ac2624c92ebab8b93af48ebd7efc477ee32f27c3000b514496baf865ab4a",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:64e96012dc5524fb2108b7ca71539d23b6ca52e2b0b576601d34206bfe6501b7",
+          "paper_id": "P1697",
+          "page": 1,
+          "text_sha256": "f5cc2caafe61864b040bf8f18ce0bef400d8f28e11aee1574df3c14f86a6365a",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:5b0adf794f7a05bcb9f9b125b549c50ce539ab294888283941eda76e86622ddb",
+          "paper_id": "P1782",
+          "page": 11,
+          "text_sha256": "37ee125ff9591d6b0905109028dcdcdaa30f27d9d68120368a8c0e460ca95cd3",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:fa93690d4077ceaf8a1aae23df3ed11671db9409d4fd480ce165b4416c6aae6a",
+          "paper_id": "P1818",
+          "page": 4,
+          "text_sha256": "ba113ad203c519f061ab4c3c7efd62f64263039790f292af33e771e87a5b857e",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:3a2799e5c19862c2a33eabfbd975665cba201f9c1805df0274df1248304161e3",
+          "paper_id": "P0774",
+          "page": 11,
+          "text_sha256": "369aa266829a5175a12f12529f1f87e1860fed3d8d29e336465d42104b244c37",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "6dcd63e936be3a3357450fc2e2f1ab78de450b5d81facdc0acc5248264f648be",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 2292,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "I cannot answer this question from the retrieved excerpts.\n\nNone of the provided excerpts mention a material designated \"NMFPPNb-3,\" nor do any report a capacity retention of 77.1 % under the specified conditions (5C, 1.7–4.3 V, 1000 cycles, 25 °C). The only 77.1 % figure appearing in the excerpts belongs to a different material and different test conditions (a Na₀.₇₂ layered oxide after 100 cycles at 60 °C) [E5], so it does not support the claim in the question. The other excerpts report different retention values for different materials (e.g., 82.4 %/92.1 % for NVP-based cathodes [E2], 80.43 % for an O3-type high-entropy oxyfluoride [E3], ~91.2 % for a symmetric full cell [E4], and 59.3 % for an O3-type Ni/Fe/Mn oxide [E6]).\n\nTo identify the publication reporting 77.1 % for NMFPPNb-3 under those conditions, an excerpt from that specific source would be needed.",
+  "cited_papers": [
+    "P1818",
+    "P2190",
+    "P1697",
+    "P1782",
+    "P0774"
+  ],
+  "elapsed_seconds": 8.355010624974966,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414814.6713521,
+      "messages_sha256": "520b2ebe6538d860aee42c91591bbd64cd4a22f0015f551bab2999099d254568",
+      "input_tokens": 1785,
+      "output_tokens": 507,
+      "total_tokens": 2292,
+      "monetary_cost": null,
+      "output_text_chars": 874,
+      "finish_reason": "stop",
+      "reasoning_tokens": 243,
+      "error_chain_types": [],
+      "finished_unix": 1797414820.821849,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 2292,
+    "total_tokens": 2292,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

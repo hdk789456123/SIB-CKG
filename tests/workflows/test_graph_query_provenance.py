@@ -138,7 +138,7 @@ def test_measurement_templates_project_edge_quote_and_full_record(name):
 
 def test_text2cypher_examples_use_same_traceable_measurement_contract():
     examples = [json.loads(line)["cypher"] for line in FEW_SHOT.splitlines() if line.startswith('{"cypher":')]
-    assert len(examples) == 2
+    assert len(examples) == 2  # C1 restores AI-R4-001 examples (AI-R4-003)
     for query in examples:
         guard_cypher(query)
         assert "support.quote" in query

@@ -1,0 +1,277 @@
+{
+  "question_sha256": "588826e8dbfe6853b3ccdc28bb40d2a6dd9d7f9eef16983db508db17dc4be4e4",
+  "status": "completed",
+  "raw_answer_not_yet_scored": "## Answer: Not determinable from the retrieved evidence\n\n**No value for Na₀.₆₇IrO₂ at 0.1 C (1.5–4.5 V) is present in the parsed evidence supplied for this query.** None of the eight retrieved passages contains an Ir-containing (iridate) cathode entry, so any specific capacity figure would be unsupported.\n\n### Evidence trace (what was actually checked)\n\n| Evidence | Source / location | Content relevant to query |\n|---|---|---|\n| [1] | Comparison table, p. 4 [[paper:P1729]] | Li/Mn/Ni/Co- and Ni/Mn-based P2 cathodes (e.g., Na₂/₃Ni₁/₃Mn₂/₃O₂: 161 mAh g⁻¹, 5 mA g⁻¹, 2.0–4.5 V); no Ir phase |\n| [2] | Mn-based layered oxide performance table, p. 27 [[paper:P1014]] | P2/O3 Mn–Fe–Co–Ni entries incl. 1.5–4.5 V rows (NaFe₀.₅Mn₀.₅O₂: 160.4 mAh g⁻¹ at 0.1 C); no Ir phase |\n| [4] | Layered-oxide summary table, p. 20 [[paper:P1258]] | Li/Mg/Mn and polyanion entries; no Ir phase |\n| [6] | Table 1, p. 5 [[paper:P1395]] | P2 Na₀.₆₇Ni₀.₂₃Fe₀.₁Mn₀.₆₇O₂ benchmarks; no Ir phase |\n| [3], [5], [7], [8] | [[paper:P0477]], [[paper:P1450]], [[paper:P0753]], [[paper:P2312]] | CEI, high-Na P2 design, entropy-mediated oxides, phosphates — no Na₀.₆₇IrO₂ data |\n\n### Why the near-misses should not be substituted\nSeveral retrieved rows match the *test conditions* (0.1 C, 1.5–4.5 V) but not the *composition* — e.g., O3-NaFe₀.₅Mn₀.₅O₂ at 160.4 mAh g⁻¹, 0.1 C, 1.5–4.5 V [[paper:P1014]] (p. 27 table). These are Mn-based 3d-transition-metal oxides, a different cathode family from the 5d iridate Na₀.₆₇IrO₂, and cannot be used as a proxy value.\n\n### Recommended next retrieval step\n- Query the corpus directly on the strings `Na0.67IrO2`, `Na2/3IrO2`, `iridate`, `Ir-based layered`, `5d oxide anionic redox` (formula variants are frequently written Na₂/₃IrO₂).\n- Target anionic-redox / oxygen-redox model-compound studies, where Na₀.₆₇IrO₂ is typically reported as a P2/O3-type layered iridate; the current dense/hybrid retrieval appears to have collapsed onto Mn-based comparison tables instead.\n\n**Bottom line:** the requested specific capacity is *unresolved* in the present evidence set; no numeric answer can be given without retrieving an Ir-containing source record.",
+  "answer_sha256": "5cecff65208380616a377c8fdcd38135c1e247b408c7396e5a9a071ad8d0f817",
+  "cited_papers": [
+    "P0477",
+    "P0753",
+    "P1014",
+    "P1258",
+    "P1395",
+    "P1450",
+    "P1729",
+    "P2312"
+  ],
+  "available_papers": [
+    "P0477",
+    "P0753",
+    "P1014",
+    "P1258",
+    "P1395",
+    "P1450",
+    "P1729",
+    "P2312"
+  ],
+  "cited_graph_aggregates": [],
+  "available_graph_aggregates": [],
+  "workflow_traces": [
+    {
+      "name": "planner",
+      "detail": "task_type=fact_qa, focus=specific_capacity,rate_performance,voltage_window",
+      "status": "completed"
+    },
+    {
+      "name": "retrieve",
+      "detail": "mode=default, documents=8",
+      "status": "completed"
+    },
+    {
+      "name": "evidence_gate",
+      "detail": "mode=local_grounded, local=sufficient, external=skipped, run_mcp=False",
+      "status": "completed"
+    },
+    {
+      "name": "mcp",
+      "detail": "skipped=policy, focus=specific_capacity,rate_performance,voltage_window, evidence_policy_run=False",
+      "status": "completed"
+    },
+    {
+      "name": "answer",
+      "detail": "result_keys=answer,evidence_policy",
+      "status": "completed"
+    },
+    {
+      "name": "verify",
+      "detail": "phase=initial, judge_mode=llm_judge, confidence=1.0",
+      "status": "completed"
+    }
+  ],
+  "elapsed_seconds": 28.481394541915506,
+  "degradations": [],
+  "retrievals": [
+    {
+      "query_sha256": "588826e8dbfe6853b3ccdc28bb40d2a6dd9d7f9eef16983db508db17dc4be4e4",
+      "documents": [
+        {
+          "chunk_id": "retrieval:44ba032416c85d75761c94275999932f522ab9d201b675186864e1d29c7d6203",
+          "paper_id": "P1729",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.8555
+        },
+        {
+          "chunk_id": "retrieval:e46e6275fdbe0b2f4d2d4bc31d701433e39a6d3047e2c2df26b13f777ec77291",
+          "paper_id": "P1014",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.768
+        },
+        {
+          "chunk_id": "retrieval:28b2723cb61bd60480ac473b30bc036f539ca26b5dda6e31413d590439113581",
+          "paper_id": "P0477",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.6426
+        },
+        {
+          "chunk_id": "retrieval:62624deafddd13effd2c5bb7636cab2c17f245e4c123d47ee2262e0771f78fbe",
+          "paper_id": "P1258",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.5836
+        },
+        {
+          "chunk_id": "retrieval:cbb07e80575cb958a79c8fd20c736eda9dc308223130519367135483c3a7504c",
+          "paper_id": "P1450",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.3569
+        },
+        {
+          "chunk_id": "retrieval:56091860555901247d56fbecb5e0f7e98007d4f409877979a7c165a4059f4ea1",
+          "paper_id": "P1395",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.2758
+        },
+        {
+          "chunk_id": "retrieval:4dc3959edf58f56c737f1550cfd001107a9cf50ba201ec1e521286598a7a5e00",
+          "paper_id": "P0753",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.0168
+        },
+        {
+          "chunk_id": "retrieval:8b5fffb2e534f9883706ddc712d85efe036509713fff28da55b0e7a3df7fb011",
+          "paper_id": "P2312",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.0136
+        }
+      ],
+      "graph_evidence": []
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "f846afc6560910616f96dcdb875391f711487c7c7b9b1aad6f1fb3ed948d1679",
+      "allowed_papers": [
+        "P0477",
+        "P0753",
+        "P1014",
+        "P1258",
+        "P1395",
+        "P1450",
+        "P1729",
+        "P2312"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P1729]]",
+          "source_name": "Suppressing oxygen redox in layered oxide cathode of sodium-ion batteries with ribbon superstructure and solid-solution behavior",
+          "content_sha256": "c58a1450076cab24f819f96d111e901ad38ac9fafb818982987df625c9fdb2af"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P1014]]",
+          "source_name": "Insights into degradation mechanisms and engineering strategies of layered manganese-based oxide cathodes for sodium-ion battery",
+          "content_sha256": "6069dea45f950e65e0d15da67a7f5b4f1a92d9ce8c3573eb3371c70e7bca4105"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P0477]]",
+          "source_name": "Critical review on cathode electrolyte interphase towards stabilization for sodium-ion batteries",
+          "content_sha256": "ce56ba402b046fed08b97f9e0f937681db2e46e5a88df983a93e2690a06d6195"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P1258]]",
+          "source_name": "Multiscale structural engineering of layered oxide cathode materials for sodium-ion batteries: From atomic modulation to electrode architecture",
+          "content_sha256": "d47ca9452025be2e20f7cad806b0b62fa650ae69e43c2dc2237ad67288e87cb0"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P1450]]",
+          "source_name": "Rational Design of High-Na P2-Type Cathodes for Sodium-Ion Batteries: Unveiling Phase Formation Principles and Composition–Structure–Performance Correlations",
+          "content_sha256": "83349d872289a3486091302aebacfdabf57371015d0a41016dbb1a58e40d31c5"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P1395]]",
+          "source_name": "P2‐Type Na0.67Ni0.23Fe0.1Mn0.67O2 Cathode Material with Suppressed P2−O2 Phase Transition for Sodium‐Ion Batteries",
+          "content_sha256": "d1e47329adffec111affe62bcbf3df1c1305e1d2ed50dffb552a4bb96b42a4d8"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P0753]]",
+          "source_name": "Entropy-mediated layered oxide cathodes: Synergistic channel expansion and strain control for sodium-ion batteries at cryogenic conditions",
+          "content_sha256": "06f99e86e0542864847892c50abd0e14c71fb60bb0fc75e5cbcc461a08b9f8fe"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 8,
+          "publication_marker": "[[paper:P2312]]",
+          "source_name": "Progress in Sodium‐Ion Batteries: A Focus on Phosphate‐Based Cathodes and Their Interaction With Electrolytes",
+          "content_sha256": "3ccc72c667d01b7277cdb4602a8b3237f155d7974114b952dab717da69c98687"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797513560.457621,
+      "messages_sha256": "008173d1d1423c74ca4a19f1a85e87390bc965b91eca9ec1faee6f0da260dd8e",
+      "input_tokens": 311,
+      "output_tokens": 145,
+      "total_tokens": 456,
+      "monetary_cost": null,
+      "output_text_chars": 338,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797513562.032427,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797513574.855096,
+      "messages_sha256": "f47b22b7a9d1e3f3b49a80b0959df2284e36c34b88975b82f16908a0517d4840",
+      "input_tokens": 5507,
+      "output_tokens": 1024,
+      "total_tokens": 6531,
+      "monetary_cost": null,
+      "output_text_chars": 2160,
+      "finish_reason": "stop",
+      "reasoning_tokens": 235,
+      "error_chain_types": [],
+      "finished_unix": 1797513588.129664,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797513588.146394,
+      "messages_sha256": "10b6f992c4da44ae2c161599ad9c518077c34ee3845f988c44c3255c14c33cdd",
+      "input_tokens": 3673,
+      "output_tokens": 50,
+      "total_tokens": 3723,
+      "monetary_cost": null,
+      "output_text_chars": 100,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797513588.922678,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 3,
+    "blocked_before_invoke": 0,
+    "returned": 3,
+    "failed_or_pending": 0,
+    "known_usage_n": 3,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 10710,
+    "total_tokens": 10710,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": 10710,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

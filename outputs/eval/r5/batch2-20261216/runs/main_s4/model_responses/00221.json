@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: No such value exists in the corpus — the formula appears to be invalid\n\n**Family queried:** NASICON-type polyanionic cathode, Na₃B₂(PO₄)₃.\n\n**Finding:** No retrieved evidence contains \"Na₃Xe₂(PO₄)₃,\" and no capacity at 0.1C in 1.5–4.5 V can be attributed to it. Xe is a noble gas and does not occupy the octahedral B-site of the NASICON framework (which requires redox-active cations such as V, Mn, Ti, Fe, Cr). The formula is most likely a transcription error for Na₃V₂(PO₄)₃ or a substituted Na₃B B′(PO₄)₃ variant. I therefore cannot report a specific capacity for it.\n\n### Closest grounded matches in the corpus (for correction/verification)\n\n| Material (NASICON) | Voltage window | Capacity / rate | Evidence trace |\n|---|---|---|---|\n| Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃ (high-entropy) | **1.5–4.5 V** | **178.3 mAh g⁻¹ at 0.1C**; 69.48% retention after 5000 cycles at 5C | [[paper:P2289]], p. 33, summary table (ref. [126] therein) |\n| Na₃MnTi(PO₄)₃ (Mn⁴⁺/³⁺/²⁺, Ti⁴⁺/³⁺) | 1.5–4.3 V | 170 mAh g⁻¹ at 0.1C; D_Na = 2.44×10⁻¹⁰ cm² s⁻¹ (CV) | [[paper:P068]], p. 5, Mn-polyanion table (ref. [42]) |\n| Na₃Mn₀.₉₅V₀.₀₅Ti(PO₄)₃ | 1.5–4.3 V | 133.6 mAh g⁻¹ at 0.1C; D_Na = 1.02×10⁻¹¹ (EIS) | [[paper:P068]], p. 5, same table (ref. [43]) |\n| Na₃V₂(PO₄)₃ (baseline NVP) | 2.3–3.9 V | 112.4 mAh g⁻¹ at 1C (≈96% of 117.6 theoretical); 92.3 mAh g⁻¹ at 20C for off-stoichiometric NVP-0.05 | [[paper:P2225]], p. 1, abstract |\n\n**Note on the exact conditions asked:** the only corpus entry matching *both* 0.1C and a 1.5–4.5 V window is the high-entropy Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃ at 178.3 mAh g⁻¹ [[paper:P2289]]. Baseline Na₃V₂(PO₄)₃ is not reported in a 1.5–4.5 V window in the retrieved evidence; its V³⁺/V⁴⁺ plateau lies near 3.4 V with a ~117.6 mAh g⁻¹ two-Na theoretical limit [[paper:P2225]].\n\n**Suggested next step:** confirm the intended B-site element (V, Mn/Ti, or a multi-cation composition) so the correct table row can be cited; no Xe-containing NASICON cathode should be entered into SIB-CKG.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

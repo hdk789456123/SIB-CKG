@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Identify parsed literature passages that mention Na2XeMn(CN)6 or closely related Na2M[Fe/Mn](CN)6 Prussian blue analog compositions.\",\n    \"Extract the reported specific capacity measured at 0.1C within the 1.5–4.5 V voltage window.\",\n    \"Confirm whether the value is from a table, figure caption, or electrochemical profile curve.\",\n    \"Capture traceable evidence including source document, page, figure/table identifier, and any relevant units such as mAh g⁻¹.\"\n  ],\n  \"retrieval_focus\": [\n    \"Na2XeMn(CN)6\",\n    \"Prussian blue analog\",\n    \"specific capacity\",\n    \"0.1C\",\n    \"1.5–4.5 V\",\n    \"voltage window\",\n    \"charge-discharge curve\",\n    \"capacity retention\",\n    \"table\",\n    \"figure\",\n    \"page\"\n  ],\n  \"expected_output_format\": \"answer_with_citations\",\n  \"entities\": [\n    \"Na2XeMn(CN)6\",\n    \"Prussian blue analog\",\n    \"0.1C\",\n    \"1.5–4.5 V\",\n    \"specific capacity\",\n    \"mAh g⁻¹\",\n    \"electrochemical profile\",\n    \"parsed literature corpus\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 809,
+      "prompt_tokens": 423,
+      "total_tokens": 1232,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 476,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 332
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 423
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-e53e73f8-f32b-9c16-9bd2-190011d18e43"
+  }
+}

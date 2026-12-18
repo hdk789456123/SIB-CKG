@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: Not supported by the retrieved corpus\n\n**No specific capacity value for Na₂OsFe(CN)₆ at 0.1 C (1.5–4.5 V) can be grounded in the available evidence.** No osmium-containing hexacyanometallate appears in any retrieved passage or table, so any number would be fabricated.\n\n### Evidence trace (what was actually checked)\n\n| Check | Source | Finding |\n|---|---|---|\n| Prussian blue / hexacyanoferrate composition tables | \"Prussian Blue Cathode Materials for Sodium-Ion Batteries and Other Ion Batteries,\" p. 7, performance summary tables [[paper:P087]] | Entries are Mn-, Co-, and Fe-based only: Na₁.₃₂Mn[Fe(CN)₆]₀.₈₃·3.5H₂O (109 mAh g⁻¹), Na₁.₇₂Mn[Fe(CN)₆]₀.₉₉·2.0H₂O (134 mAh g⁻¹), R-Na₁.₈₉Mn[Fe(CN)₆]₀.₉₇ (150 mAh g⁻¹), Na₁.₉₆Mn[Mn(CN)₆]₀.₉₉·2H₂O (209 mAh g⁻¹), Na₁.₆₀Co[Fe(CN)₆]₀.₉₀, FeFe(CN)₆ (120 mAh g⁻¹), Na₀.₆₁Fe[Fe(CN)₆]₀.₉₄ (170 mAh g⁻¹), Na₁.₅₆FeFe(CN)₆·3.1H₂O (103.6 mAh g⁻¹), Na₁.₆₃Fe[Fe(CN)₆]₀.₈₉ (150 mAh g⁻¹), Na₁.₇₀FeFe(CN)₆. **No Os analogue.** |\n| Layered-oxide tables containing the exact 1.5–4.5 V / 0.1 C test condition | Mn-based layered oxide review, p. 27 table [[paper:P1014]]; P2-Na₀.₆₇Ni₀.₂₃Fe₀.₁Mn₀.₆₇O₂, p. 5, Table 1 [[paper:P1395]] | The 1.5–4.5 V @ 0.1 C condition belongs to **O3-NaFe₀.₅Mn₀.₅O₂ (160.4 mAh g⁻¹)** [[paper:P1014]] — a layered oxide, not a Prussian blue analogue. It must not be transferred to Na₂OsFe(CN)₆. |\n| Remaining hits | CEI review p. 10 [[paper:P0477]]; NFM@P5 p. 6 [[paper:P0985]]; P2-Na₀.₆₇Ni₀.₃₃Mn₀.₆₇₋ₓFeₓO₂ p. 6 [[paper:P2087]]; P2/O3 biphasic p. 16 [[paper:P1456]] | All layered-oxide or interphase content; no Os, no Na₂M[Fe(CN)₆] entry at 1.5–4.5 V. |\n\n### Two caveats on the premise\n1. **Formula plausibility:** Os is not among the transition metals reported for Na-ion Prussian blue analogues in this corpus (Mn, Fe, Co, Ni, Cu, Zn are the documented B-site/A-site metals) [[paper:P087]]. The formula may be a typo or a hypothetical composition — please confirm whether you meant, e.g., Na₂FeFe(CN)₆ or Na₂Mn[Fe(CN)₆].\n2. **Reporting convention mismatch:** The Prussian blue tables report capacity at **specific currents (mA g⁻¹)** and typical windows of ~2.0–4.0/4.2 V, not C-rates over 1.5–4.5 V [[paper:P087]]. A \"0.1 C, 1.5–4.5 V\" specification is characteristic of the layered-oxide literature in this corpus [[paper:P1014]], which further suggests the query mixes two cathode families.\n\n### Suggested next step\nRe-query with a verified formula (e.g., Na₂Fe[Fe(CN)₆] or Na₂Mn[Fe(CN)₆]) or supply the source paper for Na₂OsFe(CN)₆; the platform can then extract the exact capacity, voltage window, and rate with a proper table/figure identifier.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

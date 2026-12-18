@@ -13,6 +13,7 @@ import json
 from dataclasses import dataclass, field
 from typing import Any, Protocol
 
+from backend.infrastructure.ai.model_usage import UsagePersistenceError
 from backend.infrastructure.graph.ontology import schema_description
 from backend.infrastructure.ingestion.llm_extraction.client import CompletionBackend, call_json
 from backend.infrastructure.tools.cypher_guard import CypherRejected, guard_cypher
@@ -48,6 +49,8 @@ Cypher query for Neo4j. Use only this schema:
 {schema_description()}
 
 Rules:
+- Match material through (m:Material)-[:HAS_MEASUREMENT]->(x:Measurement), using
+  m.label, m.formula, m.canonical or m.mentions. Never filter x.material_mention.
 - Read-only: MATCH / OPTIONAL MATCH / WHERE / WITH / RETURN / ORDER BY / LIMIT only.
 - Units are fixed: capacity mAh/g, retention %, voltage V, current density mA/g.
 - For each measurement row, return the aliased material, property, value, unit, all six
@@ -78,7 +81,7 @@ class Text2CypherResult:
     question: str
     cypher: str | None
     rows: list[dict[str, Any]] = field(default_factory=list)
-    status: str = ""  # ok | unanswerable | rejected | error
+    status: str = ""  # ok | unanswerable | invalid_output | rejected | error
     attempts: int = 0
     errors: list[str] = field(default_factory=list)
 
@@ -102,13 +105,33 @@ class Text2Cypher:
         prompt = f"Q: {question}"
         for _ in range(self._max_repairs + 1):
             result.attempts += 1
-            payload, _, _ = await call_json(self._backend, SYSTEM_PROMPT, prompt)
-            draft = payload.get("cypher") if isinstance(payload, dict) else None
-            if not draft:
-                result.status = "unanswerable"
-                return result
             try:
-                guarded = guard_cypher(str(draft))
+                payload, _, _ = await call_json(self._backend, SYSTEM_PROMPT, prompt)
+            except UsagePersistenceError:
+                raise
+            except Exception as error:  # noqa: BLE001 - same bounded logical repair loop
+                result.status = "error"
+                result.errors.append(f"{type(error).__name__}: {str(error)[:300]}")
+                prompt = f"Q: {question}\nPrevious attempt failed. Return a corrected JSON object."
+                continue
+            if "cypher" not in payload:
+                invalid_reason = "expected a JSON object with a cypher key"
+            elif payload["cypher"] is None:
+                result.status = "unanswerable"
+                result.cypher = None
+                result.rows = []
+                return result
+            elif not isinstance(payload["cypher"], str) or not payload["cypher"].strip():
+                invalid_reason = "cypher must be a nonempty string or explicit null"
+            else:
+                invalid_reason = None
+            if invalid_reason:
+                result.status = "invalid_output"
+                result.errors.append(f"invalid_output: {invalid_reason}")
+                return result
+            draft = payload["cypher"]
+            try:
+                guarded = guard_cypher(draft)
                 result.cypher = guarded.cypher
                 result.rows = self._reader.read(guarded.cypher)
                 if self._row_validator is not None:

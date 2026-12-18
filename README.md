@@ -457,7 +457,7 @@ python scripts/build_figure_index.py --figures /absolute/path/figures.jsonl \
 ```
 
 若需要绑定抽检分母，还须同时提供`--candidate-catalog`、`--predictions`、`--figure-types`、`--run-manifest`。
-当前99图候选/105窗口只通过离线来源与检索通路核验，F017、100图人审和CLIP/VLM正式对照仍未完成；
+既有描述含99图/105窗口，F017缺预测且未补调；100图类型与图注配对、10题CLIP/VLM对照已按AI-R2B-001/002留存于`outputs/eval/r2b/`。qrels与标签为AI辅助，非人工认证；
 不代表替换CLIP或生产图谱已验收。详情见`docs/thesis_planning/2026-12-14-r2b-figure-index-contract.md`。
 
 ### 构建侧材料近邻审核
@@ -499,10 +499,9 @@ python scripts/run_simple_baselines.py \
 ```
 
 `s0_plan` 保留原计划的 qwen-plus；`s0_common` 与 `s1` 使用共同协议的 primary，
-两种S0分别命名，配置字符串未验证在线可用性。S1仅使用BM25和一次生成，不调用图谱、向量检索、
-重排、HyDE或核验器；无命中直接本地拒答。正式生成额外要求显式执行旗标、题库及来源绑定的人工审核声明，
-并须先获得费用授权。每题原子留存，末尾重验代码/输入/题库SHA，失败题不丢弃。当前只有本地和合成生成验证，
-无正式QA或检索质量结论；快照不代表dense/sparse/CLIP索引完成。
+两种S0分别命名；后续正式配置与真实执行证据以`outputs/eval/r5/batch2-20261216/`为准。S1仅使用BM25和一次生成，不调用图谱、向量检索、
+重排、HyDE或核验器；无命中直接本地拒答。正式生成额外要求显式执行旗标、题库及来源绑定的审核声明（AI辅助须披露并登记），
+并须先获得费用授权。每题原子留存，末尾重验代码/输入/题库SHA，失败题不丢弃。该入口早期只有本地和合成生成验证；后续批次2正式结果已冻结，完成执行不表示科学质量认证。
 详见 `docs/thesis_planning/2026-12-14-s0-s1-controlled-baseline-contract.md`。
 旧 `run_qa_eval.py` 仍保留历史接口，默认会生成回答，不承担正式受控实验入口。
 
@@ -516,9 +515,7 @@ python scripts/prepare_qa_workflows.py --protocol /absolute/path/protocol.json \
 协议示例与9组候选在`outputs/audit/20261214-r5-workflow-protocol/`，合同见
 `docs/thesis_planning/2026-12-14-r5-workflow-protocol-contract.md`。S3只关闭图工具、保留GraphRAG；
 环境不能覆盖已编译配置。输出不会含凭据明文，模型目录/源文件记录SHA。
-这只是准备入口：统一稠密/稀疏索引正在CPU编码，全量资源尚未就绪；受控执行另见下节。
-S2源码身份与受控运行工程见后文；真实全量资源/模型验证、正式模型/输出协议冻结、正则数据消融与人审实验仍待完成。
-完整实体链接消融的独立图与受控接线已备，其正式实验仍未执行。
+这是配置准备入口；统一稠密/稀疏索引现已完成。S2及各消融真实执行已收齐，来源协议、资源预检与结果见`outputs/eval/r5/batch2-20261216/`，质量限制按该报告披露。
 
 ### 正则结构化数据消融
 
@@ -566,11 +563,11 @@ python scripts/run_controlled_qa.py \
   --recipe s3 --out-dir /absolute/path/new-check
 ```
 
-早期真实S3/S4检查因完整索引manifest缺失退出2，无评分输出。2026-12-15全文索引已完成，来源/正则专用Neo4j已验收；后续须重新运行完整资源预检。S4要求真实专用Neo4j内容与绑定图完全相符；
+早期真实S3/S4检查因索引manifest缺失退出2。后续全文索引、来源/正则专用Neo4j及批次2资源预检已留存；新执行仍须按对应冻结协议预检。S4要求真实专用Neo4j内容与绑定图完全相符；
 离线捕获导入行的验证不算真实数据库通过。显式引用只计回答使用的来源，组件降级留为失败题，逐题记录写入失败停止后续调用。
 实际生成另需显式执行旗标和题库审核声明，并先满足费用授权；工具不代签审核，声明不独立认证身份。
 嵌套已返回token已接逐次记录，缺失用量/内部HTTP重试/金额仍未知，不记0。
-人工/GPU门未授权，微调后置。本项最初35新增/当时全仓2717通过、6跳过，仅证明软件合同。
+AI辅助审核已有用户授权及登记；GPU/LoRA训练未授权，保持后置。本项最初35新增/当时全仓2717通过、6跳过，仅证明软件合同。
 说明：`docs/thesis_planning/2026-12-14-r5-controlled-runtime-contract.md`；报告：`outputs/audit/20261214-r5-controlled-runtime/REPORT.md`。
 
 ### S2 公开版v0.5源码基线
@@ -585,7 +582,7 @@ python scripts/probe_s2_baseline.py --snapshot /absolute/path/new-s2-snapshot \
 
 默认锁定2026-09-19提交49c7089的335文件及完整Git树；不切换或修改当前工作区，已有目录拒绝覆盖。
 探测禁止模型构造和联网，原版49项工作流测试已通过；没有恢复旧私有模型/数据配置，
-也没有跑正式S2问答。不能用当前工作流关开关后改名替代它。
+该早期探测本身没有跑正式S2问答；后续main_s2已冻结，不能用当前工作流关开关后改名替代它。
 合同：`docs/thesis_planning/2026-12-14-s2-historical-source-contract.md`。
 
 原版还需要旧式抽取输入。可将共同来源语料准备到新目录，再通过未修改的旧版BM25/GraphRAG做本地读取检查（禁止联网/模型构造）：
@@ -598,7 +595,7 @@ python scripts/probe_s2_inputs.py --inputs /absolute/path/new-s2-inputs --out-di
 
 实际完整文本为2136篇/256944片段；旧式图输入34942来源测量/1872篇有测量论文，原字段/条件/引文保留。
 旧版不读的字段和原键聚合单独列出，未改源码使其获得v2能力。这只完成共同输入/原生本地组件阶段，
-dense/Hybrid与原版问答的执行工程另见下述入口，真实资源及正式评测仍待验。说明：`docs/thesis_planning/2026-12-14-s2-input-compatibility-contract.md`；
+dense/Hybrid与原版问答入口如下；其正式main_s2证据现位于批次2目录。说明：`docs/thesis_planning/2026-12-14-s2-input-compatibility-contract.md`；
 证据：`outputs/audit/20261214-r5-s2-inputs/REPORT.md`。没有恢复历史私有语料或模型配置。
 
 S2原生受控入口默认只检查资源，不生成回答：
@@ -609,7 +606,7 @@ python scripts/run_historical_qa.py \
 ```
 
 原版九节点/Planner/BM25/RRF/GraphRAG/Verify通过明确的共享存储、CPU重排和模型传输适配运行，
-冻结源码不改；接共同评分器/显式引用/逐题记录及后验检查。真实默认入口当前仍因全量索引缺失退出2。
+冻结源码不改；接共同评分器/显式引用/逐题记录及后验检查。早期索引缺失退出2的记录保留；后续正式执行见批次2，勿重跑冻结结果。
 替身执行有独立名称，联调不算正式QA；真正生成须显式开关、来源绑定的人审声明及费用授权。
 说明：`docs/thesis_planning/2026-12-14-s2-controlled-runtime-contract.md`；报告：`outputs/audit/20261214-r5-s2-runtime/REPORT.md`。
 
@@ -623,7 +620,7 @@ python scripts/run_controlled_qa.py \
 ```
 
 最终图保持34942条原来源测量，每条独立Material，原ID/条件/引文不改；材料sidecar丰富关系不参与。
-此为离线工程准备，实际检查仍因完整索引未就绪停止，无正式QA/消融分数。
+该早期工程检查因索引未就绪停止；后续no_entity_linking正式分数已保存在批次2，图版本限制见OQ-R5-005。
 合同：`docs/thesis_planning/2026-12-14-full-entity-linking-ablation-contract.md`；报告：`outputs/audit/20261214-r5-entity-ablation/REPORT.md`。
 
 ### 本地双路索引的断点构建
@@ -644,7 +641,7 @@ python scripts/materialize_bound_hybrid_index.py --encoding-dir /absolute/path/c
 ```
 
 显式BOUND_HYBRID_INDEX_DIR可接入该索引，默认关闭；BM25语料与两路模型必须匹配。
-当前真实256944片段任务仍在运行；工程fixture通过不等于全量索引或QA效果完成。
+全量256944片段索引已完成，位置为`outputs/indices/20261214-registry-bge-m3-v1/index/`（manifest.status=complete）；完成索引不等于QA效果认证。
 进展、自动落盘/功能检查/文档收尾与边界见`docs/thesis_planning/2026-12-14-bound-index-progress.md`。
 
 ### 研究结果复现（计划 v2）
@@ -660,16 +657,42 @@ make assets
 `status` 只读查询当前后处理版本下的研究论文抽取覆盖、剩余数与已记录费用。
 `assets` 不调用模型，复制已有数字账本、评测表、最新图谱统计和分析图、模型卡及解释图到
 `outputs/thesis/assets/<时间>/`；`manifest.json` 记录来源、SHA256和数字口径。
-旧 R2/test 结果保留为人工签字修订金标准之前的历史结果，快照不会把它们标为当前金标准的最终成绩。
+旧R2/test结果仅保留历史口径，不因后续AI辅助金标修订变为当前冻结版最终成绩；不重跑ADR-10历史test。
 
 ```bash
-make reproduce LORA_INPUT_SNAPSHOT=/absolute/path/to/input_snapshot.jsonl
+make lint
+python -m pytest -q
+make reproduce \
+  LORA_INPUT_SNAPSHOT="$PWD/outputs/overnight/20261213-182815-249867-r6-ledger-isolated/lora_data/input_snapshot.jsonl" \
+  NIGHT_OUT="outputs/overnight/<全新目录名>"
 ```
 
 `LORA_INPUT_SNAPSHOT` 必须指向已冻结的逐篇来源快照，含原始manifest/Markdown SHA、教师模型、
 提示词版本和各篇分批预算；入口从快照读取教师配置，禁止用全局分批设置代替精确回放。
 可用 `NIGHT_OUT=outputs/overnight/<新目录名>` 指定新运行目录；已存在目录和符号链接会被拒绝。
-缺失或无效快照会在任何阶段启动前退出。
+缺失或无效快照会在任何阶段启动前退出。上述本机已有冻结快照SHA256为
+`720c8d40ba9e4f07439e92b4545adbaaa4f616621915f532d027913d8b114b9a`；
+快照内含本机绝对来源路径，换机器须保持相同来源与哈希，不能仅替换成任意JSONL。
+尖括号是目录占位符，运行前替换为尚不存在的名称。
+
+| Make target | 实际行为与边界 |
+|---|---|
+| `lint` | `$(PY) -m ruff check $(LINT_PATHS)`，只检Makefile列出的计划v2模块，不代表全仓所有文件 |
+| `test` | 打印解释器后执行`$(PY) -m pytest -q`；软件测试不等于重跑R2/R5 benchmark test |
+| `status` | `run_full_extraction.py --status-json`，只读既有抽取状态 |
+| `assets` | `export_thesis_assets.py`，复制既有资产到新目录；`ASSETS_OUT`可指定位置 |
+| `reproduce` | 原night入口加`--skip-extraction --unique-version`；缓存建图/分析、LoRA候选与来源审计、4组CPU属性模型，成功后导出assets |
+
+`environment.yml`的安装仅含dev；上述研究验证还需显式安装`.[dev,research]`。
+可用`make lint PY=/absolute/new-env/bin/python`、`make test PY=...`与`make reproduce PY=...`
+绑定同一个新环境，避免make使用其它Python。依赖失败不得借旧环境测试数替代。
+
+**写入范围**：`NIGHT_OUT`不隔离所有写入。原reproduce还会新建`data/kg/v2.0-reproduce-*`，
+更新`outputs/overnight/latest.json`，改写HANDOFF/主计划/2026-12-12审计文档及experiment_log的历史状态块，
+并进入`lora_data`和`lora_source_audit`。因此在数据只读、历史状态冻结且R7数据准备留待下一步的
+AI-R6-001边界下，不能在原仓无保护执行。受保护运行的真实退出码与阻塞以
+`outputs/eval/r6-20261218/clean_env_reproduce_status.json`为准；返回2还须区分preview与执行失败，
+不能仅凭make返回2宣称preview或复现完成。
 
 `reproduce` 使用现存本地解析、当前版本下逐篇完整成功的抽取输出和教师响应缓存，执行离线建图、
 图谱分析、性能模型训练、蒸馏数据准备及结果快照；无需模型API密钥，也不会下载或调用远端模型。
@@ -704,7 +727,7 @@ make eval-qa BENCHMARK=data/benchmark/v2/dev.jsonl SYSTEM=workflow
 ```
 
 正式test必须显式传入对应题集及`SPLIT=test`，并遵守文档中的冻结与单次评测约定。
-当前候选题表不等于已审核、可正式跑分的benchmark。
+冻结v2题库已由131候选裁决为124题（dev29/test95，verified=1），题面/参考/rubric不可改；批次2已完成646题次，此处命令不授权重跑。
 新QA结果记录题集/评分合同/实际输入SHA、完整引用与已知token用量；缺失用量保留未知。
 每次运行写新目录并保存`run_manifest.json`，已有输出目录拒绝覆盖。
 对两套完整新结果可以离线复算并比较，不会调用模型：
@@ -754,16 +777,25 @@ This repository is released under the MIT License. See [`LICENSE`](LICENSE) for 
 
 ### 2026-12-15 graph aggregate provenance
 
-Fixed family statistics now retain complete measurement membership and separate units. Controlled evaluation additionally checks every returned member against the bound graph snapshot; ordinary application results are labelled as self-consistent query results without a complete snapshot claim. Graph-derived statistics use separate aggregate citations and do not automatically credit all contributing publications. Arithmetic/membership and native workflow fixture checks passed. On 2026-12-15, dedicated source and regex Neo4j instances also passed exact whole-graph, restart persistence, all-measurement projection, aggregate membership and fixed-template execution checks; model-generated query and domain QA evaluation remain pending. See `docs/thesis_planning/2026-12-15-graph-aggregate-provenance-contract.md`.
+Fixed family statistics now retain complete measurement membership and separate units. Controlled evaluation additionally checks every returned member against the bound graph snapshot; ordinary application results are labelled as self-consistent query results without a complete snapshot claim. Graph-derived statistics use separate aggregate citations and do not automatically credit all contributing publications. Arithmetic/membership and native workflow fixture checks passed. On 2026-12-15, dedicated source and regex Neo4j instances also passed exact whole-graph, restart persistence, all-measurement projection, aggregate membership and fixed-template execution checks; later model-generated query/dev diagnostics and formal QA are retained in outputs/eval/r4/ and outputs/eval/r5/batch2-20261216/; these engineering checks alone do not certify scientific quality. See `docs/thesis_planning/2026-12-15-graph-aggregate-provenance-contract.md`.
 
 
 本地实库（2026-12-15）：来源行图位于 `bolt://127.0.0.1:7687`，正则对照图位于独立的 `bolt://127.0.0.1:17687`；用户名 `neo4j`，密码仅存本地私有配置。两图全部43,493条测量、45个统计组及全部固定模板实库核对通过。全文索引位于 `outputs/indices/20261214-registry-bge-m3-v1/index/`（Chroma、紧凑稀疏数组与来源SQLite，256,944片段），未切换默认应用配置。详见 `docs/thesis_planning/2026-12-15-neo4j-live-validation.md`。
 
 
-AI辅助审核（2026-12-15）：三类受控QA入口接受显式AI审核声明，记录审核方法、逐题覆盖、来源SHA及中央登记，不将AI结果写成人工签字。统一位置表：`docs/thesis_planning/2026-12-15-ai-assisted-review-register.md`；协议：`docs/thesis_planning/2026-12-15-ai-assisted-review-contract.md`。R0第一轮70字段意见与分歧已保存，尚未改gold或冻结题库。
+AI辅助审核（2026-12-15）：三类受控QA入口接受显式AI审核声明，记录审核方法、逐题覆盖、来源SHA及中央登记，不将AI结果写成人工签字。统一位置表：`docs/thesis_planning/2026-12-15-ai-assisted-review-register.md`；协议：`docs/thesis_planning/2026-12-15-ai-assisted-review-contract.md`。R0后续以r0-final冻结；R5 v2已冻结124题并完成批次2，早期意见不是当前未完成状态。
 # R0 冻结与敏感性报告口径（2026-12-15）
 
 当前金标版本固定为 data/gold/versions/r0-final-20261215-v1/，616条测量、112条具体材料/电极配方；审核为AI辅助审核，登记AI-R0-008/009。用户决定107条科学来源歧义（93样品归属、14来源口径）带病冻结，不再逐条收口；保留不等于科学认证，12项材料问题与全篇漏标召回限制也未消失。
 
 论文报数必须同时给“含107条歧义集合”和“排除107条歧义集合”两套，作为敏感性区间，不得只报有利的一套。107是问题ID数，其中92条在当前表内，另15条本已排除；故测量分母为616/524，不能误算成616−107。各实验须按来源ID绑定报告实际命中行数或题数；剔除会缩小分母，指标偏差方向不确定。详见版本内 R0-FREEZE.md、sensitivity_membership.csv 和 decisions.csv。
 
+
+
+### 2026-12-18 R6第二步本机验收（AI-R6-002）
+
+沿用独立环境 /opt/anaconda3/envs/sib-rag-clean-20261218，不换源、不降低依赖约束；安装rc=0，lint rc=0，pytest rc=1，原始统计：1 failed, 3142 passed, 6 skipped, 4 warnings in 112.18s (0:01:52)。
+APFS副本 /Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218 内运行原make reproduce，rc=0，preview=False，完成9/9阶段；未在原仓运行。固定快照仍读原仓绝对路径，49个只读输入链接保持冻结manifest身份；外部规则禁止回写原仓及复现联网。
+当前质量门为 outputs/eval/r6-20261218/quality_gates_step2.json；第一步quality_gates.json、verification.*、delivery_manifest.json冻结不覆盖，第二步用_step2后缀。
+GraphML标量引文CR往返的clean环境失败详见OQ-R6-003：声明依赖无lxml时读回LF；旧环境lxml6.1.3保留CR。此步未补装/改代码绕过，未达到全量测试门不提交。缓存复现退出0也不能替代该保真测试。
+候选数据与CPU属性模型复现不是GPU/LoRA训练；训练仍未授权。push、远端CI与v1.0-thesis均未执行，需后续明确确认。

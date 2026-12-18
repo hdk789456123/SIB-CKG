@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Identify NVP (gamma=0) sample in paper\",\n    \"Extract specific capacity at 1C after 50 cycles\",\n    \"Verify voltage window 2.75-4.2 V\"\n  ],\n  \"retrieval_focus\": [\n    \"Figure showing cycling performance or rate capability for NVP\",\n    \"Table summarizing electrochemical properties of gamma=0 sample\",\n    \"Text describing capacity retention or values at cycle 50\"\n  ],\n  \"expected_output_format\": \"json_object\",\n  \"entities\": [\n    \"NVP\",\n    \"Na3V2(PO4)3\",\n    \"specific_capacity\",\n    \"1C\",\n    \"50_cycles\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 187,
+      "prompt_tokens": 573,
+      "total_tokens": 760,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 187
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 573
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-c5ed76c5-a24f-90e6-9a5c-2144881120a3"
+  }
+}

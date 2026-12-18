@@ -1,0 +1,53 @@
+{
+  "question_sha256": "cf4c938a70de09929dab7bfb63f8676f31e776e3c1cf0a7d79b52a7ce97f14b7",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "1f41f8cbc1a92c5c83f6202d9169862a43fdd91a1d2f9bf0176bb3075af1261d",
+      "total_tokens": 269,
+      "status": "returned",
+      "raw_response_not_yet_scored": "{\"ranking\": []}"
+    }
+  ],
+  "retrievals": [],
+  "total_tokens": 269,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "{\"ranking\": []}",
+  "cited_papers": [],
+  "elapsed_seconds": 0.45728029194287956,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "direct_answer",
+      "model": "qwen-plus",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797413770.4201338,
+      "messages_sha256": "527f2909864f3a8fbaeeba4f2ba28a772cedffdf8f3bf79486e6150b5a5379bf",
+      "input_tokens": 264,
+      "output_tokens": 5,
+      "total_tokens": 269,
+      "monetary_cost": null,
+      "output_text_chars": 15,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797413770.867595,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 269,
+    "total_tokens": 269,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

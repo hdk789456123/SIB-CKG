@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer\n\n**Absolute difference ≈ 29.8 mAh g⁻¹** (101.1 − 71.3).\n\n### Material and family\n- **Cathode family:** NASICON-type Mn–Fe phosphate/pyrophosphate (mixed polyanion), Nb-substituted.\n- **Material:** NMFPPNb-2, reported formula Na₄(Mn₀.₅Fe₀.₅)₂.₉₄Nb₀.₀₆(PO₄)₂P₂O₇ [[paper:P054]].\n\n### The two reported measurements (same rate-test series)\n\n| Condition | Reported discharge specific capacity |\n|---|---|\n| 0.1 C | 101.1 mAh g⁻¹ |\n| 10 C | 71.3 mAh g⁻¹ |\n| **Absolute difference** | **29.8 mAh g⁻¹** |\n\nSource text: \"At rates of 0.1, 0.2, 0.5, 1, 2, 5, and 10 C, the discharge capacities of NMFPPNb-2 reached 101.1, 97.4, 93.1, 90.2, 85.3, 78.8, and 71.3 mA h g⁻¹, respectively\" (p. 6, rate performance discussion, Figure 4b–c) [[paper:P054]].\n\n### Comparison notes (descriptive only)\n- The 10 C value is ~70.5% of the 0.1 C value (a ~29.5% lower reported capacity); this is a comparison of two reported data points, not an inferred causal effect of rate.\n- Both values come from the same stepwise rate test; the separately reported 98.8 mAh g⁻¹ on returning to 0.1 C after high-rate testing is a different measurement and was **not** used in this subtraction [[paper:P054]].\n\n### Evidence trace and caveat\n- Text evidence: [[paper:P054]], p. 6 (rate series) and p. 7 (continuation of rate discussion).\n- Graph evidence: P054 measurement records, source lines 4934 (0.1 C, 101.1 mAh g⁻¹) and the same evidence quote covering 10 C = 71.3 mAh g⁻¹; evidence_id `Evidence:P054:e1c5342a7e7ca79a`, DOI 10.1002/adfm.202410992 [[paper:P054]].\n- **Caveat:** the retrieved passages specify only the C-rates; the 1.7–4.3 V window and 25 °C stated in the question are not explicitly confirmed in the retrieved text/graph conditions, so the match to those exact test conditions rests on the paper's rate-test protocol rather than on the quoted excerpt.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

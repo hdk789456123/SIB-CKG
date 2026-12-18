@@ -1,0 +1,35 @@
+{
+  "generations": [
+    [
+      {
+        "text": "**Short answer: I can't give you a number — there's no evidence for it, and the premise looks problematic.**\n\nA few things worth flagging before you go looking for that value:\n\n**1. No corpus is actually available to me here.** Nothing has been attached or parsed in this conversation, so I have no documents to cite. If you intended to supply a paper set, please re-upload it.\n\n**2. I'm not aware of any published electrochemical data for \"Na₃Th₂(PO₄)₃\" as a sodium-ion electrode.** I can't recall a report of a thorium NASICON being cycled galvanostatically, and I won't invent a mAh g⁻¹ figure or a voltage profile for it.\n\n**3. The formula as written isn't charge-balanced for the NASICON framework.** The Na₃M₂(PO₄)₃ family requires M³⁺: 3(+1) + 2(+3) = +9, matching 3(PO₄³⁻) = −9. Thorium is essentially exclusively Th⁴⁺ in oxide/phosphate chemistry, giving +11 against −9. Th³⁺ is not a stable, accessible oxidation state in such a lattice. Known Th phosphates are things like Th₃(PO₄)₄, ThP₂O₇, and NaTh₂(PO₄)₃ / Na₃Th₂(PO₄)₃F₃-type or Th⁴⁺-bearing NASICON variants with compensating substitutions — not a simple Na₃Th₂(PO₄)₃. Thorium's radioactivity also makes it a non-starter as a practical cathode.\n\n**Likely what you meant**, with the caveat that these are literature-typical values, not corpus-verified:\n\n| Compound | Typical reversible capacity, 0.1C | Notes |\n|---|---|---|\n| Na₃V₂(PO₄)₃ | ~100–115 mAh g⁻¹ (theor. 117) | V³⁺/V⁴⁺ plateau ~3.4 V; 1.5–4.5 V window can access extra V⁴⁺/V⁵⁺ capacity but with electrolyte oxidation |\n| Na₃Fe₂(PO₄)₃ | ~80–95 mAh g⁻¹ | Fe³⁺/Fe²⁺ ~2.5 V; NASICON form is metastable |\n| Na₃Cr₂(PO₄)₃ | ~90–110 mAh g⁻¹ | Cr³⁺/Cr⁴⁺ ~3.8 V, poor kinetics |\n| Na₃MnTi(PO₄)₃ | ~110–160 mAh g⁻¹ | multi-electron, wide windows |\n\nIf you can tell me the source paper (or paste the relevant text), I'll pull the exact 0.1C capacity and window from it rather than guessing. And if the Th formula came from an OCR'd or auto-extracted document, I'd suspect a transcription error — \"Th\" for \"Ti\", \"V\", or \"Fe\" is a plausible corruption.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 1228,
+      "prompt_tokens": 63,
+      "total_tokens": 1291,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 511,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 63
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen4-max",
+    "system_fingerprint": null,
+    "id": "chatcmpl-e252bfca-fda9-9901-a07b-45d677fc80f4"
+  }
+}

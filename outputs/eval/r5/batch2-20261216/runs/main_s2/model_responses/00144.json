@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Locate parsed literature corpus evidence mentioning Na0.44TlO2\",\n    \"Identify the specific capacity value reported at 0.1C\",\n    \"Confirm the tested voltage window is 1.5 to 4.5 V\",\n    \"Extract units and any conditions associated with the capacity measurement\",\n    \"Return the capacity value with traceable evidence from the corpus\"\n  ],\n  \"retrieval_focus\": [\n    \"Na0.44TlO2\",\n    \"specific capacity\",\n    \"0.1C\",\n    \"1.5 V to 4.5 V\",\n    \"voltage window\",\n    \"charge-discharge profile\",\n    \"capacity table\",\n    \"electrochemical performance figure\",\n    \"source metadata\",\n    \"page or figure reference\"\n  ],\n  \"expected_output_format\": \"answer_with_citation\",\n  \"entities\": [\n    \"Na0.44TlO2\",\n    \"0.1C\",\n    \"1.5 V\",\n    \"4.5 V\",\n    \"specific capacity\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 739,
+      "prompt_tokens": 423,
+      "total_tokens": 1162,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 464,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 274
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 423
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-30c1e149-ec6a-90f3-b6e5-33793af96315"
+  }
+}

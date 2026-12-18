@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: not supported by the retrieved corpus\n\n**No specific capacity value for Na₂OsFe(CN)₆ at 0.1 C in 1.5–4.5 V can be grounded in the parsed evidence.** The retrieved passages contain no Os-bearing hexacyanoferrate entry, and no Prussian-blue-analogue (PBA) record measured in a 1.5–4.5 V window.\n\n### Evidence trace\n\n| Check | What the corpus actually shows | Source |\n|---|---|---|\n| PBA composition list | The PBA performance table lists only Fe-based analogues: FeFe(CN)₆ (120 mAh g⁻¹ at 60 mA g⁻¹), Na₀.₆₁Fe[Fe(CN)₆]₀.₉₄·□₀.₀₆·2.79H₂O (170 mAh g⁻¹ at 25 mA g⁻¹), Na₁.₅₆FeFe(CN)₆·3.1H₂O (103.6 mAh g⁻¹ at 20 mA g⁻¹), Na₁.₆₃Fe[Fe(CN)₆]₀.₈₉·□₀.₁₁ (150 mAh g⁻¹ at 25 mA g⁻¹), Na₁.₇₀FeFe(CN)₆ — **no Na₂OsFe(CN)₆ row**; rates are given in mA g⁻¹, not C, and voltage columns are redox plateaus (e.g., 3.4/2.8 V), not cycling windows | p. 7, PBA summary table [[paper:P087]] |\n| 1.5–4.5 V window | This window appears only for **layered oxides**, not PBAs: NaNi₀.₃₃Fe₀.₃₃Mn₀.₃₃O₂, 1.5–4.5 V, 123 mAh g⁻¹ at 100 mA g⁻¹ (Table 1) [[paper:P1395]]; O3-NaFe₀.₅Mn₀.₅O₂, 1.5–4.5 V, 160.4 mAh g⁻¹ at 0.1 C (p. 27 table) [[paper:P1014]] | [[paper:P1395]], [[paper:P1014]] |\n\n### Interpretation / caveats\n- **Cathode family mismatch:** the query targets a Na-rich PBA (Na₂MFe(CN)₆ type), but the only 0.1 C + 1.5–4.5 V records retrieved belong to O3/P2 layered oxides. Those numbers must **not** be transferred to the PBA.\n- **Formula plausibility:** \"Os\" (osmium) is not a reported 3d transition-metal site in the retrieved PBA literature; the string may be an OCR/typo artifact for another Na₂MFe(CN)₆ (e.g., M = Mn, Co, Ni, Zn, Cu) or for a Na₂₋ₓFe[Fe(CN)₆] composition. This cannot be resolved from the present evidence.\n- **Voltage-window note (background):** PBAs are typically cycled ~2.0–4.0/4.2 V; the plateau values in [[paper:P087]] (~3.4 V / 2.7–2.9 V) are consistent with that, so a 1.5–4.5 V PBA measurement would be atypical and needs a primary-source check.\n\n### Suggested next step\nRe-query with the corrected/verified formula (or the DOI of the Os-PBA report) and retrieve the full PBA table rows plus the cycling-conditions section, so that composition, C-rate definition (1 C in mA g⁻¹), and voltage window can be matched in a single source before a capacity value is asserted.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

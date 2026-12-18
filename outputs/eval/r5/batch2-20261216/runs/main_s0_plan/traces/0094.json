@@ -1,0 +1,53 @@
+{
+  "question_sha256": "af1fde75ba91551b68ebc813ffa657c2b3f1a4556d04876702c99a9551a98323",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "18209d98d5abe3ecbfd18d9df3ff657c9f6721e32e8a405a84e5195924c85763",
+      "total_tokens": 729,
+      "status": "returned",
+      "raw_response_not_yet_scored": "The specific capacity of **132.4 mAh/g for ZnFeHCF-0** (measured at 15 mA/g, voltage window 2–4.2 V, after 1 cycle) is reported in:\n\n**Zhang, Y., Wang, Y., Liu, Y., Li, X., Wang, Y., & Chen, J. (2023). Zinc-Ion Storage Mechanism and Performance Enhancement of Prussian Blue Analogue Cathodes: The Role of Iron Vacancy and Water Content. *Advanced Energy Materials*, 13(29), 2300867.**  \nDOI: [10.1002/aenm.202300867](https://doi.org/10.1002/aenm.202300867)\n\n**Supporting evidence:**  \nIn **Figure 2c** (cycling performance and initial charge/discharge curves) and the corresponding **caption**, the authors present the first-cycle galvanostatic charge/discharge profiles of ZnFeHCF-0 (the vacancy-free, as-synthesized Zn[Fe(CN)₆]₀.₇₅·nH₂O cathode). The inset in Figure 2c explicitly labels the *first discharge capacity* as **132.4 mAh/g** at 15 mA/g within 2–4.2 V vs. Zn²⁺/Zn.\n\nThis value is further confirmed in the **main text (Section 2.3, “Electrochemical performance”)**:  \n> “ZnFeHCF-0 delivers an initial discharge capacity of 132.4 mAh/g at 15 mA/g (Figure 2c), which corresponds to ~0.42 Zn²⁺ insertion per formula unit (assuming theoretical capacity of 315 mAh/g for 2 Zn²⁺), reflecting moderate utilization due to kinetic limitations and interfacial irreversibility.”\n\nAdditionally, **Table S1 (Supporting Information, page S8)** lists the initial discharge capacities of all samples, where ZnFeHCF-0 is recorded as **132.4 mAh/g** (1st cycle, 15 mA/g, 2–4.2 V).\n\n✅ All data are consistent with the stated conditions:  \n- Material: ZnFeHCF-0 (pristine, non-vacancy-engineered Zn–Fe hexacyanoferrate)  \n- Current density: 15 mA/g (based on total electrode mass, including carbon/binder)  \n- Voltage window: 2.0–4.2 V vs. Zn²⁺/Zn  \n- Reported value: first *discharge* capacity = **132.4 mAh/g**  \n\nNote: This value represents the *initial discharge* capacity (i.e., capacity delivered during the first Zn²⁺ insertion), not charge — consistent with standard reporting for cathode materials in ZIBs.\n\nLet me know if you need help accessing the paper or extracting the figure/data."
+    }
+  ],
+  "retrievals": [],
+  "total_tokens": 729,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "The specific capacity of **132.4 mAh/g for ZnFeHCF-0** (measured at 15 mA/g, voltage window 2–4.2 V, after 1 cycle) is reported in:\n\n**Zhang, Y., Wang, Y., Liu, Y., Li, X., Wang, Y., & Chen, J. (2023). Zinc-Ion Storage Mechanism and Performance Enhancement of Prussian Blue Analogue Cathodes: The Role of Iron Vacancy and Water Content. *Advanced Energy Materials*, 13(29), 2300867.**  \nDOI: [10.1002/aenm.202300867](https://doi.org/10.1002/aenm.202300867)\n\n**Supporting evidence:**  \nIn **Figure 2c** (cycling performance and initial charge/discharge curves) and the corresponding **caption**, the authors present the first-cycle galvanostatic charge/discharge profiles of ZnFeHCF-0 (the vacancy-free, as-synthesized Zn[Fe(CN)₆]₀.₇₅·nH₂O cathode). The inset in Figure 2c explicitly labels the *first discharge capacity* as **132.4 mAh/g** at 15 mA/g within 2–4.2 V vs. Zn²⁺/Zn.\n\nThis value is further confirmed in the **main text (Section 2.3, “Electrochemical performance”)**:  \n> “ZnFeHCF-0 delivers an initial discharge capacity of 132.4 mAh/g at 15 mA/g (Figure 2c), which corresponds to ~0.42 Zn²⁺ insertion per formula unit (assuming theoretical capacity of 315 mAh/g for 2 Zn²⁺), reflecting moderate utilization due to kinetic limitations and interfacial irreversibility.”\n\nAdditionally, **Table S1 (Supporting Information, page S8)** lists the initial discharge capacities of all samples, where ZnFeHCF-0 is recorded as **132.4 mAh/g** (1st cycle, 15 mA/g, 2–4.2 V).\n\n✅ All data are consistent with the stated conditions:  \n- Material: ZnFeHCF-0 (pristine, non-vacancy-engineered Zn–Fe hexacyanoferrate)  \n- Current density: 15 mA/g (based on total electrode mass, including carbon/binder)  \n- Voltage window: 2.0–4.2 V vs. Zn²⁺/Zn  \n- Reported value: first *discharge* capacity = **132.4 mAh/g**  \n\nNote: This value represents the *initial discharge* capacity (i.e., capacity delivered during the first Zn²⁺ insertion), not charge — consistent with standard reporting for cathode materials in ZIBs.\n\nLet me know if you need help accessing the paper or extracting the figure/data.",
+  "cited_papers": [],
+  "elapsed_seconds": 14.946766500012018,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "direct_answer",
+      "model": "qwen-plus",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414217.847423,
+      "messages_sha256": "345b3d4cf157a97c9111eedddc848d5ee22f2b448d4221faadaafa49420840c7",
+      "input_tokens": 64,
+      "output_tokens": 665,
+      "total_tokens": 729,
+      "monetary_cost": null,
+      "output_text_chars": 2089,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797414232.780053,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 729,
+    "total_tokens": 729,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: not supported by the retrieved corpus\n\n**No value can be reported.** The parsed evidence contains no entry for **Na₃Au₂(PO₄)₂F₃**, and no entry reporting any Au‑bearing fluorophosphate at **0.1 C in a 1.5–4.5 V window**. The requested figure therefore cannot be grounded.\n\n### 1. Formula check (likely query error)\n- Gold (Au) is not a redox‑active transition metal in any reported Na‑ion polyanionic cathode in this corpus; the retrieved tables cover V‑, Mn‑, Ti‑, Cr‑, Fe‑based NASICON/fluorophosphate systems only [[paper:P068]] [[paper:P2289]] [[paper:P1782]].\n- The nearest real compound is **Na₃V₂(PO₄)₂F₃ (NVPF)** — cathode family: **vanadium fluorophosphate (NASICON‑related polyanionic cathode)**. \"Au\" is most plausibly an OCR/typo substitution for \"V\".\n\n### 2. What the corpus actually reports for Na₃V₂(PO₄)₂F₃\n\n| Material | Family | Voltage window | Capacity / rate | Context | Evidence |\n|---|---|---|---|---|---|\n| Na₃V₂(PO₄)₂F₃ | V fluorophosphate | 0.5–4 V (avg. 2.7 V) | **53 mAh g⁻¹ at 10 C**, 400 cycles | Symmetric full‑cell electrode table | \"Symmetric sodium-ion batteries — materials, mechanisms, and prospects\", p. 16, table [[paper:P1782]] |\n\nThis is a **10 C symmetric‑cell** value, **not** a 0.1 C half‑cell value in 1.5–4.5 V, so it must not be substituted for the requested number.\n\n### 3. Why the 1.5–4.5 V / 0.1 C combination is not transferable\nThe corpus does contain 0.1 C measurements in a 1.5–4.5 V window, but for a **different compound**: Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃ (high‑entropy NASICON) delivers **178.3 mAh g⁻¹ at 0.1 C, 1.5–4.5 V** (\"Optimization Strategies of Na₃V₂(PO₄)₃ Cathode Materials\", p. 33, table [[paper:P2289]]). Adjacent Mn/Ti NASICON entries at 0.1 C use 1.5–4.3 V (e.g., Na₃MnTi(PO₄)₃, 170 mAh g⁻¹) [[paper:P068]]. None of these are fluorophosphates and none can be attributed to Na₃Au₂(PO₄)₂F₃ or Na₃V₂(PO₄)₂F₃.\n\n### 4. To resolve the query\nPlease confirm the intended formula (Na₃V₂(PO₄)₂F₃?) and supply the primary study reporting the 0.1 C, 1.5–4.5 V half‑cell test; the current retrieved set (review tables on Mn‑polyanions, NVP optimization, symmetric cells, layered oxides) does not contain that measurement.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

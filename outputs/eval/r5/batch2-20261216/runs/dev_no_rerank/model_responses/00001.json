@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Identify sample with gamma=1 in the specified paper\",\n    \"Extract specific capacity at 1C after 50 cycles\",\n    \"Verify voltage window 2.75-4.2 V\"\n  ],\n  \"retrieval_focus\": [\n    \"Electrochemical performance tables\",\n    \"Capacity vs cycle number plots\",\n    \"Sample composition definitions\"\n  ],\n  \"expected_output_format\": \"JSON record\",\n  \"entities\": [\n    \"Na3+yV2-yMny(PO4)3\",\n    \"NASICON\",\n    \"gamma=1\",\n    \"specific capacity\",\n    \"1C\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 171,
+      "prompt_tokens": 569,
+      "total_tokens": 740,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 171
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 569
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-e8473299-b2c4-919f-b231-45a388a764ba"
+  }
+}

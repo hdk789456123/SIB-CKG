@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: not supported by the corpus\n\n**No value can be reported.** Na₄CoIr(PO₄)₃ does not appear anywhere in the retrieved evidence — no Ir-containing NASICON phase, and no 0.1 C / 1.5–4.5 V entry for a Co–Ir phosphate, is present. Reporting a specific capacity for it would be fabrication.\n\n**Query target**\n- Family: NASICON-type polyanionic phosphate cathode (Na₄MM′(PO₄)₃ / \"Na₄\" 3-electron family)\n- Formula queried: Na₄CoIr(PO₄)₃\n- Requested metric: specific capacity at 0.1 C, 1.5–4.5 V vs Na/Na⁺ → **not found**\n\n**Evidence trace (what the corpus actually covers)**\n\n| Source / locator | Compounds present | Relevance |\n|---|---|---|\n| Mn-based polyanionic cathodes review, p. 5 (summary table) [[paper:P068]] | Na₃MnZr(PO₄)₃, Na₃MnTi(PO₄)₃, Na₃Mn₀.₉₅V₀.₀₅Ti(PO₄)₃, Na₃V₁.₈Mn₀.₂(PO₄)₃ | Mn/Ti/V/Zr NASICONs only; no Co–Ir entry |\n| Na₃V₂(PO₄)₃ optimization review, p. 33 (summary table) [[paper:P2289]] | Na₃.₂MnTi₀.₈V₀.₂(PO₄)₃, Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃, high-entropy V-based phases | Includes 1.5–4.5 V / 0.1 C rows, but for V–Fe–Cr–Ti, not Co–Ir |\n| NaSICON chemical map, p. 2 (text) [[paper:P2240]] | Na₄Cr^III Mn^II(PO₄)₃ | Closest \"Na₄MM′(PO₄)₃\" analogue; no Ir chemistry discussed |\n| Thermal stability of Na₃V₂(PO₄)₃ / Na₄VMn(PO₄)₃, p. 9 (figure labels) [[paper:P072]] | Na₄VMn(PO₄)₃ charged to 4.5 V | Upper cutoff context only, no capacity figure |\n| Symmetric SIB review, pp. 16, 18 (tables) [[paper:P1782]]; SIB fundamentals review, p. 20 (table) [[paper:P0828]] | Na₃TiV(PO₄)₃, Na₃V₁.₅Cr₀.₅(PO₄)₃, Na₄Fe₃(PO₄)₂(P₂O₇)/C, etc. | No Co–Ir NASICON |\n\n**Nearest grounded comparators (explicitly *not* the queried compound)**\n- Na₃MnTi(PO₄)₃: 170 mAh g⁻¹ at 0.1 C, 1.5–4.3 V (Mn⁴⁺/³⁺/²⁺ + Ti⁴⁺/³⁺) [[paper:P068]] (p. 5 table)\n- Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃: 178.3 mAh g⁻¹ at 0.1 C, 1.5–4.5 V [[paper:P2289]] (p. 33 table)\n- Na₄CrMn(PO₄)₃: 160 mAh g⁻¹ gravimetric / 566 Wh kg⁻¹ theoretical, but only ~40 mAh g⁻¹ reported below 1.6 V [[paper:P2240]] (p. 2)\n\n**Recommendation:** verify the formula. If the intended phase is a Na₄MM′(PO₄)₃ NASICON, the corpus supports Na₄CrMn(PO₄)₃ and Na₄VMn(PO₄)₃; if a Co/Ir substitution was intended, the primary source reporting it must be ingested before any capacity, rate, or voltage-window claim can be made.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

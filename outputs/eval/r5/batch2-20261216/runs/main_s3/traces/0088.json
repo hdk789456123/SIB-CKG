@@ -1,0 +1,288 @@
+{
+  "question_sha256": "17ad36a61c1c5833da3633ee9ef29e1cb3fe26ea3e4d85336796f070a7f01d6e",
+  "status": "completed",
+  "raw_answer_not_yet_scored": "## Answer\n\n**Publication:** *Dual-site reinforcement unlocks high-energy O3-type layered cathodes for sodium-ion batteries* (paper_id **P0131**; DOI: 10.1016/j.ensm.2026.105393) [[paper:P0131]]\n\n## Material and cathode family\n- **Family:** O3-type layered transition-metal oxide cathode for sodium-ion batteries (NNFM = Na–Ni–Fe–Mn oxide base).\n- **Material:** **NNFM-CaZr**, a Ca/Zr **dual-site** modified variant (exact stoichiometry is not given in the retrieved excerpt).\n\n## Key electrochemical properties (as reported)\n| Material | Condition | Specific capacity |\n|---|---|---|\n| **NNFM-CaZr** | 0.1 C, 2.0–4.0 V, 1st (initial) cycle | **137.54 mAh g⁻¹** |\n| NNFM-CaZr | 0.1 C, 2.0–4.2 V, initial cycle | 159.09 mAh g⁻¹ |\n| NNFM-CaSn (comparison) | 0.1 C, 2.0–4.0 V / 2.0–4.2 V | 141.60 / 163.33 mAh g⁻¹ |\n\nThe paper also reports improved redox reversibility with smaller initial polarization (CV, Fig. S29) and high cycling stability/rate capability (Figs. 7b, S30), attributed to dual-site engineering enhancing structural stability and reaction kinetics [[paper:P0131]].\n\n## Supporting evidence\n- **Direct quote (p. 12):** \"As shown in Figs. 7a and S28, NNFM-CaSn and NNFM-CaZr deliver an initial specific capacity of 141.60 and 137.54 mAh g⁻¹ at 0.1 C within the voltage range of 2.0–4.0 V, which can be increased to 163.33 and 159.09 mAh g⁻¹ when the charging cut-off voltage is raised to 4.2 V (versus Na⁺/Na)\" — retrieved evidence [1], page 12 [[paper:P0131]].\n- **Location of data in paper:** **Fig. 7a** and **Fig. S28** (initial charge/discharge curves); comparative summary in **Table S4** [[paper:P0131]].\n- **Graph trace:** measurement `specific_capacity = 137.54 mAh/g`, conditions `c_rate = 0.1; voltage_low = 2.0 V; voltage_high = 4.0 V; cycle_number = 1`; `evidence_id = Evidence:P0131:668d11d7bd262f7e`, `chunk_id = 668d11d7bd262f7e`, source line 415, grounding_status = pass [[paper:P0131]].\n\n## Disambiguation\nOther retrieved NNFM-related papers do **not** report this value: Co/Zr-doped NaNi₁/₃Fe₁/₃Mn₁/₃O₂ (0.5% CoZr-NFM) [[paper:P0399]], residual-alkali-converted NNFM@xN [[paper:P0444]], and Ti-doped NaNi₀.₂₅Fe₀.₂₅Mn₀.₅O₂ (theoretical capacities only) [[paper:P0807]] — none matches 137.54 mAh g⁻¹ for NNFM-CaZr.",
+  "answer_sha256": "4101013ed154e3afe76654e344f9e2b7cf4bdc8f36cc42f39fca3893814072c4",
+  "cited_papers": [
+    "P0131",
+    "P0399",
+    "P0444",
+    "P0807"
+  ],
+  "available_papers": [
+    "P0131",
+    "P0399",
+    "P0444",
+    "P0807",
+    "P1157",
+    "P1676",
+    "P2074"
+  ],
+  "cited_graph_aggregates": [],
+  "available_graph_aggregates": [],
+  "workflow_traces": [
+    {
+      "name": "planner",
+      "detail": "task_type=fact_qa, focus=NNFM-CaZr sodium-ion cathode,specific capacity 137.54 mAh/g,0.1C rate performance,voltage window 2-4 V",
+      "status": "completed"
+    },
+    {
+      "name": "retrieve",
+      "detail": "mode=default, documents=8",
+      "status": "completed"
+    },
+    {
+      "name": "evidence_gate",
+      "detail": "mode=local_grounded, local=sufficient, external=skipped, run_mcp=False",
+      "status": "completed"
+    },
+    {
+      "name": "mcp",
+      "detail": "skipped=policy, focus=NNFM-CaZr sodium-ion cathode,specific capacity 137.54 mAh/g,0.1C rate performance,voltage window 2-4 V, evidence_policy_run=False",
+      "status": "completed"
+    },
+    {
+      "name": "answer",
+      "detail": "result_keys=answer,evidence_policy",
+      "status": "completed"
+    },
+    {
+      "name": "verify",
+      "detail": "phase=initial, judge_mode=llm_judge, confidence=1.0",
+      "status": "completed"
+    }
+  ],
+  "elapsed_seconds": 26.997552125016227,
+  "degradations": [],
+  "retrievals": [
+    {
+      "query_sha256": "17ad36a61c1c5833da3633ee9ef29e1cb3fe26ea3e4d85336796f070a7f01d6e",
+      "documents": [
+        {
+          "chunk_id": "retrieval:9fe3b79262c72e8d0a9c011c7af0e14642c96aa879bf12439ccc0701dc4bca38",
+          "paper_id": "P0131",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.9794
+        },
+        {
+          "chunk_id": "retrieval:34b68b556b20451e9b1fdad6479e58251ad8eab646a0d01d768fd6ad6d4d4e65",
+          "paper_id": "P1676",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.9011
+        },
+        {
+          "chunk_id": "retrieval:540fe4ab9b72e546cc75086dfb902338dc4c114249eeb71efb2ea3e54b755393",
+          "paper_id": "P0399",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.5993
+        },
+        {
+          "chunk_id": "retrieval:6734788513f5e9197b9180f4d2f792c78f76659ba485073c3e1f359a77c564f1",
+          "paper_id": "P0444",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.4468
+        },
+        {
+          "chunk_id": "retrieval:7b6330803ff15d32daa6394fcd26c17a44c365ea0c94625bd9e3848bd1757ee0",
+          "paper_id": "P0807",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.2322
+        },
+        {
+          "chunk_id": "figure-description-3fc543377634e302c88ac512",
+          "paper_id": "P2074",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.1341
+        },
+        {
+          "chunk_id": "figure-description-c8e684c5506ea1b970b69d99",
+          "paper_id": "P1157",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.1309
+        },
+        {
+          "chunk_id": "figure-description-37d6f5a986d4c486dd44a245",
+          "paper_id": "P1157",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.1306
+        }
+      ],
+      "graph_evidence": [
+        "Evidence:P0131:668d11d7bd262f7e",
+        "Evidence:P0131:668d11d7bd262f7e"
+      ]
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "c2d316c6357a7d5f67d450ba1abf341bba42b03948f1d5036717a3fec695c7fb",
+      "allowed_papers": [
+        "P0131",
+        "P0399",
+        "P0444",
+        "P0807",
+        "P1157",
+        "P1676",
+        "P2074"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P0131]]",
+          "source_name": "Dual-site reinforcement unlocks high-energy O3-type layered cathodes for sodium-ion batteries",
+          "content_sha256": "794779246f34cc7943234cd9733dd5e02be699ef8ee0123534c055033b9a785b"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P1676]]",
+          "source_name": "Structural and transport properties of P2-Type Na0.70Ni0.20Cu0.15Mn0.65O2 layered oxide",
+          "content_sha256": "12741cff264ed007f23ac935bfbc78ef87b70733f70455e8f6f32490312db125"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P0399]]",
+          "source_name": "Co/Zr doping suppresses high-voltage irreversible phase transition and boosts high-rate stability of NaNi1/3Fe1/3Mn1/3O2 cathode for sodium-ion batteries",
+          "content_sha256": "19100c5d194d8ef75cc9b685c640edd4029eecdfc92175d28f9ac5b12879b45a"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P0444]]",
+          "source_name": "Converting residual alkali into sodium-ion conductor to improve cycle stability and air stability of layered oxide cathodes for SIBs",
+          "content_sha256": "2f0c3eb2b870bb803d19510add1b6a5d241102a11a16b382b2e7e498522d2920"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P0807]]",
+          "source_name": "First-principles study of the titanium-doping effects on the properties of O3-type NaNi0.25Fe0.25Mn0.5O2 cathode material for sodium-ion batteries",
+          "content_sha256": "7fbe7a3bf8ab3a78ecd5bec69a3dad0b6e819b683c78b59f64526f6b253be8e8"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P2074]]",
+          "source_name": "Enhanced cycling stability and rate capability of Na0.75Ni0.33Mn0.67O2 cathode material by Zn/F co-doping for sodium-ion batteries",
+          "content_sha256": "7f68afad1aa4bac5903c7a6b9286608637f29eee3d62eeab73bc6bef9633d9b6"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P1157]]",
+          "source_name": "Mg doping enhances the structural stability and Na⁺ transport kinetics of P2-type transition-metal oxide cathode materials",
+          "content_sha256": "f02e4cc34ead09f9d3d40c62864ee8eb3850c3988a04bea2a291196170d3fd0c"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 8,
+          "publication_marker": "[[paper:P1157]]",
+          "source_name": "Mg doping enhances the structural stability and Na⁺ transport kinetics of P2-type transition-metal oxide cathode materials",
+          "content_sha256": "90eeecee79b6d0b841cf861a11b5bd4870a1a9e6d8c4fdc289ac577a7468024c"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P0131]]",
+          "source_name": "Dual-site reinforcement unlocks high-energy O3-type layered cathodes for sodium-ion batteries",
+          "content_sha256": "1beacc28029029aea65eb6700942ed657558eeb7d6632a538e8d977e5926dd85"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P0131]]",
+          "source_name": "Dual-site reinforcement unlocks high-energy O3-type layered cathodes for sodium-ion batteries",
+          "content_sha256": "14d48b77abb2cf1b54e8e0789c28b0af844ff46312fcc50908ec5aef577a7023"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797430090.194767,
+      "messages_sha256": "fbacc72f73db9e7283f7ee40826899b108f549682d45a0183c613b9b775533cd",
+      "input_tokens": 324,
+      "output_tokens": 191,
+      "total_tokens": 515,
+      "monetary_cost": null,
+      "output_text_chars": 493,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797430092.99239,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797430107.632532,
+      "messages_sha256": "96e6d04c42e52366e92bdfb6e4bc07a0254428c031cc1ba9940accc01d8cf7aa",
+      "input_tokens": 9329,
+      "output_tokens": 1167,
+      "total_tokens": 10496,
+      "monetary_cost": null,
+      "output_text_chars": 2243,
+      "finish_reason": "stop",
+      "reasoning_tokens": 312,
+      "error_chain_types": [],
+      "finished_unix": 1797430116.5648088,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797430116.57552,
+      "messages_sha256": "5365cc59b3799123245ca59828ce6d9fe7165108235cf4cf44ca68ed9ace10ee",
+      "input_tokens": 3631,
+      "output_tokens": 39,
+      "total_tokens": 3670,
+      "monetary_cost": null,
+      "output_text_chars": 92,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797430117.562067,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 3,
+    "blocked_before_invoke": 0,
+    "returned": 3,
+    "failed_or_pending": 0,
+    "known_usage_n": 3,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 14681,
+    "total_tokens": 14681,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": 14681,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

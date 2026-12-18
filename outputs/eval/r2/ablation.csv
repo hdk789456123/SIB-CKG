@@ -1,0 +1,5 @@
+group,description,split,run_id,pred_path,n_gold,n_pred,tp,fp,fn,precision,recall,f1,f1_ci_low,f1_ci_high,dedup_f1,all_conditions_correct,combined_hit_rate,api_calls,cache_hits,prompt_tokens,completion_tokens,cost_cny,duration_s
+A,regex baseline,test,,outputs/eval/regex_baseline/test/predictions.jsonl,470,100,0,100,466,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,,,,,,
+B,"LLM, body text only",test,20261212-114308_r2_test_B_text,outputs/runs/20261212-114308_r2_test_B_text/predictions.jsonl,470,485,380,105,86,0.7835,0.8155,0.7992,0.7249,0.8561,0.8013,0.5263,0.75,72,10,272367,128725,1.5745,338.0
+C,LLM + tables + captions,test,20261212-114912_r2_test_C_routed,outputs/runs/20261212-114912_r2_test_C_routed/predictions.jsonl,470,531,394,137,72,0.742,0.8455,0.7904,0.7318,0.8427,0.7899,0.4746,1.0,89,12,341488,146062,1.8515,397.9
+D,C + numeric grounding（判定器修复后离线重算）,test,20261212-114912_r2_test_C_routed,outputs/runs/20261212-114912_r2_test_C_routed_regraded/predictions_grounded.jsonl,470,495,364,131,102,0.7349,0.7812,0.7569,0.6838,0.8176,0.7566,0.4368,1.0,89,12,341488,146062,1.8515,397.9

@@ -1,0 +1,116 @@
+{
+  "question_sha256": "b15b06fdc659f625544fc1f718e186aa0bf147e761c5474b0522ef1b11f37db0",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "340cc6c3f3d0a412659ec275d377df12a372b33ccd5cb8c596d3efa55af76f85",
+      "total_tokens": 1581,
+      "status": "returned",
+      "raw_response_not_yet_scored": "I cannot answer this question from the retrieved excerpts.\n\nThe only excerpt from the named paper, “Dual-site reinforcement unlocks high-energy O3-type layered cathodes for sodium-ion batteries,” contains just the title and no data [E1]. None of the other excerpts report NNFM-CaTi capacities at 5C or 10C between 2 and 4.2 V — they concern different materials and studies (e.g., NaNM/Na-HEO/Na0.85-HEO [E2], NFM/C-NFM [E3], NFM/NFM-HEO [E4], NM–Mg–CS [E5], HEO/LEO [E6]). Without the two reported specific capacity values, the absolute difference cannot be computed."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "b15b06fdc659f625544fc1f718e186aa0bf147e761c5474b0522ef1b11f37db0",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:9eae745f2f34352c1ee217231d8866d3d832009aedfa88362994a0d4abdd4d7c",
+          "paper_id": "P0131",
+          "page": 1,
+          "text_sha256": "0a39debb94a493a1c17d08d9ed78044c36490e5861732d3dc88101502de281ce",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:525f98d8987578bb9dc29e81362a17c693518773c689b0f2fd9d7226d9bff525",
+          "paper_id": "P0753",
+          "page": 6,
+          "text_sha256": "0a0205b7cd229cc051e4d340da122d7dc026173a85cda738f06ad19927a1a21e",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:d3309482fcca371ebb51f90444f8c509361a10944ae4a75a745d7165b2174203",
+          "paper_id": "P0284",
+          "page": 7,
+          "text_sha256": "57ef80f5ee5b5d4abd95f0d6bd6da2bf4604fd7c5b9c4495feff9ac6b2a1d656",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:f687f8a60110f1e2386f926a9dcbf3557fc23ce39be999e8af16abd162b51e81",
+          "paper_id": "P0898",
+          "page": 14,
+          "text_sha256": "ae459f8455c783e6a84ae9a61c8b66a709104b725844c221103c0b25ecc97986",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:a5fc90089b14619ed6905f15c610a4e763542c0225c73cd18b62f714d433a3a7",
+          "paper_id": "P0452",
+          "page": 5,
+          "text_sha256": "0727e4d39431c6712fba0b6aa0934d1d35fbbbd9ab00bf6b815758e9e1a6343b",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:5d9d4467d98ac5ed862a72053526951e38cc5dd5cbbc379ec843a3f3f0485db3",
+          "paper_id": "P1447",
+          "page": 4,
+          "text_sha256": "d31288164f814cd16af75db9c483bbaf6227b548f46e3e63e50859ee85355fe8",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "1f50c8430626ecac74a90dc4ff7311fce53f1e13bce2f317b58ab0f653f693d0",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 1581,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "I cannot answer this question from the retrieved excerpts.\n\nThe only excerpt from the named paper, “Dual-site reinforcement unlocks high-energy O3-type layered cathodes for sodium-ion batteries,” contains just the title and no data [E1]. None of the other excerpts report NNFM-CaTi capacities at 5C or 10C between 2 and 4.2 V — they concern different materials and studies (e.g., NaNM/Na-HEO/Na0.85-HEO [E2], NFM/C-NFM [E3], NFM/NFM-HEO [E4], NM–Mg–CS [E5], HEO/LEO [E6]). Without the two reported specific capacity values, the absolute difference cannot be computed.",
+  "cited_papers": [
+    "P0131",
+    "P0753",
+    "P0284",
+    "P0898",
+    "P0452",
+    "P1447"
+  ],
+  "elapsed_seconds": 3.973997333087027,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414597.164145,
+      "messages_sha256": "45955d052665a6bc840f374dd07bd066122390a2b5045ec53c7265f66edc1bc8",
+      "input_tokens": 1393,
+      "output_tokens": 188,
+      "total_tokens": 1581,
+      "monetary_cost": null,
+      "output_text_chars": 567,
+      "finish_reason": "stop",
+      "reasoning_tokens": 23,
+      "error_chain_types": [],
+      "finished_unix": 1797414599.919699,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 1581,
+    "total_tokens": 1581,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

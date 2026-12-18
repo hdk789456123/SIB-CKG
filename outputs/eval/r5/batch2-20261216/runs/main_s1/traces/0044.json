@@ -1,0 +1,111 @@
+{
+  "question_sha256": "64c55ca8f047400582163b09949de603e4b280490f59520b4dfe191fa48ca433",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "7a6af39dbd3d062d98fe87b99608c09616ea9f8b3f22022fc996d96781243ba3",
+      "total_tokens": 1884,
+      "status": "returned",
+      "raw_response_not_yet_scored": "**I cannot answer this question from the retrieved excerpts.**\n\nThe excerpts do not report an absolute specific capacity (in mAh g⁻¹) for C‑FeHCF at either 0.1 C or 50 C, so the absolute difference between those two measurements cannot be computed.\n\nWhat the excerpts do provide:\n- A discharge capacity of 122.6 mAh g⁻¹ with 87.3% capacity retention **at 10 C over 1000 cycles** — a different rate and a cycling measurement, not the 0.1 C or 50 C rate values requested [E5][E6].\n- At 50 C, a **capacity retention of 63.5% relative to 0.1 C** [E6] (the abstract elsewhere states ca. 68.5% capacity retention at 50 C [E2]). These are relative percentages, not absolute capacities, and the 0.1 C reference capacity itself is not given.\n\nBecause a percentage retention cannot be converted into an absolute capacity difference without the missing 0.1 C baseline value, the requested numerical difference is unsupported by the available evidence."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "64c55ca8f047400582163b09949de603e4b280490f59520b4dfe191fa48ca433",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:881440627b7d6bee5e6068fa5268332391307b53ae496de6e5eba5cb33f632db",
+          "paper_id": "P099",
+          "page": 1,
+          "text_sha256": "dd0ad07a9085501822b0ec35eaaaa74f4fb379454b01c48463804944ab90bd75",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:12669033c8051dd25bb9cf3cc08bd27910d6a850748137ca6eec874aff3e037a",
+          "paper_id": "P099",
+          "page": 1,
+          "text_sha256": "06e817e9fa69c236d4affdcb521277c170a9002c06f24424a22db90dec40cc3d",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:b8cf46195295e3408b8f0f09666ffb0c5832b53dd8eaec3c83222dc13275c7e5",
+          "paper_id": "P099",
+          "page": 2,
+          "text_sha256": "54859314515f9b7555ac45e546fc3a460a2ab3beb6c5383f7ed9e8f842111405",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:0b2dad25787ffb0054e01cb412f636d6705cce01134dfea24eb58142f9d21fc6",
+          "paper_id": "P099",
+          "page": 11,
+          "text_sha256": "44568448a7eaebe14ad638476b244f9d4dc36f8a2f9e3b2bad02af4f63841b90",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:d5448927493f249d1ebff6747e80c1495f0105b20013150fc419e480854921d4",
+          "paper_id": "P099",
+          "page": 10,
+          "text_sha256": "43d4077229c80f64338dacb074977565eae0ad2d6e05874170a1dbe1198f70f7",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:0853b21131735f4af8654afc96bf943aa8268c61820220c9a7ddf57c75e79b1e",
+          "paper_id": "P099",
+          "page": 10,
+          "text_sha256": "67dcd6c3480043ad6009ff25f083357adc2ce188298a6578bac3076ae772e507",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "ced56e1dd6a040741ae10aba47e75ff11efe90d2f3360a0d114cc099dfcea337",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 1884,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "**I cannot answer this question from the retrieved excerpts.**\n\nThe excerpts do not report an absolute specific capacity (in mAh g⁻¹) for C‑FeHCF at either 0.1 C or 50 C, so the absolute difference between those two measurements cannot be computed.\n\nWhat the excerpts do provide:\n- A discharge capacity of 122.6 mAh g⁻¹ with 87.3% capacity retention **at 10 C over 1000 cycles** — a different rate and a cycling measurement, not the 0.1 C or 50 C rate values requested [E5][E6].\n- At 50 C, a **capacity retention of 63.5% relative to 0.1 C** [E6] (the abstract elsewhere states ca. 68.5% capacity retention at 50 C [E2]). These are relative percentages, not absolute capacities, and the 0.1 C reference capacity itself is not given.\n\nBecause a percentage retention cannot be converted into an absolute capacity difference without the missing 0.1 C baseline value, the requested numerical difference is unsupported by the available evidence.",
+  "cited_papers": [
+    "P099"
+  ],
+  "elapsed_seconds": 6.646280582994223,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414572.037875,
+      "messages_sha256": "905f99bc1db2daee0017448730be75d943f2376f95a3e39b7472a2b4df7552e4",
+      "input_tokens": 1527,
+      "output_tokens": 357,
+      "total_tokens": 1884,
+      "monetary_cost": null,
+      "output_text_chars": 940,
+      "finish_reason": "stop",
+      "reasoning_tokens": 104,
+      "error_chain_types": [],
+      "finished_unix": 1797414576.801595,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 1884,
+    "total_tokens": 1884,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Identify publication reporting NVP/NSC-50 capacity\",\n    \"Verify specific values: 106.5 mAh/g, 1C, 100 cycles\",\n    \"Extract citation and supporting evidence details\"\n  ],\n  \"retrieval_focus\": [\n    \"NVP/NSC-50 material performance data\",\n    \"Specific capacity metrics at 1C rate\",\n    \"Cycle stability after 100 cycles\",\n    \"Source traceability for cited figures\"\n  ],\n  \"expected_output_format\": \"citation_with_evidence\",\n  \"entities\": [\n    \"NVP/NSC-50\",\n    \"Sodium-ion battery cathode\",\n    \"Specific capacity\",\n    \"106.5 mAh/g\",\n    \"Publication source\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 205,
+      "prompt_tokens": 317,
+      "total_tokens": 522,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 205
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 317
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-41fed1dd-3462-99da-98c0-23c43852aaac"
+  }
+}

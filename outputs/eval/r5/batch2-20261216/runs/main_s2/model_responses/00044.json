@@ -1,0 +1,35 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer\n\n**Absolute difference ≈ 44.8 mAh g⁻¹** (122.6 − 77.8).\n\n## Material context\n\n| Item | Value |\n|---|---|\n| Cathode family | Prussian blue analogue (PBA) / metal hexacyanoferrate |\n| Material | C‑FeHCF — sodium iron hexacyanoferrate with high Fe^LS(C) electrochemical activity, made by citric‑acid‑assisted solvothermal synthesis [[paper:P099]] |\n| Comparator in paper | H‑FeHCF (low Fe^LS(C) activity) [[paper:P099]] |\n\n## The two reported measurements (same rate‑capability series)\n\n| Rate | Reported specific capacity of C‑FeHCF | Source location |\n|---|---|---|\n| 0.1 C | 122.6 mAh g⁻¹ | p. 6 text describing Figure 4A [[paper:P099]] |\n| 50 C | 77.8 mAh g⁻¹ | p. 6 text describing Figure 4A [[paper:P099]] |\n\nFull reported series: 122.6, 121, 121.6, 119.8, 115.7, 110.2, 102.2, 77.8 mAh g⁻¹ at 0.1, 0.5, 1, 2, 5, 10, 20, 50 C, respectively [[paper:P099]].\n\n## Computation\n\n|122.6 − 77.8| = **44.8 mAh g⁻¹** (the 50 C value is ~63.5% of the 0.1 C value).\n\n## Comparison statement (descriptive only)\n\nThe two values are two points from the same rate‑capability test on the same C‑FeHCF electrode, reported at different applied current rates; the 0.1 C measurement is 44.8 mAh g⁻¹ higher than the 50 C measurement. This is a difference between reported measurements under different test conditions — it does not by itself establish a causal effect of any material feature (e.g., Fe^LS(C) activity) on the capacity gap.\n\n**Caveats:** (i) the values are read from the p. 6 narrative of Figure 4A, not from a table; digitized figure values could differ slightly. (ii) The abstract separately quotes \"ca. 68.5% capacity retention at 50 C\" [[paper:P099]], which does not exactly match 77.8/122.6 ≈ 63.5%; that abstract figure was not used in this calculation, and the baseline it refers to is not specified in the retrieved text.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 892,
+      "prompt_tokens": 5014,
+      "total_tokens": 5906,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 249,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 5014
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen4-max",
+    "system_fingerprint": null,
+    "id": "chatcmpl-6bdec3b7-e588-9bef-8c04-d2eb45f59cc8"
+  }
+}

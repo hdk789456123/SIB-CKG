@@ -1,0 +1,321 @@
+{
+  "question_sha256": "d8803ea181cd9608e8da75dffd090a8f39da814308400f81f1b6129769853adf",
+  "status": "completed",
+  "raw_answer_not_yet_scored": "## Answer\n\n**Absolute difference = 12 mAh g⁻¹** (117 − 105).\n\n## Material and family\n- **Cathode family:** NASICON-type sodium vanadium oxy-fluorophosphate (Na-rich, Ni-substituted).\n- **Formula:** Na₃.₂Ni₀.₂V₁.₈(PO₄)₂F₂O.\n\n## Reported measurements (same rate-capability sweep, 2.5–4.5 V vs Na⁺/Na, Na half-cell, room temperature)\n\n| Condition | Reported discharge specific capacity |\n|---|---|\n| 0.1C (C/10), 2.5–4.5 V | 117 mAh g⁻¹ |\n| 5C, 2.5–4.5 V | 105 mAh g⁻¹ |\n| **Absolute difference** | **12 mAh g⁻¹** |\n\nSource text: \"the cell was cycled between 2.5 and 4.5 V versus Na⁺/Na while increasing the C rate from C/10 to 5C … delivered the discharge capacities of 117, 117, 116, 113, 110, and 105 mAh g⁻¹ at the rates of C/10, C/5, C/3, 1C, 2C, and 5C, respectively\" (p. 4, Figure 2d) [[paper:P064]].\n\n## Comparison note\nThis is a descriptive comparison of two reported data points within one sequential rate-capability test; the 12 mAh g⁻¹ gap (≈10.3% of the 0.1C value) is stated as reported, and no causal effect of C-rate is inferred here. Both points come from the same cell/sweep, so they are not independent replicates.\n\n## Evidence trace\n- Text: [[paper:P064]], p. 4, Figure 2d rate-capability paragraph (DOI: 10.1002/advs.202301091).\n- Graph records: `Measurement:source:282b15382dda…` (source_line 5006; specific_capacity = 117.0 mAh/g; c_rate = 0.1; 2.5–4.5 V) and the 5C record (specific_capacity = 105.0 mAh/g; c_rate = 5.0; 2.5–4.5 V), both from evidence_id `Evidence:P064:d35d6cd4fef65df1`, sample_key `0eb7a64f6883280c4379a85d`; claim_support = not_assessed [[paper:P064]].\n- Arithmetic: |117 − 105| = 12 mAh g⁻¹ (derived from the two cited values; no aggregate marker supplied).",
+  "answer_sha256": "259dadd91e8dd768e84e2b98cb3a7e765ea620262796546a9a7303eb1c0c89f7",
+  "cited_papers": [
+    "P064"
+  ],
+  "available_papers": [
+    "P0270",
+    "P064",
+    "P0687",
+    "P0776",
+    "P0778",
+    "P2279"
+  ],
+  "cited_graph_aggregates": [],
+  "available_graph_aggregates": [],
+  "workflow_traces": [
+    {
+      "name": "planner",
+      "detail": "task_type=quantitative_query, focus=specific capacity values,rate capability data,voltage window 2.5-4.5 V,source table or figure",
+      "status": "completed"
+    },
+    {
+      "name": "retrieve",
+      "detail": "mode=default, documents=7",
+      "status": "completed"
+    },
+    {
+      "name": "graph_query",
+      "detail": "status=ok, method=template:source_record_lookup, rows=2",
+      "status": "completed"
+    },
+    {
+      "name": "evidence_gate",
+      "detail": "mode=local_grounded, local=sufficient, external=skipped, run_mcp=False",
+      "status": "completed"
+    },
+    {
+      "name": "mcp",
+      "detail": "skipped=policy, focus=specific capacity values,rate capability data,voltage window 2.5-4.5 V,source table or figure, evidence_policy_run=False",
+      "status": "completed"
+    },
+    {
+      "name": "answer",
+      "detail": "result_keys=answer,evidence_policy",
+      "status": "completed"
+    },
+    {
+      "name": "verify",
+      "detail": "phase=initial, judge_mode=llm_judge, confidence=1.0",
+      "status": "completed"
+    }
+  ],
+  "elapsed_seconds": 26.30397612496745,
+  "degradations": [],
+  "retrievals": [
+    {
+      "query_sha256": "d8803ea181cd9608e8da75dffd090a8f39da814308400f81f1b6129769853adf",
+      "documents": [
+        {
+          "chunk_id": "retrieval:76ab5076311b1d377c504e3e3f189184ddfc1422a66c106783517e654e6cfa97",
+          "paper_id": "P064",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.9101
+        },
+        {
+          "chunk_id": "retrieval:496a2b5db6f0076eb5642e9dc5f4103e40f75c3e338f681da0130aeaa50d2524",
+          "paper_id": "P0270",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.8275
+        },
+        {
+          "chunk_id": "retrieval:432c66acd8ccabc3991fcde6fd24246df73ce4dba27ba36acd9992d8151247bd",
+          "paper_id": "P0778",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.8065
+        },
+        {
+          "chunk_id": "retrieval:8e6b52dfc97713a5220b41f2f89ebfd3116cbe99f3362ddab794b13cf8a4d0a5",
+          "paper_id": "P0687",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.7703
+        },
+        {
+          "chunk_id": "retrieval:934a63e76381afeb1693d44240ef2f0f0577a7205ae50f0b66396d0817491768",
+          "paper_id": "P0776",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.7356
+        },
+        {
+          "chunk_id": "retrieval:04428b73c1ac664d824a743dd1e51ccf1cc8b72fd20cfb7b5b5b9b4e51f208ca",
+          "paper_id": "P2279",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.7294
+        },
+        {
+          "chunk_id": "retrieval:d2d1265f56685e89c997e2facc6ab59b39ec9cbf769bea74754758488657543c",
+          "paper_id": "P1878",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.7045
+        }
+      ],
+      "graph_evidence": [
+        "Evidence:P064:ecd9425200ee97b5",
+        "Evidence:P064:d35d6cd4fef65df1",
+        "Evidence:P064:d35d6cd4fef65df1",
+        "Evidence:P064:d35d6cd4fef65df1",
+        "Evidence:P064:d35d6cd4fef65df1"
+      ]
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "370111cc0981402901bdb8a5c46b2b40b746bc5baae5a2bc87bca2861b023c06",
+      "allowed_papers": [
+        "P0270",
+        "P064",
+        "P0687",
+        "P0776",
+        "P0778",
+        "P2279"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P064]]",
+          "source_name": "Sodium Rich Vanadium Oxy‐Fluorophosphate – Na3.2Ni0.2V1.8(PO4)2F2O – as Advanced Cathode for Sodium Ion Batteries",
+          "content_sha256": "4ca1a8db5b5160f96bc8da4bcc34f5aaf969345291fffbdbfa59978ae1573940"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P064]]",
+          "source_name": "Sodium Rich Vanadium Oxy‐Fluorophosphate – Na3.2Ni0.2V1.8(PO4)2F2O – as Advanced Cathode for Sodium Ion Batteries",
+          "content_sha256": "1c5b075b534bf0af684e0487a3d6ab7ee334b6a1269c6b9c8e32592209282683"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P064]]",
+          "source_name": "Sodium Rich Vanadium Oxy‐Fluorophosphate – Na3.2Ni0.2V1.8(PO4)2F2O – as Advanced Cathode for Sodium Ion Batteries",
+          "content_sha256": "b8b292f85ce95517507c39cb0d43f3dc9035a612747537dcf52d34896bab787e"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P0270]]",
+          "source_name": "An in situ dual-modification strategy for O3-NaNi1/3Fe1/3Mn1/3O2 towards high-performance sodium-ion batteries",
+          "content_sha256": "95faf2c03b8ed5fffabd96d5447e84cce4c6ce1b8bedad96e20f3b53dbe5600a"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P0778]]",
+          "source_name": "Facile Design and Synthesis of Co-Free Layered P2-Na2/3Fe1/2Mn1/2O2 as Advanced Cathode Material for Sodium-Ion Batteries",
+          "content_sha256": "bbaffcdfca881e71f1c2f66b3756b6581fe74104aa8de8d1af48dd6355a14b13"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P0687]]",
+          "source_name": "Enhanced electrochemical performance of NASICON-type sodium ion cathode based on charge balance theory",
+          "content_sha256": "bf418c3def081334abff10502a803c5f743e8f78fbe3f16a0616678cef3ee73f"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P0776]]",
+          "source_name": "Exploring Optimal Li-ion Substitution for High Na-content P2-Na0.67+a[LixNi0.33−yMn0.67−z]O2 Cathodes for Sodium-ion Batteries",
+          "content_sha256": "361b45aaec7a1ef679d1925b54ad701a22b61b437cda8b66d65fc064b1171c81"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 8,
+          "publication_marker": "[[paper:P2279]]",
+          "source_name": "Mnx+ Substitution to Improve Na3V2(PO4)2F3-Based Electrodes for Sodium-Ion Battery Cathode",
+          "content_sha256": "feb65b54ffd90e4e9b66387b0c9adf9bfd241b145fd6e2ac1ada3ea49181bf49"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P064]]",
+          "source_name": "Sodium Rich Vanadium Oxy‐Fluorophosphate – Na3.2Ni0.2V1.8(PO4)2F2O – as Advanced Cathode for Sodium Ion Batteries",
+          "content_sha256": "02e84463c62bedd08985e36458493bfc0f965a86abaad3ec99cf029f67d97d41"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P064]]",
+          "source_name": "Sodium Rich Vanadium Oxy‐Fluorophosphate – Na3.2Ni0.2V1.8(PO4)2F2O – as Advanced Cathode for Sodium Ion Batteries",
+          "content_sha256": "8e481dad0e3dcfe0fe735113c1ddca2612b2c8807f663513cda7e2f5ed4d048d"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P064]]",
+          "source_name": "Sodium Rich Vanadium Oxy‐Fluorophosphate – Na3.2Ni0.2V1.8(PO4)2F2O – as Advanced Cathode for Sodium Ion Batteries",
+          "content_sha256": "68468f78d75892887247cd3952e76dbb309d5913058cf1597072cfcec9d9d366"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P064]]",
+          "source_name": "Sodium Rich Vanadium Oxy‐Fluorophosphate – Na3.2Ni0.2V1.8(PO4)2F2O – as Advanced Cathode for Sodium Ion Batteries",
+          "content_sha256": "b476d610452f6ad3153df0eb6c544be12a93736f52ec0a952b2989d04da7e2b2"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P064]]",
+          "source_name": "Sodium Rich Vanadium Oxy‐Fluorophosphate – Na3.2Ni0.2V1.8(PO4)2F2O – as Advanced Cathode for Sodium Ion Batteries",
+          "content_sha256": "a86d9ed3272ad063a011a053fc52ae33da77b357ecda45f181e1916244f705e1"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797484871.9086149,
+      "messages_sha256": "966be1dacd38c556407d3831391d9f82664c5179ceb992f06a62756923fbcd7a",
+      "input_tokens": 402,
+      "output_tokens": 192,
+      "total_tokens": 594,
+      "monetary_cost": null,
+      "output_text_chars": 529,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797484874.28069,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797484889.208544,
+      "messages_sha256": "b66168187b208233ac1321e132820d98b6050dcb2feac9a2bc2c74e7e689cbfa",
+      "input_tokens": 10276,
+      "output_tokens": 795,
+      "total_tokens": 11071,
+      "monetary_cost": null,
+      "output_text_chars": 1699,
+      "finish_reason": "stop",
+      "reasoning_tokens": 115,
+      "error_chain_types": [],
+      "finished_unix": 1797484897.370432,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797484897.383116,
+      "messages_sha256": "940541ce0759c329980cd1f9a0f6e8496ee51f88cb5599e17399b40cbb7f8b85",
+      "input_tokens": 4051,
+      "output_tokens": 43,
+      "total_tokens": 4094,
+      "monetary_cost": null,
+      "output_text_chars": 97,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797484898.1938848,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 3,
+    "blocked_before_invoke": 0,
+    "returned": 3,
+    "failed_or_pending": 0,
+    "known_usage_n": 3,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 15759,
+    "total_tokens": 15759,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": 15759,
+  "graph_query_rows": [
+    {
+      "question_sha256": "d8803ea181cd9608e8da75dffd090a8f39da814308400f81f1b6129769853adf",
+      "status": "verified",
+      "query_status": "ok",
+      "graph_hit": true,
+      "method": "template:source_record_lookup",
+      "measurement_ids": [
+        "source:282b15382dda113c4347d49e1c9c551d71d83ab5e902f52a981fa4f5868b166c",
+        "source:656cdc7273324f3d2263886a75155da562c20125953656ef58500225e8bb7bd2"
+      ],
+      "rows": 2,
+      "unique_measurements": 2,
+      "all_returned_rows_bound": true,
+      "source_semantics_certified": false
+    }
+  ],
+  "monetary_cost": null
+}

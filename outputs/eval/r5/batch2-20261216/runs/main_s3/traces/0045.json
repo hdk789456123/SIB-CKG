@@ -1,0 +1,317 @@
+{
+  "question_sha256": "e332d0f850dd93cdbeb8e6b2e3c6a1deeeced522e858a4f15f19294bda5ea3c8",
+  "status": "completed",
+  "raw_answer_not_yet_scored": "## Answer\n\n**Absolute difference ≈ 16.7 mAh g⁻¹** (126.9 − 110.2 mAh g⁻¹), using the paper's first‑cycle 0.1 C discharge capacity and its 10 C rate‑capability capacity.\n\n### Material context\n- **Cathode family:** Prussian‑blue analogue (iron hexacyanoferrate, FeHCF) for sodium‑ion batteries.\n- **Material:** C‑FeHCF — FeHCF with high Fe^LS(C) electrochemical activity, made by a citric‑acid‑assisted solvothermal route; two discharge plateaus at ~3.31 V (Fe^LS(C)) and ~2.83 V (Fe^HS(N)) [[paper:P099]].\n\n### Compared measurements (as reported, no causal interpretation)\n\n| Condition | Reported specific capacity | Source |\n|---|---|---|\n| 0.1 C, 2–4 V, initial (1st) discharge cycle | **126.9 mAh g⁻¹** | p. 5: \"the initial discharge capacity of C‐FeHCF was 126.9 mAh g⁻¹ at 0.1 C\" [[paper:P099]] |\n| 10 C (rate‑capability series, first cycle at that rate) | **110.2 mAh g⁻¹** | p. 6, Fig. 4A: \"122.6, 121, 121.6, 119.8, 115.7, 110.2, 102.2, and 77.8 mAh g⁻¹ at 0.1, 0.5, 1, 2, 5, 10, 20, and 50 C\" [[paper:P099]] |\n\n**Calculation:** |126.9 − 110.2| = **16.7 mAh g⁻¹** (≈13.2% of the 0.1 C value).\n\n### Caveats on record matching\n- The paper reports **two different 0.1 C values**: 126.9 mAh g⁻¹ in the cycling/first‑cycle discussion (p. 5) and 122.6 mAh g⁻¹ as the 0.1 C step of the rate test (p. 6; also graph record row 5266, c_rate = 0.1, 2–4 V) [[paper:P099]]. If the rate‑test 0.1 C point is used as the baseline, the difference is **12.4 mAh g⁻¹** (122.6 − 110.2).\n- The 10 C value (110.2 mAh g⁻¹) is given in the rate series without an explicit cycle index in the retrieved text; it is the capacity at the 10 C step, not a separately labeled \"cycle 1\" record. The two numbers also come from different test protocols (constant‑rate cycling vs. stepped rate test), so the difference is a descriptive comparison only.\n\n### Evidence trace\n- Publication: *High Fe^LS(C) electrochemical activity of an iron hexacyanoferrate cathode boosts superior sodium ion storage*, paper_id = P099, DOI 10.1002/cey2.314 [[paper:P099]].\n- Text: retrieved evidence [2] (p. 5, 0.1 C initial capacity) and [4] (p. 6, Fig. 4A rate series) [[paper:P099]].\n- Graph records (kg-source-measurements-v2.2): row 5266 (122.6 mAh g⁻¹, 0.1 C, 2–4 V; Evidence:P099:7ed2f45752ced0ed); related rows 5263 (106.5 mAh g⁻¹, 5 C, cycle 1), 5265 (122.6 mAh g⁻¹, 1 C, cycle 1), 5271 (121.9 mAh g⁻¹, 2 C, cycle 1) [[paper:P099]]. No aggregate marker was supplied; the 16.7 mAh g⁻¹ figure is arithmetic on the two cited reported values.",
+  "answer_sha256": "fb7f084c371afa196db091b8fd321ca69f160d228596c2c520c8e8d31a71537e",
+  "cited_papers": [
+    "P099"
+  ],
+  "available_papers": [
+    "P0716",
+    "P099",
+    "P1916",
+    "P2074"
+  ],
+  "cited_graph_aggregates": [],
+  "available_graph_aggregates": [],
+  "workflow_traces": [
+    {
+      "name": "planner",
+      "detail": "task_type=quantitative_query, focus=specific_capacity_values,rate_performance_data,voltage_window_details,cycle_number_context",
+      "status": "completed"
+    },
+    {
+      "name": "retrieve",
+      "detail": "mode=default, documents=10",
+      "status": "completed"
+    },
+    {
+      "name": "evidence_gate",
+      "detail": "mode=local_grounded, local=sufficient, external=skipped, run_mcp=False",
+      "status": "completed"
+    },
+    {
+      "name": "mcp",
+      "detail": "skipped=policy, focus=specific_capacity_values,rate_performance_data,voltage_window_details,cycle_number_context, evidence_policy_run=False",
+      "status": "completed"
+    },
+    {
+      "name": "answer",
+      "detail": "result_keys=answer,evidence_policy",
+      "status": "completed"
+    },
+    {
+      "name": "verify",
+      "detail": "phase=initial, judge_mode=llm_judge, confidence=1.0",
+      "status": "completed"
+    }
+  ],
+  "elapsed_seconds": 37.149740000022575,
+  "degradations": [],
+  "retrievals": [
+    {
+      "query_sha256": "e332d0f850dd93cdbeb8e6b2e3c6a1deeeced522e858a4f15f19294bda5ea3c8",
+      "documents": [
+        {
+          "chunk_id": "retrieval:881440627b7d6bee5e6068fa5268332391307b53ae496de6e5eba5cb33f632db",
+          "paper_id": "P099",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.9401
+        },
+        {
+          "chunk_id": "retrieval:00370acb49e9ed7aa48554c2c44572679cec2f6892c43eb234349aff34466d12",
+          "paper_id": "P099",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.8608
+        },
+        {
+          "chunk_id": "retrieval:f1c8a9f8056c331d1857cd3f307caa5069a67e23f4366c49e44fdc32e9f0c549",
+          "paper_id": "P099",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.846
+        },
+        {
+          "chunk_id": "retrieval:9e843f6558e3be9265477d6cfc7206d6c0c182e8e5b1675a35ed7056b4003082",
+          "paper_id": "P099",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.828
+        },
+        {
+          "chunk_id": "retrieval:12669033c8051dd25bb9cf3cc08bd27910d6a850748137ca6eec874aff3e037a",
+          "paper_id": "P099",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.7851
+        },
+        {
+          "chunk_id": "retrieval:64fac0dc879668bc407e09095c7873350d995f821c9dd640c8b76283a74a0871",
+          "paper_id": "P1916",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.5369
+        },
+        {
+          "chunk_id": "figure-description-cc48a44b6f31b94f692aa450",
+          "paper_id": "P0716",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.181
+        },
+        {
+          "chunk_id": "figure-description-3fc543377634e302c88ac512",
+          "paper_id": "P2074",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.1352
+        },
+        {
+          "chunk_id": "figure-description-421c36eeaedfb09a6882968c",
+          "paper_id": "P2203",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0581
+        },
+        {
+          "chunk_id": "figure-description-6523f3e8d38def6046fc08c5",
+          "paper_id": "P2234",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0378
+        }
+      ],
+      "graph_evidence": [
+        "Evidence:P099:1b04cde65683757e",
+        "Evidence:P099:9362979ecf95dd40",
+        "Evidence:P099:7ed2f45752ced0ed",
+        "Evidence:P099:9362979ecf95dd40",
+        "Evidence:P099:0492e73d485650f4"
+      ]
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "ad62bba31a25e47e692dff4f08089e5a62fbccaf892ec49d489d7bba8ada2733",
+      "allowed_papers": [
+        "P0716",
+        "P099",
+        "P1916",
+        "P2074"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P099]]",
+          "source_name": "High FeLS(C) electrochemical activity of an iron hexacyanoferrate cathode boosts superior sodium ion storage",
+          "content_sha256": "dd0ad07a9085501822b0ec35eaaaa74f4fb379454b01c48463804944ab90bd75"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P099]]",
+          "source_name": "High FeLS(C) electrochemical activity of an iron hexacyanoferrate cathode boosts superior sodium ion storage",
+          "content_sha256": "1b44c36fd4a8013e24ba88801010b02874f4ea38916aab62a531c1f2226a4315"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P099]]",
+          "source_name": "High FeLS(C) electrochemical activity of an iron hexacyanoferrate cathode boosts superior sodium ion storage",
+          "content_sha256": "cda3ee032123a51db09bd018a67338bda706c73b0e931ea62b1501efe954ce68"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P099]]",
+          "source_name": "High FeLS(C) electrochemical activity of an iron hexacyanoferrate cathode boosts superior sodium ion storage",
+          "content_sha256": "d212ac0e21fbdff45f2ecf03428e67f7778ca03707bda218892ea0acbe2716e8"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P099]]",
+          "source_name": "High FeLS(C) electrochemical activity of an iron hexacyanoferrate cathode boosts superior sodium ion storage",
+          "content_sha256": "06e817e9fa69c236d4affdcb521277c170a9002c06f24424a22db90dec40cc3d"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P1916]]",
+          "source_name": "Towards Scalable Production of Sodium‐Ion Batteries: Solvent‐Free Layered‐Oxide Cathodes and Aqueous‐Processed Hard Carbon Anodes for Cost‐Effective Full‐Cell Manufacturing",
+          "content_sha256": "588cdd90ec89b3fb6280cba137001ffcc5ac94b52accc3b1ae7017ec6f081812"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P0716]]",
+          "source_name": "Enhancing storage performance of P2-type Na2/3Fe1/2Mn1/2O2 cathode materials by Al2O3 coating",
+          "content_sha256": "d487e0b83a9ba69d0b4a0831201ad5185921ae9028fe0e0deab5f5ee982c703e"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 8,
+          "publication_marker": "[[paper:P2074]]",
+          "source_name": "Enhanced cycling stability and rate capability of Na0.75Ni0.33Mn0.67O2 cathode material by Zn/F co-doping for sodium-ion batteries",
+          "content_sha256": "7f68afad1aa4bac5903c7a6b9286608637f29eee3d62eeab73bc6bef9633d9b6"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P099]]",
+          "source_name": "High FeLS(C) electrochemical activity of an iron hexacyanoferrate cathode boosts superior sodium ion storage",
+          "content_sha256": "be2908263921d27ba966f2822af3486838e86a7505ce3c63bb26559f9a122bf0"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P099]]",
+          "source_name": "High FeLS(C) electrochemical activity of an iron hexacyanoferrate cathode boosts superior sodium ion storage",
+          "content_sha256": "a96b560301f6ab3280aa1768b40c71ee326f44b293f8ed3ec5573c4aebbec7da"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P099]]",
+          "source_name": "High FeLS(C) electrochemical activity of an iron hexacyanoferrate cathode boosts superior sodium ion storage",
+          "content_sha256": "b95baceca433f6d733ef7e834fd8391e84f9d6f891209329b1e0c54072d10efc"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P099]]",
+          "source_name": "High FeLS(C) electrochemical activity of an iron hexacyanoferrate cathode boosts superior sodium ion storage",
+          "content_sha256": "00be30c83140624161c3b2fec87a9697149b71a0bfba8a0a5c9881383b549383"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P099]]",
+          "source_name": "High FeLS(C) electrochemical activity of an iron hexacyanoferrate cathode boosts superior sodium ion storage",
+          "content_sha256": "7e4358ee0e27764386b6271448e95cd9ece1bde1fdb20cf97884455d1040fe39"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797428695.490072,
+      "messages_sha256": "6e634cac1f6f716993be4facf5252655b4d7b31d3ef502b16bc5e1f640cc23ea",
+      "input_tokens": 363,
+      "output_tokens": 181,
+      "total_tokens": 544,
+      "monetary_cost": null,
+      "output_text_chars": 555,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797428701.3857841,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797428715.2886899,
+      "messages_sha256": "5a074485ed5e79f2aedd47f64661d0b06d4488bb1cc433535a445220698032d6",
+      "input_tokens": 11823,
+      "output_tokens": 1672,
+      "total_tokens": 13495,
+      "monetary_cost": null,
+      "output_text_chars": 2501,
+      "finish_reason": "stop",
+      "reasoning_tokens": 666,
+      "error_chain_types": [],
+      "finished_unix": 1797428732.1650271,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797428732.182419,
+      "messages_sha256": "eb24fb4de59dda0ff092feb769a62c7a21da576ed7723fc6f9f5d181375ac784",
+      "input_tokens": 2905,
+      "output_tokens": 36,
+      "total_tokens": 2941,
+      "monetary_cost": null,
+      "output_text_chars": 86,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797428733.181029,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 3,
+    "blocked_before_invoke": 0,
+    "returned": 3,
+    "failed_or_pending": 0,
+    "known_usage_n": 3,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 16980,
+    "total_tokens": 16980,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": 16980,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

@@ -1,0 +1,35 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer\n\n**Publication:** *Multivalent Cation Incorporated into Manganese‑Iron Based NASICON Cathodes for High Voltage Sodium‑Ion Batteries* [[paper:P054]]\n\n**Cathode family / material:** Mn–Fe‑based NASICON‑type phosphate cathodes (pristine \"NMFPP\") with multivalent Nb substitution; the queried sample is the Nb‑doped variant **NMFPPNb‑3**.\n\n## Supporting evidence (trace)\n\n| Item | Evidence |\n|---|---|\n| 77.1 % retention, NMFPPNb‑3 | \"the capacity retention of Nb-doped cathodes has been effectively improved, which of NMFPPNb-1, NMFPPNb-2, and NMFPPNb-3 are **75.9 %, 82.3 %, and 77.1 % after 1000 cycles**, respectively\" — [[paper:P054]], p. 7, referring to **Figure 4f** |\n| Rate = 5 C, cycle count = 1000 | \"all the samples were further investigated for long-term cyclability at a higher rate of **5 C**. As illustrated in **Figure 4f** … up to **1000 cycles**\" — [[paper:P054]], p. 7 |\n| Baseline comparison | Pristine NMFPP retains \"merely **57.5 %** of the initial capacity\" over 1000 cycles at 5 C, with \"severe capacity and voltage decay\" — [[paper:P054]], p. 7, Fig. 4f |\n| Related 1 C data (context) | NMFPP: 65.6 mA h g⁻¹ / 78.1 % after 300 cycles at 1 C; NMFPPNb‑2: 81.7 mA h g⁻¹ / 90.3 % — [[paper:P054]], p. 7, **Figure 4e** |\n\n**Evidence location:** page 7, cycling‑performance discussion; the 5 C / 1000‑cycle retention values are plotted in **Figure 4f** (1 C / 300‑cycle data in Figure 4e; rate capability in Figure 4d).\n\n## Condition match / caveat\n\n- **Confirmed by retrieved text:** material NMFPPNb‑3, 77.1 % retention, 5 C, 1000 cycles.\n- **Not explicitly stated in the retrieved excerpts:** the **1.7–4.3 V** voltage window and the **25 °C** test temperature. These are consistent with the paper's high‑voltage NASICON testing but would need verification against the Figure 4 caption / experimental section of [[paper:P054]]; the retrieved passages do not quote them.\n\nOther retrieved sources report different systems and are not the origin of this value (e.g., NVPF@C@CNTs, 93.9 % at 20 C [[paper:P2170]]; NKMNO@KM/KP‑3, 90.1 % at 5 C after 100 cycles [[paper:P1221]]; NF1.85V0.1PP [[paper:P1903]]; CNMT‑3B [[paper:P1164]]; coating‑strategy summary tables [[paper:P1278]]).",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 1094,
+      "prompt_tokens": 5805,
+      "total_tokens": 6899,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 341,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 5805
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen4-max",
+    "system_fingerprint": null,
+    "id": "chatcmpl-33fb9eb8-b1ff-93cb-83df-e88526613e19"
+  }
+}

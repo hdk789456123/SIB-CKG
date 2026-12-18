@@ -1,0 +1,112 @@
+{
+  "question_sha256": "a85e01ae2bed992f976fef8ab7211dfb897dcb94ef384491b28eed9315996f1d",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "af69012dae403077f3ebb8ab699af888d40b6452eeceaf30323ba0595acd6a37",
+      "total_tokens": 2111,
+      "status": "returned",
+      "raw_response_not_yet_scored": "I cannot answer this question. None of the retrieved excerpts [E1]–[E6] come from the paper “Low‐Cost Zinc Substitution of Iron‐Based Prussian Blue Analogs as Long Lifespan Cathode Materials for Fast Charging Sodium‐Ion Batteries,” and none mention the sample ZnFeHCF-2 or a specific capacity measured at 15 mA/g between 2 and 4.2 V after 1 cycle. The evidence is insufficient to establish the requested record."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "a85e01ae2bed992f976fef8ab7211dfb897dcb94ef384491b28eed9315996f1d",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:12bddb66f3bebf1f1ac49fd2eeb9eb05b01a539b39e6a63bfa1cecd8e125b02e",
+          "paper_id": "P0918",
+          "page": 6,
+          "text_sha256": "a5ed1d3ecc58d6453f882df2088d97b6f46070bb58ab7327205ecf9711de849d",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:1894f770e635c9540edf7ce2fa4544985e5e0479b301a48c14f58a7512a43e28",
+          "paper_id": "P0593",
+          "page": 6,
+          "text_sha256": "2ec450d322e1e00b0ad55b7454523c8fbe0d5002e8b8ccbefbcfe725ab4d06d4",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:6314f17e45d8f1e89e9e778625ae03da93403bc77cbd19550718e3a81f33ba47",
+          "paper_id": "P2030",
+          "page": 1,
+          "text_sha256": "3794866cf24b5fb03103155fa85171366760485627e23f186cbc464146d859db",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:8ad35ca6a3e74eb63161aa08332c8469f83cdec981ff3e2f82b3d693704893e3",
+          "paper_id": "P1582",
+          "page": 7,
+          "text_sha256": "e72c011695fa7ce968a24fffa345ab9bc0c404743cb7c10527ccdd2356471717",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:3c47a9e33bfece069ea521a1a24c2426f83da08a9f654a2dac2499d61d30efa2",
+          "paper_id": "P0363",
+          "page": 7,
+          "text_sha256": "ba3af12b6c01ef5afc64b20dd674a1fa5a7e2c46c3d75609443b02264ae9239e",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:a2d96250646c731b207e6aca0f8eaf3f0cc6cb0332030a1d1803b7820a67b2d6",
+          "paper_id": "P1710",
+          "page": 7,
+          "text_sha256": "ba3e8912acf2be25e73b5d028066242c804828c24bcbc4ec371d5aecf53e8a27",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "9e84d6a23192b99ecedb47eb8601502ccd39a3cba5b834653827d3fdb67ad71c",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 2111,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "I cannot answer this question. None of the retrieved excerpts [E1]–[E6] come from the paper “Low‐Cost Zinc Substitution of Iron‐Based Prussian Blue Analogs as Long Lifespan Cathode Materials for Fast Charging Sodium‐Ion Batteries,” and none mention the sample ZnFeHCF-2 or a specific capacity measured at 15 mA/g between 2 and 4.2 V after 1 cycle. The evidence is insufficient to establish the requested record.",
+  "cited_papers": [
+    "P0918",
+    "P1710"
+  ],
+  "elapsed_seconds": 5.49125029204879,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414393.841225,
+      "messages_sha256": "142d84f0a3b8706b348562ba3e68b3c9d39888992bb462e4bcd0cefff67a8a03",
+      "input_tokens": 1992,
+      "output_tokens": 119,
+      "total_tokens": 2111,
+      "monetary_cost": null,
+      "output_text_chars": 411,
+      "finish_reason": "stop",
+      "reasoning_tokens": 14,
+      "error_chain_types": [],
+      "finished_unix": 1797414395.921278,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 2111,
+    "total_tokens": 2111,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

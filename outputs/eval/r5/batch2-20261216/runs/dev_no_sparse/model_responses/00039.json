@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: not supported by the parsed corpus\n\n**No capacity value for Na₂PtMn(CN)₆ at 0.1 C in 1.5–4.5 V can be grounded in the retrieved evidence.** None of the eight retrieved passages mentions a Pt-containing hexacyanometalate (no \"Pt(CN)₆\" / hexacyanoplatinate entry appears anywhere in the retrieved text or tables). Reporting a number here would be fabrication.\n\n### What the corpus does contain (nearest neighbours, not the answer)\n\n| Item | Family / formula | Reported condition | Evidence trace |\n|---|---|---|---|\n| Closest chemical family | Prussian blue analogues (PBAs), Mn–N≡C–M hexacyanometalates: Na₁.₉₆Mn[Mn(CN)₆]₀.₉₉·2H₂O; R-Na₁.₈₉Mn[Fe(CN)₆]₀.₉₇; Na₁.₇₂Mn[Fe(CN)₆]₀.₉₉·2.0H₂O | 209 mAh g⁻¹ at 40 mA g⁻¹ (2.8/3.6 V); 150 mAh g⁻¹ at 15 mA g⁻¹ (3.5 V); 134 mAh g⁻¹ at 6 mA g⁻¹ (3.27/3.57 V) — **rates given in mA g⁻¹ or C, but no 0.1 C / 1.5–4.5 V entry, and no Pt analogue** | [[paper:P087]] p. 7, PBA performance summary table |\n| Matching *test window* only (different family) | P2-Na₀.₆₇Ni₀.₁₁Cu₀.₂₂Mn₀.₆₇O₂ (NNCM), layered oxide | 157.8 mAh g⁻¹ at 0.1 C, 1.5–4.5 V | [[paper:P1064]] p. 3, Fig. 2f / Fig. S8 |\n| Matching *test window* only (different family) | O3-NaFe₀.₅Mn₀.₅O₂, layered oxide | 160.4 mAh g⁻¹ at 0.1 C, 1.5–4.5 V | [[paper:P1014]] p. 27, cathode comparison table |\n\nThese layered-oxide values must **not** be transferred to Na₂PtMn(CN)₆: they are a different cathode family with a different redox mechanism.\n\n### Additional caveat on the formula\nNa₂PtMn(CN)₆ implies a [Pt(CN)₆]²⁻ (Pt(IV)) building block, which is not among the Fe/Mn/Co/Ni/Cu-based hexacyanometalates catalogued in the PBA review table [[paper:P087]]. The formula should be verified against the primary source before any capacity is attributed to it.\n\n### Suggested next step\nRe-run retrieval restricted to the Prussian-blue/hexacyanometalate sub-corpus with queries such as \"hexacyanoplatinate\", \"Pt(CN)₆\", \"Na₂PtMn(CN)₆\", or \"Na₂Mn[Pt(CN)₆]\", and target the experimental/rate-capability section rather than review tables. If the compound exists only in a computational (DFT/CKG) record, no experimental 0.1 C capacity will be retrievable and the field should be left null rather than imputed.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

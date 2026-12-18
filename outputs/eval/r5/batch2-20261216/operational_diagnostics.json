@@ -1,0 +1,1551 @@
+{
+  "model_calls_added_by_diagnosis": 0,
+  "invoice_CNY": null,
+  "groups": {
+    "main_s0_plan": {
+      "executed": 95,
+      "operational_errors_all": 0,
+      "operational_errors_quantitative": 0,
+      "model_calls": 95,
+      "unknown_usage_calls": 0,
+      "unknown_reserve_CNY": 0,
+      "operational_error_classes": {},
+      "diagnostic_events_overlapping": {},
+      "model_call_error_types": {
+        "none": 95
+      }
+    },
+    "main_s1": {
+      "executed": 95,
+      "operational_errors_all": 0,
+      "operational_errors_quantitative": 0,
+      "model_calls": 95,
+      "unknown_usage_calls": 0,
+      "unknown_reserve_CNY": 0,
+      "operational_error_classes": {},
+      "diagnostic_events_overlapping": {},
+      "model_call_error_types": {
+        "none": 95
+      }
+    },
+    "main_s2": {
+      "executed": 95,
+      "operational_errors_all": 40,
+      "operational_errors_quantitative": 39,
+      "model_calls": 263,
+      "unknown_usage_calls": 0,
+      "unknown_reserve_CNY": 0,
+      "operational_error_classes": {
+        "LengthFinishReasonError": 29,
+        "non_model_degradation": 11
+      },
+      "diagnostic_events_overlapping": {
+        "model|provider_failed|LengthFinishReasonError": 29,
+        "model|remote_dependency_failed|": 69,
+        "backend.infrastructure.research.planning|native_warning|": 58,
+        "dense|provider_failed|SystemOperationalError": 29,
+        "dense|remote_dependency_failed|": 29,
+        "backend.infrastructure.research.verification|native_warning|": 33,
+        "model|provider_failed|SystemOperationalError": 11
+      },
+      "model_call_error_types": {
+        "LengthFinishReasonError": 29,
+        "none": 234
+      }
+    },
+    "main_s3": {
+      "executed": 95,
+      "operational_errors_all": 52,
+      "operational_errors_quantitative": 50,
+      "model_calls": 331,
+      "unknown_usage_calls": 41,
+      "unknown_reserve_CNY": 101.4394624,
+      "operational_error_classes": {
+        "non_model_degradation": 22,
+        "APIConnectionError": 25,
+        "ValidationError": 4,
+        "APIConnectionError+ValidationError": 1
+      },
+      "diagnostic_events_overlapping": {
+        "query_rewriter|ineffective_rewrite|None": 41,
+        "query_rewriter|generation_failed|APIConnectionError": 10,
+        "judge|invocation_failed|APIConnectionError": 9,
+        "planner|structured_planning_failed|APIConnectionError": 11,
+        "planner|structured_planning_failed|ValidationError": 5,
+        "answerer|stream_failed|APIConnectionError": 3
+      },
+      "model_call_error_types": {
+        "none": 290,
+        "APIConnectionError": 36,
+        "ValidationError": 5
+      }
+    },
+    "main_s4": {
+      "executed": 95,
+      "operational_errors_all": 49,
+      "operational_errors_quantitative": 49,
+      "model_calls": 331,
+      "unknown_usage_calls": 28,
+      "unknown_reserve_CNY": 117.25573120000001,
+      "operational_error_classes": {
+        "non_model_degradation": 29,
+        "ValidationError": 11,
+        "APIConnectionError": 6,
+        "APIConnectionError+ValidationError": 3
+      },
+      "diagnostic_events_overlapping": {
+        "query_rewriter|ineffective_rewrite|None": 37,
+        "planner|structured_planning_failed|ValidationError": 14,
+        "answerer|stream_failed|APIConnectionError": 5,
+        "planner|structured_planning_failed|APIConnectionError": 4
+      },
+      "model_call_error_types": {
+        "none": 303,
+        "ValidationError": 14,
+        "APIConnectionError": 14
+      }
+    },
+    "dev_reference_s4": {
+      "executed": 19,
+      "operational_errors_all": 10,
+      "operational_errors_quantitative": 10,
+      "model_calls": 65,
+      "unknown_usage_calls": 1,
+      "unknown_reserve_CNY": 0.8221184,
+      "diagnostic_events_overlapping": {
+        "judge|invalid_compact_response|ValueError": 2,
+        "query_rewriter|ineffective_rewrite|": 7,
+        "planner|structured_planning_failed|ValidationError": 1
+      },
+      "model_call_error_types": {
+        "none": 64,
+        "ValidationError": 1
+      },
+      "length_limited_calls": 0,
+      "length_limited_empty_text_calls": 0
+    },
+    "dev_s0_common": {
+      "executed": 19,
+      "operational_errors_all": 0,
+      "operational_errors_quantitative": 0,
+      "model_calls": 19,
+      "unknown_usage_calls": 0,
+      "unknown_reserve_CNY": 0,
+      "diagnostic_events_overlapping": {},
+      "model_call_error_types": {
+        "none": 19
+      },
+      "length_limited_calls": 1,
+      "length_limited_empty_text_calls": 1
+    },
+    "dev_no_judge": {
+      "executed": 19,
+      "operational_errors_all": 5,
+      "operational_errors_quantitative": 5,
+      "model_calls": 46,
+      "unknown_usage_calls": 0,
+      "unknown_reserve_CNY": 0,
+      "diagnostic_events_overlapping": {
+        "query_rewriter|ineffective_rewrite|": 5
+      },
+      "model_call_error_types": {
+        "none": 46
+      },
+      "length_limited_calls": 0,
+      "length_limited_empty_text_calls": 0
+    },
+    "dev_no_rerank": {
+      "executed": 19,
+      "operational_errors_all": 7,
+      "operational_errors_quantitative": 7,
+      "model_calls": 65,
+      "unknown_usage_calls": 1,
+      "unknown_reserve_CNY": 0.8221184,
+      "diagnostic_events_overlapping": {
+        "query_rewriter|ineffective_rewrite|": 6,
+        "planner|structured_planning_failed|ValidationError": 1
+      },
+      "model_call_error_types": {
+        "none": 64,
+        "ValidationError": 1
+      },
+      "length_limited_calls": 0,
+      "length_limited_empty_text_calls": 0
+    },
+    "dev_no_entity_linking": {
+      "executed": 19,
+      "operational_errors_all": 7,
+      "operational_errors_quantitative": 7,
+      "model_calls": 65,
+      "unknown_usage_calls": 1,
+      "unknown_reserve_CNY": 0.8221184,
+      "diagnostic_events_overlapping": {
+        "query_rewriter|ineffective_rewrite|": 7,
+        "planner|structured_planning_failed|ValidationError": 1
+      },
+      "model_call_error_types": {
+        "none": 64,
+        "ValidationError": 1
+      },
+      "length_limited_calls": 0,
+      "length_limited_empty_text_calls": 0
+    },
+    "dev_regex_data": {
+      "executed": 19,
+      "operational_errors_all": 7,
+      "operational_errors_quantitative": 7,
+      "model_calls": 65,
+      "unknown_usage_calls": 1,
+      "unknown_reserve_CNY": 0.8221184,
+      "diagnostic_events_overlapping": {
+        "query_rewriter|ineffective_rewrite|": 6,
+        "planner|structured_planning_failed|ValidationError": 1
+      },
+      "model_call_error_types": {
+        "none": 64,
+        "ValidationError": 1
+      },
+      "length_limited_calls": 0,
+      "length_limited_empty_text_calls": 0
+    },
+    "dev_hyde_on": {
+      "executed": 19,
+      "operational_errors_all": 19,
+      "operational_errors_quantitative": 18,
+      "model_calls": 145,
+      "unknown_usage_calls": 1,
+      "unknown_reserve_CNY": 0.8221184,
+      "diagnostic_events_overlapping": {
+        "hyde|empty_generation|": 80,
+        "judge|invalid_compact_response|ValueError": 1,
+        "query_rewriter|ineffective_rewrite|": 7,
+        "planner|structured_planning_failed|ValidationError": 1
+      },
+      "model_call_error_types": {
+        "none": 144,
+        "ValidationError": 1
+      },
+      "length_limited_calls": 80,
+      "length_limited_empty_text_calls": 80
+    },
+    "dev_no_sparse": {
+      "executed": 19,
+      "operational_errors_all": 7,
+      "operational_errors_quantitative": 7,
+      "model_calls": 65,
+      "unknown_usage_calls": 1,
+      "unknown_reserve_CNY": 0.8221184,
+      "diagnostic_events_overlapping": {
+        "query_rewriter|ineffective_rewrite|": 7,
+        "planner|structured_planning_failed|ValidationError": 1
+      },
+      "model_call_error_types": {
+        "none": 64,
+        "ValidationError": 1
+      },
+      "length_limited_calls": 0,
+      "length_limited_empty_text_calls": 0
+    },
+    "dev_no_rewrite": {
+      "executed": 19,
+      "operational_errors_all": 1,
+      "operational_errors_quantitative": 1,
+      "model_calls": 49,
+      "unknown_usage_calls": 1,
+      "unknown_reserve_CNY": 0.8221184,
+      "diagnostic_events_overlapping": {
+        "planner|structured_planning_failed|ValidationError": 1
+      },
+      "model_call_error_types": {
+        "none": 48,
+        "ValidationError": 1
+      },
+      "length_limited_calls": 0,
+      "length_limited_empty_text_calls": 0
+    }
+  },
+  "unknown_calls": [
+    {
+      "group": "main_s3",
+      "item_id": "A010",
+      "component": "query_rewrite",
+      "model": "qwen3.8-flash",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797425532.125061,
+      "finished_unix": 1797425532.137198,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s3/model_usage/q0008/c0002.json"
+    },
+    {
+      "group": "main_s3",
+      "item_id": "A010",
+      "component": "query_rewrite",
+      "model": "qwen3.8-flash",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797425585.061802,
+      "finished_unix": 1797425586.591964,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s3/model_usage/q0008/c0003.json"
+    },
+    {
+      "group": "main_s3",
+      "item_id": "A011",
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797425739.071744,
+      "finished_unix": 1797425739.26757,
+      "reserve_CNY": 2.065536,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s3/model_usage/q0009/c0004.json"
+    },
+    {
+      "group": "main_s3",
+      "item_id": "A012",
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797425739.5090728,
+      "finished_unix": 1797425739.513578,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s3/model_usage/q0010/c0001.json"
+    },
+    {
+      "group": "main_s3",
+      "item_id": "A014",
+      "component": "query_rewrite",
+      "model": "qwen3.8-flash",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797425896.4654899,
+      "finished_unix": 1797425896.478024,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s3/model_usage/q0011/c0003.json"
+    },
+    {
+      "group": "main_s3",
+      "item_id": "A014",
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797425944.989441,
+      "finished_unix": 1797425945.9845052,
+      "reserve_CNY": 2.065536,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s3/model_usage/q0011/c0004.json"
+    },
+    {
+      "group": "main_s3",
+      "item_id": "A016",
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797425946.19025,
+      "finished_unix": 1797425946.1939578,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s3/model_usage/q0012/c0001.json"
+    },
+    {
+      "group": "main_s3",
+      "item_id": "A016",
+      "component": "query_rewrite",
+      "model": "qwen3.8-flash",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797426012.037628,
+      "finished_unix": 1797426012.059291,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s3/model_usage/q0012/c0003.json"
+    },
+    {
+      "group": "main_s3",
+      "item_id": "A024",
+      "component": "query_rewrite",
+      "model": "qwen3.8-flash",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797426655.969297,
+      "finished_unix": 1797426655.990907,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s3/model_usage/q0018/c0002.json"
+    },
+    {
+      "group": "main_s3",
+      "item_id": "A026",
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797426798.1680179,
+      "finished_unix": 1797426798.1806662,
+      "reserve_CNY": 2.065536,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s3/model_usage/q0019/c0004.json"
+    },
+    {
+      "group": "main_s3",
+      "item_id": "A027",
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797426798.342491,
+      "finished_unix": 1797426798.347285,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s3/model_usage/q0020/c0001.json"
+    },
+    {
+      "group": "main_s3",
+      "item_id": "A029",
+      "component": "query_rewrite",
+      "model": "qwen3.8-flash",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797427005.219258,
+      "finished_unix": 1797427005.224937,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s3/model_usage/q0022/c0003.json"
+    },
+    {
+      "group": "main_s3",
+      "item_id": "A038",
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "error_type": "ValidationError",
+      "error_chain_types": [
+        "ValidationError"
+      ],
+      "started_unix": 1797427387.538933,
+      "finished_unix": 1797427393.633109,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s3/model_usage/q0028/c0001.json"
+    },
+    {
+      "group": "main_s3",
+      "item_id": "A046",
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797427866.521861,
+      "finished_unix": 1797427866.598652,
+      "reserve_CNY": 2.065536,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s3/model_usage/q0033/c0004.json"
+    },
+    {
+      "group": "main_s3",
+      "item_id": "A047",
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797427866.8260171,
+      "finished_unix": 1797427866.830624,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s3/model_usage/q0034/c0001.json"
+    },
+    {
+      "group": "main_s3",
+      "item_id": "A047",
+      "component": "query_rewrite",
+      "model": "qwen3.8-flash",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797427893.509142,
+      "finished_unix": 1797427893.525803,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s3/model_usage/q0034/c0002.json"
+    },
+    {
+      "group": "main_s3",
+      "item_id": "A048",
+      "component": "query_rewrite",
+      "model": "qwen3.8-flash",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797427973.4639318,
+      "finished_unix": 1797427975.8325791,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s3/model_usage/q0035/c0002.json"
+    },
+    {
+      "group": "main_s3",
+      "item_id": "A050",
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "error_type": "ValidationError",
+      "error_chain_types": [
+        "ValidationError"
+      ],
+      "started_unix": 1797428101.736317,
+      "finished_unix": 1797428111.921105,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s3/model_usage/q0037/c0001.json"
+    },
+    {
+      "group": "main_s3",
+      "item_id": "A050",
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797428187.915361,
+      "finished_unix": 1797428187.937094,
+      "reserve_CNY": 2.065536,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s3/model_usage/q0037/c0004.json"
+    },
+    {
+      "group": "main_s3",
+      "item_id": "A051",
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797428188.1213288,
+      "finished_unix": 1797428188.126261,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s3/model_usage/q0038/c0001.json"
+    },
+    {
+      "group": "main_s3",
+      "item_id": "A051",
+      "component": "query_rewrite",
+      "model": "qwen3.8-flash",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797428216.118805,
+      "finished_unix": 1797428216.125136,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s3/model_usage/q0038/c0002.json"
+    },
+    {
+      "group": "main_s3",
+      "item_id": "A052",
+      "component": "query_rewrite",
+      "model": "qwen3.8-flash",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797428293.5530639,
+      "finished_unix": 1797428295.084633,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s3/model_usage/q0039/c0002.json"
+    },
+    {
+      "group": "main_s3",
+      "item_id": "A054",
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797428510.125921,
+      "finished_unix": 1797428510.133794,
+      "reserve_CNY": 2.065536,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s3/model_usage/q0041/c0004.json"
+    },
+    {
+      "group": "main_s3",
+      "item_id": "A055",
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797428510.284009,
+      "finished_unix": 1797428510.287308,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s3/model_usage/q0042/c0001.json"
+    },
+    {
+      "group": "main_s3",
+      "item_id": "A055",
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797428583.409995,
+      "finished_unix": 1797428586.2652118,
+      "reserve_CNY": 2.065536,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s3/model_usage/q0042/c0004.json"
+    },
+    {
+      "group": "main_s3",
+      "item_id": "A058",
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797428586.508167,
+      "finished_unix": 1797428586.512458,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s3/model_usage/q0043/c0001.json"
+    },
+    {
+      "group": "main_s3",
+      "item_id": "A058",
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797428667.76565,
+      "finished_unix": 1797428667.773105,
+      "reserve_CNY": 2.065536,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s3/model_usage/q0043/c0004.json"
+    },
+    {
+      "group": "main_s3",
+      "item_id": "B001",
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797428667.9422,
+      "finished_unix": 1797428667.945726,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s3/model_usage/q0044/c0001.json"
+    },
+    {
+      "group": "main_s3",
+      "item_id": "B018",
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797428986.258045,
+      "finished_unix": 1797428986.2697861,
+      "reserve_CNY": 10.24576,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s3/model_usage/q0052/c0003.json"
+    },
+    {
+      "group": "main_s3",
+      "item_id": "B018",
+      "component": "answer_generation",
+      "model": "qwen4-max",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797428986.271934,
+      "finished_unix": 1797428986.2738261,
+      "reserve_CNY": 10.24576,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s3/model_usage/q0052/c0004.json"
+    },
+    {
+      "group": "main_s3",
+      "item_id": "C005",
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797429232.521836,
+      "finished_unix": 1797429232.5668218,
+      "reserve_CNY": 10.24576,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s3/model_usage/q0058/c0002.json"
+    },
+    {
+      "group": "main_s3",
+      "item_id": "C005",
+      "component": "answer_generation",
+      "model": "qwen4-max",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797429232.5697432,
+      "finished_unix": 1797429232.580392,
+      "reserve_CNY": 10.24576,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s3/model_usage/q0058/c0003.json"
+    },
+    {
+      "group": "main_s3",
+      "item_id": "C006",
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797429232.71747,
+      "finished_unix": 1797429232.7321029,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s3/model_usage/q0059/c0001.json"
+    },
+    {
+      "group": "main_s3",
+      "item_id": "D019",
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797429515.189641,
+      "finished_unix": 1797429515.202989,
+      "reserve_CNY": 10.24576,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s3/model_usage/q0068/c0002.json"
+    },
+    {
+      "group": "main_s3",
+      "item_id": "D019",
+      "component": "answer_generation",
+      "model": "qwen4-max",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797429515.209501,
+      "finished_unix": 1797429515.211661,
+      "reserve_CNY": 10.24576,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s3/model_usage/q0068/c0003.json"
+    },
+    {
+      "group": "main_s3",
+      "item_id": "D020",
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797429515.362088,
+      "finished_unix": 1797429515.364989,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s3/model_usage/q0069/c0001.json"
+    },
+    {
+      "group": "main_s3",
+      "item_id": "D021",
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797429573.3784032,
+      "finished_unix": 1797429573.3837068,
+      "reserve_CNY": 2.065536,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s3/model_usage/q0070/c0003.json"
+    },
+    {
+      "group": "main_s3",
+      "item_id": "D022",
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797429573.537539,
+      "finished_unix": 1797429573.540046,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s3/model_usage/q0071/c0001.json"
+    },
+    {
+      "group": "main_s3",
+      "item_id": "E001",
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "error_type": "ValidationError",
+      "error_chain_types": [
+        "ValidationError"
+      ],
+      "started_unix": 1797429852.020271,
+      "finished_unix": 1797429853.997396,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s3/model_usage/q0080/c0001.json"
+    },
+    {
+      "group": "main_s3",
+      "item_id": "E004",
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "error_type": "ValidationError",
+      "error_chain_types": [
+        "ValidationError"
+      ],
+      "started_unix": 1797429947.078329,
+      "finished_unix": 1797429949.143201,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s3/model_usage/q0083/c0001.json"
+    },
+    {
+      "group": "main_s3",
+      "item_id": "E015",
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "error_type": "ValidationError",
+      "error_chain_types": [
+        "ValidationError"
+      ],
+      "started_unix": 1797430184.846497,
+      "finished_unix": 1797430187.027068,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s3/model_usage/q0091/c0001.json"
+    },
+    {
+      "group": "main_s4",
+      "item_id": "A004",
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "error_type": "ValidationError",
+      "error_chain_types": [
+        "ValidationError"
+      ],
+      "started_unix": 1797482174.553455,
+      "finished_unix": 1797482176.79521,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s4/model_usage/q0003/c0001.json"
+    },
+    {
+      "group": "main_s4",
+      "item_id": "A005",
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "error_type": "ValidationError",
+      "error_chain_types": [
+        "ValidationError"
+      ],
+      "started_unix": 1797482242.9419572,
+      "finished_unix": 1797482245.219678,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s4/model_usage/q0004/c0001.json"
+    },
+    {
+      "group": "main_s4",
+      "item_id": "A030",
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "error_type": "ValidationError",
+      "error_chain_types": [
+        "ValidationError"
+      ],
+      "started_unix": 1797483456.722771,
+      "finished_unix": 1797483458.492803,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s4/model_usage/q0023/c0001.json"
+    },
+    {
+      "group": "main_s4",
+      "item_id": "A032",
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "error_type": "ValidationError",
+      "error_chain_types": [
+        "ValidationError"
+      ],
+      "started_unix": 1797483585.428449,
+      "finished_unix": 1797483587.389313,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s4/model_usage/q0025/c0001.json"
+    },
+    {
+      "group": "main_s4",
+      "item_id": "A038",
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "error_type": "ValidationError",
+      "error_chain_types": [
+        "ValidationError"
+      ],
+      "started_unix": 1797483755.823209,
+      "finished_unix": 1797483757.559787,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s4/model_usage/q0028/c0001.json"
+    },
+    {
+      "group": "main_s4",
+      "item_id": "A039",
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "error_type": "ValidationError",
+      "error_chain_types": [
+        "ValidationError"
+      ],
+      "started_unix": 1797483820.692526,
+      "finished_unix": 1797483822.680404,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s4/model_usage/q0029/c0001.json"
+    },
+    {
+      "group": "main_s4",
+      "item_id": "A042",
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "error_type": "ValidationError",
+      "error_chain_types": [
+        "ValidationError"
+      ],
+      "started_unix": 1797483889.054023,
+      "finished_unix": 1797483891.058839,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s4/model_usage/q0030/c0001.json"
+    },
+    {
+      "group": "main_s4",
+      "item_id": "A049",
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "error_type": "ValidationError",
+      "error_chain_types": [
+        "ValidationError"
+      ],
+      "started_unix": 1797484276.2876842,
+      "finished_unix": 1797484278.139232,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s4/model_usage/q0036/c0001.json"
+    },
+    {
+      "group": "main_s4",
+      "item_id": "A055",
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "error_type": "ValidationError",
+      "error_chain_types": [
+        "ValidationError"
+      ],
+      "started_unix": 1797484651.341113,
+      "finished_unix": 1797484653.306709,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s4/model_usage/q0042/c0001.json"
+    },
+    {
+      "group": "main_s4",
+      "item_id": "B023",
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "error_type": "ValidationError",
+      "error_chain_types": [
+        "ValidationError"
+      ],
+      "started_unix": 1797485324.525769,
+      "finished_unix": 1797485326.3757389,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s4/model_usage/q0056/c0001.json"
+    },
+    {
+      "group": "main_s4",
+      "item_id": "E001",
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797486076.710925,
+      "finished_unix": 1797486076.869184,
+      "reserve_CNY": 10.24576,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s4/model_usage/q0080/c0002.json"
+    },
+    {
+      "group": "main_s4",
+      "item_id": "E001",
+      "component": "answer_generation",
+      "model": "qwen4-max",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797486076.873621,
+      "finished_unix": 1797486076.877366,
+      "reserve_CNY": 10.24576,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s4/model_usage/q0080/c0003.json"
+    },
+    {
+      "group": "main_s4",
+      "item_id": "E002",
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797486077.162484,
+      "finished_unix": 1797486077.166062,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s4/model_usage/q0081/c0001.json"
+    },
+    {
+      "group": "main_s4",
+      "item_id": "E006",
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "error_type": "ValidationError",
+      "error_chain_types": [
+        "ValidationError"
+      ],
+      "started_unix": 1797486266.66725,
+      "finished_unix": 1797486268.876815,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s4/model_usage/q0085/c0001.json"
+    },
+    {
+      "group": "main_s4",
+      "item_id": "E007",
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797486335.918436,
+      "finished_unix": 1797486335.938733,
+      "reserve_CNY": 10.24576,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s4/model_usage/q0086/c0002.json"
+    },
+    {
+      "group": "main_s4",
+      "item_id": "E007",
+      "component": "answer_generation",
+      "model": "qwen4-max",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797486335.9440188,
+      "finished_unix": 1797486335.9478679,
+      "reserve_CNY": 10.24576,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s4/model_usage/q0086/c0003.json"
+    },
+    {
+      "group": "main_s4",
+      "item_id": "E009",
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797486336.204385,
+      "finished_unix": 1797486336.209833,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s4/model_usage/q0087/c0001.json"
+    },
+    {
+      "group": "main_s4",
+      "item_id": "E011",
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "error_type": "ValidationError",
+      "error_chain_types": [
+        "ValidationError"
+      ],
+      "started_unix": 1797486423.3478642,
+      "finished_unix": 1797486429.1295638,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s4/model_usage/q0089/c0001.json"
+    },
+    {
+      "group": "main_s4",
+      "item_id": "E011",
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797486453.170145,
+      "finished_unix": 1797486453.181667,
+      "reserve_CNY": 10.24576,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s4/model_usage/q0089/c0002.json"
+    },
+    {
+      "group": "main_s4",
+      "item_id": "E011",
+      "component": "answer_generation",
+      "model": "qwen4-max",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797486453.18448,
+      "finished_unix": 1797486453.186624,
+      "reserve_CNY": 10.24576,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s4/model_usage/q0089/c0003.json"
+    },
+    {
+      "group": "main_s4",
+      "item_id": "E014",
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797486453.427762,
+      "finished_unix": 1797486453.431935,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s4/model_usage/q0090/c0001.json"
+    },
+    {
+      "group": "main_s4",
+      "item_id": "E015",
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "error_type": "ValidationError",
+      "error_chain_types": [
+        "ValidationError"
+      ],
+      "started_unix": 1797486488.527798,
+      "finished_unix": 1797486497.962705,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s4/model_usage/q0091/c0001.json"
+    },
+    {
+      "group": "main_s4",
+      "item_id": "E015",
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797486519.883778,
+      "finished_unix": 1797486519.9017081,
+      "reserve_CNY": 10.24576,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s4/model_usage/q0091/c0002.json"
+    },
+    {
+      "group": "main_s4",
+      "item_id": "E015",
+      "component": "answer_generation",
+      "model": "qwen4-max",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797486519.9062662,
+      "finished_unix": 1797486519.909941,
+      "reserve_CNY": 10.24576,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s4/model_usage/q0091/c0003.json"
+    },
+    {
+      "group": "main_s4",
+      "item_id": "E016",
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797486520.204103,
+      "finished_unix": 1797486520.21009,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s4/model_usage/q0092/c0001.json"
+    },
+    {
+      "group": "main_s4",
+      "item_id": "E020",
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "error_type": "ValidationError",
+      "error_chain_types": [
+        "ValidationError"
+      ],
+      "started_unix": 1797486641.6181388,
+      "finished_unix": 1797486647.675383,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s4/model_usage/q0095/c0001.json"
+    },
+    {
+      "group": "main_s4",
+      "item_id": "E020",
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797486674.256811,
+      "finished_unix": 1797486674.2726772,
+      "reserve_CNY": 10.24576,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s4/model_usage/q0095/c0002.json"
+    },
+    {
+      "group": "main_s4",
+      "item_id": "E020",
+      "component": "answer_generation",
+      "model": "qwen4-max",
+      "error_type": "APIConnectionError",
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "started_unix": 1797486674.2771132,
+      "finished_unix": 1797486674.28126,
+      "reserve_CNY": 10.24576,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/main_s4/model_usage/q0095/c0003.json"
+    },
+    {
+      "group": "dev_reference_s4",
+      "item_id": "A023",
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "error_type": "ValidationError",
+      "error_chain_types": [
+        "ValidationError"
+      ],
+      "started_unix": 1797509946.252348,
+      "finished_unix": 1797509948.060899,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/dev_reference_s4/model_usage/q0003/c0001.json"
+    },
+    {
+      "group": "dev_no_rerank",
+      "item_id": "A023",
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "error_type": "ValidationError",
+      "error_chain_types": [
+        "ValidationError"
+      ],
+      "started_unix": 1797512214.4458618,
+      "finished_unix": 1797512216.340436,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/dev_no_rerank/model_usage/q0003/c0001.json"
+    },
+    {
+      "group": "dev_no_entity_linking",
+      "item_id": "A023",
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "error_type": "ValidationError",
+      "error_chain_types": [
+        "ValidationError"
+      ],
+      "started_unix": 1797512972.464895,
+      "finished_unix": 1797512974.259394,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/dev_no_entity_linking/model_usage/q0003/c0001.json"
+    },
+    {
+      "group": "dev_regex_data",
+      "item_id": "A023",
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "error_type": "ValidationError",
+      "error_chain_types": [
+        "ValidationError"
+      ],
+      "started_unix": 1797514110.475317,
+      "finished_unix": 1797514112.596202,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/dev_regex_data/model_usage/q0003/c0001.json"
+    },
+    {
+      "group": "dev_hyde_on",
+      "item_id": "A023",
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "error_type": "ValidationError",
+      "error_chain_types": [
+        "ValidationError"
+      ],
+      "started_unix": 1797515281.8818939,
+      "finished_unix": 1797515283.848462,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/dev_hyde_on/model_usage/q0003/c0001.json"
+    },
+    {
+      "group": "dev_no_sparse",
+      "item_id": "A023",
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "error_type": "ValidationError",
+      "error_chain_types": [
+        "ValidationError"
+      ],
+      "started_unix": 1797516483.7770472,
+      "finished_unix": 1797516485.8128471,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/dev_no_sparse/model_usage/q0003/c0001.json"
+    },
+    {
+      "group": "dev_no_rewrite",
+      "item_id": "A023",
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "error_type": "ValidationError",
+      "error_chain_types": [
+        "ValidationError"
+      ],
+      "started_unix": 1797517580.50395,
+      "finished_unix": 1797517582.298975,
+      "reserve_CNY": 0.8221184,
+      "usage_source": "outputs/eval/r5/batch2-20261216/runs/dev_no_rewrite/model_usage/q0003/c0001.json"
+    }
+  ],
+  "unknown_cause_counts": {
+    "DNS_resolution_failure": 50,
+    "ValidationError": 26
+  },
+  "name_resolution_finding": "50次调用错误链含gaierror；无HTTP响应，不能断言供应商服务器故障。事后3次TLS通过且主机与冻结凭据相同，仅说明当前可连，不证明历史间歇故障已根治。",
+  "structured_output_finding": "19次planner ValidationError，真实usage缺失保持unknown；不以字符数推算为实际token。",
+  "stopped_at_local": "2026-12-17T13:53:06.684213+08:00",
+  "stop_budget": {
+    "model_calls": 1115,
+    "completed_questions": 475,
+    "remaining_questions": 171,
+    "known_public_rate_subtotal_CNY": 25.063468300000043,
+    "public_rate_cost_CNY": null,
+    "unknown_usage_calls": 69,
+    "unknown_call_ceiling_reserve_CNY": 218.6951935999998,
+    "projection_per_remaining_question_CNY": 0.1455,
+    "projected_total_CNY": 268.63916189999986,
+    "budget_cap_CNY": 180,
+    "vendor_invoice_CNY": null,
+    "projection_is_planning_scenario_not_invoice": true,
+    "original_budget_cap_CNY": 139,
+    "budget_authorization_sha256": "168feca4d52ae42d635e5fa9839985e39321facbbf73aee28ed40e512c9d421f"
+  },
+  "post_stop_connectivity": "post_stop_connectivity_20261217.json",
+  "graph_lookup_not_accuracy": {
+    "main_s3": {
+      "queries": 0,
+      "questions_with_rows": 0,
+      "returned_rows_count_with_repeats": 0,
+      "row_binding_failures": 0,
+      "is_accuracy": false
+    },
+    "main_s4": {
+      "queries": 148,
+      "questions_with_rows": 28,
+      "returned_rows_count_with_repeats": 85,
+      "row_binding_failures": 0,
+      "is_accuracy": false
+    }
+  },
+  "final_budget": {
+    "model_calls": 1699,
+    "completed_questions": 646,
+    "remaining_questions": 0,
+    "known_public_rate_subtotal_CNY": 35.35374470000003,
+    "public_rate_cost_CNY": null,
+    "unknown_usage_calls": 76,
+    "unknown_call_ceiling_reserve_CNY": 224.45002239999977,
+    "projection_per_remaining_question_CNY": 0.1455,
+    "projected_total_CNY": 259.8037670999998,
+    "budget_cap_CNY": 300,
+    "vendor_invoice_CNY": null,
+    "projection_is_planning_scenario_not_invoice": true,
+    "original_budget_cap_CNY": 139,
+    "previous_authorized_cap_CNY": 180,
+    "budget_authorization_sha256": "d394ffd7c4fff25220623e046b9910d1053492ab72f242fa1f6c62bff5a59001"
+  },
+  "execution_status": "completed",
+  "remaining_executions": 0,
+  "unknown_usage_is_zero": false,
+  "dev_interpretation": "All eight dev contrasts have Holm p=1.0 in both scopes; no equivalence or causal component benefit certified.",
+  "hyde_finding": {
+    "registered_question": "OQ-R5-011",
+    "hyde_calls": 80,
+    "all_length_120_reasoning_120_text_0": true,
+    "operational_errors": 19,
+    "reporting": "Frozen implementation failure; not evidence that HyDE is scientifically ineffective."
+  }
+}

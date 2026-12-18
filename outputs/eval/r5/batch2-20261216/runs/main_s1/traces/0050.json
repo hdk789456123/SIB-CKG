@@ -1,0 +1,114 @@
+{
+  "question_sha256": "94749e24c313a50ceb46014d7e9cb64b36fec347b4f09ffc9e6f592964a42379",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "b57a2e349ee383d40a7ae4f7530dda67e5a6f5947aaf66cdfa4375f76be3b0a6",
+      "total_tokens": 1744,
+      "status": "returned",
+      "raw_response_not_yet_scored": "I cannot answer this question from the provided excerpts.\n\nThe only excerpt from the target paper that concerns NMFPPNb-2 rate/GCD measurements is a figure caption [E2], which describes CV plots within 1.7–4.3 V, GCD curves at different rates, rate capability, cycling performance, and specific energy at 1 C — but it reports no numerical specific capacity values, and it does not identify measurements at 0.1C or 10C at 25 °C. The other excerpts from the same paper give only the title [E1] and full-cell figure descriptions [E3], again without capacity values for NMFPPNb-2 under the stated conditions. The remaining excerpts [E4], [E5], [E6] concern different materials and papers and cannot supply the requested values.\n\nBecause neither of the two required specific capacity values is reported in the retrieved text, the absolute difference cannot be computed without inventing unsupported numbers."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "94749e24c313a50ceb46014d7e9cb64b36fec347b4f09ffc9e6f592964a42379",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:d98dc70a6bf0a5d69873ef3b7f2110af256b903d6dee09b720e98e6f5558c86d",
+          "paper_id": "P054",
+          "page": 1,
+          "text_sha256": "24b86393be089dcc80a1bddbf9f66cd885e037f5454c215a9f7c2c4ee4fe36da",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:22952b8e71606291d97a71bc274f8aebd1f28d258fea4d83b5ee522abaa59f2d",
+          "paper_id": "P054",
+          "page": 6,
+          "text_sha256": "c4e60ee72157eaa19d5fe650a28ae7efd724a8b04dbae751cb1f7f5c96266990",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:dc67240182959875be688cd9009a73f12c76254d0a4d56cebfa4679082d3f5ed",
+          "paper_id": "P054",
+          "page": 10,
+          "text_sha256": "a1053ccaa628a4e724c7ed05789ca346d42c6c0c3f07deceb0e3bfaf30b13098",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:f125ca38ee7634baf2e44196cae73a63d23e51673126bafa9d75771c6c229368",
+          "paper_id": "P1560",
+          "page": 6,
+          "text_sha256": "cc264d525ab5be0d79d6b884af79c92d0603f1c8cc0a9cbd051a6a1fbd819a2c",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:fdec7304d38f29f75fcc44ad28056ce7a2900216e09acce69027f442a507841b",
+          "paper_id": "P1773",
+          "page": 5,
+          "text_sha256": "54d6a43b6c0253f772e0a2c91f130581fac709243cabfe018c547997ebeb1c56",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:061a70b089aaf48af0371707866ac219d1ce55007bbf12d50298d5b4e633a793",
+          "paper_id": "P0388",
+          "page": 6,
+          "text_sha256": "7342d0f4f44933888b237c44f2c3ae7ef1e777774c1bda975a59822422f3cf5c",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "33949b11032f77bc9ac3cc9c9bc7ad1b6c6620eadc33c203d208cb6c701b59d3",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 1744,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "I cannot answer this question from the provided excerpts.\n\nThe only excerpt from the target paper that concerns NMFPPNb-2 rate/GCD measurements is a figure caption [E2], which describes CV plots within 1.7–4.3 V, GCD curves at different rates, rate capability, cycling performance, and specific energy at 1 C — but it reports no numerical specific capacity values, and it does not identify measurements at 0.1C or 10C at 25 °C. The other excerpts from the same paper give only the title [E1] and full-cell figure descriptions [E3], again without capacity values for NMFPPNb-2 under the stated conditions. The remaining excerpts [E4], [E5], [E6] concern different materials and papers and cannot supply the requested values.\n\nBecause neither of the two required specific capacity values is reported in the retrieved text, the absolute difference cannot be computed without inventing unsupported numbers.",
+  "cited_papers": [
+    "P054",
+    "P1560",
+    "P1773",
+    "P0388"
+  ],
+  "elapsed_seconds": 5.002439250005409,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414608.31264,
+      "messages_sha256": "266771a8b36987ab164a0fe14cca8f0f04c024975c8b012e60b6ca56553d0a6b",
+      "input_tokens": 1499,
+      "output_tokens": 245,
+      "total_tokens": 1744,
+      "monetary_cost": null,
+      "output_text_chars": 902,
+      "finish_reason": "stop",
+      "reasoning_tokens": 40,
+      "error_chain_types": [],
+      "finished_unix": 1797414611.9246268,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 1744,
+    "total_tokens": 1744,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

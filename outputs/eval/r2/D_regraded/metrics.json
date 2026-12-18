@@ -1,0 +1,507 @@
+{
+  "n_gold": 470,
+  "n_pred": 495,
+  "n_papers": 25,
+  "combined": {
+    "gold_total": 4,
+    "excluded": true,
+    "matched": 4,
+    "hit_rate": 1.0
+  },
+  "strict": {
+    "micro": {
+      "tp": 364,
+      "fp": 131,
+      "fn": 102,
+      "precision": 0.7354,
+      "recall": 0.7811,
+      "f1": 0.7575
+    },
+    "per_property": {
+      "average_voltage": {
+        "tp": 8,
+        "fp": 4,
+        "fn": 2,
+        "precision": 0.6667,
+        "recall": 0.8,
+        "f1": 0.7273
+      },
+      "capacity_retention": {
+        "tp": 94,
+        "fp": 27,
+        "fn": 17,
+        "precision": 0.7769,
+        "recall": 0.8468,
+        "f1": 0.8103
+      },
+      "diffusion_coefficient": {
+        "tp": 11,
+        "fp": 2,
+        "fn": 13,
+        "precision": 0.8462,
+        "recall": 0.4583,
+        "f1": 0.5946
+      },
+      "energy_density": {
+        "tp": 7,
+        "fp": 3,
+        "fn": 3,
+        "precision": 0.7,
+        "recall": 0.7,
+        "f1": 0.7
+      },
+      "initial_coulombic_efficiency": {
+        "tp": 15,
+        "fp": 13,
+        "fn": 10,
+        "precision": 0.5357,
+        "recall": 0.6,
+        "f1": 0.566
+      },
+      "specific_capacity": {
+        "tp": 229,
+        "fp": 82,
+        "fn": 57,
+        "precision": 0.7363,
+        "recall": 0.8007,
+        "f1": 0.7672
+      }
+    },
+    "conditions": {
+      "matched_pairs": 364,
+      "all_conditions_correct": 0.4368,
+      "current_density_mA_g_accuracy": 0.8104,
+      "current_density_mA_g_stated": 59,
+      "current_density_mA_g_accuracy_when_stated": 0.8305,
+      "c_rate_accuracy": 0.9478,
+      "c_rate_stated": 249,
+      "c_rate_accuracy_when_stated": 0.9558,
+      "voltage_low_V_accuracy": 0.5522,
+      "voltage_low_V_stated": 233,
+      "voltage_low_V_accuracy_when_stated": 0.3734,
+      "voltage_high_V_accuracy": 0.5577,
+      "voltage_high_V_stated": 233,
+      "voltage_high_V_accuracy_when_stated": 0.382,
+      "cycle_number_accuracy": 0.9615,
+      "cycle_number_stated": 186,
+      "cycle_number_accuracy_when_stated": 0.9355,
+      "temperature_C_accuracy": 0.8764,
+      "temperature_C_stated": 71,
+      "temperature_C_accuracy_when_stated": 0.4085
+    },
+    "per_family": {
+      "layered_oxide": {
+        "tp": 135,
+        "fp": 44,
+        "fn": 40,
+        "precision": 0.7542,
+        "recall": 0.7714,
+        "f1": 0.7627
+      },
+      "pba": {
+        "tp": 93,
+        "fp": 53,
+        "fn": 29,
+        "precision": 0.637,
+        "recall": 0.7623,
+        "f1": 0.694
+      },
+      "polyanion": {
+        "tp": 136,
+        "fp": 34,
+        "fn": 33,
+        "precision": 0.8,
+        "recall": 0.8047,
+        "f1": 0.8024
+      }
+    },
+    "bootstrap_95ci": {
+      "precision_ci_low": 0.6619,
+      "precision_ci_high": 0.8066,
+      "recall_ci_low": 0.6783,
+      "recall_ci_high": 0.8635,
+      "f1_ci_low": 0.6841,
+      "f1_ci_high": 0.818
+    }
+  },
+  "relaxed": {
+    "micro": {
+      "tp": 392,
+      "fp": 103,
+      "fn": 74,
+      "precision": 0.7919,
+      "recall": 0.8412,
+      "f1": 0.8158
+    },
+    "per_property": {
+      "average_voltage": {
+        "tp": 8,
+        "fp": 4,
+        "fn": 2,
+        "precision": 0.6667,
+        "recall": 0.8,
+        "f1": 0.7273
+      },
+      "capacity_retention": {
+        "tp": 100,
+        "fp": 21,
+        "fn": 11,
+        "precision": 0.8264,
+        "recall": 0.9009,
+        "f1": 0.8621
+      },
+      "diffusion_coefficient": {
+        "tp": 12,
+        "fp": 1,
+        "fn": 12,
+        "precision": 0.9231,
+        "recall": 0.5,
+        "f1": 0.6486
+      },
+      "energy_density": {
+        "tp": 8,
+        "fp": 2,
+        "fn": 2,
+        "precision": 0.8,
+        "recall": 0.8,
+        "f1": 0.8
+      },
+      "initial_coulombic_efficiency": {
+        "tp": 15,
+        "fp": 13,
+        "fn": 10,
+        "precision": 0.5357,
+        "recall": 0.6,
+        "f1": 0.566
+      },
+      "specific_capacity": {
+        "tp": 249,
+        "fp": 62,
+        "fn": 37,
+        "precision": 0.8006,
+        "recall": 0.8706,
+        "f1": 0.8342
+      }
+    },
+    "conditions": {
+      "matched_pairs": 392,
+      "all_conditions_correct": 0.4464,
+      "current_density_mA_g_accuracy": 0.8214,
+      "current_density_mA_g_stated": 66,
+      "current_density_mA_g_accuracy_when_stated": 0.8485,
+      "c_rate_accuracy": 0.949,
+      "c_rate_stated": 267,
+      "c_rate_accuracy_when_stated": 0.9588,
+      "voltage_low_V_accuracy": 0.5587,
+      "voltage_low_V_stated": 243,
+      "voltage_low_V_accuracy_when_stated": 0.358,
+      "voltage_high_V_accuracy": 0.5638,
+      "voltage_high_V_stated": 243,
+      "voltage_high_V_accuracy_when_stated": 0.3663,
+      "cycle_number_accuracy": 0.9566,
+      "cycle_number_stated": 195,
+      "cycle_number_accuracy_when_stated": 0.9282,
+      "temperature_C_accuracy": 0.8776,
+      "temperature_C_stated": 78,
+      "temperature_C_accuracy_when_stated": 0.4359
+    },
+    "per_family": {
+      "layered_oxide": {
+        "tp": 146,
+        "fp": 33,
+        "fn": 29,
+        "precision": 0.8156,
+        "recall": 0.8343,
+        "f1": 0.8249
+      },
+      "pba": {
+        "tp": 108,
+        "fp": 38,
+        "fn": 14,
+        "precision": 0.7397,
+        "recall": 0.8852,
+        "f1": 0.806
+      },
+      "polyanion": {
+        "tp": 138,
+        "fp": 32,
+        "fn": 31,
+        "precision": 0.8118,
+        "recall": 0.8166,
+        "f1": 0.8142
+      }
+    },
+    "bootstrap_95ci": {
+      "precision_ci_low": 0.7258,
+      "precision_ci_high": 0.8594,
+      "recall_ci_low": 0.7514,
+      "recall_ci_high": 0.9107,
+      "f1_ci_low": 0.7665,
+      "f1_ci_high": 0.8598
+    }
+  },
+  "dedup": {
+    "n_pred": 493,
+    "strict": {
+      "micro": {
+        "tp": 363,
+        "fp": 130,
+        "fn": 103,
+        "precision": 0.7363,
+        "recall": 0.779,
+        "f1": 0.757
+      },
+      "per_property": {
+        "average_voltage": {
+          "tp": 8,
+          "fp": 4,
+          "fn": 2,
+          "precision": 0.6667,
+          "recall": 0.8,
+          "f1": 0.7273
+        },
+        "capacity_retention": {
+          "tp": 94,
+          "fp": 26,
+          "fn": 17,
+          "precision": 0.7833,
+          "recall": 0.8468,
+          "f1": 0.8139
+        },
+        "diffusion_coefficient": {
+          "tp": 11,
+          "fp": 2,
+          "fn": 13,
+          "precision": 0.8462,
+          "recall": 0.4583,
+          "f1": 0.5946
+        },
+        "energy_density": {
+          "tp": 7,
+          "fp": 3,
+          "fn": 3,
+          "precision": 0.7,
+          "recall": 0.7,
+          "f1": 0.7
+        },
+        "initial_coulombic_efficiency": {
+          "tp": 15,
+          "fp": 13,
+          "fn": 10,
+          "precision": 0.5357,
+          "recall": 0.6,
+          "f1": 0.566
+        },
+        "specific_capacity": {
+          "tp": 228,
+          "fp": 82,
+          "fn": 58,
+          "precision": 0.7355,
+          "recall": 0.7972,
+          "f1": 0.7651
+        }
+      },
+      "conditions": {
+        "matched_pairs": 363,
+        "all_conditions_correct": 0.4353,
+        "current_density_mA_g_accuracy": 0.8072,
+        "current_density_mA_g_stated": 59,
+        "current_density_mA_g_accuracy_when_stated": 0.8136,
+        "c_rate_accuracy": 0.9477,
+        "c_rate_stated": 248,
+        "c_rate_accuracy_when_stated": 0.9556,
+        "voltage_low_V_accuracy": 0.551,
+        "voltage_low_V_stated": 232,
+        "voltage_low_V_accuracy_when_stated": 0.3707,
+        "voltage_high_V_accuracy": 0.5565,
+        "voltage_high_V_stated": 232,
+        "voltage_high_V_accuracy_when_stated": 0.3793,
+        "cycle_number_accuracy": 0.9614,
+        "cycle_number_stated": 186,
+        "cycle_number_accuracy_when_stated": 0.9355,
+        "temperature_C_accuracy": 0.876,
+        "temperature_C_stated": 71,
+        "temperature_C_accuracy_when_stated": 0.4085
+      },
+      "per_family": {
+        "layered_oxide": {
+          "tp": 135,
+          "fp": 44,
+          "fn": 40,
+          "precision": 0.7542,
+          "recall": 0.7714,
+          "f1": 0.7627
+        },
+        "pba": {
+          "tp": 93,
+          "fp": 52,
+          "fn": 29,
+          "precision": 0.6414,
+          "recall": 0.7623,
+          "f1": 0.6966
+        },
+        "polyanion": {
+          "tp": 135,
+          "fp": 34,
+          "fn": 34,
+          "precision": 0.7988,
+          "recall": 0.7988,
+          "f1": 0.7988
+        }
+      },
+      "bootstrap_95ci": {
+        "precision_ci_low": 0.6614,
+        "precision_ci_high": 0.8083,
+        "recall_ci_low": 0.6763,
+        "recall_ci_high": 0.8605,
+        "f1_ci_low": 0.6844,
+        "f1_ci_high": 0.8169
+      }
+    },
+    "relaxed": {
+      "micro": {
+        "tp": 391,
+        "fp": 102,
+        "fn": 75,
+        "precision": 0.7931,
+        "recall": 0.8391,
+        "f1": 0.8154
+      },
+      "per_property": {
+        "average_voltage": {
+          "tp": 8,
+          "fp": 4,
+          "fn": 2,
+          "precision": 0.6667,
+          "recall": 0.8,
+          "f1": 0.7273
+        },
+        "capacity_retention": {
+          "tp": 100,
+          "fp": 20,
+          "fn": 11,
+          "precision": 0.8333,
+          "recall": 0.9009,
+          "f1": 0.8658
+        },
+        "diffusion_coefficient": {
+          "tp": 12,
+          "fp": 1,
+          "fn": 12,
+          "precision": 0.9231,
+          "recall": 0.5,
+          "f1": 0.6486
+        },
+        "energy_density": {
+          "tp": 8,
+          "fp": 2,
+          "fn": 2,
+          "precision": 0.8,
+          "recall": 0.8,
+          "f1": 0.8
+        },
+        "initial_coulombic_efficiency": {
+          "tp": 15,
+          "fp": 13,
+          "fn": 10,
+          "precision": 0.5357,
+          "recall": 0.6,
+          "f1": 0.566
+        },
+        "specific_capacity": {
+          "tp": 248,
+          "fp": 62,
+          "fn": 38,
+          "precision": 0.8,
+          "recall": 0.8671,
+          "f1": 0.8322
+        }
+      },
+      "conditions": {
+        "matched_pairs": 391,
+        "all_conditions_correct": 0.445,
+        "current_density_mA_g_accuracy": 0.8184,
+        "current_density_mA_g_stated": 66,
+        "current_density_mA_g_accuracy_when_stated": 0.8333,
+        "c_rate_accuracy": 0.9488,
+        "c_rate_stated": 266,
+        "c_rate_accuracy_when_stated": 0.9586,
+        "voltage_low_V_accuracy": 0.5575,
+        "voltage_low_V_stated": 242,
+        "voltage_low_V_accuracy_when_stated": 0.3554,
+        "voltage_high_V_accuracy": 0.5627,
+        "voltage_high_V_stated": 242,
+        "voltage_high_V_accuracy_when_stated": 0.3636,
+        "cycle_number_accuracy": 0.9565,
+        "cycle_number_stated": 195,
+        "cycle_number_accuracy_when_stated": 0.9282,
+        "temperature_C_accuracy": 0.8772,
+        "temperature_C_stated": 78,
+        "temperature_C_accuracy_when_stated": 0.4359
+      },
+      "per_family": {
+        "layered_oxide": {
+          "tp": 146,
+          "fp": 33,
+          "fn": 29,
+          "precision": 0.8156,
+          "recall": 0.8343,
+          "f1": 0.8249
+        },
+        "pba": {
+          "tp": 108,
+          "fp": 37,
+          "fn": 14,
+          "precision": 0.7448,
+          "recall": 0.8852,
+          "f1": 0.809
+        },
+        "polyanion": {
+          "tp": 137,
+          "fp": 32,
+          "fn": 32,
+          "precision": 0.8107,
+          "recall": 0.8107,
+          "f1": 0.8107
+        }
+      },
+      "bootstrap_95ci": {
+        "precision_ci_low": 0.7261,
+        "precision_ci_high": 0.8619,
+        "recall_ci_low": 0.75,
+        "recall_ci_high": 0.9065,
+        "f1_ci_low": 0.7657,
+        "f1_ci_high": 0.8591
+      }
+    }
+  },
+  "pred_path": "outputs/runs/20261212-114912_r2_test_C_routed_regraded/predictions_grounded.jsonl",
+  "split": "test",
+  "papers": [
+    "P0107",
+    "P0114",
+    "P0131",
+    "P0141",
+    "P0162",
+    "P0171",
+    "P0180",
+    "P0209",
+    "P0217",
+    "P0221",
+    "P050",
+    "P053",
+    "P054",
+    "P061",
+    "P064",
+    "P069",
+    "P073",
+    "P079",
+    "P082",
+    "P083",
+    "P084",
+    "P092",
+    "P093",
+    "P096",
+    "P099"
+  ]
+}

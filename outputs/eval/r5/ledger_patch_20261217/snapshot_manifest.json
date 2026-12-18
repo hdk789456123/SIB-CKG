@@ -1,0 +1,18 @@
+{
+  "scope": "R5账本授权补丁只读校验；保留原冻结清单与原验收程序；不执行评测",
+  "snapshot_files_sha256": {
+    "before.json": "719f34c311e300cd00069dcd42d50c2af1f5293d64f85fd9ad6c56a4d336d77a",
+    "migrate_metrics.json": "94755c734978270d32d253858d6e8b1c83327272ad1677b7431214c7b21c9afd",
+    "ledger_provenance.json": "3bf0f8f708559d5838a45aa0af3c3ebad10bdaa97de65da58ada105c7c9c4a1b",
+    "counts.json": "393d8cae4d7d1f235917d4c8def77bfbe6743c708f3c62658c7da339d3fd54d6"
+  },
+  "original_temporary_verifier_sha256": "232807163d3bfe9eff1844ffb585f5e2eeb78889299e8bf3b139abd01d0b84de",
+  "original_numbers_sha256": "53cb3b37e56ba49e7a2c1cbfe3703db47f48c72eacdb5c70496f6a4086bf164a",
+  "authorized_numbers_sha256": "e907d5acfa962a9cc96d94d6246547c3d65300893628fa3c3759b2cf7c443538",
+  "batch3_authorized_figure_labels_sha256": "cab79e02df6b432a63d091a8143a3da43d15c0ce6edd2b21af692408f98cd52a",
+  "scope_adjustments": [
+    "计划/HANDOFF只校验第5行起历史正文不变，前三状态行允许批次3授权更新。",
+    "额外other_data_sha中的figure_types.csv允许本批仅标签/annotator/notes变化，逐项绑定原表与冻结SHA；原36项保护清单无额外例外。",
+    "脚本末尾只报告当前核验范围，不沿用临时脚本batch3_started=False历史状态。"
+  ]
+}

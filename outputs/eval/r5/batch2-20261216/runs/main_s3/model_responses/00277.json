@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Short answer\n\n**No retrieved record reports 98.7 mAh/g for NFMPP.** The only evidence matching the exact stated protocol (0.1 C, 1.7–4.3 V, first cycle) is from **\"Synergistic dual-metal modulation enables high-energy…\" (P1806)**, and the value recorded there is **92.38 mAh/g**, not 98.7 mAh/g [[paper:P1806]]. The 98.7 mAh/g figure therefore cannot be verified against the available evidence; if the question refers to this measurement, the value appears to be mis-stated (or belongs to a different sample/record not present in the retrieved set).\n\n## Material and cathode family\n\n| Item | Detail |\n|---|---|\n| Cathode family | Mixed-polyanion iron/manganese phosphate–pyrophosphate, Na₄Fe₃₋ₓMnₓ(PO₄)₂(P₂O₇) (\"NFMPP\") |\n| Formula in the condition-matched record | Na₄Fe₂.₁Mn₀.₉(PO₄)₂(P₂O₇)/C (carbon-composited) [[paper:P1806]] |\n| Formula in the other NFMPP source | Na₄Fe₂.₈₅Mn₀.₁₅(PO₄)₂(P₂O₇) [[paper:P1546]] |\n\n## Supporting evidence trace\n\n**1. Condition-matched record (0.1 C, 1.7–4.3 V, cycle 1) — value 92.38 mAh/g**\n- Quote: *\"NFMPP exhibited an initial discharge capacity of 92.38 mAh/g\"*\n- Conditions: c_rate = 0.1; voltage_low = 1.7 V; voltage_high = 4.3 V; cycle_number = 1\n- Publication: *Synergistic dual-metal modulation enables high-energy* [[paper:P1806]]\n- Trace: paper_id = P1806; chunk_id = 569c1447ae05c03e; evidence_id = Evidence:P1806:569c1447ae05c03e; source_line_number = 29688; sample_key = 135c606fa40e9bb22be17904; grounding_status = pass (claim_support = not_assessed)\n- Note: temperature (25 °C) is not explicitly encoded in this record.\n\n**2. Other NFMPP records — none equal 98.7 mAh/g** (all from *Robust iron-based cathode for ultralong-lasting Na-ion battery with a wide operation-temperature*, DOI 10.1016/j.nanoen.2023.108747) [[paper:P1546]]\n- 116.1 mAh/g at 0.1 C (1 C = 129 mAh g⁻¹), vs. 107.6 mAh/g for pristine NFPP — p. 4, Fig. 2b discussion; source_line 25192, chunk 07b34b4d279d1b14\n- 111.6 mAh/g at 0.5 C after 100 cycles (~100% retention) — p. 4, Fig. 2c; source_line 25190\n- 111.6 mAh/g reversible capacity at 0.1 C — source_line 25191, chunk 7e231bff6c9029be\n- 42.7 mAh/g at 200 C (NFPP: 9.8 mAh/g); recovery to 116.8 mAh/g on return to 0.1 C — p. 4, Fig. 2d; source_line 25188\n\n## Conclusion / next step\n\nThe publication that reports NFMPP capacity under exactly 0.1 C and 1.7–4.3 V is **P1806** [[paper:P1806]], but with **92.38 mAh/g**. To confirm a 98.7 mAh/g claim, the full text/tables of P1806 (e.g., other Mn/Fe ratios or a second-cycle value) would need to be checked; nothing in the current retrieved text, figures, or graph records supports 98.7 mAh/g.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

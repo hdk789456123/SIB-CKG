@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer\n\n**Publication:** *Boosting the interfacial dynamics and thermodynamics in polyanion cathode by carbon dots for ultrafast-charging sodium ion batteries* — paper_id **P069**, DOI **10.1039/d3sc05593k** (Chemical Science) [[paper:P069]].\n\n### Supporting evidence (verbatim, p. 8)\n> \"The cycling performance of the NVP/NSC electrodes at the rate of 1C is displayed in Fig. S10,† and the specific discharge capacities of 106.5, 115.2 and 108.9 mA h g⁻¹ after 100 cycles are exhibited by NVP/NSC-50, NVP/NSC-75, and NVP/NSC-100, respectively.\" — retrieved evidence [1], P069, page 8 (data plotted in **Fig. S10**, ESI) [[paper:P069]]\n\nThe same passage defines the rate reference: **1C = 117 mA g⁻¹** [[paper:P069]].\n\n### Material and cathode family\n- **Family:** NASICON-type polyanion cathode, Na₃V₂(PO₄)₃ (NVP), surface-modified with carbon dots (paper title/theme).\n- **Sample:** NVP/NSC-100, one of three variants (NVP/NSC-50 / -75 / -100) compared in the same study; the retrieved text does not define the numeric suffix, so it is reported here only as a sample label.\n\n### Key electrochemical data for NVP/NSC-100 (same publication)\n| Condition | Value | Evidence |\n|---|---|---|\n| 1C, after 100 cycles | **108.9 mAh g⁻¹** (Fig. S10) | [1], p. 8 [[paper:P069]] |\n| 10C, after 2000 cycles | 96.5 mAh g⁻¹, 99.5% retention (Fig. S11) | [1]/[4], p. 8 [[paper:P069]] |\n| 20C, after 10 000 cycles | 81.1 mAh g⁻¹, 89.1% retention (Fig. 5d) | [4], p. 8 [[paper:P069]] |\n\nGraph trace for the 10C point: `Measurement:source:c444b7d5…`, source_row 5042, `Evidence:P069:273a3f48d97d97bd`, grounding_status = pass [[paper:P069]].\n\n### Disambiguation\nDo not confuse this with **NVP@NSC** in the review *Nanostructured coating strategies of cathode for improved sodium ion battery performance* (113.0 mAh g⁻¹ at 1C; 60.4 mAh g⁻¹ after 5000 cycles at 100C) — a differently labeled material in a different source, not the origin of the 108.9 mAh g⁻¹ value [[paper:P1278]].",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

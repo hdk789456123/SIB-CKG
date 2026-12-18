@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: the premise cannot be verified — no such compound exists in the corpus\n\n**Formula check.** \"Na₃Xe₂(PO₄)₃\" is not a valid NASICON composition: Xe (xenon) is a noble gas and cannot occupy the octahedral M-site of the Na₃M₂(PO₄)₃ lantern framework. No retrieved record — table or text — contains this formula. The likely intended material is **Na₃V₂(PO₄)₃ (NVP)**, the archetypal NASICON-type polyanionic phosphate cathode. **No specific capacity at 0.1 C in 1.5–4.5 V can be attributed to \"Na₃Xe₂(PO₄)₃\" from the available evidence.**\n\n## What the corpus does support (nearest matches, not substitutions)\n\n| Family / material | Voltage window | Capacity & rate | Evidence trace |\n|---|---|---|---|\n| NASICON, high-entropy Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃ | **1.5–4.5 V** | **178.3 mAh g⁻¹ at 0.1 C**; 69.48% retention after 5000 cycles at 5 C | [[paper:P2289]] p. 33, comparison table (ref. [126] therein) |\n| NASICON, Na₃MnTi(PO₄)₃ (Mn⁴⁺/³⁺/²⁺ + Ti⁴⁺/³⁺) | 1.5–4.3 V | 170 mAh g⁻¹ at 0.1 C; D_Na⁺ 2.44×10⁻¹⁰ cm² s⁻¹ (CV) | [[paper:P068]] p. 5, Mn-polyanion table (ref. [42]) |\n| NASICON, Na₃V₂(PO₄)₃/C (off-stoichiometric Na₃₋₃ₓV₂₊ₓ(PO₄)₃, x = 0.05) | 2.3–3.9 V | 112.4 mAh g⁻¹ at 1 C (~96% of 117.6 mAh g⁻¹ theoretical); 92.3 mAh g⁻¹ at 20 C | [[paper:P2225]] p. 1, abstract |\n\nThe **only** entry in the retrieved evidence matching *both* stated conditions (0.1 C, 1.5–4.5 V) is the high-entropy Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃ at **178.3 mAh g⁻¹** [[paper:P2289]]. This is a different composition and must not be reported as a property of the queried formula.\n\n## Caveats and next step\n\n- Baseline NVP values in the corpus are measured in narrower windows (2.3–3.9 V, 2.5–4.0 V), where only the V⁴⁺/³⁺ plateau (~3.4 V, 2 Na⁺) is accessed [[paper:P2225]] [[paper:P2305]]. Extending to 1.5–4.5 V activates additional low-/high-voltage redox in substituted NASICONs, so capacities are not transferable across compositions or windows.\n- Please confirm the intended formula (e.g., Na₃V₂(PO₄)₃, Na₃Cr₂(PO₄)₃, or a specific Na₃M M′(PO₄)₃) so the correct 0.1 C / 1.5–4.5 V record can be retrieved.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

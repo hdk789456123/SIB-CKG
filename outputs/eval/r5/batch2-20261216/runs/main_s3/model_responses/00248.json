@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Identify publication for NMTSb0.01 with 33.3% retention at 8C/200 cycles\",\n    \"Locate specific figure or table supporting the metric\"\n  ],\n  \"retrieval_focus\": [\n    \"NMTSb0.01 capacity retention data\",\n    \"8C rate performance after 200 cycles\",\n    \"Source traceability and citation details\"\n  ],\n  \"expected_output_format\": \"citation_with_evidence\",\n  \"entities\": [\n    \"NMTSb0.01\",\n    \"capacity retention\",\n    \"8C\",\n    \"200 cycles\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 175,
+      "prompt_tokens": 315,
+      "total_tokens": 490,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 175
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 315
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-3535e301-5f7a-9690-a19a-1e02addcc2e2"
+  }
+}

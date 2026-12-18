@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: Not supported by the retrieved corpus\n\n**No capacity value for Na₂PtCo(CN)₆ at 0.1C (1.5–4.5 V) can be grounded in the available evidence.** None of the six retrieved passages mention this compound, a Pt-containing hexacyanometallate, or any Prussian blue analogue (PBA) family. Reporting a number here would be fabrication.\n\n### Evidence trace (what the retrieval actually returned)\n\n| Evidence | Cathode family / material | Reported 0.1C data | Voltage window | Marker |\n|---|---|---|---|---|\n| [1] p.3, Fig. 2f / Fig. S8 | P2 layered oxide, Na₀.₆₇Ni₀.₁₁Cu₀.₂₂Mn₀.₆₇O₂ (NNCM) | 157.8 mAh g⁻¹ (discharge) | 1.5–4.5 V | [[paper:P1064]] |\n| [2] p.4, Figs. 3a,b, S5–S6 | Na-layered Mn oxide, NMO / NMO-K / NMO-Ce / NMO-KCe | 184.0 / 189.9 / 168.3 / 176.7 mAh g⁻¹ (1C = 160 mA g⁻¹) | 1.5–4.0 V | [[paper:P1251]] |\n| [3] p.6, Fig. 3d | O3 layered oxide with Na₃PO₄/P3 dual coating (NFM@P5) | 131.2 mAh g⁻¹ | not stated in excerpt | [[paper:P0985]] |\n| [4] p.5, Fig. 3c | High-entropy Na oxide (NaNFCMTC-1) | 117.4 mAh g⁻¹ | not stated in excerpt | [[paper:P0786]] |\n| [5] p.4, Fig. 3g,h | Compositionally graded P2 (CG-NaNCMO) | rate series starts at 0.2C (150 mAh g⁻¹) | not stated in excerpt | [[paper:P0420]] |\n| [6] p.16, Fig. 6a,b, S6a–c | P2/O3 biphasic NMCF-0.85 | rate series starts at 0.2C (130.1 mAh g⁻¹) | 2.0–4.2 V | [[paper:P1456]] |\n\n### Why this is a retrieval mismatch, not a data gap in one paper\n- **Family mismatch:** the query targets a cyanide-bridged framework (PBA, `Na₂M[M′(CN)₆]`), while all retrieved records are **layered transition-metal oxides** (P2, O3, P2/O3 biphasic, high-entropy).\n- **Composition mismatch:** no Pt- or Co-hexacyanometallate chemistry appears anywhere in the passages; the dense/hybrid channels appear to have matched on the generic tokens \"0.1C\", \"1.5–4.5 V\", and \"specific capacity\" rather than the formula. Note that the 1.5–4.5 V window in [1] [[paper:P1064]] belongs to NNCM, **not** to Na₂PtCo(CN)₆, and must not be transferred.\n\n### Recommended next step\nRe-query the corpus with framework-specific terms — \"Prussian blue analogue\", \"hexacyanometallate\", \"Na₂M[Co(CN)₆]\", \"Pt-substituted PBA\", \"[Co(CN)₆]³⁻\" — or confirm whether Na₂PtCo(CN)₆ is indexed at all. Until a passage explicitly naming this formula is retrieved, the specific capacity at 0.1C between 1.5 and 4.5 V should be recorded as **unknown / not-in-corpus** in SIB-CKG rather than imputed from layered-oxide values.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

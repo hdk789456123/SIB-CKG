@@ -1,0 +1,35 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: Not determinable from the parsed corpus\n\n**No evidence exists for \"Na₃Xe₂(PO₄)₃\" at 0.1 C / 1.5–4.5 V — and the formula itself appears to be invalid.**\n\n### 1. Formula check (cathode family: NASICON / polyanionic phosphate)\n\"Xe\" is xenon, a noble gas that does not form the octahedral M₂(PO₄)₃ \"lantern\" framework or provide a redox couple in NASICON-type Na₃M₂(PO₄)₃. The queried string is most plausibly an OCR/typo artifact for **Na₃V₂(PO₄)₃** (or a substituted Na₃M₂(PO₄)₃ derivative). No retrieved table, figure, caption, or text passage contains \"Na3Xe2(PO4)3\".\n\n### 2. Evidence trace for the requested conditions\n| Item | Status in corpus |\n|---|---|\n| Na₃Xe₂(PO₄)₃ composition | Not present in any retrieved source |\n| Na₃V₂(PO₄)₃ at **0.1 C, 1.5–4.5 V** | Not present; NVP entries report narrower windows (2.0–4.0 V, 2.3–3.9 V, 2.5–4.0 V) and rates of 0.5–20 C [[paper:P2305]] (p. 13 table), [[paper:P2225]] (p. 1), [[paper:P0828]] (p. 20 table) |\n| Exact 1.5–4.5 V + 0.1 C match | Only for a **different** composition (see below) |\n\n### 3. Closest grounded data points (not the queried material)\n- **Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃** — high-entropy NASICON: **178.3 mAh g⁻¹ at 0.1 C, 1.5–4.5 V**; 69.48 % retention after 5000 cycles at 5 C (ref. [126] therein). This is the only entry matching both the rate and the voltage window. [[paper:P2289]] (p. 33, summary table)\n- **Na₃MnTi(PO₄)₃** — 170 mAh g⁻¹ at 0.1 C, but window **1.5–4.3 V** (Mn⁴⁺/³⁺/²⁺ + Ti⁴⁺/³⁺). [[paper:P068]] (p. 5, table)\n- **Na₃Mn₀.₉₅V₀.₀₅Ti(PO₄)₃** — 133.6 mAh g⁻¹ at 0.1 C, 1.5–4.3 V. [[paper:P068]] (p. 5, table)\n\n### 4. Conclusion / recommended next step\nThe specific capacity of \"Na₃Xe₂(PO₄)₃\" at 0.1 C between 1.5 and 4.5 V **cannot be determined** from the available parsed corpus. If the intended material is Na₃V₂(PO₄)₃, please confirm the corrected formula — note that its widely reported ~117 mAh g⁻¹ theoretical / ~112 mAh g⁻¹ practical capacity is measured in ~2.3–3.9 V, not 1.5–4.5 V [[paper:P2225]]. If the intended target is the 1.5–4.5 V / 0.1 C data point, the grounded value is **178.3 mAh g⁻¹** for Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃ [[paper:P2289]].",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 1293,
+      "prompt_tokens": 6975,
+      "total_tokens": 8268,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 349,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 6975
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen4-max",
+    "system_fingerprint": null,
+    "id": "chatcmpl-643e31a4-599c-94dc-81af-0d2571c32638"
+  }
+}

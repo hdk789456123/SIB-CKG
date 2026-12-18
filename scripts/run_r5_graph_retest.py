@@ -1,4 +1,5 @@
 """Execute the explicitly authorized same-ten-dev-item graph retest once, never full R5."""
+import argparse
 import hashlib
 import json
 import os
@@ -21,6 +22,15 @@ def sha(path):
 
 
 def main():
+    global OUT
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--out-dir', type=Path, default=OUT)
+    parser.add_argument('--graph-protocol', type=Path, default=BASE / 'protocols/common.json')
+    parser.add_argument('--neo4j-uri', default='bolt://127.0.0.1:7687')
+    parser.add_argument('--review-entry', default='AI-R5-004')
+    args = parser.parse_args()
+    OUT = args.out_dir.resolve()
+    args.graph_protocol = args.graph_protocol.resolve()
     assert OUT.is_dir() and not (OUT / 'run').exists(), 'authorized graph retest must not be repeated'
     source = BASE / 'cost_pilot_10/benchmark.jsonl'
     items = [json.loads(line) for line in source.read_text().splitlines()]
@@ -44,7 +54,7 @@ def main():
         'question_changes': 0, 'rubric_changes': 0, 'full_run_authorized': False,
         'query_rewrite': {'max_tokens': 256, 'disable_thinking': True},
         'graph_lookup': {'template': 'source_record_lookup', 'unknown_conditions_match': False, 'gold_imported': 0},
-        'budget_cap_CNY': 139, 'review_entry': 'AI-R5-004',
+        'budget_cap_CNY': 139, 'review_entry': args.review_entry,
         'design_protocol': 'execution_protocol_v3.json',
         'design_protocol_sha256': sha(BASE / 'execution_protocol_v3.json'),
         'planner': {'max_tokens': 1500, 'disable_thinking': True, 'schema': 'PlanSchema', 'max_subtasks': 3},
@@ -53,6 +63,8 @@ def main():
         'text2cypher': {'client_lifetime': 'one request, same loop for open and close', 'timeout': 120, 'max_tokens': 4096, 'sdk_max_retries': 0},
         'quality_reporting': 'mechanism qualitative only; no mechanism rate or inclusion in total quality rates',
         'no_additional_retest_or_full_run': True,
+        'bound_graph_protocol': str(args.graph_protocol),
+        'bound_graph_protocol_sha256': sha(args.graph_protocol),
     }
     (OUT / 'protocol.json').write_text(json.dumps(protocol, ensure_ascii=False, indent=2) + chr(10))
     from langchain_core.callbacks import BaseCallbackHandler
@@ -79,10 +91,10 @@ def main():
     chat_models.init_chat_model = bounded_model
     auth = dict(line.split('=', 1) for line in (ROOT / 'outputs/audit/20261215-neo4j-live/local-auth.env').read_text().splitlines())
     user, password = auth['NEO4J_AUTH'].split('/', 1)
-    os.environ.update(NEO4J_USER=user, NEO4J_PASSWORD=password, NEO4J_URI='bolt://127.0.0.1:7687')
+    os.environ.update(NEO4J_USER=user, NEO4J_PASSWORD=password, NEO4J_URI=args.neo4j_uri)
     print('retest_selected=' + ','.join(r['id'] for r in items), flush=True)
     print('planner_max_tokens=1500; judge_max_tokens=1200; rewrite_max_tokens=256; thinking=false; full_run_authorized=false', flush=True)
-    return run_workflow(['--protocol', str(BASE / 'protocols/common.json'), '--recipe', 's4',
+    return run_workflow(['--protocol', str(args.graph_protocol), '--recipe', 's4',
         '--out-dir', str(OUT / 'run'), '--benchmark', str(benchmark), '--benchmark-review', str(signoff),
         '--split', 'dev', '--qualitative-mechanism', '--run-with-model-calls'])
 

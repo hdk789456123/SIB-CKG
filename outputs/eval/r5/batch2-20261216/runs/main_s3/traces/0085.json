@@ -1,0 +1,308 @@
+{
+  "question_sha256": "49a632c819fc582e15b137bed0e266862cbb0ba954423612b3853c31e4465ba6",
+  "status": "completed",
+  "raw_answer_not_yet_scored": "## Verdict: no retrieved record reports 135.9 mAh/g\n\nNone of the supplied evidence contains a specific capacity of **135.9 mAh/g** for NFML (or any material) under the stated conditions (0.1C, 2–4 V, cycle 1, 25 °C). The value cannot be attributed to a publication on the current evidence.\n\n## Closest matching record (same conditions, different value)\n\n**Publication:** *Charge Tuning and Anchor Effect Achieving Stable High‐Voltage Layered Metal Oxides for Sodium‐Ion Battery* — DOI 10.1002/anie.202500715 [[paper:P0388]]\n\n- **Cathode family / material:** O3-type layered Na–Ni–Fe–Mn oxide (NFM, NaNi₁/₃Fe₁/₃Mn₁/₃O₂ basis) with La substitution → **NFML**.\n- **Matching measurement:** specific capacity **142.6 mAh/g**, at 15 mA/g (0.1C), **2.0–4.0 V, cycle 1** — i.e., identical rate/window/cycle number to the query, but a different magnitude.\n  - Quote: \"NFML demonstrates a slightly higher discharge capacity of 142.6 mAh/g\"\n  - Trace: paper_id=P0388; source_line_number=4603; measurement_id=`Measurement:source:8afd6258…839e`; evidence_id=`Evidence:P0388:81e96879a56cd5fe`; grounding_status=pass [[paper:P0388]]\n- Other NFML values in the same paper (for context, **not** 2–4 V/cycle 1): 173.4 mAh/g at 0.1C, 2.0–4.2 V (row 4614); 128.01 mAh/g at 3C (row 4615); 111.9 mAh/g after 500 cycles at 1C, 2.0–4.2 V (row 4613); 23.67 mAh/g in 3.87–4.2 V (row 4612) [[paper:P0388]]. Text confirmation of the 173.4 / 128.01 / 111.9 mAh/g figures appears on p. 6 [[paper:P0388]].\n\n## Other publication that uses the label \"NFML\"\n\n*A synergistic Li/Zr co-doping: An effective lattice modulation strategy for stable O3-type sodium-ion battery cathodes* [[paper:P0209]] — here NFML denotes the **Li-doped** O3 NFM variant (alongside NFMZ, NFMLZ). The retrieved passage (p. 19) reports only high-rate data (e.g., NFML 91.7 mAh/g at 10C; NFMLZ 100.4 mAh/g at 10C) and gives **no 0.1C, 2–4 V, first-cycle value**, so 135.9 mAh/g cannot be confirmed here either [[paper:P0209]].\n\n## Recommendation\n\nTreat 135.9 mAh/g as **unverified**. To resolve it, check the first-cycle charge/discharge curves and rate tables of the two NFML-bearing papers — Fig. 2/Fig. 3 and Tables S7–S8 of [[paper:P0388]], and Fig. 3e plus its supporting tables in [[paper:P0209]] — since \"NFML\" is an ambiguous label across two different doping chemistries (La vs. Li). Note also that the 25 °C condition is not explicitly stated in the retrieved P0388 snippets (which contrast room-temperature tests with 55 °C tests, p. 5) [[paper:P0388]].",
+  "answer_sha256": "2fb8e58423ae63e8ca5f3badb45e06ee01cf8667fd1c1e3ac9b5c1f80fa7b1a0",
+  "cited_papers": [
+    "P0209",
+    "P0388"
+  ],
+  "available_papers": [
+    "P0209",
+    "P0388",
+    "P1157",
+    "P1309",
+    "P1848",
+    "P2074"
+  ],
+  "cited_graph_aggregates": [],
+  "available_graph_aggregates": [],
+  "workflow_traces": [
+    {
+      "name": "planner",
+      "detail": "task_type=fact_qa, focus=NFML layered oxide cathode materials,Specific capacity 135.9 mAh/g,Electrochemical testing conditions 0.1C 2-4V,Source traceability and citation details",
+      "status": "completed"
+    },
+    {
+      "name": "retrieve",
+      "detail": "mode=default, documents=8",
+      "status": "completed"
+    },
+    {
+      "name": "evidence_gate",
+      "detail": "mode=local_grounded, local=sufficient, external=skipped, run_mcp=False",
+      "status": "completed"
+    },
+    {
+      "name": "mcp",
+      "detail": "skipped=policy, focus=NFML layered oxide cathode materials,Specific capacity 135.9 mAh/g,Electrochemical testing conditions 0.1C 2-4V,Source traceability and citation details, evidence_policy_run=False",
+      "status": "completed"
+    },
+    {
+      "name": "answer",
+      "detail": "result_keys=answer,evidence_policy",
+      "status": "completed"
+    },
+    {
+      "name": "verify",
+      "detail": "phase=initial, judge_mode=llm_judge, confidence=1.0",
+      "status": "completed"
+    }
+  ],
+  "elapsed_seconds": 30.57488154200837,
+  "degradations": [],
+  "retrievals": [
+    {
+      "query_sha256": "49a632c819fc582e15b137bed0e266862cbb0ba954423612b3853c31e4465ba6",
+      "documents": [
+        {
+          "chunk_id": "retrieval:65a381820f3ad704e7949192b0dfe63bd32acef97d6c470b3bb6c5976ca760f8",
+          "paper_id": "P0388",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.5982
+        },
+        {
+          "chunk_id": "retrieval:1b8d23911e4d24219ce33e787c001e3e074d447efb944d3b828851255b2d4f39",
+          "paper_id": "P0388",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.5543
+        },
+        {
+          "chunk_id": "retrieval:0faa826fb9227fe9959182dc31526c8ad82c5e59e43f17c4d2b599bf61979d4a",
+          "paper_id": "P0209",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.4665
+        },
+        {
+          "chunk_id": "figure-description-3fc543377634e302c88ac512",
+          "paper_id": "P2074",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.396
+        },
+        {
+          "chunk_id": "retrieval:d4428f63d5e105f43be85370b6a8b2f5c585cd773249e61128a02a858c28d7f1",
+          "paper_id": "P1309",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.3932
+        },
+        {
+          "chunk_id": "retrieval:2e1004162877c6500ad7a32d43d539912805e4005fdfa840e584b9f853955f6c",
+          "paper_id": "P1848",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.2573
+        },
+        {
+          "chunk_id": "figure-description-37d6f5a986d4c486dd44a245",
+          "paper_id": "P1157",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.1735
+        },
+        {
+          "chunk_id": "figure-description-c8e684c5506ea1b970b69d99",
+          "paper_id": "P1157",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.1733
+        }
+      ],
+      "graph_evidence": [
+        "Evidence:P0388:81e96879a56cd5fe",
+        "Evidence:P0388:0ac4dc713dbb0333",
+        "Evidence:P0388:0ac4dc713dbb0333",
+        "Evidence:P0388:0ac4dc713dbb0333",
+        "Evidence:P0388:0ac4dc713dbb0333"
+      ]
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "1385a478f44834b29fa3f33010b18d0ae88e22c4a38ee260a7c606e17eaa10db",
+      "allowed_papers": [
+        "P0209",
+        "P0388",
+        "P1157",
+        "P1309",
+        "P1848",
+        "P2074"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P0388]]",
+          "source_name": "Charge Tuning and Anchor Effect Achieving Stable High‐Voltage Layered Metal Oxides for Sodium‐Ion Battery",
+          "content_sha256": "cc0974276107f1b4cf3fd8e157ec45b38509adaa55cf0604d05a26ae1ab9f7b1"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P0388]]",
+          "source_name": "Charge Tuning and Anchor Effect Achieving Stable High‐Voltage Layered Metal Oxides for Sodium‐Ion Battery",
+          "content_sha256": "7d4d3ba347dda092f270377303ff604353f1e52ec1f063dca8ee83b18b6f30e6"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P0209]]",
+          "source_name": "A synergistic Li/Zr co-doping: An effective lattice modulation strategy for stable O3-type sodium-ion battery cathodes",
+          "content_sha256": "117cb3aa246caf153b89679ca2e613c28eda84ed32ed326a3d4e91467388747a"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P2074]]",
+          "source_name": "Enhanced cycling stability and rate capability of Na0.75Ni0.33Mn0.67O2 cathode material by Zn/F co-doping for sodium-ion batteries",
+          "content_sha256": "7f68afad1aa4bac5903c7a6b9286608637f29eee3d62eeab73bc6bef9633d9b6"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P1309]]",
+          "source_name": "O3- NaNi1/3Fe1/3Mn1/3O2 material with excellent rate capability and cycling stability: A strategy of Ce⁴⁺ doping to facilitate reversible O3-P3-O3 phase transformation and mitigate lattice distortion",
+          "content_sha256": "aa9551c3591e7218944c6f2f7008fc1b4a2e47c1fe252e1219035d0960a4e956"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P1848]]",
+          "source_name": "Synthesis and electrochemical evaluation of Cu- and Cr-substituted P2-Na0.67Fe0.5Mn0.5O2 cathodes for aqueous sodium-ion storage",
+          "content_sha256": "9caa5ba256b29c27b35975b6c2d3e3fa21ded6b85ea72f808c8e991f93ad6b80"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P1157]]",
+          "source_name": "Mg doping enhances the structural stability and Na⁺ transport kinetics of P2-type transition-metal oxide cathode materials",
+          "content_sha256": "90eeecee79b6d0b841cf861a11b5bd4870a1a9e6d8c4fdc289ac577a7468024c"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 8,
+          "publication_marker": "[[paper:P1157]]",
+          "source_name": "Mg doping enhances the structural stability and Na⁺ transport kinetics of P2-type transition-metal oxide cathode materials",
+          "content_sha256": "f02e4cc34ead09f9d3d40c62864ee8eb3850c3988a04bea2a291196170d3fd0c"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P0388]]",
+          "source_name": "Charge Tuning and Anchor Effect Achieving Stable High‐Voltage Layered Metal Oxides for Sodium‐Ion Battery",
+          "content_sha256": "a0ebb53842a7079a41404dd12713ded389c53b90cbb1903507209ab563f5a38b"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P0388]]",
+          "source_name": "Charge Tuning and Anchor Effect Achieving Stable High‐Voltage Layered Metal Oxides for Sodium‐Ion Battery",
+          "content_sha256": "e472345bc742f8bba8f9452ba2c0dbeb06a73ed17d48e6fc4146659f983ca126"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P0388]]",
+          "source_name": "Charge Tuning and Anchor Effect Achieving Stable High‐Voltage Layered Metal Oxides for Sodium‐Ion Battery",
+          "content_sha256": "8e981f0b793fa6aa1e368d97a47ae4dc5ab37e96107774fddc9d3597f4d8a821"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P0388]]",
+          "source_name": "Charge Tuning and Anchor Effect Achieving Stable High‐Voltage Layered Metal Oxides for Sodium‐Ion Battery",
+          "content_sha256": "b1954f8dbc1f48eb2bcfa2f23c69bc3223afeb72130bf73c638dc47a5b087ef9"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P0388]]",
+          "source_name": "Charge Tuning and Anchor Effect Achieving Stable High‐Voltage Layered Metal Oxides for Sodium‐Ion Battery",
+          "content_sha256": "713847cf545dfb0baa192c324d793bba5107b9c63c2866ac89b5efc3c1edfb55"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797430003.325906,
+      "messages_sha256": "7dc849e5cbb45a2409e07b6a82b52a65bf2fcfd76b1fd4432bcd826481bd07d5",
+      "input_tokens": 326,
+      "output_tokens": 199,
+      "total_tokens": 525,
+      "monetary_cost": null,
+      "output_text_chars": 565,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797430005.6004539,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797430021.905282,
+      "messages_sha256": "f2f1f7bc0dedf367b77c247af65be5a3d8dc7773bb33a7ccfa63402a834e3a5d",
+      "input_tokens": 11765,
+      "output_tokens": 1226,
+      "total_tokens": 12991,
+      "monetary_cost": null,
+      "output_text_chars": 2504,
+      "finish_reason": "stop",
+      "reasoning_tokens": 330,
+      "error_chain_types": [],
+      "finished_unix": 1797430032.969771,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797430032.9866052,
+      "messages_sha256": "4b92ea2040090c8d82f1ef6d911f64b0dbab40cfd56d91295f2a73eb86f0862e",
+      "input_tokens": 3687,
+      "output_tokens": 38,
+      "total_tokens": 3725,
+      "monetary_cost": null,
+      "output_text_chars": 92,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797430034.1643462,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 3,
+    "blocked_before_invoke": 0,
+    "returned": 3,
+    "failed_or_pending": 0,
+    "known_usage_n": 3,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 17241,
+    "total_tokens": 17241,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": 17241,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

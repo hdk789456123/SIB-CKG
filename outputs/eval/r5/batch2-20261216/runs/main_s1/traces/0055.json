@@ -1,0 +1,109 @@
+{
+  "question_sha256": "aa64fde712e4c29d2a686e28b83a42b431410400d0c89c581dbb0897d4619f68",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "7f24cfec0013651f1e6b4ce2d3949a2894e4c88ab6b93f76227b1a62cd60d47e",
+      "total_tokens": 1234,
+      "status": "returned",
+      "raw_response_not_yet_scored": "I cannot answer this question. The retrieved excerpts contain only paper titles and unrelated figure/table descriptions — none of them report the specific-capacity values for NMMCO (0.2C, 1.5–4.4 V), NNFM-CaSn (0.1C, 2–4.2 V, after 1 cycle), or PNHEOF (0.1C, 2–4.5 V, 25 °C). Without those measured capacities, no ranking can be supported."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "aa64fde712e4c29d2a686e28b83a42b431410400d0c89c581dbb0897d4619f68",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:ac08c7632633ef5551310148360b400ea5c1c12b1c19f6d19fe97a578948ee0f",
+          "paper_id": "P0221",
+          "page": 1,
+          "text_sha256": "2058f5a6ef78584891d6fd3b1b17e634c17e616062c4ae2925eeef18df3fdcc7",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:07fff91b5a94ce17ff3833b931e31a266e7e4acb0438521ffc34edc9a260e17a",
+          "paper_id": "P0114",
+          "page": 1,
+          "text_sha256": "98c640b8af138cf7ef111f44d517a2c8c964041a2f4e7c1a6371d774987902da",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:9eae745f2f34352c1ee217231d8866d3d832009aedfa88362994a0d4abdd4d7c",
+          "paper_id": "P0131",
+          "page": 1,
+          "text_sha256": "0a39debb94a493a1c17d08d9ed78044c36490e5861732d3dc88101502de281ce",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:e53c5b1a7681864cce28240dd47d4f5646f963ae66b17103a61efcbf6e21591f",
+          "paper_id": "P087",
+          "page": 7,
+          "text_sha256": "33517266b06f97c2af8ea7540070af36ef5e52b6cf4e557eec76593ac0693023",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:f4aed7fccf8f9c82a2530c0156b785b69d848fa79144bb569dc4a205a6f98f6d",
+          "paper_id": "P0856",
+          "page": 10,
+          "text_sha256": "f2f21e9ae7cae1b5eeac0be10532f22df8c99579c182943b9b07a58c8bcf405c",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:f687f8a60110f1e2386f926a9dcbf3557fc23ce39be999e8af16abd162b51e81",
+          "paper_id": "P0898",
+          "page": 14,
+          "text_sha256": "ae459f8455c783e6a84ae9a61c8b66a709104b725844c221103c0b25ecc97986",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "b5f56fc00255416e6e8ac9f1f9a5ff3aeb5b7905ba62460159bd09e14b3790f9",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 1234,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "I cannot answer this question. The retrieved excerpts contain only paper titles and unrelated figure/table descriptions — none of them report the specific-capacity values for NMMCO (0.2C, 1.5–4.4 V), NNFM-CaSn (0.1C, 2–4.2 V, after 1 cycle), or PNHEOF (0.1C, 2–4.5 V, 25 °C). Without those measured capacities, no ranking can be supported.",
+  "cited_papers": [],
+  "elapsed_seconds": 5.105390124954283,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414637.182993,
+      "messages_sha256": "d4eb69e81ab1bd344b189fd0af2db34778e8fdf1c07795014960ccddb71ad81d",
+      "input_tokens": 1082,
+      "output_tokens": 152,
+      "total_tokens": 1234,
+      "monetary_cost": null,
+      "output_text_chars": 339,
+      "finish_reason": "stop",
+      "reasoning_tokens": 43,
+      "error_chain_types": [],
+      "finished_unix": 1797414639.9875488,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 1234,
+    "total_tokens": 1234,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

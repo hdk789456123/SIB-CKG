@@ -1,0 +1,286 @@
+{
+  "question_sha256": "77b9a31c9588833e9c5b378fb7b577e8d703cbd1aaec5f007908aa0197d711ef",
+  "status": "completed",
+  "raw_answer_not_yet_scored": "## Answer\n\n**Publication:** *Structural and Electrochemical Sodium (De)intercalation Properties of Carbon‐Coated NASICON‐Na₃₊ᵧV₂₋ᵧMnᵧ(PO₄)₃ Cathodes for Na‐Ion Batteries* (paper_id **P058**, DOI: 10.1002/aesr.202200081) [[paper:P058]]\n\n## Material and reported metrics\n\n| Item | Value |\n|---|---|\n| Cathode family | NASICON-type polyanionic phosphate, carbon-coated |\n| Composition | γ = 0.75 → **Na₃.₇₅V₁.₂₅Mn₀.₇₅(PO₄)₃** |\n| Capacity retention | **90.0 %** |\n| Voltage window | **2.75–3.8 V** |\n| Cycle number | **100** |\n\n## Supporting evidence\n\n- Verbatim source quote: *\"γ=0.75 retained 90% of its initial capacity after 100 cycles\"* [[paper:P058]]\n- Evidence trace (SIB-CKG source-measurement record):\n  - `evidence_id = Evidence:P058:ffd275fb6c3edb88`; `chunk_id = ffd275fb6c3edb88`\n  - `measurement_id = Measurement:source:3fd75bd0…e3ad`; `sample_key = f2b6244f94d05af62d947255`\n  - `source_line_number = 4976`; conditions recorded as `voltage_low_V = 2.75`, `voltage_high_V = 3.8`, `cycle_number = 100`\n  - `graph_version = v2.2-source-measurements-20261213`; `grounding_status = pass`; `claim_support = not_assessed`\n- No page/figure identifier is supplied for this record; the citation rests on the extracted text quote plus the measurement provenance above (not on figure reading).\n\n## Why other retrieved items do not match\n\nThe other retrieved hits report different chemistries and/or test conditions and therefore cannot support this claim: Mg-doped P2 layered oxides (NLNMMO series, 1C/5C over 200 cycles) [[paper:P1157]]; T-NMO with 88.01 % retention and 90.8 % in a 2.0–3.8 V window [[paper:P2004]]; Ti/Mg co-doped O3 with 88.4 % after 100 cycles at 1C in 2.0–4.0 V [[paper:P1922]]; NFM with 84 % after 200 cycles in 2.0–4.3 V [[paper:P0793]]; a P2 review value of 89.7 % at 100 mA g⁻¹ [[paper:P1360]]; Prussian-blue-analogue cycling [[paper:P097]]; and an aqueous InHCF electrolyte study [[paper:P2234]]. None combines γ = 0.75, 2.75–3.8 V, and 100 cycles.",
+  "answer_sha256": "d50cf9086b7839b526b0decca7a7543c5b5d15fdf4f1ce4619d7d371c1a56ae9",
+  "cited_papers": [
+    "P058",
+    "P0793",
+    "P097",
+    "P1157",
+    "P1360",
+    "P1922",
+    "P2004",
+    "P2234"
+  ],
+  "available_papers": [
+    "P058",
+    "P0793",
+    "P097",
+    "P1157",
+    "P1360",
+    "P1922",
+    "P2004",
+    "P2234"
+  ],
+  "cited_graph_aggregates": [],
+  "available_graph_aggregates": [],
+  "workflow_traces": [
+    {
+      "name": "planner",
+      "detail": "task_type=fact_qa, focus=capacity retention data,gamma parameter composition,voltage window 2.75-3.8V,publication metadata and figure references",
+      "status": "completed"
+    },
+    {
+      "name": "retrieve",
+      "detail": "mode=default, documents=8",
+      "status": "completed"
+    },
+    {
+      "name": "evidence_gate",
+      "detail": "mode=local_grounded, local=sufficient, external=skipped, run_mcp=False",
+      "status": "completed"
+    },
+    {
+      "name": "mcp",
+      "detail": "skipped=policy, focus=capacity retention data,gamma parameter composition,voltage window 2.75-3.8V,publication metadata and figure references, evidence_policy_run=False",
+      "status": "completed"
+    },
+    {
+      "name": "answer",
+      "detail": "result_keys=answer,evidence_policy",
+      "status": "completed"
+    },
+    {
+      "name": "verify",
+      "detail": "phase=initial, judge_mode=llm_judge, confidence=0.0",
+      "status": "completed"
+    }
+  ],
+  "elapsed_seconds": 21.72143966704607,
+  "degradations": [],
+  "retrievals": [
+    {
+      "query_sha256": "77b9a31c9588833e9c5b378fb7b577e8d703cbd1aaec5f007908aa0197d711ef",
+      "documents": [
+        {
+          "chunk_id": "figure-description-c8e684c5506ea1b970b69d99",
+          "paper_id": "P1157",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": null
+        },
+        {
+          "chunk_id": "figure-description-6523f3e8d38def6046fc08c5",
+          "paper_id": "P2234",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": null
+        },
+        {
+          "chunk_id": "figure-description-37d6f5a986d4c486dd44a245",
+          "paper_id": "P1157",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": null
+        },
+        {
+          "chunk_id": "retrieval:cc0d5d6f419d7bebdf0d4e625b9cd2c3bc7208b95d0c422b97d4be024c3cee2d",
+          "paper_id": "P2004",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": null
+        },
+        {
+          "chunk_id": "figure-description-8ba914a291d620bc4952de2e",
+          "paper_id": "P097",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": null
+        },
+        {
+          "chunk_id": "retrieval:56e13a4247b76330135622b44431b1b58550121f6189dfeec688bc560a3defd9",
+          "paper_id": "P1922",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": null
+        },
+        {
+          "chunk_id": "retrieval:43b675b90b68f606806c0a302b8169e330a284a565dede95404c6db261449d23",
+          "paper_id": "P0793",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": null
+        },
+        {
+          "chunk_id": "retrieval:87c2a0f62c9d33652f3533e82f7a63a1bdac1fadcc23bac4d52dccc463394c3b",
+          "paper_id": "P1360",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": null
+        }
+      ],
+      "graph_evidence": [
+        "Evidence:P058:ffd275fb6c3edb88"
+      ]
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "84e96965b9632f57a002103ad2a4ee0cf98900d8c1b0fe8f8353600aea490acd",
+      "allowed_papers": [
+        "P058",
+        "P0793",
+        "P097",
+        "P1157",
+        "P1360",
+        "P1922",
+        "P2004",
+        "P2234"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P1157]]",
+          "source_name": "Mg doping enhances the structural stability and Na⁺ transport kinetics of P2-type transition-metal oxide cathode materials",
+          "content_sha256": "f02e4cc34ead09f9d3d40c62864ee8eb3850c3988a04bea2a291196170d3fd0c"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P2234]]",
+          "source_name": "High voltage and superior cyclability of indium hexacyanoferrate cathodes for aqueous Na-ion batteries enabled by superconcentrated NaClO4 electrolytes",
+          "content_sha256": "bc3e1e5f95f05156eab92a0e95fe41a791f031447cda698ac7e5d2453a6c3fc9"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P1157]]",
+          "source_name": "Mg doping enhances the structural stability and Na⁺ transport kinetics of P2-type transition-metal oxide cathode materials",
+          "content_sha256": "90eeecee79b6d0b841cf861a11b5bd4870a1a9e6d8c4fdc289ac577a7468024c"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P2004]]",
+          "source_name": "Unraveling the influence of Mn-O coordination environment on the dissolution behavior of the oxide cathodes",
+          "content_sha256": "5a2b715c5716f427c11ad58e9965b1710ba687f332032d36b20d9cc4a5c203a6"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P097]]",
+          "source_name": "In operando Synchrotron XRD/XAS Investigation of Sodium Insertion into the Prussian Blue Analogue Cathode Material Na1.32Mn[Fe(CN)6]0.83Â·z H2O",
+          "content_sha256": "5a34ace553d503f5d31ca36c59863e33c86e6f86e38fece623af5004e82a7958"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P1922]]",
+          "source_name": "Trace Ti/Mg co-doped O3-type layered oxide cathodes with enhanced kinetics and stability for sodium-ion batteries",
+          "content_sha256": "d48b54ae41c2c883b76f35dbe6bddb1ed55b153f5ddf90939baadb1f24321fcd"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P0793]]",
+          "source_name": "Facilitating the high voltage stability of NFM via Transition Metal",
+          "content_sha256": "70555220c548ccca032d482fae78393a19a4c8e17ed2ede270f094f156d88896"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 8,
+          "publication_marker": "[[paper:P1360]]",
+          "source_name": "P2‐type NaxTmO2 oxides as cathodes for non‐aqueous sodium‐ion batteries—Structural evolution and commercial prospects",
+          "content_sha256": "0a7d4a5a086a0d6089f90de5695de1acd302fb9f931f54a19be434c848821f2e"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P058]]",
+          "source_name": "Structural and Electrochemical Sodium (De)intercalation Properties of Carbon‐Coated NASICON‐Na3+yV2−yMny(PO4)3 Cathodes for Na‐Ion Batteries",
+          "content_sha256": "e3785cef3f6c932e0e2ce716b1faf12b9e4849335ed20c374431de44eb8fff03"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797512637.9367151,
+      "messages_sha256": "15dfd84f4f46e4fa3fc831e7742b7f9dbd8f6021ad1ce915ee7a03ab8b5b17d8",
+      "input_tokens": 319,
+      "output_tokens": 201,
+      "total_tokens": 520,
+      "monetary_cost": null,
+      "output_text_chars": 628,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797512640.32619,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797512648.991552,
+      "messages_sha256": "c7f45097d647ab989618d881191e0ebfd8ce16f9fcd7c36c518d0763eb901fab",
+      "input_tokens": 7723,
+      "output_tokens": 968,
+      "total_tokens": 8691,
+      "monetary_cost": null,
+      "output_text_chars": 1975,
+      "finish_reason": "stop",
+      "reasoning_tokens": 201,
+      "error_chain_types": [],
+      "finished_unix": 1797512658.856731,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797512658.869417,
+      "messages_sha256": "372473af431a427d57ef97461816214b99f7100315d0b06c85831a3137c891a3",
+      "input_tokens": 4156,
+      "output_tokens": 46,
+      "total_tokens": 4202,
+      "monetary_cost": null,
+      "output_text_chars": 113,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797512659.642192,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 3,
+    "blocked_before_invoke": 0,
+    "returned": 3,
+    "failed_or_pending": 0,
+    "known_usage_n": 3,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 13413,
+    "total_tokens": 13413,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": 13413,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

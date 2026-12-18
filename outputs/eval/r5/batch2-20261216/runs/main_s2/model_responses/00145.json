@@ -1,0 +1,35 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: not verifiable in the retrieved corpus\n\n**No parsed passage reports a specific capacity for \"Na₀.₄₄TlO₂\" (thallium analogue) at 0.1 C in a 1.5–4.5 V window.** No retrieved evidence chunk contains that formula, and no external evidence was supplied. The value therefore cannot be stated as a grounded fact.\n\n### Closest matching record (partial match only)\n\n| Item | Value from corpus |\n|---|---|\n| Cathode family | Tunnel-type Na₀.₄₄MnO₂-derived layered/tunnel oxide (Na₀.₄₄MnO₂ structural family) |\n| Material | Na₀.₄₄[Mn₀.₄₄Ti₀.₅₆]O₂ |\n| Specific capacity | **110 mAh g⁻¹ @ 0.1 C** |\n| Average voltage / window | ~2.6 V, **1.5–3.8 V** (not 1.5–4.5 V) |\n| Energy density | 286 Wh kg⁻¹ |\n| Evidence trace | Comparison table, p. 7, citing ref. [41] therein [[paper:P2105]] |\n\nThis is the only 0.1 C entry in the retrieved set for a Na₀.₄₄-based tunnel oxide, but **both the composition (Mn/Ti, not Tl) and the upper cut-off (3.8 V, not 4.5 V) differ from the question**, so it should not be presented as the requested value.\n\n### Other Na₀.₄₄-family hits (background, non-matching conditions)\n- Na₀.₄₄MnO₂ and Na₀.₄₄Mn₀.₉₅Cu₀.₀₅O₂ appear only in **aqueous (1 M Na₂SO₄) full-cell** tables at 1–10 C (e.g., ~45 mAh g⁻¹ at 5 C for Na₀.₄₄MnO₂; 33.1 mAh g⁻¹ at 5 C for the Cu-substituted phase), p. 13 [[paper:P1867]] — different rate, cell configuration and voltage range.\n- Remaining retrieved chunks cover O3/P2 layered oxides, polyanionic phosphates and CEI tables, none containing a Tl-bearing Na₀.₄₄ phase [[paper:P0636]] [[paper:P0477]] [[paper:P1729]] [[paper:P1782]] [[paper:P2262]] [[paper:P2008]].\n\n### Recommended next step\nConfirm whether \"Tl\" is intended as thallium or is an OCR/typo for **Ti** (Na₀.₄₄[Mn,Ti]O₂) or **Mn** (Na₀.₄₄MnO₂). If the intended material is Na₀.₄₄MnO₂ tested at 0.1 C over 1.5–4.5 V, a targeted re-retrieval on that exact formula plus the voltage string is needed; the current corpus does not contain the supporting measurement.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 1109,
+      "prompt_tokens": 6659,
+      "total_tokens": 7768,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 381,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 6659
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen4-max",
+    "system_fingerprint": null,
+    "id": "chatcmpl-05718049-b94e-913d-b11e-8a993fd3db23"
+  }
+}

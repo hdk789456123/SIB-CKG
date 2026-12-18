@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: No supporting evidence — the value cannot be reported\n\n**Cathode family queried:** Prussian blue analogue (PBA), hexacyanometallate `Na2OsFe(CN)6`.\n\n**Finding:** The parsed corpus contains **no record of an osmium-based Prussian blue analogue**, and therefore no specific capacity at 0.1 C in a 1.5–4.5 V window for `Na2OsFe(CN)6`. The formula appears to be unsupported by (and chemically atypical for) the retrieved literature; no numeric answer should be attributed to it.\n\n### Evidence check\n\n| Check | Result | Trace |\n|---|---|---|\n| Os-containing PBA in PBA performance tables | Absent. Tables list only Mn-, Fe-, Co-hexacyanoferrates (e.g. R‑Na₁.₈₉Mn[Fe(CN)₆]₀.₉₇, 150 mAh g⁻¹ at 15 mA g⁻¹; Na₀.₆₁Fe[Fe(CN)₆]₀.₉₄·2.79H₂O, 170 mAh g⁻¹ at 25 mA g⁻¹) | [[paper:P087]] p. 7, PBA electrochemical performance tables (evidence [3], [5]) |\n| PBA entry tested at 0.1 C over 1.5–4.5 V | Absent. PBA entries are reported vs. average voltage (~2.6–3.6 V) and at mA g⁻¹ or C-rates, not in a 1.5–4.5 V window | [[paper:P087]] p. 7 (evidence [3], [5]) |\n| 1.5–4.5 V / 0.1 C entries elsewhere in corpus | Present, but for **layered oxides only** — e.g. O3‑NaFe₀.₅Mn₀.₅O₂, 160.4 mAh g⁻¹, 1.5–4.5 V, 0.1 C (46.7% retention over 50 cycles at 1 C) | [[paper:P1014]] p. 27, layered Mn-based oxide summary table (evidence [1]) |\n\n### Interpretation\n- The 1.5–4.5 V, 0.1 C condition in this corpus is characteristic of **O3/P2 layered oxide** testing protocols [[paper:P1014]], not of Prussian blue analogues, which are typically cycled ~2.0–4.0/4.2 V and reported by specific current [[paper:P087]].\n- The layered-oxide figure above is offered **only as protocol context**; it is not a capacity for `Na2OsFe(CN)6` and must not be transferred to that formula.\n\n### Recommended next step\nVerify the intended formula. If a Fe- or Mn-based PBA was meant (e.g. Na₂Fe[Fe(CN)₆] / Na₂Mn[Fe(CN)₆]), the corpus can supply grounded capacities and rate data from the PBA tables [[paper:P087]]; if an Os substitution is genuinely intended, no primary source in the current corpus supports it.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

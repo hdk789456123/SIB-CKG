@@ -1,0 +1,35 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer\n\n**Absolute difference ≈ 31.1 mAh g⁻¹** (126.9 − 95.8).\n\n### Material context\n- **Cathode family:** Prussian blue analogue (PBA) — sodium iron hexacyanoferrate (FeHCF).\n- **Material:** C‑FeHCF, FeHCF with high Fe^LS(C) electrochemical activity, made by citric‑acid‑assisted solvothermal synthesis; H‑FeHCF is the comparison sample [[paper:P099]].\n\n### Side-by-side comparison (first cycle / initial discharge capacity)\n\n| Condition | Reported specific capacity | Source trace |\n|---|---|---|\n| 0.1 C, first cycle (2–4 V window per query) | **126.9 mAh g⁻¹** | p. 5 text: \"the initial discharge capacity of C‑FeHCF was 126.9 mAh g⁻¹ at 0.1 C\", with plateaus at 3.31 V (Fe^LS(C)) and 2.83 V (Fe^HS(N)) [[paper:P099]] |\n| 10 C, first cycle (initial discharge of long-term cycling test) | **95.8 mAh g⁻¹** | p. 7 text, Figure 4F / Figure S6: \"the initial discharge capacity of the C‑FeHCF cathode is 95.8 mAh g⁻¹ at 10 C\" [[paper:P099]] |\n\n**Computation:** |126.9 − 95.8| = **31.1 mAh g⁻¹** (the 0.1 C first-cycle value is the larger of the two).\n\n### Caveats on measurement identity (no causal inference)\n- These are two **separate experiments** reported in different panels: a low-rate cycling test (0.1 C) and a high-rate long-term cycling test (10 C, Figure 4F/S6). The difference is a descriptive comparison of reported values, not an attributed rate-induced loss.\n- Do **not** substitute the rate-capability value: Figure 4A reports **110.2 mAh g⁻¹ at 10 C** within a stepwise rate test (0.1→50 C) [[paper:P099]], which is not a first-cycle-at-10C measurement. Using it would give a different gap (16.7 mAh g⁻¹) and would not match the query's \"after 1 cycle\" condition.\n- The retrieved text for the 0.1 C measurement does not explicitly restate the **2–4 V** window; the window is taken from the query's specification. The 126.9 mAh g⁻¹ figure is the paper's stated initial (1st-cycle) discharge capacity at 0.1 C.\n- Related first-cycle/retention values for context only: C‑FeHCF 114.0 mAh g⁻¹ at the 100th cycle at 0.1 C (CE 99.78%); 83.6 mAh g⁻¹ after 1000 cycles at 10 C (87.3% retention) [[paper:P099]].",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 1128,
+      "prompt_tokens": 5158,
+      "total_tokens": 6286,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 397,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 5158
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen4-max",
+    "system_fingerprint": null,
+    "id": "chatcmpl-ccb5fe8a-3c62-91bf-803e-bb86601094bc"
+  }
+}

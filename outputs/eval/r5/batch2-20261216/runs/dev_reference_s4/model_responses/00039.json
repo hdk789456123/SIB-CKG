@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: No supporting value found in the retrieved corpus\n\n**The specific capacity of Na₂PtMn(CN)₆ at 0.1 C (1.5–4.5 V) cannot be reported from the available evidence.** None of the eight retrieved passages contains a Pt-bearing hexacyanometalate (Prussian blue analogue, PBA), and no passage reports any electrochemical data for that formula. Reporting a number here would be unsupported.\n\n### Why the query does not match the retrieved evidence\n\n| Aspect of query | What the corpus actually contains |\n|---|---|\n| Family: PBA / hexacyanometalate Na₂M′M″(CN)₆ | The only PBA source retrieved is a review table listing Na–Mn–Fe(CN)₆, Na–Mn–Mn(CN)₆ and Na–Co–Fe(CN)₆ compositions — **no Pt-containing analogue** [[paper:P087]] (p. 7, PBA performance table) |\n| Window 1.5–4.5 V at 0.1 C | This window/rate combination appears only for **layered oxide** cathodes in the retrieved set, not PBAs (PBAs are typically cycled ~2.0–4.0/4.2 V) |\n\n### Closest grounded data points (context only — not the queried material)\n\n- **PBA family (Na–Mn hexacyanoferrates/manganates):** Na₁.₉₆Mn[Mn(CN)₆]₀.₉₉·2H₂O — 209 mAh g⁻¹ at 40 mA g⁻¹, 156 mAh g⁻¹ at 5 C, 75 % retention after 100 cycles at 2 C; R-Na₁.₈₉Mn[Fe(CN)₆]₀.₉₇ — 150 mAh g⁻¹ at 15 mA g⁻¹, 3.5 V plateau [[paper:P087]] (p. 7 table). Rates here are given in mA g⁻¹/C, not the queried 0.1 C at 1.5–4.5 V.\n- **Layered oxide, exact 0.1 C / 1.5–4.5 V condition:** O3-NaFe₀.₅Mn₀.₅O₂ — 160.4 mAh g⁻¹ at 0.1 C, 46.7 % retention after 50 cycles at 1 C [[paper:P1014]] (p. 27, summary table).\n- **Layered oxide rate series over 1.5–4.5 V:** P2-Na₀.₆₇Ni₀.₁₁Cu₀.₂₂Mn₀.₆₇O₂ — 157.8 mAh g⁻¹ at 0.1 C [[paper:P1064]] (p. 3, Fig. 2f); 0.5 %PMAA-AN@NLNM — 182.4 mAh g⁻¹ at 0.1 C [[paper:P1192]] (p. 5, Fig. 4b).\n\n### Evidence trace / likely cause\n\n- Retrieval returned Mn-based layered oxides and one PBA review; the query's Pt-substituted PBA is absent from all passages, tables and figure text supplied.\n- Two plausible explanations to check before re-querying: (i) **formula mis-parse** — \"Pt\" may be an OCR/parsing artifact (e.g., for a Na₂Mn[Mn(CN)₆]-type or Na₂Mn[Fe(CN)₆]-type entry), since Pt is not a conventional PBA N-coordinated metal in this corpus; (ii) **condition mismatch** — 1.5–4.5 V at 0.1 C is a layered-oxide protocol, suggesting the capacity value may have been cross-linked from an oxide record.\n\n**Recommended next step:** re-run retrieval on the exact string \"Na2PtMn(CN)6\" plus PBA-family terms (\"hexacyanoplatinate\", \"Pt(CN)6\", \"Prussian blue analogue\") and confirm the intended formula and voltage window; if the target is a Mn-based PBA, the review table in [[paper:P087]] is the appropriate anchor.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

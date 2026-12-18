@@ -1,0 +1,320 @@
+{
+  "question_sha256": "77b9a31c9588833e9c5b378fb7b577e8d703cbd1aaec5f007908aa0197d711ef",
+  "status": "completed",
+  "raw_answer_not_yet_scored": "## Bottom line\n\n**No retrieved passage reports the exact claim** (90 % retention, γ = 0.75, 2.75–3.8 V, 100 cycles). None of the supplied text, figure, or graph evidence contains both the γ = 0.75 composition label and the 2.75–3.8 V window, so I cannot attribute this figure to a specific publication on the current evidence.\n\n## What the evidence actually contains (near-matches, all layered-oxide cathodes)\n\n| Publication | Reported retention | Conditions stated | Why it does not match |\n|---|---|---|---|\n| *Unraveling the influence of Mn–O coordination environment on the dissolution behavior of the oxide cathodes* [[paper:P2004]] | T-NMO **88.01 %**; **90.8 %** in the 2.0–3.8 V window; comparison sample 34.35 % after 100 cycles vs. 55.6 % (2.0–3.8 V) | p. 3 text; 100 cycles; **2.0–3.8 V** | Voltage window is 2.0–3.8 V, not 2.75–3.8 V; no γ = 0.75 label; values are 88.01/90.8 %, not 90 % |\n| *P2-type NaₓTmO₂ oxides as cathodes … Structural evolution and commercial prospects* [[paper:P1360]] | **89.7 %** at 100 mA g⁻¹ | p. 21; upper cut-off discussed near 4.5 V | Closest to \"≈90 %\", and this review is the one source that surveys P2 Naₓ(γ)TmO₂ compositions — but the snippet gives neither γ = 0.75 nor 2.75–3.8 V / 100 cycles |\n| *Trace Ti/Mg co-doped O3-type layered oxide cathodes* [[paper:P1922]] | **88.4 %** after 100 cycles at 1C | p. 2; **2.0–4.0 V** | O3 family, different window and value |\n| *0.71 % Lattice-Mismatched Intergrowth Achieves 2000-Cycle* [[paper:P0102]] | 100 % after 100 cycles at 0.5C; ~98.5 % after 100 cycles at 0.5C (2–4.2 V) | graph evidence rows 5–6 (paper_id P0102, DOI 10.1002/aenm.71237) | Values and window differ |\n\nOther retrieved items are off-target: Mg-doped P2 NLNMMO cycling figures (Fig. 3#3/#8) give only figure-read capacities over 200 cycles with no 90 %/100-cycle/2.75–3.8 V statement [[paper:P1157]]; the remaining sources are Prussian-blue/aqueous systems [[paper:P097]], [[paper:P2234]] or NASICON phosphates [[paper:P0103]].\n\n## Assessment\n\n- The γ notation (Na content in P2-Na_γTmO₂) plus a narrow **2.75–3.8 V** window is characteristic of P2-type NaₓTmO₂ cycling studies, so the review [[paper:P1360]] is the most plausible locus in this corpus — but this is an inference, **not** a verified attribution.\n- To confirm, the full text of [[paper:P1360]] (composition/cycling summary tables around pp. 20–22) or the primary P2 Na₀.₇₅ study it cites would need to be retrieved and checked for the literal string \"2.75–3.8 V\" together with \"100 cycles\" and \"90 %\".\n\n**Answer status: unverified — no publication in the retrieved evidence can be cited as reporting this specific data point.**",
+  "answer_sha256": "211a6ddced9b6ef2dca205b128493b5a83e42469db2bf1f648803c2862a9fdaf",
+  "cited_papers": [
+    "P0102",
+    "P0103",
+    "P097",
+    "P1157",
+    "P1360",
+    "P1922",
+    "P2004",
+    "P2234"
+  ],
+  "available_papers": [
+    "P0102",
+    "P0103",
+    "P0793",
+    "P097",
+    "P1157",
+    "P1360",
+    "P1922",
+    "P2004",
+    "P2234"
+  ],
+  "cited_graph_aggregates": [],
+  "available_graph_aggregates": [],
+  "workflow_traces": [
+    {
+      "name": "planner",
+      "detail": "task_type=fact_qa, focus=capacity retention data tables,cycling performance figures,gamma=0.75 composition details,source traceability metadata",
+      "status": "completed"
+    },
+    {
+      "name": "retrieve",
+      "detail": "mode=default, documents=8",
+      "status": "completed"
+    },
+    {
+      "name": "evidence_gate",
+      "detail": "mode=local_grounded, local=sufficient, external=skipped, run_mcp=False",
+      "status": "completed"
+    },
+    {
+      "name": "mcp",
+      "detail": "skipped=policy, focus=capacity retention data tables,cycling performance figures,gamma=0.75 composition details,source traceability metadata, evidence_policy_run=False",
+      "status": "completed"
+    },
+    {
+      "name": "answer",
+      "detail": "result_keys=answer,evidence_policy",
+      "status": "completed"
+    },
+    {
+      "name": "verify",
+      "detail": "phase=initial, judge_mode=llm_judge, confidence=1.0",
+      "status": "completed"
+    }
+  ],
+  "elapsed_seconds": 41.76144562510308,
+  "degradations": [],
+  "retrievals": [
+    {
+      "query_sha256": "77b9a31c9588833e9c5b378fb7b577e8d703cbd1aaec5f007908aa0197d711ef",
+      "documents": [
+        {
+          "chunk_id": "retrieval:cc0d5d6f419d7bebdf0d4e625b9cd2c3bc7208b95d0c422b97d4be024c3cee2d",
+          "paper_id": "P2004",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.9491
+        },
+        {
+          "chunk_id": "retrieval:43b675b90b68f606806c0a302b8169e330a284a565dede95404c6db261449d23",
+          "paper_id": "P0793",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.5133
+        },
+        {
+          "chunk_id": "retrieval:56e13a4247b76330135622b44431b1b58550121f6189dfeec688bc560a3defd9",
+          "paper_id": "P1922",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.4219
+        },
+        {
+          "chunk_id": "retrieval:87c2a0f62c9d33652f3533e82f7a63a1bdac1fadcc23bac4d52dccc463394c3b",
+          "paper_id": "P1360",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.1303
+        },
+        {
+          "chunk_id": "figure-description-c8e684c5506ea1b970b69d99",
+          "paper_id": "P1157",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.1122
+        },
+        {
+          "chunk_id": "figure-description-37d6f5a986d4c486dd44a245",
+          "paper_id": "P1157",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.1119
+        },
+        {
+          "chunk_id": "figure-description-6523f3e8d38def6046fc08c5",
+          "paper_id": "P2234",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.017
+        },
+        {
+          "chunk_id": "figure-description-8ba914a291d620bc4952de2e",
+          "paper_id": "P097",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0154
+        }
+      ],
+      "graph_evidence": [
+        "Evidence:P0102:retrieval:88b7e36d4a25ebebf5f2a8553d818c9e15278b6c10123277d4392c3a55652c97",
+        "Evidence:P0102:retrieval:2922d55d64cd54b271804e35422bf1a648998af93f7ba89e1d03a3aa54c1f572",
+        "Evidence:P0102:retrieval:cea146ac81333f4099e03b4f5553d7df2b1942ddff7b4ad68941af17950370f1",
+        "Evidence:P0103:retrieval:0f1c3eda3adf9fbd8bdccad67da36cdca6ff21d6357f61b3bdb698e8a033138f",
+        "Evidence:P0103:retrieval:ef8674203dfdf282d718ae64b33cb93bfb5166609e6b8fdbb9a778baae3570bb"
+      ]
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "2fa9c9e5f5dca115c6f423e8a13a01a6d42c04da9a1b08a2e10f34e8d1997823",
+      "allowed_papers": [
+        "P0102",
+        "P0103",
+        "P0793",
+        "P097",
+        "P1157",
+        "P1360",
+        "P1922",
+        "P2004",
+        "P2234"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P2004]]",
+          "source_name": "Unraveling the influence of Mn-O coordination environment on the dissolution behavior of the oxide cathodes",
+          "content_sha256": "5a2b715c5716f427c11ad58e9965b1710ba687f332032d36b20d9cc4a5c203a6"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P0793]]",
+          "source_name": "Facilitating the high voltage stability of NFM via Transition Metal",
+          "content_sha256": "70555220c548ccca032d482fae78393a19a4c8e17ed2ede270f094f156d88896"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P1922]]",
+          "source_name": "Trace Ti/Mg co-doped O3-type layered oxide cathodes with enhanced kinetics and stability for sodium-ion batteries",
+          "content_sha256": "d48b54ae41c2c883b76f35dbe6bddb1ed55b153f5ddf90939baadb1f24321fcd"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P1360]]",
+          "source_name": "P2‐type NaxTmO2 oxides as cathodes for non‐aqueous sodium‐ion batteries—Structural evolution and commercial prospects",
+          "content_sha256": "0a7d4a5a086a0d6089f90de5695de1acd302fb9f931f54a19be434c848821f2e"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P1157]]",
+          "source_name": "Mg doping enhances the structural stability and Na⁺ transport kinetics of P2-type transition-metal oxide cathode materials",
+          "content_sha256": "f02e4cc34ead09f9d3d40c62864ee8eb3850c3988a04bea2a291196170d3fd0c"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P1157]]",
+          "source_name": "Mg doping enhances the structural stability and Na⁺ transport kinetics of P2-type transition-metal oxide cathode materials",
+          "content_sha256": "90eeecee79b6d0b841cf861a11b5bd4870a1a9e6d8c4fdc289ac577a7468024c"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P2234]]",
+          "source_name": "High voltage and superior cyclability of indium hexacyanoferrate cathodes for aqueous Na-ion batteries enabled by superconcentrated NaClO4 electrolytes",
+          "content_sha256": "bc3e1e5f95f05156eab92a0e95fe41a791f031447cda698ac7e5d2453a6c3fc9"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 8,
+          "publication_marker": "[[paper:P097]]",
+          "source_name": "In operando Synchrotron XRD/XAS Investigation of Sodium Insertion into the Prussian Blue Analogue Cathode Material Na1.32Mn[Fe(CN)6]0.83Â·z H2O",
+          "content_sha256": "5a34ace553d503f5d31ca36c59863e33c86e6f86e38fece623af5004e82a7958"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P0102]]",
+          "source_name": "0.71%Lattice-MismatchedIntergrowthAchieves2000-Cycle",
+          "content_sha256": "98063d0fde3c952a92539da10157691113ca49873c50a6cc0cda26b4bfbfa687"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P0102]]",
+          "source_name": "0.71%Lattice-MismatchedIntergrowthAchieves2000-Cycle",
+          "content_sha256": "2f716e41e1c976d15749023b0233134b954c9d0d8f488dfffee3cd8b8e875e3c"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P0102]]",
+          "source_name": "0.71%Lattice-MismatchedIntergrowthAchieves2000-Cycle",
+          "content_sha256": "24ceaa58c509de28c455c04fd1a827d6eb0ff93775b9cf54448beb3fb734bb40"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P0103]]",
+          "source_name": "Fe-induced optimization of redox activity and electrochemical performance in vanadium-free NASICON phosphate cathodes toward Na-ion batteries",
+          "content_sha256": "3ad66248115ed22ff9a6b7f4645d6e1f661afe369fefddda209d09e31547c2c0"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P0103]]",
+          "source_name": "Fe-induced optimization of redox activity and electrochemical performance in vanadium-free NASICON phosphate cathodes toward Na-ion batteries",
+          "content_sha256": "0bb52f159c6c01c887d9a0af8cd35d49817b1baa676a90b7d08664291aa74ebb"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797514830.251435,
+      "messages_sha256": "b094652951d59c439728904e03c6be876403673c73d913f2f35e1182f38b75fe",
+      "input_tokens": 319,
+      "output_tokens": 192,
+      "total_tokens": 511,
+      "monetary_cost": null,
+      "output_text_chars": 570,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797514832.514386,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797514851.137828,
+      "messages_sha256": "4deb9e7b1440f7d1554f35d3d70cee21afdf4ee41d1733e0404724bb57081b49",
+      "input_tokens": 12876,
+      "output_tokens": 1707,
+      "total_tokens": 14583,
+      "monetary_cost": null,
+      "output_text_chars": 2655,
+      "finish_reason": "stop",
+      "reasoning_tokens": 761,
+      "error_chain_types": [],
+      "finished_unix": 1797514871.24699,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797514871.2660742,
+      "messages_sha256": "198f18cb28703996e1806f6c1b722a0b745fb42b14955b9cb91bc6b76c5f57ff",
+      "input_tokens": 3234,
+      "output_tokens": 36,
+      "total_tokens": 3270,
+      "monetary_cost": null,
+      "output_text_chars": 84,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797514871.9954891,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 3,
+    "blocked_before_invoke": 0,
+    "returned": 3,
+    "failed_or_pending": 0,
+    "known_usage_n": 3,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 18364,
+    "total_tokens": 18364,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": 18364,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

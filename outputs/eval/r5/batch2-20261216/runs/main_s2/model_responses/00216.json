@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Identify the publication that reports NFMPP with a specific capacity of 98.7 mAh/g under the stated conditions: 0.1C, voltage window 1.7-4.3 V, and 25 °C.\",\n    \"Confirm that the material name or abbreviation NFMPP matches the reported composition in the candidate source.\",\n    \"Locate the supporting evidence in the publication, prioritizing tables, figures, charge-discharge curves, or explicit text passages containing the capacity value and test conditions.\",\n    \"Return the publication citation together with traceable supporting evidence, such as page number, figure number, table number, or quoted text.\"\n  ],\n  \"retrieval_focus\": [\n    \"NFMPP\",\n    \"98.7 mAh/g\",\n    \"0.1C\",\n    \"1.7 V to 4.3 V\",\n    \"25 °C\",\n    \"specific capacity\",\n    \"sodium-ion battery cathode\",\n    \"layered oxide\",\n    \"publication title\",\n    \"authors\",\n    \"year\",\n    \"journal\",\n    \"DOI\",\n    \"page\",\n    \"figure\",\n    \"table\",\n    \"charge-discharge curve\",\n    \"supporting evidence\",\n    \"traceability\"\n  ],\n  \"expected_output_format\": \"answer with publication citation and supporting evidence (page/figure/table or quoted text)\",\n  \"entities\": [\n    \"NFMPP\",\n    \"98.7 mAh/g\",\n    \"0.1C\",\n    \"1.7-4.3 V\",\n    \"25 °C\",\n    \"specific capacity\",\n    \"publication\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 3929,
+      "prompt_tokens": 436,
+      "total_tokens": 4365,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 3529,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 399
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 436
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-cb8c1eb3-7d27-982b-9b47-6ee2492108a2"
+  }
+}

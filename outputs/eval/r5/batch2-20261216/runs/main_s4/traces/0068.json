@@ -1,0 +1,260 @@
+{
+  "question_sha256": "b6be5dfdb2f90aef83b6c0dc43c1ea8d9367db7a3388b022239c77395eab3214",
+  "status": "completed",
+  "raw_answer_not_yet_scored": "## Answer: not supported by the retrieved corpus\n\n**No value can be reported.** None of the seven retrieved passages contains the composition **Na₀.₆₇Tl₀.₅MnO₂** (or any Tl‑bearing layered oxide), and none reports a 0.1 C capacity for it in a 1.5–4.5 V window. The retrieved tables cover Li/Ni/Co/Fe/Cu/Zn/Mg/Ti‑substituted P2 Mn‑based cathodes and polyanionic/anode entries only.\n\n### Evidence check (what was actually retrieved)\n\n| Evidence | Content relevant to query | Contains target material? |\n|---|---|---|\n| Comparison table, p. 4 [[paper:P1729]] | Na₂/₃Ni₁/₃Mn₂/₃O₂ 161 mAh g⁻¹ (5 mA g⁻¹, 2.0–4.5 V); Na₀.₇₈Ni₀.₂₃Mn₀.₆₉O₂ 138 mAh g⁻¹ (0.1 C, 2.0–4.5 V) | No |\n| CEI table, p. 10 [[paper:P0477]] | Electrolyte/interphase data, 1.5–4.3 V and 2.0–4.5 V cells | No |\n| Symmetric‑cell table, p. 16 [[paper:P1782]] | Na₀.₆₇Zn₀.₂₈Mn₀.₇₂O₂ 65 mAh g⁻¹ at 0.1 C (0–2.8 V); Na₀.₆₆Li₀.₂Mn₀.₅Ti₀.₅O₂ 61 mAh g⁻¹ at 0.2 C (0.6–3.2 V) | No |\n| Layered‑oxide summary, p. 20 [[paper:P1258]] | Na₀.₇Mg₀.₁₅Li₀.₁Mn₀.₇₅O₂ 266 mAh g⁻¹ (10 mA g⁻¹, 1.5–4.6 V); P2‑Na₂/₃MnO₂@SA 154.2 mAh g⁻¹ (1.5–4.0 V) | No |\n| High‑Na P2 text, p. 7 [[paper:P1450]] | Na₀.₆₇LFNMO 86.3 mAh g⁻¹ (2.5–4.3 V) | No |\n| P2 Fe/Mn table, p. 5 [[paper:P1395]] | NaNi₁/₃Fe₁/₃Mn₁/₃O₂ 123 mAh g⁻¹, 100 mA g⁻¹, **1.5–4.5 V** (only exact voltage‑window match) | No |\n| Entropy‑mediated text, p. 11 [[paper:P0753]] | Na₀.₈₅‑HEO oxygen‑redox capacity partitioning, 2.0–4.2 V | No |\n\n### Caveats on the formula itself\n- **Tl (thallium) vs. Ti (titanium):** the corpus contains Ti‑substituted P2 phases (e.g., Na₀.₆₆Li₀.₂Mn₀.₅Ti₀.₅O₂ [[paper:P1782]]; Na₀.₆₇Ni₀.₂₃Fe₀.₁Mn₀.₅₇Ti₀.₁O₂ [[paper:P1395]]) but no Tl phase. A transcription error is plausible.\n- **Stoichiometry flag:** as written, the transition‑metal layer sums to Tl₀.₅ + Mn₁ = 1.5 per O₂, which is not a standard P2/O3 layered formula unit; the intended composition may be Na₀.₆₇[Tl₀.₅Mn₀.₅]O₂ or a Ti analogue.\n\n### Recommended next step\nConfirm the intended formula (Tl vs. Ti, and TM‑layer occupancy) and re‑query; the current corpus supports no 0.1 C / 1.5–4.5 V capacity figure for this material. Do not substitute the 123 mAh g⁻¹ value from NaNi₁/₃Fe₁/₃Mn₁/₃O₂ [[paper:P1395]] — it matches the voltage window but is a different composition and is quoted at 100 mA g⁻¹, not 0.1 C.",
+  "answer_sha256": "b835d2d9dcf32ad7068b42fd99928e31c218efa498b903a5c146a1c464e8aadd",
+  "cited_papers": [
+    "P0477",
+    "P0753",
+    "P1258",
+    "P1395",
+    "P1450",
+    "P1729",
+    "P1782"
+  ],
+  "available_papers": [
+    "P0477",
+    "P0753",
+    "P1258",
+    "P1395",
+    "P1450",
+    "P1729",
+    "P1782"
+  ],
+  "cited_graph_aggregates": [],
+  "available_graph_aggregates": [],
+  "workflow_traces": [
+    {
+      "name": "planner",
+      "detail": "task_type=fact_qa, focus=specific capacity values,rate performance (0.1C),voltage range constraints,material composition verification",
+      "status": "completed"
+    },
+    {
+      "name": "retrieve",
+      "detail": "mode=default, documents=7",
+      "status": "completed"
+    },
+    {
+      "name": "evidence_gate",
+      "detail": "mode=local_grounded, local=sufficient, external=skipped, run_mcp=False",
+      "status": "completed"
+    },
+    {
+      "name": "mcp",
+      "detail": "skipped=policy, focus=specific capacity values,rate performance (0.1C),voltage range constraints,material composition verification, evidence_policy_run=False",
+      "status": "completed"
+    },
+    {
+      "name": "answer",
+      "detail": "result_keys=answer,evidence_policy",
+      "status": "completed"
+    },
+    {
+      "name": "verify",
+      "detail": "phase=initial, judge_mode=llm_judge, confidence=1.0",
+      "status": "completed"
+    }
+  ],
+  "elapsed_seconds": 31.542201875010505,
+  "degradations": [],
+  "retrievals": [
+    {
+      "query_sha256": "b6be5dfdb2f90aef83b6c0dc43c1ea8d9367db7a3388b022239c77395eab3214",
+      "documents": [
+        {
+          "chunk_id": "retrieval:44ba032416c85d75761c94275999932f522ab9d201b675186864e1d29c7d6203",
+          "paper_id": "P1729",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.8037
+        },
+        {
+          "chunk_id": "retrieval:28b2723cb61bd60480ac473b30bc036f539ca26b5dda6e31413d590439113581",
+          "paper_id": "P0477",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.636
+        },
+        {
+          "chunk_id": "retrieval:125a41c0cd103d6df89bec6db8ccb21ff478323f5019b22612446bdb992c7be5",
+          "paper_id": "P1782",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.5481
+        },
+        {
+          "chunk_id": "retrieval:62624deafddd13effd2c5bb7636cab2c17f245e4c123d47ee2262e0771f78fbe",
+          "paper_id": "P1258",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.5256
+        },
+        {
+          "chunk_id": "retrieval:cbb07e80575cb958a79c8fd20c736eda9dc308223130519367135483c3a7504c",
+          "paper_id": "P1450",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.4271
+        },
+        {
+          "chunk_id": "retrieval:56091860555901247d56fbecb5e0f7e98007d4f409877979a7c165a4059f4ea1",
+          "paper_id": "P1395",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.383
+        },
+        {
+          "chunk_id": "retrieval:4dc3959edf58f56c737f1550cfd001107a9cf50ba201ec1e521286598a7a5e00",
+          "paper_id": "P0753",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.0256
+        }
+      ],
+      "graph_evidence": []
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "cd376360455f4968631c50869a8dbc13b873aec3915d9226221eeec2d3c5e712",
+      "allowed_papers": [
+        "P0477",
+        "P0753",
+        "P1258",
+        "P1395",
+        "P1450",
+        "P1729",
+        "P1782"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P1729]]",
+          "source_name": "Suppressing oxygen redox in layered oxide cathode of sodium-ion batteries with ribbon superstructure and solid-solution behavior",
+          "content_sha256": "c58a1450076cab24f819f96d111e901ad38ac9fafb818982987df625c9fdb2af"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P0477]]",
+          "source_name": "Critical review on cathode electrolyte interphase towards stabilization for sodium-ion batteries",
+          "content_sha256": "ce56ba402b046fed08b97f9e0f937681db2e46e5a88df983a93e2690a06d6195"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P1782]]",
+          "source_name": "Symmetric sodium-ion batteries-materials, mechanisms, and prospects",
+          "content_sha256": "b5b4e946f34346e7f1170b6ccaaaa36932f03ec7fdf2decbb14082b6802f35ab"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P1258]]",
+          "source_name": "Multiscale structural engineering of layered oxide cathode materials for sodium-ion batteries: From atomic modulation to electrode architecture",
+          "content_sha256": "d47ca9452025be2e20f7cad806b0b62fa650ae69e43c2dc2237ad67288e87cb0"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P1450]]",
+          "source_name": "Rational Design of High-Na P2-Type Cathodes for Sodium-Ion Batteries: Unveiling Phase Formation Principles and Composition–Structure–Performance Correlations",
+          "content_sha256": "83349d872289a3486091302aebacfdabf57371015d0a41016dbb1a58e40d31c5"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P1395]]",
+          "source_name": "P2‐Type Na0.67Ni0.23Fe0.1Mn0.67O2 Cathode Material with Suppressed P2−O2 Phase Transition for Sodium‐Ion Batteries",
+          "content_sha256": "d1e47329adffec111affe62bcbf3df1c1305e1d2ed50dffb552a4bb96b42a4d8"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P0753]]",
+          "source_name": "Entropy-mediated layered oxide cathodes: Synergistic channel expansion and strain control for sodium-ion batteries at cryogenic conditions",
+          "content_sha256": "06f99e86e0542864847892c50abd0e14c71fb60bb0fc75e5cbcc461a08b9f8fe"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797485701.632905,
+      "messages_sha256": "7f7bbf82f290acb29b74ec7446b70f04687631fbfc04d3dc3b93101d18340a46",
+      "input_tokens": 317,
+      "output_tokens": 183,
+      "total_tokens": 500,
+      "monetary_cost": null,
+      "output_text_chars": 481,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797485703.591788,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797485715.35281,
+      "messages_sha256": "b401fa56f658f3eb565cd4c2f0f168ef750f306042d1214d572b46fdcc6acaa1",
+      "input_tokens": 5052,
+      "output_tokens": 1750,
+      "total_tokens": 6802,
+      "monetary_cost": null,
+      "output_text_chars": 2298,
+      "finish_reason": "stop",
+      "reasoning_tokens": 676,
+      "error_chain_types": [],
+      "finished_unix": 1797485732.183529,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797485732.20034,
+      "messages_sha256": "7513ab10dcb38198719ea8744915b18d3840f2f199a95657a2583af577ba38b5",
+      "input_tokens": 3939,
+      "output_tokens": 41,
+      "total_tokens": 3980,
+      "monetary_cost": null,
+      "output_text_chars": 89,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797485733.1611829,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 3,
+    "blocked_before_invoke": 0,
+    "returned": 3,
+    "failed_or_pending": 0,
+    "known_usage_n": 3,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 11282,
+    "total_tokens": 11282,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": 11282,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

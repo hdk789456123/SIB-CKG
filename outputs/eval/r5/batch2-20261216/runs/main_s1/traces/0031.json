@@ -1,0 +1,109 @@
+{
+  "question_sha256": "48f7c4dd1eb4d3fd4584c2d29c7242bc0d701fafcb4f105d61c6a689357cf270",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "53d12b53df772d2f5fe20d74a44f5e99dc435d9e3f2b5ee0ce8b2bc8aed8201e",
+      "total_tokens": 2423,
+      "status": "returned",
+      "raw_response_not_yet_scored": "{\"record\": {\"material\": \"C-FeHCF\", \"property\": \"specific_capacity\", \"value\": 101.8, \"unit\": \"mAh/g\", \"conditions\": {\"cycle_number\": 400}}}"
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "48f7c4dd1eb4d3fd4584c2d29c7242bc0d701fafcb4f105d61c6a689357cf270",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:12bddb66f3bebf1f1ac49fd2eeb9eb05b01a539b39e6a63bfa1cecd8e125b02e",
+          "paper_id": "P0918",
+          "page": 6,
+          "text_sha256": "a5ed1d3ecc58d6453f882df2088d97b6f46070bb58ab7327205ecf9711de849d",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:1894f770e635c9540edf7ce2fa4544985e5e0479b301a48c14f58a7512a43e28",
+          "paper_id": "P0593",
+          "page": 6,
+          "text_sha256": "2ec450d322e1e00b0ad55b7454523c8fbe0d5002e8b8ccbefbcfe725ab4d06d4",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:6314f17e45d8f1e89e9e778625ae03da93403bc77cbd19550718e3a81f33ba47",
+          "paper_id": "P2030",
+          "page": 1,
+          "text_sha256": "3794866cf24b5fb03103155fa85171366760485627e23f186cbc464146d859db",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:d9a09635818ac6b8f39ee5fd220f902b2bb0ec57b2e08b4bc191d4e98a5c4e0f",
+          "paper_id": "P0487",
+          "page": 3,
+          "text_sha256": "85f7b7650e1ffe52e8e3a715e752721c65f06270272bc2cc42b809e493bad3c3",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:f1c8a9f8056c331d1857cd3f307caa5069a67e23f4366c49e44fdc32e9f0c549",
+          "paper_id": "P099",
+          "page": 4,
+          "text_sha256": "cda3ee032123a51db09bd018a67338bda706c73b0e931ea62b1501efe954ce68",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:8ad35ca6a3e74eb63161aa08332c8469f83cdec981ff3e2f82b3d693704893e3",
+          "paper_id": "P1582",
+          "page": 7,
+          "text_sha256": "e72c011695fa7ce968a24fffa345ab9bc0c404743cb7c10527ccdd2356471717",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "f5608b1fe95080e40c37e3c9a020b7777d1e6d3559640fc808145da5df9aa0cc",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 2423,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "{\"record\": {\"material\": \"C-FeHCF\", \"property\": \"specific_capacity\", \"value\": 101.8, \"unit\": \"mAh/g\", \"conditions\": {\"cycle_number\": 400}}}",
+  "cited_papers": [],
+  "elapsed_seconds": 9.431618334027007,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414493.382587,
+      "messages_sha256": "b5bf71a38fff58feed6bc6ce95a127e319a1f99875739948a598566c14e26682",
+      "input_tokens": 2022,
+      "output_tokens": 401,
+      "total_tokens": 2423,
+      "monetary_cost": null,
+      "output_text_chars": 138,
+      "finish_reason": "stop",
+      "reasoning_tokens": 350,
+      "error_chain_types": [],
+      "finished_unix": 1797414498.899568,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 2423,
+    "total_tokens": 2423,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

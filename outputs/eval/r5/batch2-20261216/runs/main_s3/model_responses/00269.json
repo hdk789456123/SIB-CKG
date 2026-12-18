@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer\n\n**Publication:** *Dual-site reinforcement unlocks high-energy O3-type layered cathodes for sodium-ion batteries* (paper_id **P0131**; DOI: 10.1016/j.ensm.2026.105393) [[paper:P0131]]\n\n## Material and cathode family\n- **Family:** O3-type layered transition-metal oxide cathode for sodium-ion batteries (NNFM = Na–Ni–Fe–Mn oxide base).\n- **Material:** **NNFM-CaZr**, a Ca/Zr **dual-site** modified variant (exact stoichiometry is not given in the retrieved excerpt).\n\n## Key electrochemical properties (as reported)\n| Material | Condition | Specific capacity |\n|---|---|---|\n| **NNFM-CaZr** | 0.1 C, 2.0–4.0 V, 1st (initial) cycle | **137.54 mAh g⁻¹** |\n| NNFM-CaZr | 0.1 C, 2.0–4.2 V, initial cycle | 159.09 mAh g⁻¹ |\n| NNFM-CaSn (comparison) | 0.1 C, 2.0–4.0 V / 2.0–4.2 V | 141.60 / 163.33 mAh g⁻¹ |\n\nThe paper also reports improved redox reversibility with smaller initial polarization (CV, Fig. S29) and high cycling stability/rate capability (Figs. 7b, S30), attributed to dual-site engineering enhancing structural stability and reaction kinetics [[paper:P0131]].\n\n## Supporting evidence\n- **Direct quote (p. 12):** \"As shown in Figs. 7a and S28, NNFM-CaSn and NNFM-CaZr deliver an initial specific capacity of 141.60 and 137.54 mAh g⁻¹ at 0.1 C within the voltage range of 2.0–4.0 V, which can be increased to 163.33 and 159.09 mAh g⁻¹ when the charging cut-off voltage is raised to 4.2 V (versus Na⁺/Na)\" — retrieved evidence [1], page 12 [[paper:P0131]].\n- **Location of data in paper:** **Fig. 7a** and **Fig. S28** (initial charge/discharge curves); comparative summary in **Table S4** [[paper:P0131]].\n- **Graph trace:** measurement `specific_capacity = 137.54 mAh/g`, conditions `c_rate = 0.1; voltage_low = 2.0 V; voltage_high = 4.0 V; cycle_number = 1`; `evidence_id = Evidence:P0131:668d11d7bd262f7e`, `chunk_id = 668d11d7bd262f7e`, source line 415, grounding_status = pass [[paper:P0131]].\n\n## Disambiguation\nOther retrieved NNFM-related papers do **not** report this value: Co/Zr-doped NaNi₁/₃Fe₁/₃Mn₁/₃O₂ (0.5% CoZr-NFM) [[paper:P0399]], residual-alkali-converted NNFM@xN [[paper:P0444]], and Ti-doped NaNi₀.₂₅Fe₀.₂₅Mn₀.₅O₂ (theoretical capacities only) [[paper:P0807]] — none matches 137.54 mAh g⁻¹ for NNFM-CaZr.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

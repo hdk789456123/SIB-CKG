@@ -1,0 +1,88 @@
+20261212-185907_r2_full_corpus_integrity_01: 182 materials, 815 measurements
+20261212-190948_r2_full_corpus_integrity_02: 151 materials, 738 measurements
+20261212-191048_r2_full_corpus_cached_integrity: 737 materials, 3748 measurements
+20261212-193728_r2_full_corpus_timeout_repaired: 5 materials, 102 measurements
+20261212-193753_r2_full_corpus_integrity_04: 145 materials, 678 measurements
+20261212-194523_r2_full_corpus_integrity_05: 140 materials, 509 measurements
+20261212-194841_r2_full_corpus_capacity_repair: 3 materials, 49 measurements
+20261212-195459_r2_full_corpus_integrity_06: 138 materials, 817 measurements
+20261212-195505_r2_full_corpus_capacity_repair_remaining: 25 materials, 208 measurements
+20261212-200733_r2_full_corpus_integrity_07: 160 materials, 671 measurements
+20261212-201925_r2_full_corpus_integrity_08: 173 materials, 763 measurements
+20261212-203233_r2_full_corpus_integrity_09: 140 materials, 627 measurements
+20261212-204344_r2_full_corpus_integrity_10: 168 materials, 724 measurements
+20261212-205612_r2_full_corpus_integrity_11: 182 materials, 890 measurements
+20261212-211013_r2_full_corpus_integrity_12: 158 materials, 853 measurements
+20261212-212253_r2_full_corpus_integrity_13: 160 materials, 736 measurements
+20261212-213430_r2_full_corpus_integrity_14: 149 materials, 845 measurements
+20261212-214811_r2_full_corpus_integrity_15: 219 materials, 978 measurements
+20261212-220329_r2_full_corpus_integrity_16: 147 materials, 764 measurements
+20261212-221603_r2_full_corpus_integrity_17: 166 materials, 827 measurements
+20261212-222842_r2_full_corpus_integrity_18: 150 materials, 761 measurements
+20261212-224003_r2_full_corpus_integrity_19: 138 materials, 719 measurements
+20261212-225145_r2_full_corpus_integrity_20: 147 materials, 790 measurements
+20261212-230415_r2_full_corpus_integrity_21: 163 materials, 746 measurements
+20261212-231636_r2_full_corpus_integrity_22: 174 materials, 889 measurements
+20261212-233003_r2_full_corpus_integrity_23: 185 materials, 870 measurements
+20261212-234301_r2_full_corpus_integrity_24: 185 materials, 772 measurements
+20261212-235510_r2_full_corpus_integrity_25: 138 materials, 698 measurements
+20261213-000608_r2_full_corpus_integrity_26: 146 materials, 765 measurements
+20261213-001753_r2_full_corpus_integrity_27: 218 materials, 889 measurements
+20261213-003205_r2_full_corpus_integrity_28: 178 materials, 758 measurements
+20261213-004431_r2_full_corpus_integrity_29: 157 materials, 622 measurements
+20261213-005500_r2_full_corpus_integrity_30: 178 materials, 835 measurements
+20261213-010727_r2_full_corpus_integrity_31: 150 materials, 892 measurements
+20261213-012106_r2_full_corpus_integrity_32: 163 materials, 901 measurements
+20261213-013504_r2_full_corpus_integrity_33: 126 materials, 703 measurements
+20261213-014608_r2_full_corpus_integrity_34: 148 materials, 695 measurements
+20261213-015715_r2_full_corpus_integrity_35: 176 materials, 956 measurements
+20261213-021222_r2_full_corpus_integrity_36: 180 materials, 899 measurements
+20261213-022557_r2_full_corpus_integrity_37: 176 materials, 865 measurements
+20261213-023919_r2_full_corpus_integrity_38: 140 materials, 597 measurements
+20261213-024914_r2_full_corpus_integrity_39: 168 materials, 782 measurements
+20261213-024944_r2_full_corpus_p0543_smallbatch_once: 13 materials, 62 measurements
+20261213-030210_r2_full_corpus_integrity_40: 178 materials, 730 measurements
+20261213-031420_r2_full_corpus_integrity_41: 175 materials, 717 measurements
+20261213-032530_r2_full_corpus_integrity_42: 151 materials, 810 measurements
+20261213-033829_r2_full_corpus_integrity_43: 130 materials, 593 measurements
+20261213-034750_r2_full_corpus_integrity_44: 140 materials, 678 measurements
+20261213-035935_r2_full_corpus_integrity_45: 61 materials, 301 measurements
+{
+  "nodes": 50745,
+  "edges": 112203,
+  "nodes_by_label": {
+    "Element": 62,
+    "Evidence": 7919,
+    "Family": 6,
+    "Material": 5275,
+    "Measurement": 34569,
+    "Method": 980,
+    "Publication": 1934
+  },
+  "edges_by_relation": {
+    "BELONGS_TO": 5296,
+    "CONTAINS": 13876,
+    "DOPED_WITH": 6158,
+    "FROM": 7919,
+    "HAS_MEASUREMENT": 34569,
+    "REPORTED_IN": 6813,
+    "SUPPORTED_BY": 34884,
+    "SYNTHESIZED_BY": 2688
+  },
+  "mean_degree": 4.422,
+  "connected_components": 33,
+  "largest_component_share": 0.9994,
+  "measurements_by_property": {
+    "average_voltage": 881,
+    "capacity_retention": 10105,
+    "diffusion_coefficient": 1479,
+    "energy_density": 740,
+    "initial_coulombic_efficiency": 1484,
+    "specific_capacity": 19880
+  },
+  "measurements_with_conditions": 31639,
+  "measurements_with_conditions_share": 0.9152
+}
+entity resolution: {"material_nodes": 5275, "material_mentions": 7420, "resolved_by_composition_or_alias": 2541, "paper_scoped": 2734, "materials_in_multiple_papers": 334, "resolver": {"alias": 41, "formula": 5404, "paper_scoped": 2734, "family_conflict": 74}, "families": {"layered_oxide": 4056, "polyanion": 312, "other_oxide": 90, "other": 281, "unknown": 365, "pba": 171}}
+files: /Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/data/kg/v2.0-reproduce-20261218-164035-261905/nodes.jsonl, /Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/data/kg/v2.0-reproduce-20261218-164035-261905/edges.jsonl, /Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/data/kg/v2.0-reproduce-20261218-164035-261905/graph.graphml
+selected input run: /Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-clean-repro-20261218/selected_run

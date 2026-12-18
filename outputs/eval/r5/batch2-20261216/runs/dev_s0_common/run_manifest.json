@@ -1,0 +1,1332 @@
+{
+  "schema": "controlled_simple_baseline_run_v1",
+  "status": "completed",
+  "system_role": "s0_common",
+  "protocol_file_sha256": "52e751c05030ed00f2798ec069216a9a7dd1eea376767ad5945c02d527cff403",
+  "run_with_model_calls": true,
+  "review": {
+    "signoff_sha256": "d91d940918367b86cb9473aae0ffacb3a49c996230144dd50fcb8b7f9dcf3b17",
+    "benchmark_sha256": "081eeaa9033eebb9f4f8ce089b4a3491b191726ce91e34d9e517ca29361bbc0b",
+    "review_method": "ai_assisted",
+    "human_review_declaration_supplied": false,
+    "human_identity_independently_verified": false,
+    "ai_review_declaration_supplied": true,
+    "review_models": [
+      "Codex (AI-assisted)"
+    ],
+    "reviewed_items": 19,
+    "review_register": {
+      "path": "/Users/houdengke/Downloads/develop/sib_ckg/docs/thesis_planning/2026-12-15-ai-assisted-review-register.md",
+      "entry_id": "AI-R5-001"
+    },
+    "bound_review_files_sha256": {
+      "/Users/houdengke/Downloads/develop/sib_ckg/data/benchmark/v2/dev_ablation_19.item_review.json": "660480586b1f614f44ab0eb15d9492a0a76f4cfe80ded708ae6da3c7dd3c2623",
+      "/Users/houdengke/Downloads/develop/sib_ckg/data/gold/versions/r0-final-20261215-v1/measurements.csv": "be899ae15d804a16c2de63dde43c5924df8a9af84e87d30c0642df08a778ca75",
+      "/Users/houdengke/Downloads/develop/sib_ckg/data/raw/legacy_supplement/P058_Structural_and_Electrochemical_Sodium_De_intercalation_Properties_of_Carbon_Coat.pdf": "8c10bc37bfeca6354eadc3218e7848dee7ce2a3cda2f018e1c7c3bb331494d5e",
+      "/Users/houdengke/Downloads/develop/sib_ckg/data/raw/papers/na_cathode_corpus/A water-stable high-voltage P3-type cathode for sodium-ion batteries(科研通-ablesci.com).pdf": "4ebcc0d09ecfc1f619ab37e6960c95cd38aff2985ae56c570d793ddcbe4dd080",
+      "/Users/houdengke/Downloads/develop/sib_ckg/data/raw/papers/na_cathode_corpus/A Cross-Linked Polymer Coating Strategy to Enhance the Performance of NaNi0.33Fe0.33Mn0.33O2 Cathode for Sodium-Ion Batteries(科研通-ablesci.com).pdf": "ae5269aaa0bc2085717c65b92e80373347dc75d34daf730e1976fe1acb31e032",
+      "/Users/houdengke/Downloads/develop/sib_ckg/data/raw/legacy_supplement/P056_Activating_a_Multielectron_Reaction_of_NASICON-Structured_Cathodes_toward_High_E.pdf": "252808a5a5cb4eecc5c090d7394f84e16023c2111911ee6c82975368b03a7601",
+      "/Users/houdengke/Downloads/develop/sib_ckg/data/raw/legacy_supplement/P089_Manganese_hexacyanoferrate_reinforced_by_PEDOT_coating_towards_high-rate_and_lon.pdf": "7f940b20a0a89656e66183d91ef58e93cb006ac276f838a0da3004f8853b7a28",
+      "/Users/houdengke/Downloads/develop/sib_ckg/data/benchmark/v2/refusal_scope.json": "915e5664e71319b3b39f93fead4c976f026e5f88907f73f2a0156fff35f32d9e",
+      "/Users/houdengke/Downloads/develop/sib_ckg/outputs/audit/20261214-retrieval-corpus/snapshot_v1/manifest.json": "3a7c96a477f6da550dcd4311ccd739f157743f9bfc1a4aa2d319b7800e820ea4"
+    },
+    "review_semantics_independently_certified": false
+  },
+  "split": "dev",
+  "limit": 0,
+  "quality_certified": false,
+  "human_judge_calibrated": false,
+  "started_unix": 1797510706.1859782,
+  "model_invocations": 19,
+  "monetary_cost": null,
+  "preparation": {
+    "adapter": "controlled_simple_baseline",
+    "system_role": "s0_common",
+    "protocol": {
+      "schema_version": "controlled_simple_baselines_v1",
+      "common_protocol": {
+        "path": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/eval/r5/batch2-20261215/protocols/common.json",
+        "sha256": "5c04c9ab93e1d76c4c444289785053878d79a2df2c5da0d2e3f1834212bd7c50"
+      },
+      "plan_s0": {
+        "model": "qwen-plus",
+        "family": "qwen",
+        "api_key_env": "OPENAI_API_KEY",
+        "base_url_env": "OPENAI_BASE_URL"
+      },
+      "bm25_top_k": 6,
+      "bm25_k1": 1.5,
+      "bm25_b": 0.75
+    },
+    "generator": {
+      "model": "qwen4-max",
+      "family": "qwen",
+      "api_key_env": "OPENAI_API_KEY",
+      "base_url_env": "OPENAI_BASE_URL",
+      "temperature": 0.1,
+      "chat_sdk_max_retries": 0,
+      "explicit_endpoint_sha256": "78a25cdb774d9b07d1fa4598272362a42a6399cc075e9c9159e9b5bda51b777c",
+      "credential_configured": true
+    },
+    "retrieval": {
+      "method": "none",
+      "corpus_not_used": true
+    },
+    "implementation_sha256": {
+      "backend/infrastructure/eval/runtime.py": "12ec3d5133a2d30e0afac3578b9f366f8a0bb5c6400b66d4d10ea1976b5a73cc",
+      "backend/infrastructure/eval/matching.py": "0a3f6ac53d8df88f862d45b209319f6b711e19e8d9b148bb7a58a631d13b98fb",
+      "backend/infrastructure/ai/prompts.py": "93fd2b1b07a496a6686492af5d9fa38c16fc3512fd563566eed27c061ffc3504",
+      "backend/infrastructure/graph/formula.py": "eedcc289a1da61192f0e1d44a02e618d06dcd7a64d40a4b0de772c42ec45b843",
+      "backend/infrastructure/eval/historical_probe.py": "b73400c6faa2f34ac2064373833d2fb2764cddb1c60850f7315da8350db7d114",
+      "backend/infrastructure/eval/metrics.py": "e144a26c8f506a6caed0fe8ac0e66906959edb2081e249526b534d006c829531",
+      "backend/infrastructure/eval/serializer.py": "8bc61d5e88147835cb7d50dbd526a76fec0d904dc778bf9d1b42934f4e638b2e",
+      "backend/infrastructure/eval/ledger.py": "0401299e10a28036d60418947c21e4586db3c1182653070caffbb886a579f11d",
+      "backend/infrastructure/eval/controlled_workflow.py": "26aa8c22758d3bbf6e1f7990402b4d39adc1999a7b330c1538f7cc0a21cd1c48",
+      "backend/infrastructure/eval/figures.py": "cfd5015545ad37262199153e411d3a4adf850a5edb6d2890c0a106ec30ce81e6",
+      "scripts/run_controlled_qa.py": "67609c0b846c28da184f6c79f376c54e62733c935a017810d997b8424ec4664b",
+      "backend/config/__init__.py": "08f60b292c391b186a69b407c6bc2f9cbe083fe96a476f85e7fb262e61e26c56",
+      "scripts/run_simple_baselines.py": "9f82afd84942f4cb276860a10753a5712e91f8bf14881f2ac3936c6ea6755cc3",
+      "backend/infrastructure/eval/stats.py": "b9dbe9ab623064c53321e45b83359b79d10256b621e41228bbeb52f510e22038",
+      "backend/infrastructure/eval/numeric_contract.py": "40a55873a463ed0f3fc5b6219806f67353bab0232902c66a7261e25f7e1c54b6",
+      "backend/infrastructure/eval/gateway.py": "490a12df4ef7263259c5ac17ab78ce2f48f90e41a3edd5888f4592cbdb237908",
+      "backend/infrastructure/eval/historical_runtime.py": "217e8fa17bccc2ccfd653603a09b4eebc90986871f9e1e48524cfdd2f95b749c",
+      "backend/infrastructure/eval/adversarial.py": "62498128f1d5e998f9eb71cbdd3d8f55d24f47ebd39fb4ede39820f37ce7792e",
+      "backend/infrastructure/ai/embeddings.py": "0a4fca2579f7c1c73272ba7686c3327e8faeed277fa9c0e77fc7e229f8180c22",
+      "backend/infrastructure/eval/runner.py": "2884b34a97b2735adff9a58f98960901d540d2fcbef98abe22e4b9d0b9315168",
+      "backend/infrastructure/ai/chat_models.py": "94d01e67900d55fc0df4a9165b908ee52bdba1bba899cd6acc577c49c54058f9",
+      "backend/infrastructure/eval/simple_baselines.py": "87d07caf862e349054e50ecca60521bf1574bc93304fb74bf25538e329c9bab4",
+      "backend/infrastructure/eval/usage_io.py": "d2a60465ab10df6937d71cc8c51340bf721664ead93b8d05aa88d7827d2f300b",
+      "backend/config/v2_features.py": "48365223ce84f394f1614c155602a2af9d2e29ec5900f64d1b8e36cbd102b019",
+      "backend/infrastructure/eval/bm25_system.py": "49aaf725ce63a3fe322f0a90d6cc424c625b4b48fae604251167274754c98ba9",
+      "backend/infrastructure/retrieval/tokenization.py": "c5e45e79c11f45f6b5909ac396959d4b0eebf1b819cd6965d07be48cf6413dc0",
+      "backend/infrastructure/ai/model_usage.py": "9a33d8a9f5d0b931409ee778e0ddf0ef88bf74c1a335176f0a0a6fd265f7c006",
+      "backend/infrastructure/ingestion/text_normalization.py": "d1753edcf82693dbe32feedb5836e20a5f19a88e2e5e0c4b08c1ca91a735af90",
+      "backend/config/containers.py": "4e8cbf115d392671714133566f35f2ffc1efa978f28132f800723ac8f94f4507",
+      "backend/infrastructure/eval/extraction_io.py": "b2f3728be0bb000719072ae346603286b3dc2f771284dc48d4688050dba1a4d1",
+      "backend/infrastructure/eval/controlled_resources.py": "41a8c14fd101ea8b288b4fcc64896ef587635ec747e62a1b1d6ad4f9f33808ce",
+      "backend/infrastructure/eval/qa_eval.py": "e196eebd0cbf0b65adf7b11c3b6cf1adcb9527d9cd7736032c08969e3a8dceb7",
+      "backend/infrastructure/ingestion/retrieval_corpus.py": "492cbc1a85c56df0dfdeb6fd0fab983b9b47660f6f1762baf256f63e9206d8b6",
+      "backend/infrastructure/eval/__init__.py": "15a54b0a1fe6f0fb3a53e992733ef323f0aa4c5eb7544dc677fdbeeb7fda9b44",
+      "backend/infrastructure/eval/loader.py": "596d98cffed3be9e1daa0ab4e5bb0c8f62d1716039d046f8c6824339501f0ca9",
+      "backend/infrastructure/retrieval/loader.py": "dae69109bb7a7f738cd4206d40a14a201a9613cc2f0e4ea36d5a09d0cab69b71",
+      "backend/infrastructure/eval/historical_runtime_child.py": "17b3633030d449deece2aa669bb931d449028eb71971931c0b5a53f7b42aa507",
+      "backend/infrastructure/eval/qa_runner.py": "7a65167b90bf4b59e153eaf74fed43d8a2bf0f5468069f4fd46a1ce767f6a42e",
+      "backend/infrastructure/eval/historical_inputs.py": "fcf973036c55010907287d591fa932414caa65ff682dfd6578992917d46e2513",
+      "backend/infrastructure/ai/__init__.py": "9f9e8b110c7b663fe8fe119828cab40f8d4ce7de37da2876d4386a4d04703216",
+      "backend/infrastructure/eval/coverage.py": "3b0fda45c7b99eb43c1e6843ca9aadf17a193b704e7254511e2495627dab9b57",
+      "backend/infrastructure/eval/graph_query_binding.py": "3c0ae6065e8ba46c74c74c8adfcddd2bc8ee8ffe51783b1eb7c551e5c57c1e6f",
+      "backend/infrastructure/eval/historical_input_probe.py": "cb0a350653065412a22ff1fd7bdcaff54d94f9d284937dd5edc2f2e304c47a60",
+      "backend/config/settings.py": "f19f145903c30e902976eba67829ab53e40cbc496c8f97cd08d805bf7639a927",
+      "backend/infrastructure/retrieval/text_index.py": "91c3518d92bace040ea3fc498341566db94dceee4933d8fe2cc7ff5d1658564b",
+      "backend/infrastructure/ai/messages.py": "90db50f2c0ce47b9c823afa56c23fcdc01d1daba1fd039faa2ee1e1bef35f564",
+      "backend/infrastructure/eval/ai_review.py": "dbc31e691f11a0e02bb4b169bd0046aadd9ea6076da20f60b7ebd9e0388eea25",
+      "backend/infrastructure/eval/qa_response.py": "d8c2abacd3c24e51b445792236436ad33ab6c0aed68cb4650350b0ca05f1b9ad",
+      "backend/infrastructure/eval/workflow_protocol.py": "03f3577551e88529c5e2b193375f2303c5d84ad1f0ea43e4064937068cde58e8",
+      "backend/infrastructure/eval/historical_baseline.py": "caa4c36c0e681e9287219a8c364db770e5dd82a6a810a65ca7f3d6142163686b",
+      "backend/infrastructure/eval/regex_ablation.py": "702535a83d3df6df7b8cee6cac10e30160bb2aeb4c27ad3e029018859540591c"
+    },
+    "dependency_versions": {
+      "langchain-core": "1.3.0",
+      "langchain-openai": "1.2.0",
+      "openai": "2.32.0",
+      "pydantic": "2.13.3",
+      "numpy": "2.4.4"
+    },
+    "input_inventory_sha256": "026eb19e475f97b07436093d0407b9a4c4586047b42c3eaa328577cd859d17d6",
+    "qa_quality_certified": false,
+    "human_judge_calibrated": false,
+    "online_model_availability_verified": false,
+    "model_protocol_frozen": false
+  },
+  "system_name": "s0_common_native_edc8f26808c7",
+  "selected_items": 19,
+  "system_metadata": {
+    "adapter": "controlled_simple_baseline",
+    "system_role": "s0_common",
+    "protocol": {
+      "schema_version": "controlled_simple_baselines_v1",
+      "common_protocol": {
+        "path": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/eval/r5/batch2-20261215/protocols/common.json",
+        "sha256": "5c04c9ab93e1d76c4c444289785053878d79a2df2c5da0d2e3f1834212bd7c50"
+      },
+      "plan_s0": {
+        "model": "qwen-plus",
+        "family": "qwen",
+        "api_key_env": "OPENAI_API_KEY",
+        "base_url_env": "OPENAI_BASE_URL"
+      },
+      "bm25_top_k": 6,
+      "bm25_k1": 1.5,
+      "bm25_b": 0.75
+    },
+    "generator": {
+      "model": "qwen4-max",
+      "family": "qwen",
+      "api_key_env": "OPENAI_API_KEY",
+      "base_url_env": "OPENAI_BASE_URL",
+      "temperature": 0.1,
+      "chat_sdk_max_retries": 0,
+      "explicit_endpoint_sha256": "78a25cdb774d9b07d1fa4598272362a42a6399cc075e9c9159e9b5bda51b777c",
+      "credential_configured": true
+    },
+    "retrieval": {
+      "method": "none",
+      "corpus_not_used": true
+    },
+    "implementation_sha256": {
+      "backend/infrastructure/eval/runtime.py": "12ec3d5133a2d30e0afac3578b9f366f8a0bb5c6400b66d4d10ea1976b5a73cc",
+      "backend/infrastructure/eval/matching.py": "0a3f6ac53d8df88f862d45b209319f6b711e19e8d9b148bb7a58a631d13b98fb",
+      "backend/infrastructure/ai/prompts.py": "93fd2b1b07a496a6686492af5d9fa38c16fc3512fd563566eed27c061ffc3504",
+      "backend/infrastructure/graph/formula.py": "eedcc289a1da61192f0e1d44a02e618d06dcd7a64d40a4b0de772c42ec45b843",
+      "backend/infrastructure/eval/historical_probe.py": "b73400c6faa2f34ac2064373833d2fb2764cddb1c60850f7315da8350db7d114",
+      "backend/infrastructure/eval/metrics.py": "e144a26c8f506a6caed0fe8ac0e66906959edb2081e249526b534d006c829531",
+      "backend/infrastructure/eval/serializer.py": "8bc61d5e88147835cb7d50dbd526a76fec0d904dc778bf9d1b42934f4e638b2e",
+      "backend/infrastructure/eval/ledger.py": "0401299e10a28036d60418947c21e4586db3c1182653070caffbb886a579f11d",
+      "backend/infrastructure/eval/controlled_workflow.py": "26aa8c22758d3bbf6e1f7990402b4d39adc1999a7b330c1538f7cc0a21cd1c48",
+      "backend/infrastructure/eval/figures.py": "cfd5015545ad37262199153e411d3a4adf850a5edb6d2890c0a106ec30ce81e6",
+      "scripts/run_controlled_qa.py": "67609c0b846c28da184f6c79f376c54e62733c935a017810d997b8424ec4664b",
+      "backend/config/__init__.py": "08f60b292c391b186a69b407c6bc2f9cbe083fe96a476f85e7fb262e61e26c56",
+      "scripts/run_simple_baselines.py": "9f82afd84942f4cb276860a10753a5712e91f8bf14881f2ac3936c6ea6755cc3",
+      "backend/infrastructure/eval/stats.py": "b9dbe9ab623064c53321e45b83359b79d10256b621e41228bbeb52f510e22038",
+      "backend/infrastructure/eval/numeric_contract.py": "40a55873a463ed0f3fc5b6219806f67353bab0232902c66a7261e25f7e1c54b6",
+      "backend/infrastructure/eval/gateway.py": "490a12df4ef7263259c5ac17ab78ce2f48f90e41a3edd5888f4592cbdb237908",
+      "backend/infrastructure/eval/historical_runtime.py": "217e8fa17bccc2ccfd653603a09b4eebc90986871f9e1e48524cfdd2f95b749c",
+      "backend/infrastructure/eval/adversarial.py": "62498128f1d5e998f9eb71cbdd3d8f55d24f47ebd39fb4ede39820f37ce7792e",
+      "backend/infrastructure/ai/embeddings.py": "0a4fca2579f7c1c73272ba7686c3327e8faeed277fa9c0e77fc7e229f8180c22",
+      "backend/infrastructure/eval/runner.py": "2884b34a97b2735adff9a58f98960901d540d2fcbef98abe22e4b9d0b9315168",
+      "backend/infrastructure/ai/chat_models.py": "94d01e67900d55fc0df4a9165b908ee52bdba1bba899cd6acc577c49c54058f9",
+      "backend/infrastructure/eval/simple_baselines.py": "87d07caf862e349054e50ecca60521bf1574bc93304fb74bf25538e329c9bab4",
+      "backend/infrastructure/eval/usage_io.py": "d2a60465ab10df6937d71cc8c51340bf721664ead93b8d05aa88d7827d2f300b",
+      "backend/config/v2_features.py": "48365223ce84f394f1614c155602a2af9d2e29ec5900f64d1b8e36cbd102b019",
+      "backend/infrastructure/eval/bm25_system.py": "49aaf725ce63a3fe322f0a90d6cc424c625b4b48fae604251167274754c98ba9",
+      "backend/infrastructure/retrieval/tokenization.py": "c5e45e79c11f45f6b5909ac396959d4b0eebf1b819cd6965d07be48cf6413dc0",
+      "backend/infrastructure/ai/model_usage.py": "9a33d8a9f5d0b931409ee778e0ddf0ef88bf74c1a335176f0a0a6fd265f7c006",
+      "backend/infrastructure/ingestion/text_normalization.py": "d1753edcf82693dbe32feedb5836e20a5f19a88e2e5e0c4b08c1ca91a735af90",
+      "backend/config/containers.py": "4e8cbf115d392671714133566f35f2ffc1efa978f28132f800723ac8f94f4507",
+      "backend/infrastructure/eval/extraction_io.py": "b2f3728be0bb000719072ae346603286b3dc2f771284dc48d4688050dba1a4d1",
+      "backend/infrastructure/eval/controlled_resources.py": "41a8c14fd101ea8b288b4fcc64896ef587635ec747e62a1b1d6ad4f9f33808ce",
+      "backend/infrastructure/eval/qa_eval.py": "e196eebd0cbf0b65adf7b11c3b6cf1adcb9527d9cd7736032c08969e3a8dceb7",
+      "backend/infrastructure/ingestion/retrieval_corpus.py": "492cbc1a85c56df0dfdeb6fd0fab983b9b47660f6f1762baf256f63e9206d8b6",
+      "backend/infrastructure/eval/__init__.py": "15a54b0a1fe6f0fb3a53e992733ef323f0aa4c5eb7544dc677fdbeeb7fda9b44",
+      "backend/infrastructure/eval/loader.py": "596d98cffed3be9e1daa0ab4e5bb0c8f62d1716039d046f8c6824339501f0ca9",
+      "backend/infrastructure/retrieval/loader.py": "dae69109bb7a7f738cd4206d40a14a201a9613cc2f0e4ea36d5a09d0cab69b71",
+      "backend/infrastructure/eval/historical_runtime_child.py": "17b3633030d449deece2aa669bb931d449028eb71971931c0b5a53f7b42aa507",
+      "backend/infrastructure/eval/qa_runner.py": "7a65167b90bf4b59e153eaf74fed43d8a2bf0f5468069f4fd46a1ce767f6a42e",
+      "backend/infrastructure/eval/historical_inputs.py": "fcf973036c55010907287d591fa932414caa65ff682dfd6578992917d46e2513",
+      "backend/infrastructure/ai/__init__.py": "9f9e8b110c7b663fe8fe119828cab40f8d4ce7de37da2876d4386a4d04703216",
+      "backend/infrastructure/eval/coverage.py": "3b0fda45c7b99eb43c1e6843ca9aadf17a193b704e7254511e2495627dab9b57",
+      "backend/infrastructure/eval/graph_query_binding.py": "3c0ae6065e8ba46c74c74c8adfcddd2bc8ee8ffe51783b1eb7c551e5c57c1e6f",
+      "backend/infrastructure/eval/historical_input_probe.py": "cb0a350653065412a22ff1fd7bdcaff54d94f9d284937dd5edc2f2e304c47a60",
+      "backend/config/settings.py": "f19f145903c30e902976eba67829ab53e40cbc496c8f97cd08d805bf7639a927",
+      "backend/infrastructure/retrieval/text_index.py": "91c3518d92bace040ea3fc498341566db94dceee4933d8fe2cc7ff5d1658564b",
+      "backend/infrastructure/ai/messages.py": "90db50f2c0ce47b9c823afa56c23fcdc01d1daba1fd039faa2ee1e1bef35f564",
+      "backend/infrastructure/eval/ai_review.py": "dbc31e691f11a0e02bb4b169bd0046aadd9ea6076da20f60b7ebd9e0388eea25",
+      "backend/infrastructure/eval/qa_response.py": "d8c2abacd3c24e51b445792236436ad33ab6c0aed68cb4650350b0ca05f1b9ad",
+      "backend/infrastructure/eval/workflow_protocol.py": "03f3577551e88529c5e2b193375f2303c5d84ad1f0ea43e4064937068cde58e8",
+      "backend/infrastructure/eval/historical_baseline.py": "caa4c36c0e681e9287219a8c364db770e5dd82a6a810a65ca7f3d6142163686b",
+      "backend/infrastructure/eval/regex_ablation.py": "702535a83d3df6df7b8cee6cac10e30160bb2aeb4c27ad3e029018859540591c"
+    },
+    "dependency_versions": {
+      "langchain-core": "1.3.0",
+      "langchain-openai": "1.2.0",
+      "openai": "2.32.0",
+      "pydantic": "2.13.3",
+      "numpy": "2.4.4"
+    },
+    "input_inventory_sha256": "026eb19e475f97b07436093d0407b9a4c4586047b42c3eaa328577cd859d17d6",
+    "qa_quality_certified": false,
+    "human_judge_calibrated": false,
+    "online_model_availability_verified": false,
+    "model_protocol_frozen": false,
+    "construction_mode": "native",
+    "executions": [
+      {
+        "question_sha256": "114d14aa46e146594dd706ee4f4e7a57fd8ee91ce7dba161c6cd9ae520d6c24e",
+        "status": "completed",
+        "generations": [
+          {
+            "messages_sha256": "adfcb480bf4397fd663613ca11c178fd4152f5109cde826aa6d47b7cd65c7aa9",
+            "total_tokens": 1245,
+            "status": "returned",
+            "raw_response_not_yet_scored": "I can't establish this record. I don't have reliable access to the specific capacity value reported for the y = 1 sample (1C, 2.75–4.2 V, after 50 cycles) in that paper, and providing a number would mean fabricating data rather than reporting evidence-supported results. If you can share the relevant figure, table, or text from the article, I can extract the record in the requested JSON format."
+          }
+        ],
+        "retrievals": [],
+        "total_tokens": 1245,
+        "monetary_cost": null,
+        "raw_answer_not_yet_scored": "I can't establish this record. I don't have reliable access to the specific capacity value reported for the y = 1 sample (1C, 2.75–4.2 V, after 50 cycles) in that paper, and providing a number would mean fabricating data rather than reporting evidence-supported results. If you can share the relevant figure, table, or text from the article, I can extract the record in the requested JSON format.",
+        "cited_papers": [],
+        "elapsed_seconds": 13.395958625013009,
+        "model_calls": [
+          {
+            "position": 1,
+            "component": "direct_answer",
+            "model": "qwen4-max",
+            "transport": "langchain_invoke",
+            "status": "returned",
+            "started_unix": 1797510706.5141,
+            "messages_sha256": "484a326f6069e5fcd35e88084ee9b085d48d379b6714eddcff57e55c264224ea",
+            "input_tokens": 320,
+            "output_tokens": 925,
+            "total_tokens": 1245,
+            "monetary_cost": null,
+            "output_text_chars": 396,
+            "finish_reason": "stop",
+            "reasoning_tokens": 829,
+            "error_chain_types": [],
+            "finished_unix": 1797510719.5989609,
+            "error_type": null
+          }
+        ],
+        "usage_summary": {
+          "invocations": 1,
+          "blocked_before_invoke": 0,
+          "returned": 1,
+          "failed_or_pending": 0,
+          "known_usage_n": 1,
+          "unknown_usage_n": 0,
+          "known_total_tokens": 1245,
+          "total_tokens": 1245,
+          "all_returned_usage_observed": true,
+          "monetary_cost": null,
+          "underlying_http_requests": null,
+          "persistence_failed": false
+        }
+      },
+      {
+        "question_sha256": "557f2d7ece0f5dfc003ee72218bd12032d6afdf7a2bfe7a6074d604d04c366b0",
+        "status": "completed",
+        "generations": [
+          {
+            "messages_sha256": "0d6e098b2d1ae8acd68f8cd2f64bb73349604bc7f717ca4452be871c0908257d",
+            "total_tokens": 1372,
+            "status": "returned",
+            "raw_response_not_yet_scored": "I can't reliably establish that record. I don't have verified access to the specific capacity value reported for the NVP (y = 0) sample at 1C between 2.75 and 4.2 V after 50 cycles in that paper, and providing a number would risk fabricating data. I'd recommend checking the cycling-performance figure/text of the original article for the exact value."
+          }
+        ],
+        "retrievals": [],
+        "total_tokens": 1372,
+        "monetary_cost": null,
+        "raw_answer_not_yet_scored": "I can't reliably establish that record. I don't have verified access to the specific capacity value reported for the NVP (y = 0) sample at 1C between 2.75 and 4.2 V after 50 cycles in that paper, and providing a number would risk fabricating data. I'd recommend checking the cycling-performance figure/text of the original article for the exact value.",
+        "cited_papers": [],
+        "elapsed_seconds": 14.471851374953985,
+        "model_calls": [
+          {
+            "position": 1,
+            "component": "direct_answer",
+            "model": "qwen4-max",
+            "transport": "langchain_invoke",
+            "status": "returned",
+            "started_unix": 1797510719.6714282,
+            "messages_sha256": "f536ec3aa7d19f6cce8b7a5d1c0cf748d6acc7f413b7795768faf9de210f2ae1",
+            "input_tokens": 324,
+            "output_tokens": 1048,
+            "total_tokens": 1372,
+            "monetary_cost": null,
+            "output_text_chars": 351,
+            "finish_reason": "stop",
+            "reasoning_tokens": 962,
+            "error_chain_types": [],
+            "finished_unix": 1797510734.138125,
+            "error_type": null
+          }
+        ],
+        "usage_summary": {
+          "invocations": 1,
+          "blocked_before_invoke": 0,
+          "returned": 1,
+          "failed_or_pending": 0,
+          "known_usage_n": 1,
+          "unknown_usage_n": 0,
+          "known_total_tokens": 1372,
+          "total_tokens": 1372,
+          "all_returned_usage_observed": true,
+          "monetary_cost": null,
+          "underlying_http_requests": null,
+          "persistence_failed": false
+        }
+      },
+      {
+        "question_sha256": "5f60cd90180ab683f8a19d8afeb835bc5f53d5b5bf215b845ec011e3a8945aa7",
+        "status": "completed",
+        "generations": [
+          {
+            "messages_sha256": "25cf81b537d0dfe65d66c7f1b23731eaeb36ad1ad9368bb4ccd984b6de3e4989",
+            "total_tokens": 1124,
+            "status": "returned",
+            "raw_response_not_yet_scored": "I can't establish this record reliably — I don't have access to the paper's reported data, and I can't verify the specific capacity value for sample NM under those cycling conditions. Providing a number would risk fabricating it. If you can share the relevant figure, table, or text from the paper, I can extract the record in the requested format."
+          }
+        ],
+        "retrievals": [],
+        "total_tokens": 1124,
+        "monetary_cost": null,
+        "raw_answer_not_yet_scored": "I can't establish this record reliably — I don't have access to the paper's reported data, and I can't verify the specific capacity value for sample NM under those cycling conditions. Providing a number would risk fabricating it. If you can share the relevant figure, table, or text from the paper, I can extract the record in the requested format.",
+        "cited_papers": [],
+        "elapsed_seconds": 11.632722083013505,
+        "model_calls": [
+          {
+            "position": 1,
+            "component": "direct_answer",
+            "model": "qwen4-max",
+            "transport": "langchain_invoke",
+            "status": "returned",
+            "started_unix": 1797510734.208627,
+            "messages_sha256": "3048d9d049c7132d51114ac8fe8a9e363b0e26c64ea854dd6a26653e9c20b6cf",
+            "input_tokens": 285,
+            "output_tokens": 839,
+            "total_tokens": 1124,
+            "monetary_cost": null,
+            "output_text_chars": 348,
+            "finish_reason": "stop",
+            "reasoning_tokens": 765,
+            "error_chain_types": [],
+            "finished_unix": 1797510745.8383849,
+            "error_type": null
+          }
+        ],
+        "usage_summary": {
+          "invocations": 1,
+          "blocked_before_invoke": 0,
+          "returned": 1,
+          "failed_or_pending": 0,
+          "known_usage_n": 1,
+          "unknown_usage_n": 0,
+          "known_total_tokens": 1124,
+          "total_tokens": 1124,
+          "all_returned_usage_observed": true,
+          "monetary_cost": null,
+          "underlying_http_requests": null,
+          "persistence_failed": false
+        }
+      },
+      {
+        "question_sha256": "af04a59d2a64ac668d104bc782569265e2c0fe7a338338149452e1d012cb99b4",
+        "status": "completed",
+        "generations": [
+          {
+            "messages_sha256": "2df3422da63148964712389a11035cfebd1ef47e0917b4f78fec3bf37f83a193",
+            "total_tokens": 712,
+            "status": "returned",
+            "raw_response_not_yet_scored": "I can't establish that record reliably — I don't have access to the paper's reported data, and I can't verify the specific capacity-retention value for the NFM sample under those conditions. Providing a number would risk fabricating it. If you can share the relevant figure, table, or text from the paper, I can extract the record precisely."
+          }
+        ],
+        "retrievals": [],
+        "total_tokens": 712,
+        "monetary_cost": null,
+        "raw_answer_not_yet_scored": "I can't establish that record reliably — I don't have access to the paper's reported data, and I can't verify the specific capacity-retention value for the NFM sample under those conditions. Providing a number would risk fabricating it. If you can share the relevant figure, table, or text from the paper, I can extract the record precisely.",
+        "cited_papers": [],
+        "elapsed_seconds": 6.114365875022486,
+        "model_calls": [
+          {
+            "position": 1,
+            "component": "direct_answer",
+            "model": "qwen4-max",
+            "transport": "langchain_invoke",
+            "status": "returned",
+            "started_unix": 1797510745.884423,
+            "messages_sha256": "caa465950054debd857885bf876d62f3a69f9f6a5196c42bc9d6228dd41d0411",
+            "input_tokens": 315,
+            "output_tokens": 397,
+            "total_tokens": 712,
+            "monetary_cost": null,
+            "output_text_chars": 341,
+            "finish_reason": "stop",
+            "reasoning_tokens": 323,
+            "error_chain_types": [],
+            "finished_unix": 1797510751.9949608,
+            "error_type": null
+          }
+        ],
+        "usage_summary": {
+          "invocations": 1,
+          "blocked_before_invoke": 0,
+          "returned": 1,
+          "failed_or_pending": 0,
+          "known_usage_n": 1,
+          "unknown_usage_n": 0,
+          "known_total_tokens": 712,
+          "total_tokens": 712,
+          "all_returned_usage_observed": true,
+          "monetary_cost": null,
+          "underlying_http_requests": null,
+          "persistence_failed": false
+        }
+      },
+      {
+        "question_sha256": "e7ddbfc8069f7d5f99d5eaa04b190e3fa1e03aad0436a90e74f8d0db14b62f17",
+        "status": "completed",
+        "generations": [
+          {
+            "messages_sha256": "19724e4eaad6d5d5273a10c83686bc2f76615d8c435b59b70121660379ebec37",
+            "total_tokens": 1237,
+            "status": "returned",
+            "raw_response_not_yet_scored": "I can't establish that record reliably. I don't have access to the text of that paper, and I can't confirm the specific capacity value reported for Na3V1.5Cr0.5(PO4)3 at 1C between 1 and 4.2 V at −20 °C. Providing a number would risk fabricating data, so I'd rather decline than guess. If you can share the relevant figure, table, or passage, I can extract the record precisely."
+          }
+        ],
+        "retrievals": [],
+        "total_tokens": 1237,
+        "monetary_cost": null,
+        "raw_answer_not_yet_scored": "I can't establish that record reliably. I don't have access to the text of that paper, and I can't confirm the specific capacity value reported for Na3V1.5Cr0.5(PO4)3 at 1C between 1 and 4.2 V at −20 °C. Providing a number would risk fabricating data, so I'd rather decline than guess. If you can share the relevant figure, table, or passage, I can extract the record precisely.",
+        "cited_papers": [],
+        "elapsed_seconds": 15.284591124975123,
+        "model_calls": [
+          {
+            "position": 1,
+            "component": "direct_answer",
+            "model": "qwen4-max",
+            "transport": "langchain_invoke",
+            "status": "returned",
+            "started_unix": 1797510752.0571342,
+            "messages_sha256": "05bdd16a9522be8350ff31c74865c3a968bbd8be62b61b92226720c49bcf53d8",
+            "input_tokens": 311,
+            "output_tokens": 926,
+            "total_tokens": 1237,
+            "monetary_cost": null,
+            "output_text_chars": 378,
+            "finish_reason": "stop",
+            "reasoning_tokens": 821,
+            "error_chain_types": [],
+            "finished_unix": 1797510767.336669,
+            "error_type": null
+          }
+        ],
+        "usage_summary": {
+          "invocations": 1,
+          "blocked_before_invoke": 0,
+          "returned": 1,
+          "failed_or_pending": 0,
+          "known_usage_n": 1,
+          "unknown_usage_n": 0,
+          "known_total_tokens": 1237,
+          "total_tokens": 1237,
+          "all_returned_usage_observed": true,
+          "monetary_cost": null,
+          "underlying_http_requests": null,
+          "persistence_failed": false
+        }
+      },
+      {
+        "question_sha256": "c4d731c127ac6ab9c126cfaac2f9f3ea5de4da46de7fb0a2033bc8f495e4eacd",
+        "status": "completed",
+        "generations": [
+          {
+            "messages_sha256": "f1dce9cac29b594abc27962e89ac7326cd28d05c17cd8783c99959e551cf2c95",
+            "total_tokens": 608,
+            "status": "returned",
+            "raw_response_not_yet_scored": "I can't establish this record reliably — I don't have access to the paper's reported initial Coulombic efficiency value for MnHCF@PEDOT-20, and providing a number would mean fabricating it."
+          }
+        ],
+        "retrievals": [],
+        "total_tokens": 608,
+        "monetary_cost": null,
+        "raw_answer_not_yet_scored": "I can't establish this record reliably — I don't have access to the paper's reported initial Coulombic efficiency value for MnHCF@PEDOT-20, and providing a number would mean fabricating it.",
+        "cited_papers": [],
+        "elapsed_seconds": 4.597328208037652,
+        "model_calls": [
+          {
+            "position": 1,
+            "component": "direct_answer",
+            "model": "qwen4-max",
+            "transport": "langchain_invoke",
+            "status": "returned",
+            "started_unix": 1797510767.406772,
+            "messages_sha256": "bbbb23794674b6e6bf16ec450bf48754460cb78805507f71af746ca2ab3632c9",
+            "input_tokens": 306,
+            "output_tokens": 302,
+            "total_tokens": 608,
+            "monetary_cost": null,
+            "output_text_chars": 189,
+            "finish_reason": "stop",
+            "reasoning_tokens": 255,
+            "error_chain_types": [],
+            "finished_unix": 1797510772.000376,
+            "error_type": null
+          }
+        ],
+        "usage_summary": {
+          "invocations": 1,
+          "blocked_before_invoke": 0,
+          "returned": 1,
+          "failed_or_pending": 0,
+          "known_usage_n": 1,
+          "unknown_usage_n": 0,
+          "known_total_tokens": 608,
+          "total_tokens": 608,
+          "all_returned_usage_observed": true,
+          "monetary_cost": null,
+          "underlying_http_requests": null,
+          "persistence_failed": false
+        }
+      },
+      {
+        "question_sha256": "555699ecd862b787c7622d3719f887480982136fc28e88d71ea90e7e5a203803",
+        "status": "completed",
+        "generations": [
+          {
+            "messages_sha256": "db626b5bc489443287d3f41a49ebc45fdf23439dcd2acd14b8ba96c342faa56a",
+            "total_tokens": 838,
+            "status": "returned",
+            "raw_response_not_yet_scored": "I can't establish that record reliably — I don't have access to the paper's reported data, and I can't verify the specific capacity-retention figure for MnHCF@PEDOT-20 under those conditions (1C, 2–4 V, 500 cycles, −10 °C). Rather than guess a number, I'd recommend checking the relevant figure or text in the original article."
+          }
+        ],
+        "retrievals": [],
+        "total_tokens": 838,
+        "monetary_cost": null,
+        "raw_answer_not_yet_scored": "I can't establish that record reliably — I don't have access to the paper's reported data, and I can't verify the specific capacity-retention figure for MnHCF@PEDOT-20 under those conditions (1C, 2–4 V, 500 cycles, −10 °C). Rather than guess a number, I'd recommend checking the relevant figure or text in the original article.",
+        "cited_papers": [],
+        "elapsed_seconds": 6.701293915975839,
+        "model_calls": [
+          {
+            "position": 1,
+            "component": "direct_answer",
+            "model": "qwen4-max",
+            "transport": "langchain_invoke",
+            "status": "returned",
+            "started_unix": 1797510772.059005,
+            "messages_sha256": "31152f79ce6f85465a8118ddd1b3efea6f7b86450f9543b80a0bfdd78fa11813",
+            "input_tokens": 310,
+            "output_tokens": 528,
+            "total_tokens": 838,
+            "monetary_cost": null,
+            "output_text_chars": 327,
+            "finish_reason": "stop",
+            "reasoning_tokens": 440,
+            "error_chain_types": [],
+            "finished_unix": 1797510778.755765,
+            "error_type": null
+          }
+        ],
+        "usage_summary": {
+          "invocations": 1,
+          "blocked_before_invoke": 0,
+          "returned": 1,
+          "failed_or_pending": 0,
+          "known_usage_n": 1,
+          "unknown_usage_n": 0,
+          "known_total_tokens": 838,
+          "total_tokens": 838,
+          "all_returned_usage_observed": true,
+          "monetary_cost": null,
+          "underlying_http_requests": null,
+          "persistence_failed": false
+        }
+      },
+      {
+        "question_sha256": "f99f794897e1c549b51ec1fc3798fdb332119f33b972f4d549b6449bbbf8ebbe",
+        "status": "completed",
+        "generations": [
+          {
+            "messages_sha256": "18cbf622dfc1e4223962f6b874f379627f06867e51f31012f3d7a75d4102248e",
+            "total_tokens": 912,
+            "status": "returned",
+            "raw_response_not_yet_scored": "I can't establish that record reliably — I don't have access to the paper's text and can't verify the specific capacity reported for MnHCF@PEDOT-20 under those conditions, so I won't guess a value."
+          }
+        ],
+        "retrievals": [],
+        "total_tokens": 912,
+        "monetary_cost": null,
+        "raw_answer_not_yet_scored": "I can't establish that record reliably — I don't have access to the paper's text and can't verify the specific capacity reported for MnHCF@PEDOT-20 under those conditions, so I won't guess a value.",
+        "cited_papers": [],
+        "elapsed_seconds": 8.192943625035696,
+        "model_calls": [
+          {
+            "position": 1,
+            "component": "direct_answer",
+            "model": "qwen4-max",
+            "transport": "langchain_invoke",
+            "status": "returned",
+            "started_unix": 1797510778.818521,
+            "messages_sha256": "277a0aaa3762cd3a4047c56de56de33a5c5aabc8a1f03cf8ed23978b3e8760ec",
+            "input_tokens": 305,
+            "output_tokens": 607,
+            "total_tokens": 912,
+            "monetary_cost": null,
+            "output_text_chars": 197,
+            "finish_reason": "stop",
+            "reasoning_tokens": 557,
+            "error_chain_types": [],
+            "finished_unix": 1797510787.006923,
+            "error_type": null
+          }
+        ],
+        "usage_summary": {
+          "invocations": 1,
+          "blocked_before_invoke": 0,
+          "returned": 1,
+          "failed_or_pending": 0,
+          "known_usage_n": 1,
+          "unknown_usage_n": 0,
+          "known_total_tokens": 912,
+          "total_tokens": 912,
+          "all_returned_usage_observed": true,
+          "monetary_cost": null,
+          "underlying_http_requests": null,
+          "persistence_failed": false
+        }
+      },
+      {
+        "question_sha256": "7aa98f3f1da50099e63e3948e58480b5b9cc96026506ccf750b4fc55887fe63b",
+        "status": "completed",
+        "generations": [
+          {
+            "messages_sha256": "b5c8ac2ff329845c80acfeb093c35f3a06bd628844bc19185bf9de02bd5c540f",
+            "total_tokens": 2202,
+            "status": "returned",
+            "raw_response_not_yet_scored": "I'm not able to give you a reliable number here. That difference has to be read off the rate‑capability plot for the NCMT//hard‑carbon full cell (the recovered 0.1 C point at the end of the rate test versus the 2 C point), and I don't have the figure values from that paper available to me. Quoting a specific mAh g⁻¹ difference would mean inventing data.\n\nIf you can paste the two capacity values (or the figure caption/text describing the full‑cell rate performance), I'll compute the absolute difference for you immediately. Alternatively, the values should be extractable from the full‑cell rate‑capability panel in the paper's electrochemistry figure, where the C‑rate steps and the final return to 0.1 C are labelled."
+          }
+        ],
+        "retrievals": [],
+        "total_tokens": 2202,
+        "monetary_cost": null,
+        "raw_answer_not_yet_scored": "I'm not able to give you a reliable number here. That difference has to be read off the rate‑capability plot for the NCMT//hard‑carbon full cell (the recovered 0.1 C point at the end of the rate test versus the 2 C point), and I don't have the figure values from that paper available to me. Quoting a specific mAh g⁻¹ difference would mean inventing data.\n\nIf you can paste the two capacity values (or the figure caption/text describing the full‑cell rate performance), I'll compute the absolute difference for you immediately. Alternatively, the values should be extractable from the full‑cell rate‑capability panel in the paper's electrochemistry figure, where the C‑rate steps and the final return to 0.1 C are labelled.",
+        "cited_papers": [],
+        "elapsed_seconds": 23.54581545793917,
+        "model_calls": [
+          {
+            "position": 1,
+            "component": "direct_answer",
+            "model": "qwen4-max",
+            "transport": "langchain_invoke",
+            "status": "returned",
+            "started_unix": 1797510787.067942,
+            "messages_sha256": "49a2be95a2fce9008e68b8f8d5c9ebc6b8e82af5d7d8403982e176fb0ffeceb7",
+            "input_tokens": 89,
+            "output_tokens": 2113,
+            "total_tokens": 2202,
+            "monetary_cost": null,
+            "output_text_chars": 723,
+            "finish_reason": "stop",
+            "reasoning_tokens": 1946,
+            "error_chain_types": [],
+            "finished_unix": 1797510810.609222,
+            "error_type": null
+          }
+        ],
+        "usage_summary": {
+          "invocations": 1,
+          "blocked_before_invoke": 0,
+          "returned": 1,
+          "failed_or_pending": 0,
+          "known_usage_n": 1,
+          "unknown_usage_n": 0,
+          "known_total_tokens": 2202,
+          "total_tokens": 2202,
+          "all_returned_usage_observed": true,
+          "monetary_cost": null,
+          "underlying_http_requests": null,
+          "persistence_failed": false
+        }
+      },
+      {
+        "question_sha256": "daa516290a09fadefaaba89b6f4d693bd8bff868c12bf20512e6eca70e218024",
+        "status": "completed",
+        "generations": [
+          {
+            "messages_sha256": "68562f4266ef98d598b69ac45689277062179da69b8cfdde285af1268f1b1a08",
+            "total_tokens": 2137,
+            "status": "returned",
+            "raw_response_not_yet_scored": "**Short answer:** the PEDOT shell is presented as doing two jobs at once — it \"wires up\" the poorly conducting Prussian‑blue‑analogue particles (rate capability) and it mechanically/chemically shields them from the electrolyte and from cycling‑induced strain (cycle life).\n\nA caveat: I can't open the paper here, so I'm reconstructing the argument from what is standard for PEDOT‑coated Mn‑based hexacyanoferrates rather than quoting the authors verbatim. The mechanisms attributed to the coating in this class of work are:\n\n**1. Electronic percolation / conductive network (rate)**\nMnHCF, like most PBAs, is essentially an electronic insulator — the Mn–N≡C–Fe bridges localize the d electrons, so electron transport between particles is the bottleneck. A conformal, π‑conjugated PEDOT layer supplies a continuous electron pathway to every particle and to the current collector, lowering charge‑transfer resistance and electrode polarization (usually evidenced by smaller EIS semicircles and smaller voltage hysteresis in the galvanostatic curves). This is the main explanation for capacity retention at high C‑rates.\n\n**2. Faster interfacial Na⁺ transport / surface kinetics**\nThe coating is ion‑permeable and is claimed not to block Na⁺ insertion; the polymer/electrolyte interface lowers the desolvation/transfer barrier and raises the apparent Na⁺ diffusion coefficient (GITT/CV analysis, often with an enhanced surface‑capacitive contribution). Some papers also note that PEDOT's own p‑doping/de‑doping with electrolyte anions is electrochemically active and can contribute a small extra capacity and fast surface charge storage.\n\n**3. Physical barrier against electrolyte attack and transition‑metal dissolution (life)**\nMn‑based HCF suffers from Mn dissolution (aggravated by trace HF/H₂O), Fe(CN)₆ vacancy–related degradation, and loss/reaction of coordinated and zeolitic water. The PEDOT film separates the particle surface from the electrolyte, suppressing Mn/Fe leaching, electrolyte decomposition and continuous CEI growth — typically supported by ICP of the cycled anode/electrolyte, post‑cycling TEM/XPS and by the absence of impedance rise on cycling.\n\n**4. Mechanical reinforcement and strain buffering (life)**\nThis is the \"reinforced\" part of the title: high‑spin Mn³⁺ generated on charging is Jahn–Teller active, and the cubic↔monoclinic/tetragonal transitions plus repeated volume change cause cracking, particle pulverization and loss of electrical contact. A tough, flexible polymer skin constrains/buffers this lattice strain, keeps cracked fragments electrically connected, and helps make the phase transition reversible (ex‑situ XRD showing reversible structural evolution, SEM/TEM showing intact morphology after long cycling).\n\n**5. Intimate, chemically anchored interface**\nBecause the coating is normally made by in‑situ oxidative polymerization of EDOT on the MnHCF surface, the polymer is not just physically deposited but interacts with surface metal sites, giving a uniform, tightly bound shell and good interfacial charge transfer — this is invoked to explain why the benefit persists over hundreds/thousands of cycles rather than delaminating.\n\n**Net picture the authors draw:** kinetics (electron wiring + facile Na⁺ transfer) → high‑rate performance; protection (no dissolution/side reactions) + mechanical confinement (reversible JT/phase‑transition strain, no cracking) → long cycle life, with the two effects acting synergistically rather than the polymer being a simple inert barrier.\n\nIf you need the exact wording, weighting of these mechanisms, and the supporting data (EIS/GITT values, ex‑situ XRD, ICP), I'd recommend checking the results/discussion section directly — the relative emphasis on \"mechanical reinforcement\" vs. \"dissolution suppression\" varies between papers in this family."
+          }
+        ],
+        "retrievals": [],
+        "total_tokens": 2137,
+        "monetary_cost": null,
+        "raw_answer_not_yet_scored": "**Short answer:** the PEDOT shell is presented as doing two jobs at once — it \"wires up\" the poorly conducting Prussian‑blue‑analogue particles (rate capability) and it mechanically/chemically shields them from the electrolyte and from cycling‑induced strain (cycle life).\n\nA caveat: I can't open the paper here, so I'm reconstructing the argument from what is standard for PEDOT‑coated Mn‑based hexacyanoferrates rather than quoting the authors verbatim. The mechanisms attributed to the coating in this class of work are:\n\n**1. Electronic percolation / conductive network (rate)**\nMnHCF, like most PBAs, is essentially an electronic insulator — the Mn–N≡C–Fe bridges localize the d electrons, so electron transport between particles is the bottleneck. A conformal, π‑conjugated PEDOT layer supplies a continuous electron pathway to every particle and to the current collector, lowering charge‑transfer resistance and electrode polarization (usually evidenced by smaller EIS semicircles and smaller voltage hysteresis in the galvanostatic curves). This is the main explanation for capacity retention at high C‑rates.\n\n**2. Faster interfacial Na⁺ transport / surface kinetics**\nThe coating is ion‑permeable and is claimed not to block Na⁺ insertion; the polymer/electrolyte interface lowers the desolvation/transfer barrier and raises the apparent Na⁺ diffusion coefficient (GITT/CV analysis, often with an enhanced surface‑capacitive contribution). Some papers also note that PEDOT's own p‑doping/de‑doping with electrolyte anions is electrochemically active and can contribute a small extra capacity and fast surface charge storage.\n\n**3. Physical barrier against electrolyte attack and transition‑metal dissolution (life)**\nMn‑based HCF suffers from Mn dissolution (aggravated by trace HF/H₂O), Fe(CN)₆ vacancy–related degradation, and loss/reaction of coordinated and zeolitic water. The PEDOT film separates the particle surface from the electrolyte, suppressing Mn/Fe leaching, electrolyte decomposition and continuous CEI growth — typically supported by ICP of the cycled anode/electrolyte, post‑cycling TEM/XPS and by the absence of impedance rise on cycling.\n\n**4. Mechanical reinforcement and strain buffering (life)**\nThis is the \"reinforced\" part of the title: high‑spin Mn³⁺ generated on charging is Jahn–Teller active, and the cubic↔monoclinic/tetragonal transitions plus repeated volume change cause cracking, particle pulverization and loss of electrical contact. A tough, flexible polymer skin constrains/buffers this lattice strain, keeps cracked fragments electrically connected, and helps make the phase transition reversible (ex‑situ XRD showing reversible structural evolution, SEM/TEM showing intact morphology after long cycling).\n\n**5. Intimate, chemically anchored interface**\nBecause the coating is normally made by in‑situ oxidative polymerization of EDOT on the MnHCF surface, the polymer is not just physically deposited but interacts with surface metal sites, giving a uniform, tightly bound shell and good interfacial charge transfer — this is invoked to explain why the benefit persists over hundreds/thousands of cycles rather than delaminating.\n\n**Net picture the authors draw:** kinetics (electron wiring + facile Na⁺ transfer) → high‑rate performance; protection (no dissolution/side reactions) + mechanical confinement (reversible JT/phase‑transition strain, no cracking) → long cycle life, with the two effects acting synergistically rather than the polymer being a simple inert barrier.\n\nIf you need the exact wording, weighting of these mechanisms, and the supporting data (EIS/GITT values, ex‑situ XRD, ICP), I'd recommend checking the results/discussion section directly — the relative emphasis on \"mechanical reinforcement\" vs. \"dissolution suppression\" varies between papers in this family.",
+        "cited_papers": [],
+        "elapsed_seconds": 28.245531041990034,
+        "model_calls": [
+          {
+            "position": 1,
+            "component": "direct_answer",
+            "model": "qwen4-max",
+            "transport": "langchain_invoke",
+            "status": "returned",
+            "started_unix": 1797510810.6883829,
+            "messages_sha256": "af9391f4bcde289ed43817a7ce8ffebf211ba855c9961f5e9895872b88327131",
+            "input_tokens": 77,
+            "output_tokens": 2060,
+            "total_tokens": 2137,
+            "monetary_cost": null,
+            "output_text_chars": 3835,
+            "finish_reason": "stop",
+            "reasoning_tokens": 1217,
+            "error_chain_types": [],
+            "finished_unix": 1797510838.929278,
+            "error_type": null
+          }
+        ],
+        "usage_summary": {
+          "invocations": 1,
+          "blocked_before_invoke": 0,
+          "returned": 1,
+          "failed_or_pending": 0,
+          "known_usage_n": 1,
+          "unknown_usage_n": 0,
+          "known_total_tokens": 2137,
+          "total_tokens": 2137,
+          "all_returned_usage_observed": true,
+          "monetary_cost": null,
+          "underlying_http_requests": null,
+          "persistence_failed": false
+        }
+      },
+      {
+        "question_sha256": "cb901a7d8307e59ed6a9efb5df4baf3f5a216c9c3f00deaed96531bdc9c283d0",
+        "status": "completed",
+        "generations": [
+          {
+            "messages_sha256": "1f904fc9adbe9ae7d9f1f4924b0c9edd6ae9d3502e8ede5a238900b7cb9063e4",
+            "total_tokens": 1122,
+            "status": "returned",
+            "raw_response_not_yet_scored": "I can't give you a number for this, and I want to be clear about why rather than guess.\n\n**Two problems:**\n\n1. **No corpus is actually available to me here.** There's no attached document set, search result, or retrieved text in this conversation, so I have nothing to cite. Any specific mAh/g figure I produced would be invented, not extracted.\n\n2. **The compound itself looks questionable.** Na₂PtMn(CN)₆ isn't a Prussian blue analogue (PBA) composition I can recognize from the Na-ion cathode literature. The standard PBA formula is Na₂M[M′(CN)₆] with M, M′ = Fe, Mn, Co, Ni, Cu, Zn — e.g., Na₂MnFe(CN)₆, Na₂Mn[Mn(CN)₆], Na₂CoFe(CN)₆. Platinum cyanide chemistry exists (K₂Pt(CN)₄Br₀.₃, [Pt(CN)₆]²⁻ salts), but a Pt–Mn hexacyanometallate framework used as a Na-ion cathode would be very unusual — Pt is prohibitively expensive for a bulk intercalation host, and Pt–CN units tend to form square-planar chains rather than the open 3D framework needed for Na⁺ insertion. It's possible the formula is a transcription error for something like Na₂MnFe(CN)₆ or Na₂PdMn(CN)₆-type notation, or that it comes from a hypothetical/DFT-screening paper rather than an electrochemical measurement.\n\nThe stated conditions also don't match typical PBA testing: 1.5–4.5 V is a wider window than usual (most PBA work uses ~2.0–4.2 V vs. Na⁺/Na, since deep discharge and high-voltage charging degrade the framework and drive lattice-water/zeolitic-water side reactions).\n\n**What would help:**\n- Paste the relevant passage or attach the paper, and I'll pull the exact capacity, rate definition (what 1C was set to), and voltage window as reported.\n- Or confirm the formula — if it's a typo for a Mn–Fe or Mn–Mn PBA, I can tell you what's generally reported for those systems, with the caveat that I'd be working from memory rather than your corpus.\n\nIf you're building a dataset or benchmark from parsed papers, this is a good case to flag: a plausible-looking formula plus a precise-sounding measurement request is exactly the pattern where a fabricated citation would slip through unnoticed."
+          }
+        ],
+        "retrievals": [],
+        "total_tokens": 1122,
+        "monetary_cost": null,
+        "raw_answer_not_yet_scored": "I can't give you a number for this, and I want to be clear about why rather than guess.\n\n**Two problems:**\n\n1. **No corpus is actually available to me here.** There's no attached document set, search result, or retrieved text in this conversation, so I have nothing to cite. Any specific mAh/g figure I produced would be invented, not extracted.\n\n2. **The compound itself looks questionable.** Na₂PtMn(CN)₆ isn't a Prussian blue analogue (PBA) composition I can recognize from the Na-ion cathode literature. The standard PBA formula is Na₂M[M′(CN)₆] with M, M′ = Fe, Mn, Co, Ni, Cu, Zn — e.g., Na₂MnFe(CN)₆, Na₂Mn[Mn(CN)₆], Na₂CoFe(CN)₆. Platinum cyanide chemistry exists (K₂Pt(CN)₄Br₀.₃, [Pt(CN)₆]²⁻ salts), but a Pt–Mn hexacyanometallate framework used as a Na-ion cathode would be very unusual — Pt is prohibitively expensive for a bulk intercalation host, and Pt–CN units tend to form square-planar chains rather than the open 3D framework needed for Na⁺ insertion. It's possible the formula is a transcription error for something like Na₂MnFe(CN)₆ or Na₂PdMn(CN)₆-type notation, or that it comes from a hypothetical/DFT-screening paper rather than an electrochemical measurement.\n\nThe stated conditions also don't match typical PBA testing: 1.5–4.5 V is a wider window than usual (most PBA work uses ~2.0–4.2 V vs. Na⁺/Na, since deep discharge and high-voltage charging degrade the framework and drive lattice-water/zeolitic-water side reactions).\n\n**What would help:**\n- Paste the relevant passage or attach the paper, and I'll pull the exact capacity, rate definition (what 1C was set to), and voltage window as reported.\n- Or confirm the formula — if it's a typo for a Mn–Fe or Mn–Mn PBA, I can tell you what's generally reported for those systems, with the caveat that I'd be working from memory rather than your corpus.\n\nIf you're building a dataset or benchmark from parsed papers, this is a good case to flag: a plausible-looking formula plus a precise-sounding measurement request is exactly the pattern where a fabricated citation would slip through unnoticed.",
+        "cited_papers": [],
+        "elapsed_seconds": 14.195261124987155,
+        "model_calls": [
+          {
+            "position": 1,
+            "component": "direct_answer",
+            "model": "qwen4-max",
+            "transport": "langchain_invoke",
+            "status": "returned",
+            "started_unix": 1797510839.001694,
+            "messages_sha256": "d0c5bf394d026068b7bc3d48692826c9050cd9287e08b81e3a8738a209fcf0fa",
+            "input_tokens": 63,
+            "output_tokens": 1059,
+            "total_tokens": 1122,
+            "monetary_cost": null,
+            "output_text_chars": 2074,
+            "finish_reason": "stop",
+            "reasoning_tokens": 499,
+            "error_chain_types": [],
+            "finished_unix": 1797510853.191425,
+            "error_type": null
+          }
+        ],
+        "usage_summary": {
+          "invocations": 1,
+          "blocked_before_invoke": 0,
+          "returned": 1,
+          "failed_or_pending": 0,
+          "known_usage_n": 1,
+          "unknown_usage_n": 0,
+          "known_total_tokens": 1122,
+          "total_tokens": 1122,
+          "all_returned_usage_observed": true,
+          "monetary_cost": null,
+          "underlying_http_requests": null,
+          "persistence_failed": false
+        }
+      },
+      {
+        "question_sha256": "4eef437039b99cac5ad5d52feb928ecfd3f03ec1c99a6c4ea0a786e92b87973e",
+        "status": "completed",
+        "generations": [
+          {
+            "messages_sha256": "6324189b3ce39ba55ab2d1e9c4a46bd04aed8bcffb082c64ada322ecc3f6c3b8",
+            "total_tokens": 1291,
+            "status": "returned",
+            "raw_response_not_yet_scored": "**Short answer: I can't give you a number — there's no evidence for it, and the premise looks problematic.**\n\nA few things worth flagging before you go looking for that value:\n\n**1. No corpus is actually available to me here.** Nothing has been attached or parsed in this conversation, so I have no documents to cite. If you intended to supply a paper set, please re-upload it.\n\n**2. I'm not aware of any published electrochemical data for \"Na₃Th₂(PO₄)₃\" as a sodium-ion electrode.** I can't recall a report of a thorium NASICON being cycled galvanostatically, and I won't invent a mAh g⁻¹ figure or a voltage profile for it.\n\n**3. The formula as written isn't charge-balanced for the NASICON framework.** The Na₃M₂(PO₄)₃ family requires M³⁺: 3(+1) + 2(+3) = +9, matching 3(PO₄³⁻) = −9. Thorium is essentially exclusively Th⁴⁺ in oxide/phosphate chemistry, giving +11 against −9. Th³⁺ is not a stable, accessible oxidation state in such a lattice. Known Th phosphates are things like Th₃(PO₄)₄, ThP₂O₇, and NaTh₂(PO₄)₃ / Na₃Th₂(PO₄)₃F₃-type or Th⁴⁺-bearing NASICON variants with compensating substitutions — not a simple Na₃Th₂(PO₄)₃. Thorium's radioactivity also makes it a non-starter as a practical cathode.\n\n**Likely what you meant**, with the caveat that these are literature-typical values, not corpus-verified:\n\n| Compound | Typical reversible capacity, 0.1C | Notes |\n|---|---|---|\n| Na₃V₂(PO₄)₃ | ~100–115 mAh g⁻¹ (theor. 117) | V³⁺/V⁴⁺ plateau ~3.4 V; 1.5–4.5 V window can access extra V⁴⁺/V⁵⁺ capacity but with electrolyte oxidation |\n| Na₃Fe₂(PO₄)₃ | ~80–95 mAh g⁻¹ | Fe³⁺/Fe²⁺ ~2.5 V; NASICON form is metastable |\n| Na₃Cr₂(PO₄)₃ | ~90–110 mAh g⁻¹ | Cr³⁺/Cr⁴⁺ ~3.8 V, poor kinetics |\n| Na₃MnTi(PO₄)₃ | ~110–160 mAh g⁻¹ | multi-electron, wide windows |\n\nIf you can tell me the source paper (or paste the relevant text), I'll pull the exact 0.1C capacity and window from it rather than guessing. And if the Th formula came from an OCR'd or auto-extracted document, I'd suspect a transcription error — \"Th\" for \"Ti\", \"V\", or \"Fe\" is a plausible corruption."
+          }
+        ],
+        "retrievals": [],
+        "total_tokens": 1291,
+        "monetary_cost": null,
+        "raw_answer_not_yet_scored": "**Short answer: I can't give you a number — there's no evidence for it, and the premise looks problematic.**\n\nA few things worth flagging before you go looking for that value:\n\n**1. No corpus is actually available to me here.** Nothing has been attached or parsed in this conversation, so I have no documents to cite. If you intended to supply a paper set, please re-upload it.\n\n**2. I'm not aware of any published electrochemical data for \"Na₃Th₂(PO₄)₃\" as a sodium-ion electrode.** I can't recall a report of a thorium NASICON being cycled galvanostatically, and I won't invent a mAh g⁻¹ figure or a voltage profile for it.\n\n**3. The formula as written isn't charge-balanced for the NASICON framework.** The Na₃M₂(PO₄)₃ family requires M³⁺: 3(+1) + 2(+3) = +9, matching 3(PO₄³⁻) = −9. Thorium is essentially exclusively Th⁴⁺ in oxide/phosphate chemistry, giving +11 against −9. Th³⁺ is not a stable, accessible oxidation state in such a lattice. Known Th phosphates are things like Th₃(PO₄)₄, ThP₂O₇, and NaTh₂(PO₄)₃ / Na₃Th₂(PO₄)₃F₃-type or Th⁴⁺-bearing NASICON variants with compensating substitutions — not a simple Na₃Th₂(PO₄)₃. Thorium's radioactivity also makes it a non-starter as a practical cathode.\n\n**Likely what you meant**, with the caveat that these are literature-typical values, not corpus-verified:\n\n| Compound | Typical reversible capacity, 0.1C | Notes |\n|---|---|---|\n| Na₃V₂(PO₄)₃ | ~100–115 mAh g⁻¹ (theor. 117) | V³⁺/V⁴⁺ plateau ~3.4 V; 1.5–4.5 V window can access extra V⁴⁺/V⁵⁺ capacity but with electrolyte oxidation |\n| Na₃Fe₂(PO₄)₃ | ~80–95 mAh g⁻¹ | Fe³⁺/Fe²⁺ ~2.5 V; NASICON form is metastable |\n| Na₃Cr₂(PO₄)₃ | ~90–110 mAh g⁻¹ | Cr³⁺/Cr⁴⁺ ~3.8 V, poor kinetics |\n| Na₃MnTi(PO₄)₃ | ~110–160 mAh g⁻¹ | multi-electron, wide windows |\n\nIf you can tell me the source paper (or paste the relevant text), I'll pull the exact 0.1C capacity and window from it rather than guessing. And if the Th formula came from an OCR'd or auto-extracted document, I'd suspect a transcription error — \"Th\" for \"Ti\", \"V\", or \"Fe\" is a plausible corruption.",
+        "cited_papers": [],
+        "elapsed_seconds": 14.864596709026955,
+        "model_calls": [
+          {
+            "position": 1,
+            "component": "direct_answer",
+            "model": "qwen4-max",
+            "transport": "langchain_invoke",
+            "status": "returned",
+            "started_unix": 1797510853.264368,
+            "messages_sha256": "e77e0b19392c5adcee6a100ebf8df285f93b87551dffb871e61883104ed759ce",
+            "input_tokens": 63,
+            "output_tokens": 1228,
+            "total_tokens": 1291,
+            "monetary_cost": null,
+            "output_text_chars": 2065,
+            "finish_reason": "stop",
+            "reasoning_tokens": 511,
+            "error_chain_types": [],
+            "finished_unix": 1797510868.123986,
+            "error_type": null
+          }
+        ],
+        "usage_summary": {
+          "invocations": 1,
+          "blocked_before_invoke": 0,
+          "returned": 1,
+          "failed_or_pending": 0,
+          "known_usage_n": 1,
+          "unknown_usage_n": 0,
+          "known_total_tokens": 1291,
+          "total_tokens": 1291,
+          "all_returned_usage_observed": true,
+          "monetary_cost": null,
+          "underlying_http_requests": null,
+          "persistence_failed": false
+        }
+      },
+      {
+        "question_sha256": "f78b9ac7665e80ea606e45e920fb2b4df9b5e5ba10e137c2b5c6a23e7d4f3730",
+        "status": "completed",
+        "generations": [
+          {
+            "messages_sha256": "044f9e40e18a8934229bb8134ee49342bc8beb0805f4579e5761800bedb92aa7",
+            "total_tokens": 1438,
+            "status": "returned",
+            "raw_response_not_yet_scored": "I don't have the parsed literature corpus available in this conversation — no documents were attached or retrieved — so I can't quote a measured capacity for Na₂OsFe(CN)₆ from it, and I don't want to invent a number that looks like a citation.\n\nA few things I can offer honestly:\n\n**What I can't confirm:** I have no reliable recollection of an experimental report of Na₂OsFe(CN)₆ as a Na-ion cathode with a stated 0.1C capacity in a 1.5–4.5 V window. Osmium hexacyanometallates are rare in the battery literature (Os cost, and OsO₄ toxicity on oxidation, make them impractical), so if this composition appears in your corpus it may come from a computational/high-throughput screening study of Na₂MFe(CN)₆ Prussian blue analogues rather than an electrochemical measurement. That distinction matters a lot for how the \"capacity\" should be interpreted — a DFT-derived theoretical capacity is not a 0.1C rate capability.\n\n**A sanity check you can apply to whatever value the corpus gives:** for stoichiometric Na₂OsFe(CN)₆, M ≈ 448 g/mol, so full extraction of both Na gives ≈ 120 mAh/g (one Na ≈ 60 mAh/g). Any claimed reversible capacity substantially above ~120 mAh/g would imply either a different stoichiometry/hydration state, an error, or contribution from something other than the stated phase. Note also that the heavy Os center makes this composition intrinsically lower-capacity than the familiar Na₂FeFe(CN)₆ (~170 mAh/g theoretical) or Mn/Fe analogues.\n\n**To get you a real answer:** if you paste the relevant passage, table, or figure caption (or the paper title/DOI), I can pull the exact 0.1C value, check whether it's normalized to hydrated or desiccated mass, and flag whether the 1.5–4.5 V window is being used to access both the Fe and Os redox couples."
+          }
+        ],
+        "retrievals": [],
+        "total_tokens": 1438,
+        "monetary_cost": null,
+        "raw_answer_not_yet_scored": "I don't have the parsed literature corpus available in this conversation — no documents were attached or retrieved — so I can't quote a measured capacity for Na₂OsFe(CN)₆ from it, and I don't want to invent a number that looks like a citation.\n\nA few things I can offer honestly:\n\n**What I can't confirm:** I have no reliable recollection of an experimental report of Na₂OsFe(CN)₆ as a Na-ion cathode with a stated 0.1C capacity in a 1.5–4.5 V window. Osmium hexacyanometallates are rare in the battery literature (Os cost, and OsO₄ toxicity on oxidation, make them impractical), so if this composition appears in your corpus it may come from a computational/high-throughput screening study of Na₂MFe(CN)₆ Prussian blue analogues rather than an electrochemical measurement. That distinction matters a lot for how the \"capacity\" should be interpreted — a DFT-derived theoretical capacity is not a 0.1C rate capability.\n\n**A sanity check you can apply to whatever value the corpus gives:** for stoichiometric Na₂OsFe(CN)₆, M ≈ 448 g/mol, so full extraction of both Na gives ≈ 120 mAh/g (one Na ≈ 60 mAh/g). Any claimed reversible capacity substantially above ~120 mAh/g would imply either a different stoichiometry/hydration state, an error, or contribution from something other than the stated phase. Note also that the heavy Os center makes this composition intrinsically lower-capacity than the familiar Na₂FeFe(CN)₆ (~170 mAh/g theoretical) or Mn/Fe analogues.\n\n**To get you a real answer:** if you paste the relevant passage, table, or figure caption (or the paper title/DOI), I can pull the exact 0.1C value, check whether it's normalized to hydrated or desiccated mass, and flag whether the 1.5–4.5 V window is being used to access both the Fe and Os redox couples.",
+        "cited_papers": [],
+        "elapsed_seconds": 16.648532124934718,
+        "model_calls": [
+          {
+            "position": 1,
+            "component": "direct_answer",
+            "model": "qwen4-max",
+            "transport": "langchain_invoke",
+            "status": "returned",
+            "started_unix": 1797510868.191375,
+            "messages_sha256": "69fd5c404f33b06aa383e2b162d88b9766522a406bd33cb1e89e1a33c9649834",
+            "input_tokens": 62,
+            "output_tokens": 1376,
+            "total_tokens": 1438,
+            "monetary_cost": null,
+            "output_text_chars": 1770,
+            "finish_reason": "stop",
+            "reasoning_tokens": 922,
+            "error_chain_types": [],
+            "finished_unix": 1797510884.834668,
+            "error_type": null
+          }
+        ],
+        "usage_summary": {
+          "invocations": 1,
+          "blocked_before_invoke": 0,
+          "returned": 1,
+          "failed_or_pending": 0,
+          "known_usage_n": 1,
+          "unknown_usage_n": 0,
+          "known_total_tokens": 1438,
+          "total_tokens": 1438,
+          "all_returned_usage_observed": true,
+          "monetary_cost": null,
+          "underlying_http_requests": null,
+          "persistence_failed": false
+        }
+      },
+      {
+        "question_sha256": "533844b13bb0da04bee7db2513064a2c6f9216ce92579f82087422eb509804f9",
+        "status": "completed",
+        "generations": [
+          {
+            "messages_sha256": "f3fce004477c2ea54f89787db010bb4ab42fab96bc8c897e97c683462e2ecf0f",
+            "total_tokens": 1086,
+            "status": "returned",
+            "raw_response_not_yet_scored": "I can't give you a number for this one, and I want to be transparent about why rather than produce a plausible-looking figure.\n\n**Two problems with the question as posed:**\n\n1. **No corpus is actually available to me here.** Nothing has been attached or parsed in this conversation — no PDFs, no text excerpts, no retrieved passages. So I have no evidence base to cite, and any capacity value I quoted would be fabricated rather than extracted.\n\n2. **I have no knowledge of Na₀.₇TlMnO₂ as a reported sodium-ion cathode.** Thallium-containing manganese oxides that I'm aware of (e.g., Tl₂Mn₂O₇ pyrochlore, studied for colossal magnetoresistance) belong to a different literature entirely. Tl⁺ is large (~1.50 Å, comparable to K⁺/Rb⁺) and highly toxic, which makes it an odd choice for a layered NaₓMO₂ intercalation host. It's possible this is a very recent or obscure report I simply don't know, but it's also possible the formula is a conflation or a generated citation. I'd want to verify the compound exists before reporting a performance metric for it.\n\n**What I can offer as context**, clearly labeled as general knowledge rather than corpus evidence: P2-type Na₀.₆₇MnO₂ and closely related Na₀.₇MnO₂·⁰₅ typically deliver on the order of 180–220 mAh g⁻¹ at C/10-ish rates in a 1.5–4.5 V window, with the characteristic P2→OP4/\"Z-phase\" and Mn³⁺ Jahn–Teller distortions producing multiple plateaus. If your target compound is a Tl-substituted analogue, the interesting question would be whether the large Tl⁺ acts as a pillar in the Na layer and suppresses those transitions — but that's a hypothesis, not a finding.\n\n**To get you a real answer, I'd need one of:**\n- The actual parsed text or PDF passages you're working from\n- A DOI, title, or author list for the source\n- Confirmation of the formula (was it perhaps Na₀.₇**Ti**₀.₃MnO₂, Na₀.₇**Li**₀.₃MnO₂, or a Tl-*doped* variant? Ti and Tl are an easy transcription slip, and Na–Ti–Mn–O layered phases are well documented)\n\nIf you paste the relevant excerpt, I'll pull the exact capacity, rate, and voltage window as stated, and flag any ambiguity in how the authors defined \"0.1C.\""
+          }
+        ],
+        "retrievals": [],
+        "total_tokens": 1086,
+        "monetary_cost": null,
+        "raw_answer_not_yet_scored": "I can't give you a number for this one, and I want to be transparent about why rather than produce a plausible-looking figure.\n\n**Two problems with the question as posed:**\n\n1. **No corpus is actually available to me here.** Nothing has been attached or parsed in this conversation — no PDFs, no text excerpts, no retrieved passages. So I have no evidence base to cite, and any capacity value I quoted would be fabricated rather than extracted.\n\n2. **I have no knowledge of Na₀.₇TlMnO₂ as a reported sodium-ion cathode.** Thallium-containing manganese oxides that I'm aware of (e.g., Tl₂Mn₂O₇ pyrochlore, studied for colossal magnetoresistance) belong to a different literature entirely. Tl⁺ is large (~1.50 Å, comparable to K⁺/Rb⁺) and highly toxic, which makes it an odd choice for a layered NaₓMO₂ intercalation host. It's possible this is a very recent or obscure report I simply don't know, but it's also possible the formula is a conflation or a generated citation. I'd want to verify the compound exists before reporting a performance metric for it.\n\n**What I can offer as context**, clearly labeled as general knowledge rather than corpus evidence: P2-type Na₀.₆₇MnO₂ and closely related Na₀.₇MnO₂·⁰₅ typically deliver on the order of 180–220 mAh g⁻¹ at C/10-ish rates in a 1.5–4.5 V window, with the characteristic P2→OP4/\"Z-phase\" and Mn³⁺ Jahn–Teller distortions producing multiple plateaus. If your target compound is a Tl-substituted analogue, the interesting question would be whether the large Tl⁺ acts as a pillar in the Na layer and suppresses those transitions — but that's a hypothesis, not a finding.\n\n**To get you a real answer, I'd need one of:**\n- The actual parsed text or PDF passages you're working from\n- A DOI, title, or author list for the source\n- Confirmation of the formula (was it perhaps Na₀.₇**Ti**₀.₃MnO₂, Na₀.₇**Li**₀.₃MnO₂, or a Tl-*doped* variant? Ti and Tl are an easy transcription slip, and Na–Ti–Mn–O layered phases are well documented)\n\nIf you paste the relevant excerpt, I'll pull the exact capacity, rate, and voltage window as stated, and flag any ambiguity in how the authors defined \"0.1C.\"",
+        "cited_papers": [],
+        "elapsed_seconds": 14.196925083990209,
+        "model_calls": [
+          {
+            "position": 1,
+            "component": "direct_answer",
+            "model": "qwen4-max",
+            "transport": "langchain_invoke",
+            "status": "returned",
+            "started_unix": 1797510884.903789,
+            "messages_sha256": "b5213c636be7831d52bb1c9ed12430ab59d1aebbd9999a1ff9b3c801bc571597",
+            "input_tokens": 64,
+            "output_tokens": 1022,
+            "total_tokens": 1086,
+            "monetary_cost": null,
+            "output_text_chars": 2139,
+            "finish_reason": "stop",
+            "reasoning_tokens": 433,
+            "error_chain_types": [],
+            "finished_unix": 1797510899.096195,
+            "error_type": null
+          }
+        ],
+        "usage_summary": {
+          "invocations": 1,
+          "blocked_before_invoke": 0,
+          "returned": 1,
+          "failed_or_pending": 0,
+          "known_usage_n": 1,
+          "unknown_usage_n": 0,
+          "known_total_tokens": 1086,
+          "total_tokens": 1086,
+          "all_returned_usage_observed": true,
+          "monetary_cost": null,
+          "underlying_http_requests": null,
+          "persistence_failed": false
+        }
+      },
+      {
+        "question_sha256": "588826e8dbfe6853b3ccdc28bb40d2a6dd9d7f9eef16983db508db17dc4be4e4",
+        "status": "completed",
+        "generations": [
+          {
+            "messages_sha256": "947ba0a564ffe43143644b44873e84a9b4e24e3162a10e1008b25e5eb018e6c6",
+            "total_tokens": 1167,
+            "status": "returned",
+            "raw_response_not_yet_scored": "I don't have access to a parsed literature corpus in this conversation — no documents, search results, or retrieval tool have been provided to me, so I can't pull a specific capacity value from it.\n\nI also don't want to guess at a number here. I'm not able to confidently recall a published report of P2‑Na₀.₆₇IrO₂ cycled at 0.1 C over 1.5–4.5 V, and quoting a mAh/g figure without the source in front of me would risk fabricating both the value and the citation. (Note also that Na₀.₆₇IrO₂ implies an average Ir oxidation state of ~+3.33, which is unusual for iridium layered oxides — most of the Na–Ir–O literature I'm aware of concerns Na₂IrO₃/NaIrO₃-type honeycomb or post-perovskite phases. So it's worth double-checking the stoichiometry in your source, in case it's a Ru, Mn, or Ir-substituted analogue, or a Na₂IrO₃-derived composition.)\n\nIf you can share any of the following, I can give you a precise, sourced answer:\n- the relevant excerpt or PDF text from the corpus,\n- the paper title/DOI, or\n- the cycling figure/table caption where the 0.1 C, 1.5–4.5 V condition appears.\n\nWith that, I can extract the discharge capacity, note whether it's first-cycle or stabilized, and flag the voltage window and any anionic-redox context the authors attach to it."
+          }
+        ],
+        "retrievals": [],
+        "total_tokens": 1167,
+        "monetary_cost": null,
+        "raw_answer_not_yet_scored": "I don't have access to a parsed literature corpus in this conversation — no documents, search results, or retrieval tool have been provided to me, so I can't pull a specific capacity value from it.\n\nI also don't want to guess at a number here. I'm not able to confidently recall a published report of P2‑Na₀.₆₇IrO₂ cycled at 0.1 C over 1.5–4.5 V, and quoting a mAh/g figure without the source in front of me would risk fabricating both the value and the citation. (Note also that Na₀.₆₇IrO₂ implies an average Ir oxidation state of ~+3.33, which is unusual for iridium layered oxides — most of the Na–Ir–O literature I'm aware of concerns Na₂IrO₃/NaIrO₃-type honeycomb or post-perovskite phases. So it's worth double-checking the stoichiometry in your source, in case it's a Ru, Mn, or Ir-substituted analogue, or a Na₂IrO₃-derived composition.)\n\nIf you can share any of the following, I can give you a precise, sourced answer:\n- the relevant excerpt or PDF text from the corpus,\n- the paper title/DOI, or\n- the cycling figure/table caption where the 0.1 C, 1.5–4.5 V condition appears.\n\nWith that, I can extract the discharge capacity, note whether it's first-cycle or stabilized, and flag the voltage window and any anionic-redox context the authors attach to it.",
+        "cited_papers": [],
+        "elapsed_seconds": 14.923989582923241,
+        "model_calls": [
+          {
+            "position": 1,
+            "component": "direct_answer",
+            "model": "qwen4-max",
+            "transport": "langchain_invoke",
+            "status": "returned",
+            "started_unix": 1797510899.1774452,
+            "messages_sha256": "902c687c6f9a6177078f9769bdc275abece11db1f91301bee82d16f4ec4ab02d",
+            "input_tokens": 62,
+            "output_tokens": 1105,
+            "total_tokens": 1167,
+            "monetary_cost": null,
+            "output_text_chars": 1265,
+            "finish_reason": "stop",
+            "reasoning_tokens": 759,
+            "error_chain_types": [],
+            "finished_unix": 1797510914.096889,
+            "error_type": null
+          }
+        ],
+        "usage_summary": {
+          "invocations": 1,
+          "blocked_before_invoke": 0,
+          "returned": 1,
+          "failed_or_pending": 0,
+          "known_usage_n": 1,
+          "unknown_usage_n": 0,
+          "known_total_tokens": 1167,
+          "total_tokens": 1167,
+          "all_returned_usage_observed": true,
+          "monetary_cost": null,
+          "underlying_http_requests": null,
+          "persistence_failed": false
+        }
+      },
+      {
+        "question_sha256": "a02436773d9a81cd66b6c6007895421804430534c41f3cb6c3956031e598192e",
+        "status": "completed",
+        "generations": [
+          {
+            "messages_sha256": "d27853e0f3b085361e6d6b2a9eea885efe89c0aa6875360bb61a46be4de33187",
+            "total_tokens": 1024,
+            "status": "returned",
+            "raw_response_not_yet_scored": "I can't give you a number for this one, and I want to be transparent about why rather than guess.\n\n**Two problems:**\n\n1. **No corpus is actually available to me here.** Nothing has been attached or retrieved in this conversation, so I have no parsed documents to cite. Any figure I produced would be invented, not evidence-based.\n\n2. **I have no knowledge of Na₄RuCr(PO₄)₃ as a reported compound.** Ruthenium-based NASICON cathodes would be extraordinarily unusual for sodium-ion work — Ru is far too scarce and expensive for a grid-storage chemistry, and it doesn't appear in the NASICON cathode literature I'm familiar with. This may be a transcription error or a deliberately constructed formula.\n\n**Likely intended compounds** in the Na₄MCr(PO₄)₃ / Na₄MV(PO₄)₃ family:\n\n- **Na₄MnCr(PO₄)₃** — a well-studied NASICON exploiting the Mn²⁺/³⁺, Mn³⁺/⁴⁺ and Cr³⁺/⁴⁺ couples for high energy density\n- **Na₄VMn(PO₄)₃** / **Na₄MnV(PO₄)₃** — V/Mn mixed NASICONs\n- **Na₃V₂(PO₄)₃** — the canonical benchmark\n- **Na₄FeCr(PO₄)₃** and related Fe-substituted variants\n\nIf you can tell me which of these you meant — or paste/upload the relevant paper or corpus excerpt — I can pull the exact reversible capacity at 0.1 C in the 1.5–4.5 V window, along with the rate capability and cycling data, and cite it properly. I'd rather flag the gap than hand you a plausible-looking mAh g⁻¹ value that doesn't trace back to a real measurement."
+          }
+        ],
+        "retrievals": [],
+        "total_tokens": 1024,
+        "monetary_cost": null,
+        "raw_answer_not_yet_scored": "I can't give you a number for this one, and I want to be transparent about why rather than guess.\n\n**Two problems:**\n\n1. **No corpus is actually available to me here.** Nothing has been attached or retrieved in this conversation, so I have no parsed documents to cite. Any figure I produced would be invented, not evidence-based.\n\n2. **I have no knowledge of Na₄RuCr(PO₄)₃ as a reported compound.** Ruthenium-based NASICON cathodes would be extraordinarily unusual for sodium-ion work — Ru is far too scarce and expensive for a grid-storage chemistry, and it doesn't appear in the NASICON cathode literature I'm familiar with. This may be a transcription error or a deliberately constructed formula.\n\n**Likely intended compounds** in the Na₄MCr(PO₄)₃ / Na₄MV(PO₄)₃ family:\n\n- **Na₄MnCr(PO₄)₃** — a well-studied NASICON exploiting the Mn²⁺/³⁺, Mn³⁺/⁴⁺ and Cr³⁺/⁴⁺ couples for high energy density\n- **Na₄VMn(PO₄)₃** / **Na₄MnV(PO₄)₃** — V/Mn mixed NASICONs\n- **Na₃V₂(PO₄)₃** — the canonical benchmark\n- **Na₄FeCr(PO₄)₃** and related Fe-substituted variants\n\nIf you can tell me which of these you meant — or paste/upload the relevant paper or corpus excerpt — I can pull the exact reversible capacity at 0.1 C in the 1.5–4.5 V window, along with the rate capability and cycling data, and cite it properly. I'd rather flag the gap than hand you a plausible-looking mAh g⁻¹ value that doesn't trace back to a real measurement.",
+        "cited_papers": [],
+        "elapsed_seconds": 12.087610624963418,
+        "model_calls": [
+          {
+            "position": 1,
+            "component": "direct_answer",
+            "model": "qwen4-max",
+            "transport": "langchain_invoke",
+            "status": "returned",
+            "started_unix": 1797510914.169238,
+            "messages_sha256": "5dd2fc12351aefd680ebfb6b54744e6515f4ad0baec0ccae20adfbbf6999c84a",
+            "input_tokens": 63,
+            "output_tokens": 961,
+            "total_tokens": 1024,
+            "monetary_cost": null,
+            "output_text_chars": 1421,
+            "finish_reason": "stop",
+            "reasoning_tokens": 534,
+            "error_chain_types": [],
+            "finished_unix": 1797510926.251335,
+            "error_type": null
+          }
+        ],
+        "usage_summary": {
+          "invocations": 1,
+          "blocked_before_invoke": 0,
+          "returned": 1,
+          "failed_or_pending": 0,
+          "known_usage_n": 1,
+          "unknown_usage_n": 0,
+          "known_total_tokens": 1024,
+          "total_tokens": 1024,
+          "all_returned_usage_observed": true,
+          "monetary_cost": null,
+          "underlying_http_requests": null,
+          "persistence_failed": false
+        }
+      },
+      {
+        "question_sha256": "5982a7467cdc1d3e7439b3d2656aa3c32184da4dc3ad33691e9f38802f5782e4",
+        "status": "completed",
+        "generations": [
+          {
+            "messages_sha256": "61960c8e56e6007833c4daad48be03450493efd50e9f9150a05bbed8ef067396",
+            "total_tokens": 1268,
+            "status": "returned",
+            "raw_response_not_yet_scored": "I can't give you a number for that, and I want to flag two separate problems rather than guess.\n\n**1. No corpus was actually provided.** There's no attached document set, retrieval output, or parsed text in this conversation, so I have nothing to cite. Any capacity value I produced would be unsourced.\n\n**2. The formula itself looks like an error.** Na₃Au₂(PO₄)₂F₃ — the gold analog — is not a known sodium-ion cathode phase in the literature I'm aware of. Gold(III) in a fluorophosphate framework would be chemically exotic, prohibitively expensive, and electrochemically implausible as a reversible Na-hosting redox center. The very close match is almost certainly:\n\n**Na₃V₂(PO₄)₂F₃** (NVPF, sodium vanadium fluorophosphate) — a well-studied NASICON-type/tavorite-related cathode. For that material:\n\n- Theoretical capacity ≈ **128 mAh g⁻¹** for extraction of 2 Na⁺ (M ≈ 418 g mol⁻¹); ~192 mAh g⁻¹ if all 3 Na⁺ were accessible, which they generally are not in this window.\n- Reported reversible capacities at low rate (C/10–C/5) are typically **~110–125 mAh g⁻¹**, with the two characteristic V³⁺/V⁴⁺ plateaus near **3.6–3.7 V and ~4.1–4.2 V** vs. Na⁺/Na.\n- Note that most NVPF studies cycle **2.0–4.6 V** or **2.5–4.5 V**; a 1.5 V lower cutoff is unusual and would mainly add the low-voltage tail without much extra capacity.\n\nFor completeness, if you truly meant the Au compound: its molar mass would be ~710 g mol⁻¹, giving a *nominal* 2-Na capacity of only ~75 mAh g⁻¹ — but that's arithmetic on a hypothetical formula, not a measured result, and I'd treat it as meaningless without a real paper behind it.\n\n**What would help:** paste or attach the corpus (or the specific paper/DOI), and confirm whether the intended composition is Na₃V₂(PO₄)₂F₃, Na₃V₂(PO₄)₃, or something else. If you have a genuine source reporting a gold fluorophosphate, I'd want to read it before commenting — it would be a novel claim."
+          }
+        ],
+        "retrievals": [],
+        "total_tokens": 1268,
+        "monetary_cost": null,
+        "raw_answer_not_yet_scored": "I can't give you a number for that, and I want to flag two separate problems rather than guess.\n\n**1. No corpus was actually provided.** There's no attached document set, retrieval output, or parsed text in this conversation, so I have nothing to cite. Any capacity value I produced would be unsourced.\n\n**2. The formula itself looks like an error.** Na₃Au₂(PO₄)₂F₃ — the gold analog — is not a known sodium-ion cathode phase in the literature I'm aware of. Gold(III) in a fluorophosphate framework would be chemically exotic, prohibitively expensive, and electrochemically implausible as a reversible Na-hosting redox center. The very close match is almost certainly:\n\n**Na₃V₂(PO₄)₂F₃** (NVPF, sodium vanadium fluorophosphate) — a well-studied NASICON-type/tavorite-related cathode. For that material:\n\n- Theoretical capacity ≈ **128 mAh g⁻¹** for extraction of 2 Na⁺ (M ≈ 418 g mol⁻¹); ~192 mAh g⁻¹ if all 3 Na⁺ were accessible, which they generally are not in this window.\n- Reported reversible capacities at low rate (C/10–C/5) are typically **~110–125 mAh g⁻¹**, with the two characteristic V³⁺/V⁴⁺ plateaus near **3.6–3.7 V and ~4.1–4.2 V** vs. Na⁺/Na.\n- Note that most NVPF studies cycle **2.0–4.6 V** or **2.5–4.5 V**; a 1.5 V lower cutoff is unusual and would mainly add the low-voltage tail without much extra capacity.\n\nFor completeness, if you truly meant the Au compound: its molar mass would be ~710 g mol⁻¹, giving a *nominal* 2-Na capacity of only ~75 mAh g⁻¹ — but that's arithmetic on a hypothetical formula, not a measured result, and I'd treat it as meaningless without a real paper behind it.\n\n**What would help:** paste or attach the corpus (or the specific paper/DOI), and confirm whether the intended composition is Na₃V₂(PO₄)₂F₃, Na₃V₂(PO₄)₃, or something else. If you have a genuine source reporting a gold fluorophosphate, I'd want to read it before commenting — it would be a novel claim.",
+        "cited_papers": [],
+        "elapsed_seconds": 14.265193708008155,
+        "model_calls": [
+          {
+            "position": 1,
+            "component": "direct_answer",
+            "model": "qwen4-max",
+            "transport": "langchain_invoke",
+            "status": "returned",
+            "started_unix": 1797510926.3332338,
+            "messages_sha256": "4000a708921b3d7db52f1333e6a637b6cd91d433c93a43d7cdd9c12f7fca1815",
+            "input_tokens": 65,
+            "output_tokens": 1203,
+            "total_tokens": 1268,
+            "monetary_cost": null,
+            "output_text_chars": 1916,
+            "finish_reason": "stop",
+            "reasoning_tokens": 630,
+            "error_chain_types": [],
+            "finished_unix": 1797510940.5934908,
+            "error_type": null
+          }
+        ],
+        "usage_summary": {
+          "invocations": 1,
+          "blocked_before_invoke": 0,
+          "returned": 1,
+          "failed_or_pending": 0,
+          "known_usage_n": 1,
+          "unknown_usage_n": 0,
+          "known_total_tokens": 1268,
+          "total_tokens": 1268,
+          "all_returned_usage_observed": true,
+          "monetary_cost": null,
+          "underlying_http_requests": null,
+          "persistence_failed": false
+        }
+      },
+      {
+        "question_sha256": "46374dd41f6e36aea76ff238c14755eb14754de13ab59e06e40756a30c16f154",
+        "status": "completed",
+        "generations": [
+          {
+            "messages_sha256": "d2022724985984ac8fafb8f774e169c3338031eb929f8d7f7fb6f0226196874d",
+            "total_tokens": 1209,
+            "status": "returned",
+            "raw_response_not_yet_scored": "I can't give you a number for this, and I want to flag two separate problems rather than guess.\n\n**1. I have no corpus to query.** No parsed literature set has been provided to me in this conversation, and I have no retrieval tool active here. Any specific mAh g⁻¹ figure I produced would be invented, not sourced — which is exactly the failure mode you'd want to avoid in a question framed as \"using evidence available in the corpus.\"\n\n**2. The compound itself looks suspect.** Na₂PtCo(CN)₆ is not a material I recognize from the sodium-ion Prussian-blue-analogue (PBA) literature. The well-documented Na₂M[M′(CN)₆] cathodes use 3d transition metals on both sites — Na₂CoFe(CN)₆, Na₂MnFe(CN)₆, Na₂NiFe(CN)₆, Na₂FeFe(CN)₆, Na₂Zn₃[Fe(CN)₆]₂, etc. Platinum appears in cyanide chemistry mainly as the tetracyanoplatinate chain conductors (e.g., K₂[Pt(CN)₄]Br₀.₃·nH₂O), not as a hexacyanometallate node in a Na-insertion framework. A Pt-containing PBA would also be economically absurd as a battery cathode, which makes its appearance in a cycling study unlikely. So there's a real chance the formula is a transcription error, a hallucinated citation from an upstream step, or a deliberately planted false premise.\n\nFor context only (not an answer to your question): if such a phase existed and both Na were reversibly extracted, the two-electron theoretical capacity would be ~117 mAh g⁻¹ (M ≈ 456 g mol⁻¹). That is arithmetic on a hypothetical formula, not a measured 0.1C capacity in a 1.5–4.5 V window, and it should not be cited as one.\n\n**What would let me actually answer:**\n- Paste the relevant passage, table, or figure caption, or give me the DOI/title so I can work from the real text.\n- Or confirm the intended formula — if you meant Na₂CoFe(CN)₆ or Na₂MnFe(CN)₆, those have substantial published rate-capability data in roughly that voltage window, though reported values vary strongly with hydration, vacancy content, and rhombohedral vs. cubic phase, so the specific paper still matters.\n\nIf this question came from an automated benchmark or RAG pipeline, I'd treat it as a likely unanswerable/false-premise item and check whether the source document exists at all."
+          }
+        ],
+        "retrievals": [],
+        "total_tokens": 1209,
+        "monetary_cost": null,
+        "raw_answer_not_yet_scored": "I can't give you a number for this, and I want to flag two separate problems rather than guess.\n\n**1. I have no corpus to query.** No parsed literature set has been provided to me in this conversation, and I have no retrieval tool active here. Any specific mAh g⁻¹ figure I produced would be invented, not sourced — which is exactly the failure mode you'd want to avoid in a question framed as \"using evidence available in the corpus.\"\n\n**2. The compound itself looks suspect.** Na₂PtCo(CN)₆ is not a material I recognize from the sodium-ion Prussian-blue-analogue (PBA) literature. The well-documented Na₂M[M′(CN)₆] cathodes use 3d transition metals on both sites — Na₂CoFe(CN)₆, Na₂MnFe(CN)₆, Na₂NiFe(CN)₆, Na₂FeFe(CN)₆, Na₂Zn₃[Fe(CN)₆]₂, etc. Platinum appears in cyanide chemistry mainly as the tetracyanoplatinate chain conductors (e.g., K₂[Pt(CN)₄]Br₀.₃·nH₂O), not as a hexacyanometallate node in a Na-insertion framework. A Pt-containing PBA would also be economically absurd as a battery cathode, which makes its appearance in a cycling study unlikely. So there's a real chance the formula is a transcription error, a hallucinated citation from an upstream step, or a deliberately planted false premise.\n\nFor context only (not an answer to your question): if such a phase existed and both Na were reversibly extracted, the two-electron theoretical capacity would be ~117 mAh g⁻¹ (M ≈ 456 g mol⁻¹). That is arithmetic on a hypothetical formula, not a measured 0.1C capacity in a 1.5–4.5 V window, and it should not be cited as one.\n\n**What would let me actually answer:**\n- Paste the relevant passage, table, or figure caption, or give me the DOI/title so I can work from the real text.\n- Or confirm the intended formula — if you meant Na₂CoFe(CN)₆ or Na₂MnFe(CN)₆, those have substantial published rate-capability data in roughly that voltage window, though reported values vary strongly with hydration, vacancy content, and rhombohedral vs. cubic phase, so the specific paper still matters.\n\nIf this question came from an automated benchmark or RAG pipeline, I'd treat it as a likely unanswerable/false-premise item and check whether the source document exists at all.",
+        "cited_papers": [],
+        "elapsed_seconds": 16.94406358303968,
+        "model_calls": [
+          {
+            "position": 1,
+            "component": "direct_answer",
+            "model": "qwen4-max",
+            "transport": "langchain_invoke",
+            "status": "returned",
+            "started_unix": 1797510940.665232,
+            "messages_sha256": "f77a8e59ab350bf0a8c5d8d74a25cb3b7da481cd7821ee7eafc6748f0010858d",
+            "input_tokens": 62,
+            "output_tokens": 1147,
+            "total_tokens": 1209,
+            "monetary_cost": null,
+            "output_text_chars": 2176,
+            "finish_reason": "stop",
+            "reasoning_tokens": 563,
+            "error_chain_types": [],
+            "finished_unix": 1797510957.6039329,
+            "error_type": null
+          }
+        ],
+        "usage_summary": {
+          "invocations": 1,
+          "blocked_before_invoke": 0,
+          "returned": 1,
+          "failed_or_pending": 0,
+          "known_usage_n": 1,
+          "unknown_usage_n": 0,
+          "known_total_tokens": 1209,
+          "total_tokens": 1209,
+          "all_returned_usage_observed": true,
+          "monetary_cost": null,
+          "underlying_http_requests": null,
+          "persistence_failed": false
+        }
+      },
+      {
+        "question_sha256": "77b9a31c9588833e9c5b378fb7b577e8d703cbd1aaec5f007908aa0197d711ef",
+        "status": "completed",
+        "generations": [
+          {
+            "messages_sha256": "d7fcbc428a2f633ec5e134997dc151e3b346305099a95b37ccf001b71c22a979",
+            "total_tokens": 8262,
+            "status": "returned",
+            "raw_response_not_yet_scored": ""
+          }
+        ],
+        "retrievals": [],
+        "total_tokens": 8262,
+        "monetary_cost": null,
+        "raw_answer_not_yet_scored": "",
+        "cited_papers": [],
+        "elapsed_seconds": 92.7311439999612,
+        "model_calls": [
+          {
+            "position": 1,
+            "component": "direct_answer",
+            "model": "qwen4-max",
+            "transport": "langchain_invoke",
+            "status": "returned",
+            "started_unix": 1797510957.683656,
+            "messages_sha256": "a45073ff66b82bf56e5c738f5488dcba390b7fad20cd0dc725a67b9aba79da9b",
+            "input_tokens": 70,
+            "output_tokens": 8192,
+            "total_tokens": 8262,
+            "monetary_cost": null,
+            "output_text_chars": 0,
+            "finish_reason": "length",
+            "reasoning_tokens": 8192,
+            "error_chain_types": [],
+            "finished_unix": 1797511050.4101691,
+            "error_type": null
+          }
+        ],
+        "usage_summary": {
+          "invocations": 1,
+          "blocked_before_invoke": 0,
+          "returned": 1,
+          "failed_or_pending": 0,
+          "known_usage_n": 1,
+          "unknown_usage_n": 0,
+          "known_total_tokens": 8262,
+          "total_tokens": 8262,
+          "all_returned_usage_observed": true,
+          "monetary_cost": null,
+          "underlying_http_requests": null,
+          "persistence_failed": false
+        }
+      }
+    ],
+    "model_invocations": 19,
+    "usage_scope": "per-call starts and returned response tokens; SDK retries disabled; upstream retries and monetary cost unknown"
+  },
+  "usage_summary": {
+    "invocations": 19,
+    "blocked_before_invoke": 0,
+    "returned": 19,
+    "failed_or_pending": 0,
+    "known_usage_n": 19,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 30254,
+    "total_tokens": 30254,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false,
+    "all_execution_ledgers_present": true
+  },
+  "finished_unix": 1797511050.5174289,
+  "artifacts_sha256": {
+    "answer_checkpoints.jsonl": "31efe7a77ea692fa2d1ee91a06d6cd78488864c196ecc3d23d38a86a5ecc9998",
+    "model_responses/00001.json": "937cb2be14114d2463273ce9f23c3ebc12f41dd43610e04aeea86e24f60fbe62",
+    "model_responses/00002.json": "f0b7c5aeb30d8bfed7657bb9d271b6af4503e15dc60d9450a9317c29ee460814",
+    "model_responses/00003.json": "b301eabd5c8fdbe63e75665aac09936868a84642bc751696943e3f5b059dd3d4",
+    "model_responses/00004.json": "6b47499b09f1db40a6d22398bfe4be48f4fdc9da6ba0fc1b228084dffdc13264",
+    "model_responses/00005.json": "abe0d259b3277ddf5c192d9ee4ad6236b581b0e3af45e6ac7871d4197779c4d0",
+    "model_responses/00006.json": "f04f5fbe43a5ad29adc87bea8f7b550b5b4ed7f91f64efd90901bba407622a62",
+    "model_responses/00007.json": "851964799b6031e053cea442e909b03173a575fce95c726ffc1cc3ad01dfa337",
+    "model_responses/00008.json": "8e257f8f3f5940f097987c4f4e489772ba1b1988829d290b1bdbc6c3fbd394ef",
+    "model_responses/00009.json": "83a2783e315d3b5270bc49c5ad7514e6e970bfd510ba4f8ded090dcaf25bd516",
+    "model_responses/00010.json": "d7f0a0f31bc3d11adc39f7956d32653578e94e467f89e2c2a63c9f9949bb001c",
+    "model_responses/00011.json": "fd13e76e8e5c967ef17e50f10bbd342789e69010288b3a1b1dc8dc0dcf0c739f",
+    "model_responses/00012.json": "19fc5ca98bffa7c4d785d6e6c1b74e786a23307a8ca1ede4605141852303990d",
+    "model_responses/00013.json": "095e8e06d32fe0f2160b3ca31ce5049cbb8b96d867ab3bf31df39a6fe6d6ab2d",
+    "model_responses/00014.json": "16917b70ea8edc4ee895f0f4a6f983ae4c65856eb6ee6548c5ae336f4f46f574",
+    "model_responses/00015.json": "71722155efdd1aa9672f0e66534c032f30cc7016cebc2b702ce8c90fbe671b21",
+    "model_responses/00016.json": "b904240288a1e4339fca655f34d7d8b7db5748967901dd610deff4293f4ddab2",
+    "model_responses/00017.json": "8306cff92095b9a7d59db2210b6476e1df6e3f6ac8f11448113091953d216511",
+    "model_responses/00018.json": "ea75427b280395f2f628cd15516c2adb0c903c2319d85d1e2a232cc43c2c9cc2",
+    "model_responses/00019.json": "cbdae975a8bc29a964b73f144831fa41285816978141a2bbdee86d6f4dafacbe",
+    "model_usage/q0001/c0001.json": "52294315b75052a429d76fc7e3bf8427ce028934b07a59f8cabe0b52cd66af08",
+    "model_usage/q0002/c0001.json": "86659c229d3c93cdbac2131164a20f8f75899a5b3ddb84e4701ad2ee2ca1c200",
+    "model_usage/q0003/c0001.json": "be9029d4d52bf4bf140fcbb49f0b5724784fa11e94afddeb9a4ebfd593e21315",
+    "model_usage/q0004/c0001.json": "20ed178abaa5e3bb8afb796a32d44201cdeb1b03b885a84b49a1a0db9d17e67d",
+    "model_usage/q0005/c0001.json": "047539da478dbb02793adaf0f3935a8f70d45d396dbc52ba8e4d54b6d92b7bd3",
+    "model_usage/q0006/c0001.json": "3afe818eece5beb6cd9aa7e1a02ef5536296712a1be4ffe15cc7472179c26a4c",
+    "model_usage/q0007/c0001.json": "b50e106f380fd35256b977917bc9af8aaabbfdb490f5a0f70f0b2bf4c6e44461",
+    "model_usage/q0008/c0001.json": "75efb3c43620de3a1c9eedcdbef853ff927c9fa03f067f1130c4cb132623f2fd",
+    "model_usage/q0009/c0001.json": "e89202310e6aac91fd6948cd8693f27569df061275df99f8b90ae3976d046060",
+    "model_usage/q0010/c0001.json": "b286912e41cd61138fa429179f8edab63082c6cc9112bf1c8c09a8cb459147a1",
+    "model_usage/q0011/c0001.json": "15d72880e989637b56e11bb25e8025c8d56ccb6b992fc599ffb8cbd49dfbac59",
+    "model_usage/q0012/c0001.json": "5520b1c1da5437ac38efd74f53400493ccac0d319909c6ce2b606990e7016a07",
+    "model_usage/q0013/c0001.json": "09d6ad19e49fba9e7a9d4141503afc0cea4125e1697bb2035c11928609e1491a",
+    "model_usage/q0014/c0001.json": "03300e24c089d6a9a247ef1c4115a029ead14bdc2aa7fbbfd0a344c2d19e3428",
+    "model_usage/q0015/c0001.json": "977b07712d108d37d2794b2b9d46cc1a8b4440d7de273f5d881f39e90dd20634",
+    "model_usage/q0016/c0001.json": "39cc196ef87d162ec6bc1a736788e626bd0df6addf53ab65931ec7e3a88b617f",
+    "model_usage/q0017/c0001.json": "9b4e96b3b13537656cc6d8dd22e9558ab7219d30df2e49c135a67a498edf21c5",
+    "model_usage/q0018/c0001.json": "94e96f35d139e5fcf5d78cdfef3aa506431b72681680ed9a478582ab26949516",
+    "model_usage/q0019/c0001.json": "ebecc0411b0ce14747c00ba365f70e53d6f71aa567f929b19b7db160102591aa",
+    "s0_common_native_edc8f26808c7.jsonl": "e7adf249d6581097ac486927e848370e684914613e6ecad74fdf11447e504fe2",
+    "summary.json": "b5264f218d2e091c95e0b802a78938adc56881420971947bf098f86690abd4ef",
+    "traces/0001.json": "36b3fb87ebef4a910ca93a8cfed420a11cc3b87bba0997f37a358e8ed1e99f01",
+    "traces/0002.json": "2bdbc9f643ce512b7ece342bfb73fcd0b1cd04b08674c4f6f705676426b2681e",
+    "traces/0003.json": "d755d9d490d4319f14b0ed6f56c38c4541d6596691a05b412061c9f71ceeffde",
+    "traces/0004.json": "609c2faeb008fbda40cd379a612d12b5166b15e2dfe30826235eff238ef98e4a",
+    "traces/0005.json": "fa1d9427acfe7d70ab69f1c10af2b0414fb93dffa123f7c5efbb1b8a4496d2f6",
+    "traces/0006.json": "ff86c48319d4d94834f977806f3722d199b3624b47721025e42e976fd34b75dc",
+    "traces/0007.json": "f33c95f9bf44792da2311328b494c3a40e3d194367a8660fd1d3b86b164e0c51",
+    "traces/0008.json": "a0125665eccf0840f44d99b4ea97a423be58f6e537a064d0b1c9c131fc70aa94",
+    "traces/0009.json": "3735854939d3a464ba01f5fdcdde58539ee2c305700514b31e854f7082e5937c",
+    "traces/0010.json": "f80c24852d7ace6df14915b857ade566f51f0cc9b1042bb8dbbb56a18c6a7d8f",
+    "traces/0011.json": "024556ab42d267c7c80bf426e2547203abbd554002cc28e5f0db5b06b974e92b",
+    "traces/0012.json": "c8dedcf2187fd9c138b9e971af83fd0cb941b5da6033efef485a703c72be84ea",
+    "traces/0013.json": "873e1dee569675a0eb527c1fd0ec50eebe0f493c7798becf561d027d02301b69",
+    "traces/0014.json": "cb9da67b05a537e7876992393f99226a41f96832119042227e4c72b7c08dcd60",
+    "traces/0015.json": "19e3d68f2ad10b3a6ba6858678b7e31c73865d7cefa22b0a2012b9a46ff5f7c3",
+    "traces/0016.json": "a96cdfabc7e1e97a709119e062feea47e4eac8772f5c4ed8bd71ff5f56aacad3",
+    "traces/0017.json": "e7091572792d0fbe68e5362f3ec8f290f7e7a732e9d2c188c202837880ec927e",
+    "traces/0018.json": "ce98c7dfd91f03f52c04999f7fb44eb25dab8623212441d98eb258de052c1a43",
+    "traces/0019.json": "986284ce8ef5146b8b66a16b19fa8ec205f7a7c48fe270213a8da9f57670e16d"
+  }
+}

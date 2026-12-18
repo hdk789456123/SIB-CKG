@@ -1,0 +1,271 @@
+{
+  "question_sha256": "4d60fc796b7b164e54ea5c0a4f99f199a484d373cc72f1dbf8bb02a886cbcf10",
+  "status": "operational_error",
+  "raw_answer_not_yet_scored": "## Answer\n\n**Publication:** *A High‐Energy NASICON‐Type Cathode Material for Na‐Ion Batteries* [[paper:P061]] — page 3, discussion of **Figure 3a**.\n\n### Material / family\n- **Cathode family:** NASICON‑type polyanion phosphate.\n- **Material:** NMCP = Na₄MnCr(PO₄)₃ (consistent with the paper's rate definition 1C = 110 mAh g⁻¹ ≡ 2 Na, vs. theoretical 166 mAh g⁻¹ ≡ 3 Na) [[paper:P061]].\n\n### Key electrochemical values (matching the query)\n| Item | Value | Condition |\n|---|---|---|\n| 1st discharge specific capacity | **130 mAh g⁻¹** | 1.5–4.5 V vs. Na⁺/Na, C/20 (1C = 110 mAh g⁻¹), Na half‑cell |\n| 1st charge capacity | 141 mAh g⁻¹ | same window/rate |\n| Na utilization | 2.6 Na extracted / 2.35 Na reinserted | first cycle |\n| Plateaus (charge/discharge) | 3.6/3.5 V, 4.2/4.1 V, 4.4/4.35 V | dQ/dV shows 3 redox peak pairs |\n\n### Supporting evidence (verbatim)\n> \"Figure 3a presents the voltage versus capacity curve of NMCP for the first two cycles between 1.5 and 4.5 V at C/20 (1C = 110 mAh g⁻¹). NMCP delivers a large first charge capacity of 141 mAh g⁻¹ and discharge capacity of **130 mAh g⁻¹**, corresponding to 2.6 Na extraction and 2.35 Na reinsertion.\" — [[paper:P061]], p. 3 (retrieved evidence [1]).\n\nFigure caption corroborating the test configuration:\n> \"Figure 3. Electrochemical charge and discharge of an NMCP|Na metal half‑cell cycled a) between 1.5 and 4.5 V … at C/20 (1C = 110 mAh g⁻¹).\" — [[paper:P061]], p. 4, Fig. 3a (retrieved evidence [4]).\n\nContext (not the queried value): in the same 1.5–4.5 V window the capacity fades to 90 mAh g⁻¹ after 20 cycles, with Coulombic efficiency rising 91% → 97%; extending discharge to 1.0 V gives 157 mAh g⁻¹ [[paper:P061]], p. 3 (evidence [1], [3]).\n\n### Disambiguation note\n\"NMCP\" is used for different compounds elsewhere in the corpus, so those sources do **not** support this claim:\n- Na₄MnCr(PO₄)₃/rGO study: pristine NMCP gives only 49.4–3.8 mAh g⁻¹ (1.4–4.3 V, 0.01–1 A g⁻¹) [[paper:P053]].\n- Review where NMCP = Na₃MnPO₄CO₃ (carbonate‑phosphate), reporting 155.1/180.9 mAh g⁻¹ for NMCP/rGO [[paper:P059]].\n\n**Evidence trace:** retrieved_evidence [1] (text, p. 3) and [4] (Fig. 3 caption, p. 4), both bound to [[paper:P061]]; text‑based values, no figure digitization used.",
+  "error_type": "SystemOperationalError",
+  "failure_code": "required_component_degraded",
+  "elapsed_seconds": 28.013502249959856,
+  "degradations": [
+    {
+      "component": "planner",
+      "code": "structured_planning_failed",
+      "error_type": "ValidationError"
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "4d60fc796b7b164e54ea5c0a4f99f199a484d373cc72f1dbf8bb02a886cbcf10",
+      "documents": [
+        {
+          "chunk_id": "retrieval:303c96ec52476e79131f22a939e2a08482b54d29ac5a385fadbc5aa9fdf5e0d2",
+          "paper_id": "P061",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.847
+        },
+        {
+          "chunk_id": "retrieval:afd3c2907805f2f03e19c656bb2daecdb948ec87f191597f094b495994596ee0",
+          "paper_id": "P059",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.5794
+        },
+        {
+          "chunk_id": "retrieval:c13cb00e82455ccfcc2f795210304b8929a46d3d38c9f9ab9027320cb6c5e86b",
+          "paper_id": "P061",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.5496
+        },
+        {
+          "chunk_id": "retrieval:153154281eff7060a92c8f824c6907e08db235b1c05ef3e850e0787ccda95d84",
+          "paper_id": "P061",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.4087
+        },
+        {
+          "chunk_id": "retrieval:fa5e7173d420f3f4bcbfc8095a57dd703483d144cd8af9699c162217d121c808",
+          "paper_id": "P053",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.2182
+        },
+        {
+          "chunk_id": "retrieval:b8ec73b8dcb5cd97332de3c4fda88945dbbedb92ad8841710419f6c59907c71e",
+          "paper_id": "P2271",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.1847
+        },
+        {
+          "chunk_id": "retrieval:00ed58c4396ee515ddc96eedae7c4d54e3f94fed04817ca0f4ec8f82f310c0b2",
+          "paper_id": "P1173",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.1359
+        },
+        {
+          "chunk_id": "figure-description-8ba914a291d620bc4952de2e",
+          "paper_id": "P097",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0609
+        }
+      ],
+      "graph_evidence": [
+        "Evidence:P053:011d9662678afbc6",
+        "Evidence:P053:011d9662678afbc6",
+        "Evidence:P053:011d9662678afbc6",
+        "Evidence:P053:011d9662678afbc6",
+        "Evidence:P053:011d9662678afbc6"
+      ]
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "cc4a60b0d2be265325a4fe1e11158a05404167c9d78317f0eda74609b27b74a1",
+      "allowed_papers": [
+        "P053",
+        "P059",
+        "P061",
+        "P097",
+        "P1173",
+        "P2271"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P061]]",
+          "source_name": "A High‐Energy NASICON‐Type Cathode Material for Na‐Ion Batteries",
+          "content_sha256": "d96437ffd5b37e96ccd4620e35f29cab8ffb675c443280084def3a9ce49313e0"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P059]]",
+          "source_name": "Low‐Cost Polyanion‐Type Cathode Materials for Sodium‐Ion Battery",
+          "content_sha256": "9bef385ce886b5686c5756ba880f2aa971e41dd4a55cd73b0473d9924ed9ab3d"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P061]]",
+          "source_name": "A High‐Energy NASICON‐Type Cathode Material for Na‐Ion Batteries",
+          "content_sha256": "e63f1eb5f199247c594879401bd50e03ba8cd2678b0f6cb4d3cff5c1366722ec"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P061]]",
+          "source_name": "A High‐Energy NASICON‐Type Cathode Material for Na‐Ion Batteries",
+          "content_sha256": "6ae87249832ee6d3d2aba4707bcd0dddacfd8d6af9c114b8e1de8376afb2eaa9"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P053]]",
+          "source_name": "Synthesis and Characterizations of Na4MnCr(PO4)3/rGO as NASICON-Type Cathode Materials for Sodium-ion Batteries",
+          "content_sha256": "2ebd01b5cb6c82633191cdd90855c0fa241107cb55aaff11125cbaa2b80c06e9"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P2271]]",
+          "source_name": "Preparation of Nb5+ Doped Na3V2(PO4)3 Cathode Material for Sodium Ion Batteries",
+          "content_sha256": "0d03f6f168a0c93d216744fbf5bd5d4afea28a0898b840523fdcd805d7ff9d17"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P1173]]",
+          "source_name": "Micron-sized single-crystal cathodes for sodium-ion batteries",
+          "content_sha256": "7130f6ffa8d9d1ca04fe2b7946b8d1c25375d741210fa665c374978a2ca41c9a"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 8,
+          "publication_marker": "[[paper:P097]]",
+          "source_name": "In operando Synchrotron XRD/XAS Investigation of Sodium Insertion into the Prussian Blue Analogue Cathode Material Na1.32Mn[Fe(CN)6]0.83Â·z H2O",
+          "content_sha256": "5a34ace553d503f5d31ca36c59863e33c86e6f86e38fece623af5004e82a7958"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P053]]",
+          "source_name": "Synthesis and Characterizations of Na4MnCr(PO4)3/rGO as NASICON-Type Cathode Materials for Sodium-ion Batteries",
+          "content_sha256": "e6f3c2560f26ce00a0a1a90353993de4e5c70447b50ab4b8782478abb52d4d33"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P053]]",
+          "source_name": "Synthesis and Characterizations of Na4MnCr(PO4)3/rGO as NASICON-Type Cathode Materials for Sodium-ion Batteries",
+          "content_sha256": "c290cad08bbb86e5b0d0f9d900d2d6ea1c81422d03cd41b1ca251303bbf71858"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P053]]",
+          "source_name": "Synthesis and Characterizations of Na4MnCr(PO4)3/rGO as NASICON-Type Cathode Materials for Sodium-ion Batteries",
+          "content_sha256": "7d11743b10197597bdc54865bb343f1b4f6fe03727ffef654499c0c2f4f253bb"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P053]]",
+          "source_name": "Synthesis and Characterizations of Na4MnCr(PO4)3/rGO as NASICON-Type Cathode Materials for Sodium-ion Batteries",
+          "content_sha256": "182cd9b5149a379091b3e9a24fbeaeccaf9d0eee82251ab9a9b27878c8d5d8c3"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P053]]",
+          "source_name": "Synthesis and Characterizations of Na4MnCr(PO4)3/rGO as NASICON-Type Cathode Materials for Sodium-ion Batteries",
+          "content_sha256": "dcd5e16d44aeaac8e8cda15625e1111c98b7b62a83430bebb7a610860eb76dcb"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "failed",
+      "started_unix": 1797429947.078329,
+      "messages_sha256": "ee0b3a873f8d0b8d1bcd843ab8e575b5a596df4230e4b84672a27ed99e61941c",
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "monetary_cost": null,
+      "output_text_chars": null,
+      "finish_reason": null,
+      "reasoning_tokens": null,
+      "error_chain_types": [
+        "ValidationError"
+      ],
+      "finished_unix": 1797429949.143201,
+      "error_type": "ValidationError"
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797429961.8166242,
+      "messages_sha256": "8697abc65adfbcd7d76695ab28d2742419d3d04c3cc563152c482e6311573092",
+      "input_tokens": 10949,
+      "output_tokens": 1171,
+      "total_tokens": 12120,
+      "monetary_cost": null,
+      "output_text_chars": 2247,
+      "finish_reason": "stop",
+      "reasoning_tokens": 316,
+      "error_chain_types": [],
+      "finished_unix": 1797429973.359893,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797429973.376231,
+      "messages_sha256": "e88fdd376a493b4a2ccefdcb8103a4d8952c3eec3e1d51cf2bee3a266fca7055",
+      "input_tokens": 3206,
+      "output_tokens": 45,
+      "total_tokens": 3251,
+      "monetary_cost": null,
+      "output_text_chars": 95,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797429975.4395158,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 3,
+    "blocked_before_invoke": 0,
+    "returned": 2,
+    "failed_or_pending": 1,
+    "known_usage_n": 2,
+    "unknown_usage_n": 1,
+    "known_total_tokens": 15371,
+    "total_tokens": null,
+    "all_returned_usage_observed": false,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": null,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

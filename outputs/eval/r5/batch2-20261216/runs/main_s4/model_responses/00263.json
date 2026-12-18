@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer\n\n**~88 mAh g⁻¹ at 0.1 C** — reported for **Na₃VAl(PO₄)₃**, which is almost certainly the compound intended by \"Na₃AuV(PO₄)₃\" (Al↔Au transcription error; no Au-containing NASICON phosphate appears anywhere in the retrieved corpus).\n\n### Material identification\n- **Cathode family:** NASICON-type polyanionic phosphate, i.e. a V-site-substituted Na₃V₂(PO₄)₃ (NVP) derivative.\n- **Formula as written in the source:** Na₃VAl(PO₄)₃ (Al³⁺ substitution on the V site) [[paper:P0659]].\n\n### Key electrochemical values (as tabulated)\n| Material | Capacity @ 0.1 C | Second tabulated value | Cycling entry |\n|---|---|---|---|\n| Na₃VAl(PO₄)₃ | **88 mAh g⁻¹** | 71 | 96.2 (10 C, 1000th cycle) |\n| Na₃VCr(PO₄)₃ (comparison) | 81 mAh g⁻¹ | 70 | 91.13 (10 C, 1000th) |\n\nSource: comparison table, p. 17 [[paper:P0659]].\n\n### Caveats on the evidence\n1. **Voltage window not verified.** In the retrieved table fragment the voltage-window cell spanning the Na₃VAl(PO₄)₃ / Na₃VCr(PO₄)₃ rows is truncated; the only explicit window visible nearby is **2.0–4.5 V**, and it belongs to the Na₃V₁.₉(Ca,Mg,Al,Cr,Mn)₀.₁(PO₄)₂F₃ / Na₃V₂(PO₄)₂F₃ rows, not to Na₃VAl(PO₄)₃ [[paper:P0659]]. So the **1.5–4.5 V** condition in your question cannot be confirmed from the parsed text; the 88 mAh g⁻¹ figure is rate-matched (0.1 C) but window-unmatched.\n2. **Column semantics.** The header row is not included in the retrieved chunk, so the \"71\" and \"96.2 (10 C, 1000th)\" entries cannot be assigned units with confidence (the latter is most plausibly a capacity-retention percentage, since 96.2 mAh g⁻¹ at 10 C would exceed the 0.1 C capacity).\n3. Other retrieved tables cover different chemistries (Cr-, Ti-, Mn-substituted NVP and fluorophosphates) and contain no Au-bearing phase [[paper:P2289]] [[paper:P1782]] [[paper:P052]] [[paper:P072]].\n\n### Evidence trace\n- Primary: \"Emerging high-entropy strategy: A booster to the development of…\", p. 17, comparative performance table, row `Na_3VAl(PO_4)_3 → 88 (0.1 C)` [[paper:P0659]].\n- Recommendation: retrieve the full table header and the voltage-window cell for that row (or the underlying primary reference cited in that table) to confirm the 1.5–4.5 V test window before ingesting 88 mAh g⁻¹ into SIB-CKG under those conditions.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

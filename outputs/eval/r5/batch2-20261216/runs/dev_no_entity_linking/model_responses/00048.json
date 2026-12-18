@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: not verifiable in the retrieved corpus\n\n**No evidence for Na₀.₇TlMnO₂ exists in the parsed evidence set.** None of the eight retrieved passages/tables (spanning P2 high‑Na design, ribbon‑superstructure oxygen‑redox suppression, O3 Ni–Mn reviews, multiscale engineering, symmetric‑cell and P2 Ni–Fe–Mn summaries) list a Tl‑containing layered oxide, and no entry reports a capacity at 0.1 C in a 1.5–4.5 V window for that formula. Thallium is also not a reported transition‑metal substituent in any of these Na‑layered‑oxide tables, so the formula may be a transcription error (e.g., a Ti‑, Li‑, or Mg/Li‑substituted P2 Mn phase). **I cannot supply a numeric capacity for Na₀.₇TlMnO₂ without fabricating it.**\n\n## Closest grounded entries (different materials — not substitutes for the queried value)\n\n| Family / formula | Window | Rate | Capacity | Evidence |\n|---|---|---|---|---|\n| P2 Mn‑based, Mg/Li co‑substituted: Na₀.₇Mg₀.₁₅Li₀.₁Mn₀.₇₅O₂ | 1.5–4.6 V | 10 mA g⁻¹ | 266 mAh g⁻¹ (80.9% after 50 cycles at 100 mA g⁻¹) | [[paper:P1258]] p.20 summary table |\n| P2 Na₀.₇₈Ni₀.₂₃Mn₀.₆₉O₂ | 2.0–4.5 V | **0.1 C** | 138 mAh g⁻¹ (~120 at 20th cycle, 86.9%) | [[paper:P1729]] p.4 comparison table |\n| P2 NaNi₀.₃₃Fe₀.₃₃Mn₀.₃₃O₂ | **1.5–4.5 V** | 100 mA g⁻¹ | 123 mAh g⁻¹ first capacity (43% after 150 cycles) | [[paper:P1395]] p.5 Table 1 |\n| P2 high‑Na N0.8LFNMO | 2.5–4.3 V | 0.1 C | ~102 mAh g⁻¹ initial (101.2 mAh g⁻¹ on return to 0.1 C); 69.6 mAh g⁻¹ at 10 C = 68.2% | [[paper:P1450]] p.6, Figure 4e |\n| P2 N0.67LFNMO (low‑Na control) | 2.5–4.3 V | — | 86.3 mAh g⁻¹ initial; 69.1% over 500 cycles at 5 C | [[paper:P1450]] p.7, Figures S10/S12 |\n\nNote on the wide‑window case: for N0.8LFNMO in 2.5–4.5 V, the paper reports 65.6 mAh g⁻¹ at 10 C equal to 52.6% of the 0.1 C value [[paper:P1450]] p.6 (Figure S9), which implies ≈125 mAh g⁻¹ at 0.1 C — a **derived**, not directly stated, number, and for a different composition and lower cutoff (2.5 V, not 1.5 V).\n\n## Recommended next step\nConfirm the intended formula (e.g., Na₀.₇[Ti/Li/Mg]ₓMn₁₋ₓO₂) or supply the source DOI; a targeted re‑retrieval on that exact composition plus \"1.5–4.5 V, 0.1 C\" is needed before any capacity value can be asserted.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

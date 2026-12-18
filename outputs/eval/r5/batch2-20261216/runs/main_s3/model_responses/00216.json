@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: No supporting value exists in the retrieved corpus\n\n**The requested figure cannot be reported.** None of the retrieved evidence mentions Na₃Au₂(SO₄)₃, any Au-containing cathode, or any sulfate (SO₄) polyanionic framework. The compound as written (gold on the transition-metal site of a NASICON-type sulfate) is not documented in the parsed literature available here, so no specific capacity at 0.1 C in 1.5–4.5 V can be grounded.\n\n### What the retrieved evidence actually covers\n\n| Cathode family | Representative formulas in evidence | Source |\n|---|---|---|\n| NASICON phosphates (V/Cr/Al-doped Na₃V₂(PO₄)₃) | Na₃V₁.₅Cr₀.₅(PO₄)₃, Na₃Cr₄/₃V₃/₂(PO₄)₃@C, Na₃V₁.₆Cr₀.₄(PO₄)₃ | p. 33 comparison table [[paper:P2289]]; p. 13 doping table [[paper:P2305]] |\n| Mn-based NASICON phosphates | Na₃MnTi(PO₄)₃, Na₃MnZr(PO₄)₃, Na₃Mn₀.₉₅V₀.₀₅Ti(PO₄)₃ | p. 5 table [[paper:P068]] |\n| O3/P2 layered oxides | NaNi₁/₃Fe₁/₃Mn₁/₃O₂-based, Na₀.₇₈Ni₀.₂₃Mn₀.₆₉O₂ | p. 9 table [[paper:P1607]]; p. 4 table [[paper:P1729]]; p. 21 text [[paper:P0627]] |\n\nAll are **phosphate or layered-oxide** chemistries — no sulfate family and no noble-metal (Au) redox couple appears anywhere in the retrieved passages.\n\n### Closest documented analogues (different materials — not an answer to the query)\n\nIf the intent was a 0.1 C measurement over a wide ~1.5–4.x V window, the nearest grounded entries are:\n\n- **Na₃MnTi(PO₄)₃** (Mn⁴⁺/³⁺/²⁺ + Ti⁴⁺/³⁺): **170 mAh g⁻¹ at 0.1 C, 1.5–4.3 V** — Mn-based polyanionic NASICON, p. 5 table [[paper:P068]]\n- **Na₃Mn₀.₉₅V₀.₀₅Ti(PO₄)₃**: 133.6 mAh g⁻¹ at 0.1 C, 1.5–4.3 V [[paper:P068]]\n- **Na₃V₁.₅Cr₀.₅(PO₄)₃**: 163.2 mAh g⁻¹ at 0.1 C, but 1.0–4.2 V [[paper:P2289]]\n\n### Recommended next step\n\nPlease confirm the formula. Likely intended candidates are a **vanadium NASICON phosphate (Na₃V₂(PO₄)₃)** or an **Fe/Mn-based sulfate polyanion (e.g., alluaudite Na₂Fe₂(SO₄)₃ or Na₂₊₂ₓFe₂₋ₓ(SO₄)₃)**; neither the Au-sulfate stoichiometry nor a 1.5–4.5 V / 0.1 C entry for it is retrievable from the current evidence set. A targeted re-retrieval on sulfate/alluaudite cathodes would be needed before any capacity value could be cited.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

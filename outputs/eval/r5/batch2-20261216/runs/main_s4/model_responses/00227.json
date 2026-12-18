@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Bottom line\n\n**No value can be reported: Na₀.₇AuO₂ does not appear anywhere in the retrieved corpus.** None of the eight retrieved passages/tables (layered oxide cathode reviews and P2/O3 primary studies) list a gold-containing layered oxide, so there is no grounded specific capacity at 0.1C in 1.5–4.5 V for this formula. Reporting a number would be fabrication.\n\n## Why the formula is suspect\n\n- Au (gold) is not a reported redox-active transition metal in Na‑ion layered oxide cathodes; the corpus families are Mn/Fe/Ni/Co/Cu/Ti/Mg/Li-based P2 and O3 oxides [[paper:P1014]] [[paper:P1258]] [[paper:P1395]].\n- \"Na₀.₇AuO₂\" is most plausibly a transcription/OCR corruption of a Na₀.₇TMO₂ entry (e.g., an Al-, Cu-, or Mg/Li-substituted Mn oxide). Please confirm the intended composition.\n\n## Closest grounded entries under the *stated test conditions* (not the queried compound)\n\n| Family | Material | Voltage window | Capacity | Rate | Evidence trace |\n|---|---|---|---|---|---|\n| O3 | NaFe₀.₅Mn₀.₅O₂ | **1.5–4.5 V** | 160.4 mA h g⁻¹ | **0.1 C** | [[paper:P1014]] p. 27, comparison table (ref. [56] therein); retention 46.7% after 50 cycles at 1 C |\n| P2 | NaNi₀.₃₃Fe₀.₃₃Mn₀.₃₃O₂ | 1.5–4.5 V | 123 mA h g⁻¹ (first) | 100 mA g⁻¹ (not 0.1 C) | [[paper:P1395]] p. 5, Table 1 (ref. [38]); 43% retention, 150 cycles |\n| P2 (Li/Mg-substituted) | Na₀.₇Mg₀.₁₅Li₀.₁Mn₀.₇₅O₂ | 1.5–4.6 V | 266 mA h g⁻¹ | 10 mA g⁻¹ (not 0.1 C) | [[paper:P1258]] p. 20, summary table (ref. [133]); 80.9% after 50 cycles at 100 mA g⁻¹ |\n\nOnly the O3 NaFe₀.₅Mn₀.₅O₂ row matches **both** the 1.5–4.5 V window and 0.1 C exactly [[paper:P1014]]; it is offered as a conditions match, **not** as an answer for Na₀.₇AuO₂.\n\n## Recommended next step\n\nRe-query with the verified formula (or the DOI/reference number of the source table row). If the intended entry is a Na₀.₇TMO₂ P2 phase, a targeted lookup in the layered-oxide comparison tables [[paper:P1014]] [[paper:P1258]] should resolve the exact capacity, window, and C-rate.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

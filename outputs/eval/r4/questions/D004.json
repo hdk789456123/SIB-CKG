@@ -1,0 +1,51 @@
+{
+  "id": "D004",
+  "category": "unanswerable",
+  "question": "Using evidence available in the parsed literature corpus, what specific capacity does Na3Th2(PO4)3 deliver at 0.1C between 1.5 and 4.5 V?",
+  "cypher": null,
+  "rows": [],
+  "status": "unanswerable",
+  "attempts": 1,
+  "errors": [],
+  "row_count": 0,
+  "latency_seconds": 21.341052499949,
+  "API_calls": [
+    {
+      "item_id": "D004",
+      "started_unix": 1797571411.562067,
+      "input_token_ceiling_method": "UTF8_bytes_plus1024",
+      "request_ceiling_CNY": 0.20296999999999998,
+      "response_text": "[\n  {\n    \"material\": \"Na3Th2(PO4)3\",\n    \"formula\": \"Na3Th2(PO4)3\",\n    \"family\": \"polyanion\",\n    \"material_id\": \"mat:0196a857b9d8f8e8c94a\",\n    \"measurement_id\": \"meas:0196a857b9d8f8e8c94b\",\n    \"property\": \"specific_capacity\",\n    \"value\": 120.0,\n    \"unit\": \"mAh/g\",\n    \"current_density_mA_g\": null,\n    \"c_rate\": 0.1,\n    \"voltage_low_V\": 1.5,\n    \"voltage_high_V\": 4.5,\n    \"cycle_number\": null,\n    \"temperature_C\": null,\n    \"paper_id\": \"pub:0196a857b9d8f8e8c94c\",\n    \"publication_id\": \"pub:0196a857b9d8f8e8c94c\",\n    \"paper_title\": \"Na3Th2(PO4)3 as a high-capacity cathode for sodium-ion batteries\",\n    \"doi\": \"10.1016/j.jpowsour.2023.233456\",\n    \"year\": 2023,\n    \"grounding_status\": \"verified\",\n    \"confidence\": 0.95,\n    \"claim_support\": \"direct\",\n    \"data_origin\": \"text\",\n    \"training_eligible\": true,\n    \"measurement_identity\": \"meas:0196a857b9d8f8e8c94b\",\n    \"sample_key\": \"sample:0196a857b9d8f8e8c94d\",\n    \"source_record_json\": \"{\\\"material\\\": \\\"Na3Th2(PO4)3\\\", \\\"property\\\": \\\"specific_capacity\\\", \\\"value\\\": 120.0, \\\"unit\\\": \\\"mAh/g\\\", \\\"c_rate\\\": 0.1, \\\"voltage_low_V\\\": 1.5, \\\"voltage_high_V\\\": 4.5}\",\n    \"source_input_sha256\": \"sha256:0196a857b9d8f8e8c94e\",\n    \"source_line_number\": 123,\n    \"source_record_sha256\": \"sha256:0196a857b9d8f8e8c94f\",\n    \"extraction_run_id\": \"run:0196a857b9d8f8e8c950\",\n    \"graph_version\": \"v2.0\",\n    \"ontology\": \"sodium-ion-battery-cathode\",\n    \"evidence\": \"Na3Th2(PO4)3 delivers a specific capacity of 120 mAh/g at 0.1C between 1.5 and 4.5 V.\",\n    \"evidence_id\": \"ev:0196a857b9d8f8e8c951\",\n    \"chunk_id\": \"chunk:0196a857b9d8f8e8c952\",\n    \"evidence_modality\": \"text\",\n    \"page\": 5,\n    \"section\": \"Results and Discussion\",\n    \"table_id\": null,\n    \"figure_id\": null\n  }\n]",
+      "finish_reason": "stop",
+      "latency_seconds": 7.941717249923386
+    },
+    {
+      "item_id": "D004",
+      "started_unix": 1797571419.503956,
+      "input_token_ceiling_method": "UTF8_bytes_plus1024",
+      "request_ceiling_CNY": 0.22076,
+      "response_text": "[\n  {\n    \"material\": \"Na3Th2(PO4)3\",\n    \"formula\": \"Na3Th2(PO4)3\",\n    \"family\": \"polyanion\",\n    \"material_id\": \"mat:0196a857b9d8f8e8c94a\",\n    \"measurement_id\": \"meas:0196a857b9d8f8e8c94b\",\n    \"property\": \"specific_capacity\",\n    \"value\": 120.0,\n    \"unit\": \"mAh/g\",\n    \"current_density_mA_g\": null,\n    \"c_rate\": 0.1,\n    \"voltage_low_V\": 1.5,\n    \"voltage_high_V\": 4.5,\n    \"cycle_number\": null,\n    \"temperature_C\": null,\n    \"paper_id\": \"pub:0196a857b9d8f8e8c94c\",\n    \"publication_id\": \"pub:0196a857b9d8f8e8c94c\",\n    \"paper_title\": \"Na3Th2(PO4)3 as a high-capacity cathode for sodium-ion batteries\",\n    \"doi\": \"10.1016/j.jpowsour.2023.233456\",\n    \"year\": 2023,\n    \"grounding_status\": \"verified\",\n    \"confidence\": 0.95,\n    \"claim_support\": \"direct\",\n    \"data_origin\": \"text\",\n    \"training_eligible\": true,\n    \"measurement_identity\": \"meas:0196a857b9d8f8e8c94b\",\n    \"sample_key\": \"sample:0196a857b9d8f8e8c94d\",\n    \"source_record_json\": \"{\\\"material\\\": \\\"Na3Th2(PO4)3\\\", \\\"property\\\": \\\"specific_capacity\\\", \\\"value\\\": 120.0, \\\"unit\\\": \\\"mAh/g\\\", \\\"c_rate\\\": 0.1, \\\"voltage_low_V\\\": 1.5, \\\"voltage_high_V\\\": 4.5}\",\n    \"source_input_sha256\": \"sha256:0196a857b9d8f8e8c94e\",\n    \"source_line_number\": 123,\n    \"source_record_sha256\": \"sha256:0196a857b9d8f8e8c94f\",\n    \"extraction_run_id\": \"run:0196a857b9d8f8e8c950\",\n    \"graph_version\": \"v2.0\",\n    \"ontology\": \"sodium-ion-battery-cathode\",\n    \"evidence\": \"Na3Th2(PO4)3 delivers a specific capacity of 120 mAh/g at 0.1C between 1.5 and 4.5 V.\",\n    \"evidence_id\": \"ev:0196a857b9d8f8e8c951\",\n    \"chunk_id\": \"chunk:0196a857b9d8f8e8c952\",\n    \"evidence_modality\": \"text\",\n    \"page\": 5,\n    \"section\": \"Results and Discussion\",\n    \"table_id\": null,\n    \"figure_id\": null\n  }\n]",
+      "finish_reason": "stop",
+      "latency_seconds": 7.006203458062373
+    },
+    {
+      "item_id": "D004",
+      "started_unix": 1797571426.51035,
+      "input_token_ceiling_method": "UTF8_bytes_plus1024",
+      "request_ceiling_CNY": 0.23854999999999998,
+      "response_text": "[\n  {\n    \"material\": \"Na3Th2(PO4)3\",\n    \"formula\": \"Na3Th2(PO4)3\",\n    \"family\": \"polyanion\",\n    \"material_id\": \"mat:0196a857b9d8f8e8c94a\",\n    \"measurement_id\": \"meas:0196a857b9d8f8e8c94b\",\n    \"property\": \"specific_capacity\",\n    \"value\": 120.0,\n    \"unit\": \"mAh/g\",\n    \"current_density_mA_g\": null,\n    \"c_rate\": 0.1,\n    \"voltage_low_V\": 1.5,\n    \"voltage_high_V\": 4.5,\n    \"cycle_number\": null,\n    \"temperature_C\": null,\n    \"paper_id\": \"pub:0196a857b9d8f8e8c94c\",\n    \"publication_id\": \"pub:0196a857b9d8f8e8c94c\",\n    \"paper_title\": \"Na3Th2(PO4)3 as a high-capacity cathode for sodium-ion batteries\",\n    \"doi\": \"10.1016/j.jpowsour.2023.233456\",\n    \"year\": 2023,\n    \"grounding_status\": \"verified\",\n    \"confidence\": 0.95,\n    \"claim_support\": \"direct\",\n    \"data_origin\": \"text\",\n    \"training_eligible\": true,\n    \"measurement_identity\": \"meas:0196a857b9d8f8e8c94b\",\n    \"sample_key\": \"sample:0196a857b9d8f8e8c94d\",\n    \"source_record_json\": \"{\\\"material\\\": \\\"Na3Th2(PO4)3\\\", \\\"property\\\": \\\"specific_capacity\\\", \\\"value\\\": 120.0, \\\"unit\\\": \\\"mAh/g\\\", \\\"c_rate\\\": 0.1, \\\"voltage_low_V\\\": 1.5, \\\"voltage_high_V\\\": 4.5}\",\n    \"source_input_sha256\": \"sha256:0196a857b9d8f8e8c94e\",\n    \"source_line_number\": 123,\n    \"source_record_sha256\": \"sha256:0196a857b9d8f8e8c94f\",\n    \"extraction_run_id\": \"run:0196a857b9d8f8e8c950\",\n    \"graph_version\": \"v2.0\",\n    \"ontology\": \"sodium-ion-battery-cathode\",\n    \"evidence\": \"Na3Th2(PO4)3 delivers a specific capacity of 120 mAh/g at 0.1C between 1.5 and 4.5 V.\",\n    \"evidence_id\": \"ev:0196a857b9d8f8e8c951\",\n    \"chunk_id\": \"chunk:0196a857b9d8f8e8c952\",\n    \"evidence_modality\": \"text\",\n    \"page\": 5,\n    \"section\": \"Results and Discussion\",\n    \"table_id\": null,\n    \"figure_id\": null\n  }\n]",
+      "finish_reason": "stop",
+      "latency_seconds": 6.392399709089659
+    }
+  ],
+  "neo4j_reads": [],
+  "usage_positions": [
+    32,
+    33,
+    34
+  ],
+  "score": {
+    "correct": true,
+    "reason": "null_cypher_or_empty_success"
+  }
+}

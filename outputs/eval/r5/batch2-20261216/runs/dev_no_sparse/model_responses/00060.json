@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: Not retrievable from the parsed corpus\n\n**No evidence for Na₂PtCo(CN)₆ exists in the retrieved literature set.** The requested value (specific capacity at 0.1C, 1.5–4.5 V) cannot be reported without fabrication.\n\n### Material identification (classification only, not evidence-backed performance)\n- **Cathode family:** Prussian blue analogue (PBA) / hexacyanometallate open-framework, Na₂Mᴬ Mᴮ(CN)₆ type — structurally distinct from every material present in the retrieved evidence.\n- **Formula queried:** Na₂PtCo(CN)₆ (Pt on the N-coordinated site, Co on the C-coordinated site). No passage, figure, or table in the corpus mentions Pt-, Co-hexacyanide, or any PBA composition.\n\n### Evidence trace — what the retrieved set actually covers\n| Evidence | Cathode family / material | Reported 0.1C data | Marker |\n|---|---|---|---|\n| [1] p.3, Fig. 2f / Fig. S8 | P2 layered oxide, Na₀.₆₇Ni₀.₁₁Cu₀.₂₂Mn₀.₆₇O₂ (NNCM/NKNCM) | 157.8 mAh g⁻¹ at 0.1C, **1.5–4.5 V** | [[paper:P1064]] |\n| [2] p.6, Fig. 3d | O3 layered oxide, NFM@P5 (Na₃PO₄/P3 dual-coated) | 131.2 mAh g⁻¹ at 0.1C | [[paper:P0985]] |\n| [3] p.5, Fig. 3c | High-entropy Na oxide, NaNFCMTC-1 | 117.4 mAh g⁻¹ at 0.1C | [[paper:P0786]] |\n| [4] p.4, Fig. 3g | Compositionally graded P2, CG-NaNCMO | 150 mAh g⁻¹ at 0.2C (no 0.1C) | [[paper:P0420]] |\n| [5] p.3, Fig. 5b | NASICON Na₃₋₃ₓV₂₊ₓ(PO₄)₃/C | 114.9 mAh g⁻¹ at 0.5C, 2.3–3.9 V | [[paper:P2225]] |\n| [6] p.10, table | Fluorophosphate Na₃₋ₓV₂(PO₄)₂F₃₋ᵧOᵧ | Thermal/DSC data, not rate capacity | [[paper:P2295]] |\n| [7] p.16, Fig. 6a–b | P2/O3 biphasic NMCF-0.85 | 130.1 mAh g⁻¹ at 0.2C, 2.0–4.2 V | [[paper:P1456]] |\n\n### Critical caveat on the matching test conditions\nThe exact protocol in the query — **0.1C, 1.5–4.5 V** — appears verbatim in [[paper:P1064]] (p.3, Fig. 2f/S8), but it is applied to **P2-Na₀.₆₇Ni₀.₁₁Cu₀.₂₂Mn₀.₆₇O₂**, giving 157.8 mAh g⁻¹. This is a layered oxide, **not** Na₂PtCo(CN)₆, and must not be transferred to the queried PBA. The overlap in voltage window and C-rate is a retrieval artifact, not a material match.\n\n### Recommended next step\nRe-query the corpus with PBA-specific terms (\"Prussian blue analogue\", \"hexacyanocobaltate\", \"Na₂MCo(CN)₆\", \"Pt–CN framework\") or confirm whether Na₂PtCo(CN)₆ is indexed at all. If it is absent, the capacity value should be sourced externally and flagged as outside the local corpus.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

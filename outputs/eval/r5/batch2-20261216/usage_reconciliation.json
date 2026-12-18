@@ -1,0 +1,211 @@
+{
+  "schema": "r5_free_usage_reconciliation_v1",
+  "created_Asia_Shanghai": "2026-12-17T20:01:58.299361+08:00",
+  "ai_review": "AI辅助审核",
+  "registration": "AI-R5-008",
+  "budget": {
+    "model_calls": 1115,
+    "completed_questions": 475,
+    "remaining_questions": 171,
+    "known_public_rate_subtotal_CNY": 25.063468300000043,
+    "public_rate_cost_CNY": null,
+    "unknown_usage_calls": 69,
+    "unknown_call_ceiling_reserve_CNY": 218.6951935999998,
+    "projection_per_remaining_question_CNY": 0.1455,
+    "projected_total_CNY": 268.63916189999986,
+    "budget_cap_CNY": 180,
+    "vendor_invoice_CNY": null,
+    "projection_is_planning_scenario_not_invoice": true,
+    "original_budget_cap_CNY": 139,
+    "budget_authorization_sha256": "168feca4d52ae42d635e5fa9839985e39321facbbf73aee28ed40e512c9d421f"
+  },
+  "unknown_calls": 69,
+  "unknown_cause_counts": {
+    "name_resolution_error": 50,
+    "sdk_structured_validation_error": 19
+  },
+  "saved_response_inventory": [
+    {
+      "group": "main_s0_plan",
+      "calls": 95,
+      "known_usage_calls": 95,
+      "saved_callback_responses": 95
+    },
+    {
+      "group": "main_s1",
+      "calls": 95,
+      "known_usage_calls": 95,
+      "saved_callback_responses": 95
+    },
+    {
+      "group": "main_s2",
+      "calls": 263,
+      "known_usage_calls": 263,
+      "saved_callback_responses": 234
+    },
+    {
+      "group": "main_s3",
+      "calls": 331,
+      "known_usage_calls": 290,
+      "saved_callback_responses": 290
+    },
+    {
+      "group": "main_s4",
+      "calls": 331,
+      "known_usage_calls": 303,
+      "saved_callback_responses": 303
+    }
+  ],
+  "real_usage_recovered": 0,
+  "original_response_bodies_for_unknown_calls": 0,
+  "response_search_method": "Saved on_llm_end callback mtimes inside each call interval; these callbacks lack request IDs and cannot prove vendor billing.",
+  "protected_files_unchanged": 36,
+  "verified_run_artifacts": 2623,
+  "frozen_implementation_changes": 0,
+  "model_api_calls": 0,
+  "score_changes": 0,
+  "test_reruns": 0,
+  "vendor_invoice_CNY": null,
+  "recorder_finding": "The installed SDK attaches http_response to a validation exception; the frozen recorder only reads exception.completion.",
+  "network_finding": "50 historical chains terminate in gaierror; this identifies name resolution failure at the client, not the responsible DNS/router/vendor.",
+  "disposition": "保留原值",
+  "reason": "No auditable real usage recovered; keep unknown usage and the CNY180 stop.",
+  "offline_fixture": {
+    "synthetic_only": true,
+    "error_type": "ValidationError",
+    "exception_has_http_response": true,
+    "synthetic_http_response_total_tokens": 40,
+    "current_recorder_total_tokens": null,
+    "mock_transport_requests": 1,
+    "real_model_api_calls": 0,
+    "real_usage_recovered": 0,
+    "installed_sdk_source": "/opt/anaconda3/envs/sib-rag-py311/lib/python3.11/site-packages/langchain_openai/chat_models/base.py",
+    "installed_sdk_sha256": "bb8b656ed96332023e75e8db4078e5b0d4f5e678085f4a3b030c4efd081d3db9",
+    "recorder_sha256": "9a33d8a9f5d0b931409ee778e0ddf0ef88bf74c1a335176f0a0a6fd265f7c006",
+    "limitation": "No original response body exists for the 19 validation failures; the fixture cannot prove their bodies contained usage."
+  },
+  "connectivity": {
+    "endpoint_hostname_sha256": "2c8ceabdcc05c527b3ee16206b207f50705ea5806d1958142fa449b652df311b",
+    "attempts": [
+      {
+        "attempt": 1,
+        "status": "passed",
+        "addresses": 2,
+        "tls": "TLSv1.3",
+        "at_Asia_Shanghai": "2026-12-17T20:02:00.776401+08:00",
+        "elapsed_s": 1.1433
+      },
+      {
+        "attempt": 2,
+        "status": "passed",
+        "addresses": 2,
+        "tls": "TLSv1.3",
+        "at_Asia_Shanghai": "2026-12-17T20:02:02.922799+08:00",
+        "elapsed_s": 0.1089
+      },
+      {
+        "attempt": 3,
+        "status": "passed",
+        "addresses": 2,
+        "tls": "TLSv1.3",
+        "at_Asia_Shanghai": "2026-12-17T20:02:04.036196+08:00",
+        "elapsed_s": 0.0979
+      },
+      {
+        "attempt": 4,
+        "status": "passed",
+        "addresses": 2,
+        "tls": "TLSv1.3",
+        "at_Asia_Shanghai": "2026-12-17T20:02:05.139176+08:00",
+        "elapsed_s": 0.0952
+      },
+      {
+        "attempt": 5,
+        "status": "passed",
+        "addresses": 2,
+        "tls": "TLSv1.3",
+        "at_Asia_Shanghai": "2026-12-17T20:02:06.235821+08:00",
+        "elapsed_s": 0.1126
+      },
+      {
+        "attempt": 6,
+        "status": "passed",
+        "addresses": 2,
+        "tls": "TLSv1.3",
+        "at_Asia_Shanghai": "2026-12-17T20:02:07.349251+08:00",
+        "elapsed_s": 0.1131
+      },
+      {
+        "attempt": 7,
+        "status": "passed",
+        "addresses": 2,
+        "tls": "TLSv1.3",
+        "at_Asia_Shanghai": "2026-12-17T20:02:08.463429+08:00",
+        "elapsed_s": 0.0939
+      },
+      {
+        "attempt": 8,
+        "status": "passed",
+        "addresses": 2,
+        "tls": "TLSv1.3",
+        "at_Asia_Shanghai": "2026-12-17T20:02:09.562419+08:00",
+        "elapsed_s": 0.1052
+      },
+      {
+        "attempt": 9,
+        "status": "passed",
+        "addresses": 2,
+        "tls": "TLSv1.3",
+        "at_Asia_Shanghai": "2026-12-17T20:02:10.671220+08:00",
+        "elapsed_s": 0.1024
+      },
+      {
+        "attempt": 10,
+        "status": "passed",
+        "addresses": 2,
+        "tls": "TLSv1.3",
+        "at_Asia_Shanghai": "2026-12-17T20:02:11.774317+08:00",
+        "elapsed_s": 0.1047
+      },
+      {
+        "attempt": 11,
+        "status": "passed",
+        "addresses": 2,
+        "tls": "TLSv1.3",
+        "at_Asia_Shanghai": "2026-12-17T20:02:12.884088+08:00",
+        "elapsed_s": 0.1026
+      },
+      {
+        "attempt": 12,
+        "status": "passed",
+        "addresses": 2,
+        "tls": "TLSv1.3",
+        "at_Asia_Shanghai": "2026-12-17T20:02:13.991725+08:00",
+        "elapsed_s": 0.1063
+      }
+    ],
+    "direct_dns": [
+      {
+        "resolver": "192.168.0.1",
+        "returncode": 9,
+        "stdout_redacted": "\n; <<>> DiG 9.10.6 <<>> @192.168.0.1 <frozen-model-host> A +time=2 +tries=1\n; (1 server found)\n;; global options: +cmd\n;; connection timed out; no servers could be reached\n",
+        "stderr_redacted": ""
+      },
+      {
+        "resolver": "192.168.1.1",
+        "returncode": 0,
+        "stdout_redacted": "\n; <<>> DiG 9.10.6 <<>> @192.168.1.1 <frozen-model-host> A +time=2 +tries=1\n; (1 server found)\n;; global options: +cmd\n;; Got answer:\n;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 23410\n;; flags: qr rd ra; QUERY: 1, ANSWER: 2, AUTHORITY: 0, ADDITIONAL: 1\n\n;; OPT PSEUDOSECTION:\n; EDNS: version: 0, flags:; udp: 1232\n;; QUESTION SECTION:\n;<frozen-model-host>. IN A\n\n;; ANSWER SECTION:\n<frozen-model-host>. 300 IN A 47.94.20.201\n<frozen-model-host>. 300 IN A 101.201.58.201\n\n;; Query time: 4 msec\n;; SERVER: 192.168.1.1#53(192.168.1.1)\n;; WHEN: Thu Dec 17 20:02:16 CST 2026\n;; MSG SIZE  rcvd: 109\n\n",
+        "stderr_redacted": ""
+      }
+    ],
+    "passed": 12,
+    "attempt_count": 12,
+    "model_api_calls": 0,
+    "http_requests": 0,
+    "system_configuration_changes": 0,
+    "historical_root_cause_proven": false,
+    "interpretation": "A bounded present-time observation does not establish historical availability or demonstrate that the intermittent failure is fixed."
+  },
+  "script_sha256": "e9bb2eee419a9a951427a02d614c47904b53845497eb2609afbfe66f8546e2a3",
+  "reconciliation_csv_sha256": "ad976de9dc3df23fd4690365bf0da3a8d7cf09bcc7b01d8e3808ca7efdc254b4"
+}

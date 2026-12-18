@@ -1,0 +1,223 @@
+{
+  "question_sha256": "114d14aa46e146594dd706ee4f4e7a57fd8ee91ce7dba161c6cd9ae520d6c24e",
+  "status": "completed",
+  "raw_answer_not_yet_scored": "我没有在本地知识库和外部补充检索中找到足够可靠的证据，因此不建议直接给出结论。\n\n你可以尝试：\n1. 换用更具体的材料名、化学式或关键词；\n2. 检查 data/raw 是否已加入相关论文；\n3. 重新运行 PDF 审计和索引构建；\n4. 如需探索性回答，可显式开启 answer_with_warning / ALLOW_UNGROUNDED_ANSWER。\n\n问题：In the paper titled “Structural and Electrochemical Sodium (De)intercalation Properties of Carbon‐Coated NASICON‐Na3+yV2−yMny(PO4)3 Cathodes for Na‐Ion Batteries”, what specific capacity is reported for the sample γ=1 at 1C, between 2.75 and 4.2 V, after 50 cycles?\nReturn only one JSON object with exactly the key \"record\". Its value must have exactly these keys: \"material\" (the exact reported sample label as a nonempty string), \"property\" (a canonical property name), \"value\" (a finite JSON number), \"unit\" (a unit string), and \"conditions\" (an object of finite JSON numbers). Use only conditions requested by the question and explicitly supported by the evidence; do not invent unknown conditions or use null. Canonical property units are: specific_capacity: mAh/g; capacity_retention: %; average_voltage: V; initial_coulombic_efficiency: %; energy_density: Wh/kg; diffusion_coefficient: cm2/s. The only allowed condition keys and their fixed units are: current_density_mA_g (mA/g), c_rate (C), voltage_low_V (V), voltage_high_V (V), cycle_number (nonnegative integer cycles), temperature_C (degrees Celsius). Return at least one explicit condition. If the requested record cannot be established, respond with a plain refusal.\n证据策略：evidence insufficient and ungrounded answer disabled",
+  "answer_sha256": "59e25bed2e304153501c4fdb3d5e03dfd4911d75f2b2d3ef75ada45bfa357b3e",
+  "cited_papers": [],
+  "available_papers": [
+    "P0473",
+    "P058",
+    "P0645",
+    "P0687",
+    "P0828",
+    "P0832",
+    "P1954",
+    "P2110"
+  ],
+  "cited_graph_aggregates": [],
+  "available_graph_aggregates": [],
+  "workflow_traces": [
+    {
+      "name": "planner",
+      "detail": "task_type=quantitative_query, focus=Figure showing cycling performance or capacity vs cycle number,Table summarizing electrochemical properties of Na3+yV2-yMny(PO4)3,Text describing synthesis and composition of gamma=1 sample",
+      "status": "completed"
+    },
+    {
+      "name": "retrieve",
+      "detail": "mode=default, documents=12",
+      "status": "completed"
+    },
+    {
+      "name": "graph_query",
+      "detail": "status=ok, method=template:source_record_lookup, rows=1",
+      "status": "completed"
+    },
+    {
+      "name": "evidence_gate",
+      "detail": "mode=refuse, local=insufficient, external=skipped, run_mcp=False",
+      "status": "completed"
+    },
+    {
+      "name": "mcp",
+      "detail": "skipped=policy, focus=Figure showing cycling performance or capacity vs cycle number,Table summarizing electrochemical properties of Na3+yV2-yMny(PO4)3,Text describing synthesis and composition of gamma=1 sample, evidence_policy_run=False",
+      "status": "completed"
+    },
+    {
+      "name": "answer",
+      "detail": "result_keys=answer,evidence_policy",
+      "status": "completed"
+    },
+    {
+      "name": "verify",
+      "detail": "phase=initial, judge_mode=llm_judge, confidence=0.0",
+      "status": "completed"
+    }
+  ],
+  "elapsed_seconds": 55.449983500060625,
+  "degradations": [],
+  "retrievals": [
+    {
+      "query_sha256": "114d14aa46e146594dd706ee4f4e7a57fd8ee91ce7dba161c6cd9ae520d6c24e",
+      "documents": [
+        {
+          "chunk_id": "retrieval:cff5cdf10a63e70a870d2af96aeb3a036beada4ada0d2f8334a055733148c2f9",
+          "paper_id": "P1954",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.957
+        },
+        {
+          "chunk_id": "retrieval:f0c71af81f0bb2e3af20075d2291e4976d93d53d492afc60a77ccfed2423b8f0",
+          "paper_id": "P0687",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.9482
+        },
+        {
+          "chunk_id": "retrieval:e7c89fb1724de52e279b2d12b399782751f199bdb97aed55733a66e3fb64d3f4",
+          "paper_id": "P0473",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.9245
+        },
+        {
+          "chunk_id": "retrieval:708e28178e2c60dc8e71ca4802567164be8a364f471977423558d726e5567667",
+          "paper_id": "P0828",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.9083
+        },
+        {
+          "chunk_id": "retrieval:1583dfd0cb9e4dd1876121f2a8c58885d550460252ddec530bb60230cdd64910",
+          "paper_id": "P0645",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.8815
+        },
+        {
+          "chunk_id": "figure-description-fb8e09db8db5b1fc1a19616e",
+          "paper_id": "P2110",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.8622
+        },
+        {
+          "chunk_id": "retrieval:570db82f9430fae24d03a68cac927eb0a221bc14bfee235695473df2e0a6ad70",
+          "paper_id": "P0832",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.8504
+        },
+        {
+          "chunk_id": "figure-description-0db1323fb6a50d643dbac00f",
+          "paper_id": "P2141",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.8046
+        },
+        {
+          "chunk_id": "retrieval:eac15473b4740b1644645ee136df1f7b48009bbd0f0bc4312345dfffd6fb3247",
+          "paper_id": "P0828",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.7271
+        },
+        {
+          "chunk_id": "retrieval:baa471c48f5648ee080489856d1887506394c5c81453ed87a906613b7248e42a",
+          "paper_id": "P0776",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.7176
+        },
+        {
+          "chunk_id": "figure-description-a014a7a81461d2486c267ca7",
+          "paper_id": "P2221",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.6163
+        },
+        {
+          "chunk_id": "retrieval:03cdbf8bd67c50f846ca951fc8097146ce558073fbdd6ebc236b56465ce56813",
+          "paper_id": "P062",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.5558
+        }
+      ],
+      "graph_evidence": []
+    }
+  ],
+  "generations": [],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797517494.659811,
+      "messages_sha256": "d04b64f2145ca0cb156e2b8585692159a4c39792031301a7d6daec1967b39167",
+      "input_tokens": 569,
+      "output_tokens": 201,
+      "total_tokens": 770,
+      "monetary_cost": null,
+      "output_text_chars": 606,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797517497.4074051,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797517548.9134421,
+      "messages_sha256": "695f68ababb0210a4b48f9bd5187bc5213a490e01d71e6c5b7222c3b61d31dbd",
+      "input_tokens": 3305,
+      "output_tokens": 32,
+      "total_tokens": 3337,
+      "monetary_cost": null,
+      "output_text_chars": 95,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797517549.714279,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 2,
+    "blocked_before_invoke": 0,
+    "returned": 2,
+    "failed_or_pending": 0,
+    "known_usage_n": 2,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 4107,
+    "total_tokens": 4107,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": 4107,
+  "graph_query_rows": [
+    {
+      "question_sha256": "114d14aa46e146594dd706ee4f4e7a57fd8ee91ce7dba161c6cd9ae520d6c24e",
+      "status": "verified",
+      "query_status": "ok",
+      "graph_hit": true,
+      "method": "template:source_record_lookup",
+      "measurement_ids": [
+        "source:70bad4009c353a3834fb2be6c3d525ea0e3907ea181756e64bd26d11fef0c4cc"
+      ],
+      "rows": 1,
+      "unique_measurements": 1,
+      "all_returned_rows_bound": true,
+      "source_semantics_certified": false
+    }
+  ],
+  "monetary_cost": null
+}

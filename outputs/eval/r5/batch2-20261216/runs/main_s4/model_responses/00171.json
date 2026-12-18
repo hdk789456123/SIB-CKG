@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer\n\n**Absolute difference: 65.3 mAh g⁻¹**\n\n| Condition (2.5–3.8 V) | Reported reversible specific capacity |\n|---|---|\n| 0.1 C | 105.1 mAh g⁻¹ [[paper:P050]] |\n| 5 C | 39.8 mAh g⁻¹ [[paper:P050]] |\n| **|Δ|** | **105.1 − 39.8 = 65.3 mAh g⁻¹** |\n\n## Material and context\n\n- **Cathode family:** NASICON-type polyanion phosphate (carbon-composite coated).\n- **Material:** Na₄MnV(PO₄)₃/C.\n- **Reported rate series (same 2.5–3.8 V window):** 105.1, 101.1, 88.2, 76.2, 60.8 and 39.8 mAh g⁻¹ at 0.1, 0.2, 0.5, 1, 2 and 5 C, respectively [[paper:P050]].\n- Descriptively, the 5 C value corresponds to ~37.9 % of the 0.1 C value (39.8 / 105.1); this is an arithmetic restatement of the two reported numbers, not a mechanistic claim.\n\n## Evidence trace\n\n- Both values come from the same sentence of the source study, extracted as two condition-tagged records: 0.1 C / 2.5 V (low) / 3.8 V (high) → 105.1 mAh g⁻¹ (evidence [2]); 5.0 C / 2.5 V (low) / 3.8 V (high) → 39.8 mAh g⁻¹ (evidence [1]) [[paper:P050]].\n- Because both measurements share the identical voltage window and material, the subtraction is a like-for-like comparison of two reported data points.\n\n## Scope note\n\nThis is a comparison of two reported measurements only. No causal effect of C-rate on capacity is inferred here; the source excerpt reports the values without an accompanying mechanistic attribution in the retrieved text.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

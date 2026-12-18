@@ -1,0 +1,152 @@
+{
+  "version": "v2.1-condition-backfill",
+  "parent": "/Users/houdengke/Downloads/develop/sib_ckg/data/kg/v2.0",
+  "parent_sha256": {
+    "kg_stats.json": "833f99e9420165a50f25db6639a9f668a5ad0b74c4a9335006880a2f58f414f0",
+    "edges.jsonl": "2e3c2db6909b9cfa0a5891ddf79b7b8dad2073c0c358277ed432999623b55e71",
+    "graph.graphml": "8bc60fb1a49d77a31f369382bd8cc0aaf3ca4d53c09339cdd14da068d3377ef7",
+    "nodes.jsonl": "5465f1bae06e11c442b650b84b93bedc33bd37d441bff07862f1b0d4b2063f03"
+  },
+  "model_calls": 0,
+  "new_measurements": 0,
+  "nodes_added": 0,
+  "edges_changed": 0,
+  "allowed_fields": [
+    "voltage_low_V",
+    "voltage_high_V"
+  ],
+  "nodes_patched": 3,
+  "fields_patched": 6,
+  "candidate_records": 838,
+  "conflicts": 38,
+  "conflict_denominator": 838,
+  "conflict_rate": 0.045346062052505964,
+  "coverage_before": {
+    "specific_capacity": {
+      "n": 19880,
+      "window_n": 6891,
+      "rate_n": 17291,
+      "joint_n": 6129,
+      "window_coverage": 0.3466297786720322,
+      "rate_coverage": 0.8697686116700202,
+      "joint_coverage": 0.30829979879275654
+    },
+    "average_voltage": {
+      "n": 881,
+      "window_n": 271,
+      "rate_n": 405,
+      "joint_n": 169,
+      "window_coverage": 0.3076049943246311,
+      "rate_coverage": 0.45970488081725314,
+      "joint_coverage": 0.19182746878547105
+    },
+    "energy_density": {
+      "n": 740,
+      "window_n": 203,
+      "rate_n": 330,
+      "joint_n": 141,
+      "window_coverage": 0.2743243243243243,
+      "rate_coverage": 0.44594594594594594,
+      "joint_coverage": 0.19054054054054054
+    },
+    "initial_coulombic_efficiency": {
+      "n": 1484,
+      "window_n": 703,
+      "rate_n": 849,
+      "joint_n": 572,
+      "window_coverage": 0.47371967654986524,
+      "rate_coverage": 0.5721024258760108,
+      "joint_coverage": 0.38544474393531
+    },
+    "capacity_retention": {
+      "n": 10105,
+      "window_n": 2845,
+      "rate_n": 7830,
+      "joint_n": 2423,
+      "window_coverage": 0.28154379020286985,
+      "rate_coverage": 0.7748639287481445,
+      "joint_coverage": 0.23978228599703116
+    },
+    "diffusion_coefficient": {
+      "n": 1479,
+      "window_n": 131,
+      "rate_n": 106,
+      "joint_n": 35,
+      "window_coverage": 0.08857336037863421,
+      "rate_coverage": 0.07167004732927654,
+      "joint_coverage": 0.023664638269100743
+    }
+  },
+  "coverage_after": {
+    "specific_capacity": {
+      "n": 19880,
+      "window_n": 6891,
+      "rate_n": 17291,
+      "joint_n": 6129,
+      "window_coverage": 0.3466297786720322,
+      "rate_coverage": 0.8697686116700202,
+      "joint_coverage": 0.30829979879275654
+    },
+    "average_voltage": {
+      "n": 881,
+      "window_n": 271,
+      "rate_n": 405,
+      "joint_n": 169,
+      "window_coverage": 0.3076049943246311,
+      "rate_coverage": 0.45970488081725314,
+      "joint_coverage": 0.19182746878547105
+    },
+    "energy_density": {
+      "n": 740,
+      "window_n": 203,
+      "rate_n": 330,
+      "joint_n": 141,
+      "window_coverage": 0.2743243243243243,
+      "rate_coverage": 0.44594594594594594,
+      "joint_coverage": 0.19054054054054054
+    },
+    "initial_coulombic_efficiency": {
+      "n": 1484,
+      "window_n": 704,
+      "rate_n": 849,
+      "joint_n": 572,
+      "window_coverage": 0.4743935309973046,
+      "rate_coverage": 0.5721024258760108,
+      "joint_coverage": 0.38544474393531
+    },
+    "capacity_retention": {
+      "n": 10105,
+      "window_n": 2847,
+      "rate_n": 7830,
+      "joint_n": 2425,
+      "window_coverage": 0.28174171202375065,
+      "rate_coverage": 0.7748639287481445,
+      "joint_coverage": 0.23998020781791193
+    },
+    "diffusion_coefficient": {
+      "n": 1479,
+      "window_n": 131,
+      "rate_n": 106,
+      "joint_n": 35,
+      "window_coverage": 0.08857336037863421,
+      "rate_coverage": 0.07167004732927654,
+      "joint_coverage": 0.023664638269100743
+    }
+  },
+  "random_seed": 20261215,
+  "random_sample_n": 50,
+  "sample_backfilled_n": 3,
+  "review_method": "AI辅助审核",
+  "review_entry": "AI-R5-005",
+  "specific_capacity_joint_gate": false,
+  "graph_version_properties": "Parent provenance retained; derived version bound by manifest hashes.",
+  "output_sha256": {
+    "nodes.jsonl": "f109b1a9c7b40afa0b6dea7f4dd161e927c3758065c9342ea5adbe41800ff4b0",
+    "edges.jsonl": "2e3c2db6909b9cfa0a5891ddf79b7b8dad2073c0c358277ed432999623b55e71",
+    "graph.graphml": "843f9a8c31c1f44f13212593cff87aee01bda43dde88d8548dd96d508de858b7"
+  },
+  "sampling_strategy": "All 3 patched records plus 47 randomly selected agreeing existing windows; review first 20 including all patches.",
+  "ai_assisted_reviewed_n": 20,
+  "ai_assisted_window_supported_n": 20,
+  "human_review_completed": false
+}

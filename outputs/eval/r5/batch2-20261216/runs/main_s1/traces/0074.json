@@ -1,0 +1,116 @@
+{
+  "question_sha256": "84c10e20f99bb615d1a0a3db4b474b0d4f347262e6fe634c8dbd1648435b83fb",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "bef52ed8f21689bc00d818859b378773a80db713c6eba1ea9ab29ba5c6efa365",
+      "total_tokens": 1781,
+      "status": "returned",
+      "raw_response_not_yet_scored": "I cannot answer this question from the retrieved excerpts.\n\nNone of the provided sources mention Na₂IrFe(CN)₆ (or any Prussian-blue-type hexacyanoferrate material), so no capacity value for it at 0.1C between 1.5 and 4.5 V is available in this corpus. The excerpts that do use the 0.1C / 1.5–4.5 V conditions concern entirely different, layered-oxide cathodes and give no numeric capacity for the compound asked about:\n\n- [E1] describes NMCMO-x (x = 0–0.16) charge/discharge and cycling at 0.1C between 1.5 and 4.5 V, but reports no capacity figure and concerns a different material.\n- [E4] reports P2-NLCMO and P2-NCMO galvanostatic curves at 0.1C between 1.5 and 4.5 V, again a different composition and without a stated specific capacity.\n- [E5] and [E6] use different voltage windows/currents (2.0–4.5 V at 0.1C; 1.5–4.5 V at fixed mA g⁻¹ currents) for Zr-substituted and O3-type NLFR/NFR materials, respectively.\n- [E2] and [E3] involve P2-type Na materials at other rates/windows (e.g., 202 mAh g⁻¹ at 17.3 mA g⁻¹ in [E3]), which cannot be transferred to Na₂IrFe(CN)₆.\n\nTo answer, a source specifically reporting electrochemical data for Na₂IrFe(CN)₆ would be needed."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "84c10e20f99bb615d1a0a3db4b474b0d4f347262e6fe634c8dbd1648435b83fb",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:b345827bf54831b0843728508e612e078f6b7a568f22a6dcc180d4c22b5ce516",
+          "paper_id": "P1597",
+          "page": 5,
+          "text_sha256": "b07f68046b3d8c42798e1f1a86b2b7ccb6fe8fea3b5501af5963c692c331d086",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:3ff9b05382337cf905cefd0532c6cb85eca1bbcf34b07f5652dd20416de0dab5",
+          "paper_id": "P1873",
+          "page": 10,
+          "text_sha256": "22881e395a76532bd6b0da43f118d59c464e3966c0a26a7513a78b1c68b13c04",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:61d88d710f325cfd22c25ec0ce943701775d2ecd2457e3f8382ab2bf1f11916b",
+          "paper_id": "P1082",
+          "page": 15,
+          "text_sha256": "70622250dde520fb0b61aeff7871ccb0f98c8efee57d06c9c431abaf9040e5fb",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:e7dd87e3df1ae83383167f1b95b3c0aa214b2d201741b6cc08be6f362b645203",
+          "paper_id": "P0323",
+          "page": 4,
+          "text_sha256": "e8829010d54e0fbd7dd439c627860580d1bad80f9771e7c3df726f3dbd8b82bf",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:efef20db592438ff3d1f23c77293b930531743884c3fd9981f55190777e8b9a4",
+          "paper_id": "P0693",
+          "page": 5,
+          "text_sha256": "305670bcc853e9afcf194620b08ee858b7ae7fcb0a6e1afd9c9c6e1773f3b6ba",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:2c7b0de2ef41e28066da4fbbd88e097cbfbb3e01b0684a6410af1b53184f1b0c",
+          "paper_id": "P0788",
+          "page": 3,
+          "text_sha256": "c69094ff9d27f8bec0a42813dab78d419be27363eb1d528c066f1f4c5ef74e66",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "85e27031ae6ff7f7214682dbec792118409bb089caf49363ee14eb0fc6e47b49",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 1781,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "I cannot answer this question from the retrieved excerpts.\n\nNone of the provided sources mention Na₂IrFe(CN)₆ (or any Prussian-blue-type hexacyanoferrate material), so no capacity value for it at 0.1C between 1.5 and 4.5 V is available in this corpus. The excerpts that do use the 0.1C / 1.5–4.5 V conditions concern entirely different, layered-oxide cathodes and give no numeric capacity for the compound asked about:\n\n- [E1] describes NMCMO-x (x = 0–0.16) charge/discharge and cycling at 0.1C between 1.5 and 4.5 V, but reports no capacity figure and concerns a different material.\n- [E4] reports P2-NLCMO and P2-NCMO galvanostatic curves at 0.1C between 1.5 and 4.5 V, again a different composition and without a stated specific capacity.\n- [E5] and [E6] use different voltage windows/currents (2.0–4.5 V at 0.1C; 1.5–4.5 V at fixed mA g⁻¹ currents) for Zr-substituted and O3-type NLFR/NFR materials, respectively.\n- [E2] and [E3] involve P2-type Na materials at other rates/windows (e.g., 202 mAh g⁻¹ at 17.3 mA g⁻¹ in [E3]), which cannot be transferred to Na₂IrFe(CN)₆.\n\nTo answer, a source specifically reporting electrochemical data for Na₂IrFe(CN)₆ would be needed.",
+  "cited_papers": [
+    "P1597",
+    "P0323",
+    "P0693",
+    "P0788",
+    "P1873",
+    "P1082"
+  ],
+  "elapsed_seconds": 6.203949959017336,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414761.916233,
+      "messages_sha256": "85a4b7ca6f6921cb7ca8ff913266292b0ae3de10eb1d21cb0e7048b7119886ab",
+      "input_tokens": 1334,
+      "output_tokens": 447,
+      "total_tokens": 1781,
+      "monetary_cost": null,
+      "output_text_chars": 1173,
+      "finish_reason": "stop",
+      "reasoning_tokens": 67,
+      "error_chain_types": [],
+      "finished_unix": 1797414767.417176,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 1781,
+    "total_tokens": 1781,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

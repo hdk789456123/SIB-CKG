@@ -1,0 +1,92 @@
+{
+  "corpus": {
+    "unique_files": 2268,
+    "copies_on_disk": 2270,
+    "duplicates_by_doi_or_title": 15,
+    "primary_papers": 2253,
+    "with_doi": 2208,
+    "with_title": 2253,
+    "unreadable": 0,
+    "screen_label": {
+      "cathode_computational": 87,
+      "cathode_research": 1934,
+      "off_topic": 117,
+      "review": 115
+    },
+    "parse_status": {
+      "done": 2253
+    }
+  },
+  "gold": {
+    "papers": 30,
+    "paper_split": {
+      "test": 25,
+      "dev": 5
+    },
+    "measurements": 616,
+    "measurement_split": {
+      "test": 500,
+      "dev": 116
+    }
+  },
+  "R5": {
+    "split": {
+      "dev": 29,
+      "test": 95
+    },
+    "verified_all": true
+  },
+  "graph": {
+    "labels": {
+      "Publication": 1934,
+      "Material": 5256,
+      "Family": 6,
+      "Element": 54,
+      "Method": 980,
+      "Measurement": 34942,
+      "Evidence": 7919
+    },
+    "nodes": 51091,
+    "edges": 106626,
+    "sha256": {
+      "nodes.jsonl": "67e8a055217a337802c8843033194795348b12d8c957f8a5b60007976a271059",
+      "edges.jsonl": "375768a5b45c8d7a809cc9f1431c989c6f87b56b3d6a5e13328894e0b60cacc4"
+    }
+  },
+  "snapshot": {
+    "path": "outputs/overnight/20261213-182815-249867-r6-ledger-isolated/lora_data/input_snapshot.jsonl",
+    "sha256": "720c8d40ba9e4f07439e92b4545adbaaa4f616621915f532d027913d8b114b9a",
+    "papers": 1934
+  },
+  "prompt_sha256": "339b69ea300d34fd3d90e2d478b15c43603aecd483e2410283f32c944f312f28",
+  "R4_statistics": {
+    "ok": {
+      "n": 5,
+      "mean": 13.8,
+      "sample_SD": 0.8366600265340756,
+      "min": 13,
+      "max": 15
+    },
+    "executable_rate": {
+      "n": 5,
+      "mean": 0.47586206896551725,
+      "sample_SD": 0.02885034574255434,
+      "min": 0.4482758620689655,
+      "max": 0.5172413793103449
+    },
+    "correct": {
+      "n": 5,
+      "mean": 7.2,
+      "sample_SD": 1.6431676725154984,
+      "min": 6,
+      "max": 10
+    },
+    "result_accuracy": {
+      "n": 5,
+      "mean": 0.27692307692307694,
+      "sample_SD": 0.06319875663521148,
+      "min": 0.23076923076923078,
+      "max": 0.38461538461538464
+    }
+  }
+}

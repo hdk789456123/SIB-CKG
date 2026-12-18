@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Identify the publication that reports a capacity retention of 77.1% for NMFPPNb-3\",\n    \"Extract the exact supporting evidence from the publication, such as a figure, table, page, or caption\",\n    \"Confirm that the reported conditions match: 5C, 1.7–4.3 V, after 1000 cycles, at 25 °C\",\n    \"Provide the publication citation together with the traceable evidence location\"\n  ],\n  \"retrieval_focus\": [\n    \"NMFPPNb-3\",\n    \"77.1% capacity retention\",\n    \"5C rate\",\n    \"1.7–4.3 V voltage window\",\n    \"1000 cycles\",\n    \"25 °C\",\n    \"sodium-ion battery cathode material\",\n    \"cycling performance figure or table\",\n    \"publication title, authors, journal, DOI, page, figure, and table information\"\n  ],\n  \"expected_output_format\": \"answer with publication citation and supporting evidence from page/figure/table\",\n  \"entities\": [\n    \"NMFPPNb-3\",\n    \"77.1%\",\n    \"5C\",\n    \"1.7–4.3 V\",\n    \"1000 cycles\",\n    \"25 °C\",\n    \"capacity retention\",\n    \"sodium-ion battery cathode\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 1511,
+      "prompt_tokens": 444,
+      "total_tokens": 1955,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 1168,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 342
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 444
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-6093b032-c076-9b1d-964d-e063b342583a"
+  }
+}

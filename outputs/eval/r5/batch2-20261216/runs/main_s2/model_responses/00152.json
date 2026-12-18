@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Search the parsed literature corpus for Na3Th2(SO4)3 as a sodium-ion battery cathode material.\",\n    \"Identify electrochemical performance data reported at 0.1C within a 1.5-4.5 V voltage window.\",\n    \"Extract the specific capacity value delivered under those conditions.\",\n    \"Report the value with traceable evidence from the corpus if available.\"\n  ],\n  \"retrieval_focus\": [\n    \"Na3Th2(SO4)3\",\n    \"specific capacity\",\n    \"0.1C\",\n    \"1.5-4.5 V\",\n    \"sodium-ion battery cathode\",\n    \"charge-discharge performance\",\n    \"electrochemical testing\",\n    \"source evidence\"\n  ],\n  \"expected_output_format\": \"answer_with_evidence\",\n  \"entities\": [\n    \"Na3Th2(SO4)3\",\n    \"sodium-ion battery cathode\",\n    \"specific capacity\",\n    \"0.1C\",\n    \"1.5 V\",\n    \"4.5 V\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 590,
+      "prompt_tokens": 423,
+      "total_tokens": 1013,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 319,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 270
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 423
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-02ff596f-2be8-97dd-a775-83bfe059f510"
+  }
+}

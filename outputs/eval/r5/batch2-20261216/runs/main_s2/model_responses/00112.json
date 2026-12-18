@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Locate parsed literature evidence for Na2OsMn(CN)6 sodium-ion battery cathode material\",\n    \"Extract the reported specific capacity at 0.1C within the 1.5-4.5 V voltage window\",\n    \"Verify that the capacity value corresponds to the exact material formula, rate, and voltage range\",\n    \"Identify the source document, page, figure, or table supporting the value\",\n    \"Report the specific capacity with traceable evidence\"\n  ],\n  \"retrieval_focus\": [\n    \"Na2OsMn(CN)6\",\n    \"specific capacity\",\n    \"0.1C\",\n    \"1.5-4.5 V\",\n    \"sodium-ion battery cathode\",\n    \"Prussian blue analog\",\n    \"source page\",\n    \"figure\",\n    \"table\"\n  ],\n  \"expected_output_format\": \"answer with cited source, page/figure/table, and electrochemical conditions\",\n  \"entities\": [\n    \"Na2OsMn(CN)6\",\n    \"sodium-ion battery cathode\",\n    \"Prussian blue analog\",\n    \"0.1C\",\n    \"1.5-4.5 V\",\n    \"specific capacity\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 1322,
+      "prompt_tokens": 423,
+      "total_tokens": 1745,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 1016,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 305
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 423
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-b94b6c23-f6da-9ed4-b140-33b33c85bd6a"
+  }
+}

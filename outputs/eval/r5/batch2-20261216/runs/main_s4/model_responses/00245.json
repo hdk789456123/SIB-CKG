@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: No grounded value exists for this formula\n\n**The queried composition is not present in the retrieved corpus, and the formula itself appears invalid.** \"Xe\" is xenon, a noble gas that does not form the octahedral hexacyanometalate [M(CN)₆] building block required by a Prussian blue analogue (PBA). A Na₂XeMn(CN)₆ phase is therefore not a chemically plausible cathode, and no retrieved passage reports any capacity for it at 0.1 C in 1.5–4.5 V.\n\n### What the corpus does support (nearest neighbours, not the queried material)\n\n| Cathode family | Material / formula | Key electrochemistry | Evidence trace |\n|---|---|---|---|\n| Prussian blue analogue (Mn–Mn, hexacyanometalate) | Na₁.₉₆Mn[Mn(CN)₆]₀.₉₉·2H₂O | Plateaus 2.8 V / 3.6 V; **209 mA h g⁻¹ at 40 mA g⁻¹**; 156 mA h g⁻¹ at 5 C; 75 % retention after 100 cycles at 2 C | Summary table, p. 7 [[paper:P087]] |\n| Prussian blue analogue (Mn–Fe) | R-Na₁.₈₉Mn[Fe(CN)₆]₀.₉₇ | 3.5 V; 150 mA h g⁻¹ at 15 mA g⁻¹; 121 mA h g⁻¹ at 20 C | Summary table, p. 7 [[paper:P087]] |\n| Layered oxide (P2) — *only match to the stated test window* | Na₀.₆₇Ni₀.₁₁Cu₀.₂₂Mn₀.₆₇O₂ (NNCM) | **157.8 mA h g⁻¹ at 0.1 C, 1.5–4.5 V**; 22.2 mA h g⁻¹ at 10 C | Fig. 2f / Fig. S8, p. 3 [[paper:P1064]] |\n\n### Interpretation\n- The **1.5–4.5 V / 0.1 C** condition in the corpus belongs to a **P2 layered oxide**, not a hexacyanometalate [[paper:P1064]]. PBAs in the corpus are reported against current density (mA g⁻¹) or C-rate without that specific window [[paper:P087]].\n- If the intended target was a **Na-rich Mn-based Prussian blue** (e.g., Na₂Mn[Mn(CN)₆]-type, \"Xe\" being an OCR/typo artefact for a transition metal), the closest grounded figure is **209 mA h g⁻¹ at 40 mA g⁻¹** for Na₁.₉₆Mn[Mn(CN)₆]₀.₉₉·2H₂O [[paper:P087]] — but this is a different composition and rate condition and must not be substituted for the queried value.\n\n**Recommendation:** confirm the intended B-site element (Fe, Mn, Co, Ni) and the exact Na stoichiometry; no capacity can be attributed to Na₂XeMn(CN)₆ on current evidence.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

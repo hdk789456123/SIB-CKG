@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Verdict: not found in the parsed corpus\n\n**No retrieved passage reports Na₀.₇OsO₂ (osmium-based layered oxide), and no capacity value at 0.1 C / 1.5–4.5 V can be grounded for it.** All seven retrieved items concern Mn-based layered oxides (P2/O3), Ni–Fe–Mn substitution systems, or phosphate cathodes; none contains an Os-bearing formula. Reporting a number here would be fabrication, so the query should be treated as **unresolved / likely mis-specified formula** (Os is not an established Na-ion cathode redox center; a typo for a Mn-, Co-, or Sn-containing Na₀.₇ composition is plausible).\n\n## Evidence check (what the corpus actually covers)\n\n| Source (page / modality) | Compositions covered | Os present? |\n|---|---|---|\n| Layered Mn-based oxide degradation review, p. 27, comparison table [[paper:P1014]] | Na₀.₆₇Mn₀.₅Fe₀.₂₅Co₀.₂₅O₂, Na₀.₇Fe₀.₃₅Mn₀.₃₅Co₀.₃O₂, NaFe₀.₅Mn₀.₅O₂, high-entropy O3 | No |\n| P2–Na₀.₆₇Ni₀.₃₃Mn₀.₆₇₋ₓFeₓO₂, p. 8, benchmark table [[paper:P2087]] | Na₂/₃Fe₂/₉Ni₂/₉Mn₅/₉O₂, Na₀.₆₇Mg₀.₁Mn₀.₈Fe₀.₁O₂, Na₀.₈₅Cu₀.₁Fe₀.₂₅Mn₀.₆₅O₂ | No |\n| Ribbon-superstructure oxygen-redox suppression, p. 4, table [[paper:P1729]] | Na₀.₆₇[Li₀.₁(Mn₀.₇Ni₀.₂Co₀.₁)₀.₉]O₂, Na₀.₇₈Ni₀.₂₃Mn₀.₆₉O₂ | No |\n| Multiscale structural engineering review, p. 20, table [[paper:P1258]] | Na₀.₇Mg₀.₁₅Li₀.₁Mn₀.₇₅O₂, Na₃V(PO₃)₃N, coated P2 phases | No |\n| P2-Na₀.₆₇Ni₀.₂₃Fe₀.₁Mn₀.₆₇O₂, p. 5, Table 1 [[paper:P1395]] | Ni–Fe–Mn(–Ti) P2 phases, NaNi₀.₃₃Fe₀.₃₃Mn₀.₃₃O₂ | No |\n| O3 solid-solution / anionic redox, p. 7, text [[paper:P0636]]; phosphate review, p. 2 [[paper:P2312]] | O3 layered (2.0–4.3 V, 0.1 C DEMS); NVP/C phosphates | No |\n\n## Closest grounded analogues (NOT the queried material)\n\nProvided only to show what the corpus can support at the requested protocol — layered-oxide cathode family, Na-deficient/near-stoichiometric:\n\n- **O3-NaFe₀.₅Mn₀.₅O₂** — 160.4 mAh g⁻¹ at **0.1 C, 1.5–4.5 V**; 46.7% retention after 50 cycles at 1 C [[paper:P1014]] (p. 27 table). This is the only entry matching both the exact 0.1 C rate and the exact 1.5–4.5 V window.\n- **P2-Na₀.₆₇Mn₀.₅Fe₀.₂₅Co₀.₂₅O₂** — 159 mAh g⁻¹ at 0.1 C, but window 2.1–4.5 V [[paper:P1014]] (p. 27 table).\n- **P2-Na₀.₆₇Mg₀.₁Mn₀.₈Fe₀.₁O₂** — 174.7 mAh g⁻¹ at 20 mA g⁻¹, 1.5–4.5 V [[paper:P2087]] (p. 8 table).\n- **NaNi₀.₃₃Fe₀.₃₃Mn₀.₃₃O₂** — 123 mAh g⁻¹ first capacity at 100 mA g⁻¹, 1.5–4.5 V, 43% retention over 150 cycles [[paper:P1395]] (p. 5, Table 1).\n\n## Recommended next step\n\nConfirm the intended formula (e.g., a Na₀.₇ TMO₂ with Mn/Co/Sn rather than Os) or supply the source record for Na₀.₇OsO₂; the current corpus has no Os-containing cathode entry, so the 0.1 C / 1.5–4.5 V capacity remains **unverified**.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

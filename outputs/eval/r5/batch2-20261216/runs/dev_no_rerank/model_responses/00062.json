@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Identify material with gamma=0.75 and 90% retention at 100 cycles\",\n    \"Locate specific publication reporting these electrochemical metrics\",\n    \"Extract supporting evidence (figure/table/page) for traceability\"\n  ],\n  \"retrieval_focus\": [\n    \"capacity retention data\",\n    \"gamma parameter composition\",\n    \"voltage window 2.75-3.8V\",\n    \"publication metadata and figure references\"\n  ],\n  \"expected_output_format\": \"citation_with_evidence\",\n  \"entities\": [\n    \"gamma=0.75\",\n    \"90% capacity retention\",\n    \"100 cycles\",\n    \"2.75-3.8 V\",\n    \"sodium-ion cathode\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 201,
+      "prompt_tokens": 319,
+      "total_tokens": 520,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 201
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 319
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-4e963ce8-a9bf-9544-bdb8-cec09a71932e"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer\n\n**Publication:** *Low‐Cost Zinc Substitution of Iron‐Based Prussian Blue Analogs as Long Lifespan Cathode Materials for Fast Charging Sodium‐Ion Batteries* [[paper:P082]]\n\nThis is the only retrieved publication that reports the ZnFeHCF series (ZnFeHCF‑0 / ‑1 / ‑2), so the 132.4 mAh g⁻¹ first‑cycle value for ZnFeHCF‑0 belongs to this work.\n\n## Material and family\n\n| Item | Content |\n|---|---|\n| Cathode family | Prussian blue analogs (iron hexacyanoferrate, Fe‑HCF), Zn‑substituted series |\n| Material in query | **ZnFeHCF‑0** — the Zn‑free (baseline) member of the ZnFe‑HCF series |\n| Role in paper | Highest‑initial‑capacity but poorest‑cycling reference against the Zn‑substituted ZnFeHCF‑1/‑2 |\n\n## Supporting evidence (as retrieved)\n\n- **Test protocol / current density:** \"The long-term stability of the samples is carried out under the current density of 150 mA g⁻¹ (**initial five cycles at 15 mA g⁻¹**) in Figure 2c.\" — p. 5 [[paper:P082]]. This confirms the 15 mA g⁻¹ formation/first‑cycle condition under which a 1‑cycle capacity such as 132.4 mAh g⁻¹ would be read.\n- **ZnFeHCF‑0 baseline behavior:** \"ZnFeHCF‑2 shows the highest capacity retention of 76.5% after 500 cycles while the **ZnFeHCF‑0 could only retain ≈44.2%** after the same cycles.\" — p. 5, Figure 2c [[paper:P082]].\n- **Low‑rate reference capacities:** ZnFeHCF‑2 delivers 57.3 mAh g⁻¹ at 6000 mA g⁻¹, \"corresponding to **55.9% of its specific capacity at the low current density of 15 mA g⁻¹** (Figure 2e,d; Figure S9)\"; ZnFeHCF‑0 and ZnFeHCF‑1 retain only 41.3% and 39.0% at 6000 mA g⁻¹ — p. 5 [[paper:P082]]. This places ZnFeHCF‑2's 15 mA g⁻¹ capacity near ~102 mAh g⁻¹, consistent with the unsubstituted ZnFeHCF‑0 having the higher initial capacity (~132 mAh g⁻¹) but worse retention.\n\n**Evidence location to cite in the paper:** Figure 2c–f (cycling/rate plots) and Figures S9–S11, Supporting Information, p. 5 discussion [[paper:P082]].\n\n## Caveat on exact verification\n\nThe retrieved excerpts confirm the **material, the 15 mA g⁻¹ first‑cycle protocol, and the figure references**, but they do **not** contain the verbatim string \"132.4 mAh g⁻¹\" or the explicit \"2–4.2 V\" window. Those two specifics should be confirmed directly in Figure 2c/2d (or the corresponding first‑cycle charge–discharge curves / Supporting Information Figures S9–S11) of [[paper:P082]] before quoting the number as an exact table/figure value.\n\nOther retrieved records are unrelated cathode chemistries (O3‑type NaNi₀.₄Fe₀.₂Mn₀.₄O₂ [[paper:P1416]], high‑entropy layered NNFM [[paper:P1242]], Zn/Fe‑doped NNMO [[paper:P2011]], Zn/Li co‑doped NMNF [[paper:P2024]]) and do not report ZnFeHCF‑0.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 1496,
+      "prompt_tokens": 4624,
+      "total_tokens": 6120,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 608,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 4624
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen4-max",
+    "system_fingerprint": null,
+    "id": "chatcmpl-0f8ab2ad-3f94-9115-b4a1-409b6c10677d"
+  }
+}

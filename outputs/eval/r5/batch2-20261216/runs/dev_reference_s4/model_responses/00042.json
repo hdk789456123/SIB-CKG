@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: No supporting record found\n\n**Na₃Th₂(PO₄)₃ is not present in the retrieved corpus.** None of the seven retrieved passages (NASICON/polyanionic cathode summary tables and thermal-stability figures) list a thorium-containing NASICON, so no 0.1 C capacity in a 1.5–4.5 V window can be attributed to this formula. I cannot supply a numeric value for it without fabricating evidence.\n\n**Formula caveat (background):** \"Th\" is thorium; the NASICON B-site chemistry documented in this corpus is Ti, V, Mn, Fe, Cr, Zr, Mg, etc. The queried formula is most plausibly a transcription error for a Ti-bearing NASICON (e.g., Na₃MnTi(PO₄)₃ / Na₃Ti₂(PO₄)₃-type stoichiometry). Please confirm the intended composition.\n\n### Closest grounded entries in the corpus (NASICON / polyanionic cathode family)\n\n| Material | Redox couples | Window (V) | Capacity @ rate | Source |\n|---|---|---|---|---|\n| Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃ (high-entropy NASICON) | Fe²⁺, Cr³⁺, Ti³⁺ | **1.5–4.5** | **178.3 mAh g⁻¹ @ 0.1 C** (69.48% over 5000 cycles @ 5 C) | [[paper:P2289]], p. 33 summary table (ref. [126] therein) |\n| Na₃MnTi(PO₄)₃ | Mn⁴⁺/³⁺/²⁺, Ti⁴⁺/³⁺ | 1.5–4.3 | 170 mAh g⁻¹ @ 0.1 C (D_Na = 2.44×10⁻¹⁰ cm² s⁻¹, CV) | [[paper:P068]], p. 5 table (ref. [42]) |\n| Na₃.₂MnTi₀.₈V₀.₂(PO₄)₃ | Mn²⁺, Ti⁴⁺ | 1.5–4.4 | 172.5 mAh g⁻¹ @ 50 mA g⁻¹ | [[paper:P2289]], p. 33 table (ref. [125]) |\n| Na₃Mn₀.₉₅V₀.₀₅Ti(PO₄)₃ | Mn⁴⁺/³⁺/²⁺, Ti⁴⁺/³⁺ | 1.5–4.3 | 133.6 mAh g⁻¹ @ 0.1 C | [[paper:P068]], p. 5 table (ref. [43]) |\n\nThe only entry matching **both** the 1.5–4.5 V window and 0.1 C rate is the high-entropy Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃ at **178.3 mAh g⁻¹** [[paper:P2289]] — but this is a different composition and must not be reported as a value for Na₃Th₂(PO₄)₃.\n\n### Evidence trace\n- Searched retrieved set: [[paper:P068]] p. 5 (Mn-based polyanionic table), [[paper:P2289]] p. 33 (doping/optimization tables, two chunks), [[paper:P2305]] p. 13 (Na₃V₂(PO₄)₃ doping table), [[paper:P1782]] p. 16 (symmetric-cell table), [[paper:P072]] p. 9 (Na₄VMn(PO₄)₃–4.5 V and Na₃V₂(PO₄)₃–3.8 V figure labels).\n- Hit count for \"Th\" as an element in any listed formula: **0**. No external evidence was available to fill the gap.\n\n**Recommended next step:** re-query with the corrected formula (Ti vs. Th) or supply the source publication for Na₃Th₂(PO₄)₃ so the 0.1 C / 1.5–4.5 V datapoint can be extracted directly.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: not supported by the retrieved corpus\n\n**No value can be reported.** None of the retrieved passages contains a 0.1 C capacity measured in a 1.5–4.5 V window for the stated formula.\n\n### Formula check (important)\n- **As written, Na₃Au₂(PO₄)₂F₃** contains Au (gold) and does not correspond to any cathode in the retrieved evidence. It is almost certainly an OCR/typo variant of **Na₃V₂(PO₄)₂F₃ (NVPF)** — family: **NASICON-type / polyanionic sodium vanadium fluorophosphate**, V³⁺/V⁴⁺(V⁵⁺) redox.\n- Even under that corrected reading, the specific condition requested (0.1 C, 1.5–4.5 V) is **absent** from the retrieved tables.\n\n### What the corpus does contain for Na₃V₂(PO₄)₂F₃\n| Material | Voltage window / avg. V | Reported capacity | Rate / cycling | Trace |\n|---|---|---|---|---|\n| Na₃V₂(PO₄)₂F₃ | 0.5–4 V / 2.7 V | 53 (mAh g⁻¹, as tabulated) | 400 cycles / 10 C | \"Symmetric sodium-ion batteries — materials, mechanisms, and prospects\", p. 16, electrode-summary table [[paper:P1782]] |\n\nThis entry is a **symmetric/full-cell context at 10 C**, not a 0.1 C half-cell measurement in 1.5–4.5 V, so it cannot be substituted for the requested figure.\n\n### Near-miss entries that must not be conflated\n- **Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃**: 178.3 mAh g⁻¹ at 0.1 C, **1.5–4.5 V** — matches the *conditions* but is a high-entropy NASICON phosphate, **not** a fluorophosphate (\"Optimization Strategies of Na₃V₂(PO₄)₃ Cathode Materials\", p. 33, summary table) [[paper:P2289]].\n- Other 0.1 C entries in 1.5–4.3 V (e.g., Na₃MnTi(PO₄)₃, 170 mAh g⁻¹) are Mn/Ti NASICON phosphates, again a different composition (\"Manganese-based polyanionic cathodes\", p. 5, table) [[paper:P068]].\n\n### Evidence trace / gap\n- Searched: dense-retrieved tables and text from [[paper:P1782]] (p. 16), [[paper:P2289]] (p. 33), [[paper:P068]] (p. 5), [[paper:P2308]] (p. 57), [[paper:P0367]] (p. 3), [[paper:P1381]] (p. 7), [[paper:P072]] (p. 9), [[paper:P0229]] (p. 4).\n- Missing: a primary NVPF half-cell report specifying **0.1 C, 1.5–4.5 V vs. Na⁺/Na**. To fill this field in SIB-CKG, retrieve a dedicated Na₃V₂(PO₄)₂F₃ electrochemistry paper (rate-capability figure or performance table with explicit C-rate and cutoff voltages); do not back-fill from the 10 C symmetric-cell value or from the isostructural-phosphate entries above.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

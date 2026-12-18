@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Identify publication with gamma=0.75 cathode material\",\n    \"Verify capacity retention of 90% after 100 cycles\",\n    \"Extract citation and supporting figure/table evidence\"\n  ],\n  \"retrieval_focus\": [\n    \"layered oxide sodium-ion cathodes\",\n    \"gamma parameter composition studies\",\n    \"capacity retention metrics at 2.75-3.8V\",\n    \"publication metadata and citations\"\n  ],\n  \"expected_output_format\": \"citation_with_evidence\",\n  \"entities\": [\n    \"gamma=0.75\",\n    \"capacity retention\",\n    \"90%\",\n    \"100 cycles\",\n    \"sodium-ion battery\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 187,
+      "prompt_tokens": 319,
+      "total_tokens": 506,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 187
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 319
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-fd92fe9e-d56a-98f5-a885-d4a42c23ec82"
+  }
+}

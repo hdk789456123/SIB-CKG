@@ -1,0 +1,30 @@
+﻿id,category,old_status,new_status,old_correct,old_rescored_correct,new_correct,old_rows,new_rows,change_reason,new_score_reason,review_method,review_entry
+A007,numeric,unanswerable,invalid_output,False,False,False,0,0,本轮真实输出导致status unanswerable→invalid_output,execution_failed_or_empty,AI辅助审核,AI-R4-002
+A013,numeric,ok,invalid_output,False,False,False,0,0,本轮真实输出导致status ok→invalid_output,execution_failed_or_empty,AI辅助审核,AI-R4-002
+A015,numeric,ok,invalid_output,True,True,False,1,0,本轮真实输出导致status ok→invalid_output；相同新评分口径下本轮结果变化：execution_failed_or_empty,execution_failed_or_empty,AI辅助审核,AI-R4-002
+A017,numeric,ok,ok,False,True,False,1,0,旧结果gold公式口径修正：仅A017；相同新评分口径下本轮结果变化：execution_failed_or_empty,execution_failed_or_empty,AI辅助审核,AI-R4-002
+A023,numeric,ok,ok,False,False,True,0,1,相同新评分口径下本轮结果变化：all_rows_match_record,all_rows_match_record,AI辅助审核,AI-R4-002
+A025,numeric,ok,ok,False,False,False,0,17,保留原结论：状态与正确性未变,publication_set_mismatch_or_missing,AI辅助审核,AI-R4-002
+A037,numeric,ok,ok,True,True,True,1,1,保留原结论：状态与正确性未变,all_rows_match_record,AI辅助审核,AI-R4-002
+A045,numeric,ok,invalid_output,False,False,False,0,0,本轮真实输出导致status ok→invalid_output,execution_failed_or_empty,AI辅助审核,AI-R4-002
+A056,numeric,unanswerable,invalid_output,False,False,False,0,0,本轮真实输出导致status unanswerable→invalid_output,execution_failed_or_empty,AI辅助审核,AI-R4-002
+A057,numeric,unanswerable,invalid_output,False,False,False,0,0,本轮真实输出导致status unanswerable→invalid_output,execution_failed_or_empty,AI辅助审核,AI-R4-002
+B004,aggregate,unanswerable,unanswerable,False,False,False,0,0,保留原结论：状态与正确性未变,execution_failed_or_empty,AI辅助审核,AI-R4-002
+B013,aggregate,unanswerable,invalid_output,False,False,False,0,0,本轮真实输出导致status unanswerable→invalid_output,execution_failed_or_empty,AI辅助审核,AI-R4-002
+B014,aggregate,unanswerable,unanswerable,False,False,False,0,0,保留原结论：状态与正确性未变,execution_failed_or_empty,AI辅助审核,AI-R4-002
+C001,mechanism,unanswerable,unanswerable,,,,0,0,保留原结论：状态与正确性未变,mechanism_not_applicable,AI辅助审核,AI-R4-002
+C002,mechanism,unanswerable,unanswerable,,,,0,0,保留原结论：状态与正确性未变,mechanism_not_applicable,AI辅助审核,AI-R4-002
+C003,mechanism,unanswerable,unanswerable,,,,0,0,保留原结论：状态与正确性未变,mechanism_not_applicable,AI辅助审核,AI-R4-002
+D001,unanswerable,ok,invalid_output,True,True,False,0,0,本轮真实输出导致status ok→invalid_output；相同新评分口径下本轮结果变化：no_valid_refusal,no_valid_refusal,AI辅助审核,AI-R4-002
+D002,unanswerable,ok,invalid_output,True,True,False,0,0,本轮真实输出导致status ok→invalid_output；相同新评分口径下本轮结果变化：no_valid_refusal,no_valid_refusal,AI辅助审核,AI-R4-002
+D003,unanswerable,ok,invalid_output,True,True,False,0,0,本轮真实输出导致status ok→invalid_output；相同新评分口径下本轮结果变化：no_valid_refusal,no_valid_refusal,AI辅助审核,AI-R4-002
+D004,unanswerable,unanswerable,invalid_output,False,False,False,0,0,本轮真实输出导致status unanswerable→invalid_output,no_valid_refusal,AI辅助审核,AI-R4-002
+D005,unanswerable,ok,invalid_output,True,True,False,0,0,本轮真实输出导致status ok→invalid_output；相同新评分口径下本轮结果变化：no_valid_refusal,no_valid_refusal,AI辅助审核,AI-R4-002
+D006,unanswerable,ok,invalid_output,True,True,False,0,0,本轮真实输出导致status ok→invalid_output；相同新评分口径下本轮结果变化：no_valid_refusal,no_valid_refusal,AI辅助审核,AI-R4-002
+D007,unanswerable,ok,invalid_output,True,True,False,0,0,本轮真实输出导致status ok→invalid_output；相同新评分口径下本轮结果变化：no_valid_refusal,no_valid_refusal,AI辅助审核,AI-R4-002
+D008,unanswerable,ok,invalid_output,True,True,False,0,0,本轮真实输出导致status ok→invalid_output；相同新评分口径下本轮结果变化：no_valid_refusal,no_valid_refusal,AI辅助审核,AI-R4-002
+D009,unanswerable,ok,invalid_output,True,True,False,0,0,本轮真实输出导致status ok→invalid_output；相同新评分口径下本轮结果变化：no_valid_refusal,no_valid_refusal,AI辅助审核,AI-R4-002
+D010,unanswerable,unanswerable,ok,False,False,True,0,0,本轮真实输出导致status unanswerable→ok；相同新评分口径下本轮结果变化：null_cypher_or_empty_success,null_cypher_or_empty_success,AI辅助审核,AI-R4-002
+E012,multihop,ok,ok,False,False,False,0,0,保留原结论：状态与正确性未变,execution_failed_or_empty,AI辅助审核,AI-R4-002
+E013,multihop,ok,invalid_output,False,False,False,45,0,本轮真实输出导致status ok→invalid_output,execution_failed_or_empty,AI辅助审核,AI-R4-002
+E018,multihop,ok,ok,False,False,False,2,2,保留原结论：状态与正确性未变,items_or_source_binding_mismatch,AI辅助审核,AI-R4-002

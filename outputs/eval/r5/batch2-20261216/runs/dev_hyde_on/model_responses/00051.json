@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: Not supported by the retrieved corpus\n\n**No specific capacity value for Na₀.₆₇IrO₂ at 0.1 C in 1.5–4.5 V can be grounded in the currently parsed evidence.** None of the eight retrieved passages contains an Ir-bearing layered oxide, and none reports an electrochemical entry for Na₀.₆₇IrO₂. Reporting a number here would be fabrication.\n\n### What was checked (evidence trace)\n\n| Evidence | Location | Materials covered | Ir present? |\n|---|---|---|---|\n| [1] [[paper:P1729]] | p. 4, comparison table (practical capacity / cycling / rate) | Na₀.₆₇[Li₀.₁(Mn,Ni,Co)₀.₉]O₂, Na₂/₃Ni₁/₃Mn₂/₃O₂, Na₀.₇₈Ni₀.₂₃Mn₀.₆₉O₂, NaₓCo₀.₁Mn₀.₉O₂, Na₀.₆Li₀.₂Mn₀.₈O₂ | No |\n| [2] [[paper:P1014]] | p. 27, P2/O3 performance table (voltage / capacity / C-rate) | Mn–Fe–Co–Ni–Al–Cu–Zn and high-entropy O3 compositions | No |\n| [4] [[paper:P1258]] | p. 20, cathode performance table | Li/Mg/Cu-substituted layered oxides, Na₃V(PO₃)₃N, surface-coated P2 phases | No |\n| [6] [[paper:P1395]] | p. 5, Table 1 | P2 Na₀.₆₇Ni/Fe/Mn-based cathodes | No |\n| [3] [[paper:P0477]], [5] [[paper:P1450]], [7] [[paper:P0753]], [8] [[paper:P2312]] | pp. 10, 7, 11, 2 | CEI/electrolyte tables, high-Na P2 LFNMO, entropy-mediated NaNM/HEO, phosphate cathodes | No |\n\n### Cathode-family context (background only, not the queried value)\n\nNa₀.₆₇IrO₂ would belong to the **Na-deficient layered (P2/P3-type) 5d transition-metal oxide** family, which is outside the Mn-based/Ni–Fe–Mn and polyanion families that dominate this corpus. The only retrieved entries matching the **exact 1.5–4.5 V / 0.1 C test condition** are Mn-based, and must not be substituted for the Ir phase:\n\n- **O3-NaFe₀.₅Mn₀.₅O₂** — 1.5–4.5 V, **160.4 mAh g⁻¹ at 0.1 C**, 46.7 % retention after 50 cycles at 1 C [[paper:P1014]] (p. 27 table).\n- **O3-NaNi₀.₃₃Fe₀.₃₃Mn₀.₃₃O₂** — 1.5–4.5 V, 123 mAh g⁻¹, but at **100 mA g⁻¹**, not 0.1 C [[paper:P1395]] (p. 5, Table 1).\n- **P2-Na₀.₇₈Ni₀.₂₃Mn₀.₆₉O₂** — 138 mAh g⁻¹ at 0.1 C, but in **2.0–4.5 V**, a different lower cutoff [[paper:P1729]] (p. 4 table).\n\n### Recommended next step\n\nTo resolve this query, the corpus needs the primary Ir-based layered-oxide study (or a review table row explicitly listing Na₀.₆₇IrO₂ with its C-rate definition and voltage window). Until such a record is parsed, the SIB-CKG entry for Na₀.₆₇IrO₂ should carry **capacity = null / \"not evidenced\"**, with the 1.5–4.5 V, 0.1 C condition stored as the requested-but-unverified test protocol rather than as a measured property.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

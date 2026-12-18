@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Search the parsed literature corpus for mentions of Na0.44ThO2.\",\n    \"Identify electrochemical capacity data reported for Na0.44ThO2 at 0.1C.\",\n    \"Verify that the capacity value corresponds to the voltage window 1.5–4.5 V.\",\n    \"Extract the specific capacity value and its units.\",\n    \"Report the answer with supporting evidence from the parsed literature corpus.\"\n  ],\n  \"retrieval_focus\": [\n    \"Na0.44ThO2\",\n    \"specific capacity\",\n    \"0.1C\",\n    \"1.5–4.5 V\",\n    \"sodium-ion battery cathode\",\n    \"parsed literature corpus\",\n    \"electrochemical performance\",\n    \"capacity retention\",\n    \"voltage range\"\n  ],\n  \"expected_output_format\": \"short factual answer with supporting evidence snippet and source reference\",\n  \"entities\": [\n    \"Na0.44ThO2\",\n    \"0.1C\",\n    \"1.5–4.5 V\",\n    \"specific capacity\",\n    \"sodium-ion battery\",\n    \"cathode material\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 723,
+      "prompt_tokens": 422,
+      "total_tokens": 1145,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 431,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 291
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 422
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-93c8a36c-18db-9272-be93-05832dd534fd"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "generations": [
+    [
+      {
+        "text": "**Publication:** *\"Sodium Rich Vanadium Oxy‐Fluorophosphate – Na3.2Ni0.2V1.8(PO4)2F2O – as Advanced Cathode for Sodium Ion Batteries.\"*\n\n**Supporting evidence:**\n\n- The abstract of this publication states that Na3.2Ni0.2V1.8(PO4)2F2O \"delivers an initial reversible capacity of 117 mAh g⁻¹ between 2.5 and 4.5 V under the 1C rate at room temperature, with 85% capacity retention after 900 cycles\" — matching the reported value, rate, voltage window, and first-cycle (initial) capacity [E1].\n- The corresponding measurement conditions are documented in Figure 2b: charge/discharge curves of the Na3.2Ni0.2V1.8(PO4)2F2O sample recorded at room temperature in CC mode at 1C rate in the voltage range 2.5–4.5 V vs. Na⁺/Na [E3].\n\n**Caveat:** The same paper's summary section states an initial capacity of 117 mAh g⁻¹ at **0.1C** rather than 1C [E6], so the excerpts are internally inconsistent about the C-rate; the 1C attribution rests on [E1] and [E3].",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 485,
+      "prompt_tokens": 2366,
+      "total_tokens": 2851,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 178,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 2366
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen4-max",
+    "system_fingerprint": null,
+    "id": "chatcmpl-dbf4a0df-2e3b-9926-a402-fb23350677be"
+  }
+}

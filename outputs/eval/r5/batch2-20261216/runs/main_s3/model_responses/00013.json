@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Identify NFMPP sample in specified paper\",\n    \"Extract specific capacity at 0.1C, 1.7-4.3V, 25°C\"\n  ],\n  \"retrieval_focus\": [\n    \"NFMPP electrochemical performance data\",\n    \"Figure showing charge/discharge curves or capacity tables\"\n  ],\n  \"expected_output_format\": \"json_record\",\n  \"entities\": [\n    \"NFMPP\",\n    \"Manganese-Iron Based NASICON\",\n    \"Sodium-Ion Batteries\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 149,
+      "prompt_tokens": 551,
+      "total_tokens": 700,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 149
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 551
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-084c6199-8279-9c96-bded-24563cdca3d1"
+  }
+}

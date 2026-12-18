@@ -1,0 +1,53 @@
+{
+  "question_sha256": "555699ecd862b787c7622d3719f887480982136fc28e88d71ea90e7e5a203803",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "db626b5bc489443287d3f41a49ebc45fdf23439dcd2acd14b8ba96c342faa56a",
+      "total_tokens": 838,
+      "status": "returned",
+      "raw_response_not_yet_scored": "I can't establish that record reliably — I don't have access to the paper's reported data, and I can't verify the specific capacity-retention figure for MnHCF@PEDOT-20 under those conditions (1C, 2–4 V, 500 cycles, −10 °C). Rather than guess a number, I'd recommend checking the relevant figure or text in the original article."
+    }
+  ],
+  "retrievals": [],
+  "total_tokens": 838,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "I can't establish that record reliably — I don't have access to the paper's reported data, and I can't verify the specific capacity-retention figure for MnHCF@PEDOT-20 under those conditions (1C, 2–4 V, 500 cycles, −10 °C). Rather than guess a number, I'd recommend checking the relevant figure or text in the original article.",
+  "cited_papers": [],
+  "elapsed_seconds": 6.701293915975839,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "direct_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797510772.059005,
+      "messages_sha256": "31152f79ce6f85465a8118ddd1b3efea6f7b86450f9543b80a0bfdd78fa11813",
+      "input_tokens": 310,
+      "output_tokens": 528,
+      "total_tokens": 838,
+      "monetary_cost": null,
+      "output_text_chars": 327,
+      "finish_reason": "stop",
+      "reasoning_tokens": 440,
+      "error_chain_types": [],
+      "finished_unix": 1797510778.755765,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 838,
+    "total_tokens": 838,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

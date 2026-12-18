@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer\n\n**Publication:** *Low‐Cost Zinc Substitution of Iron‐Based Prussian Blue Analogs as Long Lifespan Cathode Materials for Fast Charging Sodium‐Ion Batteries* (Adv. Funct. Mater., DOI: 10.1002/adfm.202210725) [[paper:P082]]\n\n## Material and property\n\n| Item | Value |\n|---|---|\n| Cathode family | Prussian blue analogue (Fe-based hexacyanoferrate, Zn-substituted series) |\n| Sample / formula | ZnFeHCF-0 (Zn-free baseline), Na₁.₇₆Fe[Fe(CN)₆] |\n| Specific capacity | 132.4 mAh/g |\n| Conditions | 15 mA/g; 2.0–4.2 V; cycle 1 (initial cycle) |\n| Initial Coulombic efficiency | 98.5% |\n\n## Supporting evidence\n\n1. **Direct value + conditions (traceable graph evidence, P082):**\n > \"the ZnFeHCF-0/1/2 samples could deliver the reversible specific capacity of **132.4**, 114.3, and 95.4 mAh/g, with initial Coulombic efficiency of **98.5%**, 90.1%, and 95.8% at the current density of **15 mA/g**, respectively.\" [[paper:P082]]\n - Record: `source_line_number=5106`; `chunk_id=7eac2cd1bea96cb5`; `evidence_id=Evidence:P082:7eac2cd1bea96cb5`; measurement conditions logged as `current_density_mA_g=15.0; voltage_low_V=2.0; voltage_high_V=4.2`; material ZnFeHCF-0 / Na₁.₇₆Fe[Fe(CN)₆].\n\n2. **Corroborating test protocol (P082, p. 5, text):** long-term cycling at 150 mA g⁻¹ with \"initial five cycles at 15 mA g⁻¹\", and rate tests starting from 15 mA g⁻¹ (Figure 2c–f; Figures S9–S11, SI), confirming 15 mA g⁻¹ as the low-rate/initial-cycle condition for this series [[paper:P082]].\n\n## Caveats\n\n- The \"after 1 cycle\" attribute is consistent with the quoted **initial** Coulombic efficiency/capacity statement rather than an explicitly numbered cycle in the retrieved text; the exact panel (Figure 2c/d region) was not retrieved as an image, so the figure-level pinpoint is not verified here.\n- Do not confuse this with the superficially similar 131.87 mAh/g for \"ZF-0\" in the Zn/F co-doped P2-Na₀.₇₅Ni₀.₃₃Mn₀.₆₇O₂ paper — a different (layered oxide) system measured at 1 C [[paper:P2074]].",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

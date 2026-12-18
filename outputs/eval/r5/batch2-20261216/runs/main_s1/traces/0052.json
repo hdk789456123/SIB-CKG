@@ -1,0 +1,111 @@
+{
+  "question_sha256": "685170df2dfd3ce5e10a03f6c3fcc388377c0c94ebbde33af5869c295871d953",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "bec4209a12a590b87c99096efb811a5116d4dec1d9a038c1706e072958b412c1",
+      "total_tokens": 1269,
+      "status": "returned",
+      "raw_response_not_yet_scored": "I cannot answer this question from the provided excerpts. None of the retrieved passages [E1]–[E6] report specific capacity values (e.g., mAh g⁻¹) for the freestanding composite cathode at any C-rate; they discuss only phase transformation strain, overall/composite strain measured by operando XRD and digital image correlation, and the mechanochemical model for inactive-component strain [E2][E3][E4][E5][E6]. Without reported capacities at 0.1C and 2C, the absolute difference cannot be computed."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "685170df2dfd3ce5e10a03f6c3fcc388377c0c94ebbde33af5869c295871d953",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:8fdc6526dfcae7b07c69d52a6260554a4de767d87f1b27f5bbe017f10c152cd9",
+          "paper_id": "P0107",
+          "page": 1,
+          "text_sha256": "76b2f892c506b360a927ebdab4a0a20771a4ad20a5abde7e9923d04e39d4e6a5",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:fb7276c6aec05d1d9443448e8ed945c6f8672034a50de9d7097792376a3501d9",
+          "paper_id": "P0107",
+          "page": 2,
+          "text_sha256": "b4cf8f36c01b920c6ec41f7bdeb5aca791f3e64461147d4dabd9c11bf0684414",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:e4b0e316c938bb55b07a80c33b69dd6a596a81064d472e255aefd59d5e951db9",
+          "paper_id": "P0107",
+          "page": 2,
+          "text_sha256": "1d02f815c4d7198c70f0bc27ec17ec81a58d48cf5308c6fc9320831995ce793e",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:51a60dc21578c72b86b74e1419c353663a88bd64db8a830ba81d6f568abcc5fc",
+          "paper_id": "P0107",
+          "page": 5,
+          "text_sha256": "319360cbc0521ec235d03f2ad4015eed44cb29b1c08f4d61558421c4b9d65ec2",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:d157c8a5fe823dbeb0d5f4d9305ead72ef55b357951b182a318188a0d3625c2c",
+          "paper_id": "P0107",
+          "page": 3,
+          "text_sha256": "b759d2cf87fab393dde73d067ae5566f40c1b4bb0fdaaf1ee04df979e86777d4",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:382d6daa71cc19a9a2dde3118589fce3336ffa223810b3aa1918e35794bbc54a",
+          "paper_id": "P0107",
+          "page": 1,
+          "text_sha256": "ee7ac1c64eb2232d6df78ac0464a85880ea33638eb7219e66dfb26ad3b98bf98",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "b7764ad4037d7111f29fb9cfbe66210f53a9b165328a89ad4209edbf3a8c61ff",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 1269,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "I cannot answer this question from the provided excerpts. None of the retrieved passages [E1]–[E6] report specific capacity values (e.g., mAh g⁻¹) for the freestanding composite cathode at any C-rate; they discuss only phase transformation strain, overall/composite strain measured by operando XRD and digital image correlation, and the mechanochemical model for inactive-component strain [E2][E3][E4][E5][E6]. Without reported capacities at 0.1C and 2C, the absolute difference cannot be computed.",
+  "cited_papers": [
+    "P0107"
+  ],
+  "elapsed_seconds": 3.741131291957572,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414620.155828,
+      "messages_sha256": "8d743a8a3fa9d62dedad1893413277a0dcd4437b98b68035cc91bd0cff32d1f0",
+      "input_tokens": 1123,
+      "output_tokens": 146,
+      "total_tokens": 1269,
+      "monetary_cost": null,
+      "output_text_chars": 498,
+      "finish_reason": "stop",
+      "reasoning_tokens": 24,
+      "error_chain_types": [],
+      "finished_unix": 1797414622.679491,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 1269,
+    "total_tokens": 1269,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

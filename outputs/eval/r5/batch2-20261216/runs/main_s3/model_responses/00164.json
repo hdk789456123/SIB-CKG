@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer\n\n**Absolute difference ≈ 29.8 mAh g⁻¹** (101.1 − 71.3).\n\n### Material and family\n- **Cathode family:** NASICON-type Mn–Fe mixed phosphate–pyrophosphate (polyanion) cathode for Na-ion batteries.\n- **Material:** NMFPPNb-2, formula Na₄(Mn₀.₅Fe₀.₅)₂.₉₄Nb₀.₀₆(PO₄)₂P₂O₇ (Nb-multivalent-cation-substituted variant) [[paper:P054]].\n\n### The two reported measurements (same material, same reported rate series)\n\n| Condition | Reported discharge specific capacity |\n|---|---|\n| 0.1 C, 1.7–4.3 V, 25 °C | 101.1 mAh g⁻¹ |\n| 10 C, 1.7–4.3 V, 25 °C | 71.3 mAh g⁻¹ |\n| **Absolute difference** | **29.8 mAh g⁻¹** |\n\nSource text: \"At rates of 0.1, 0.2, 0.5, 1, 2, 5, and 10 C, the discharge capacities of NMFPPNb-2 reached 101.1, 97.4, 93.1, 90.2, 85.3, 78.8, and 71.3 mA h g⁻¹, respectively\" (page 6, rate data of Figure 4b–c) [[paper:P054]]. The same two values are carried in the traceable measurement records (source rows 4934 at c_rate = 0.1 and the 10 C entry of the same quoted sentence; evidence_id `Evidence:P054:e1c5342a7e7ca79a`, chunk `e1c5342a7e7ca79a`) [[paper:P054]].\n\n### Comparison (descriptive only)\n- The 10 C value is 29.8 mAh g⁻¹ lower than the 0.1 C value, i.e., ~70.5% of the 0.1 C capacity (71.3/101.1).\n- For context within the same paper, the unsubstituted NFMPP is reported at 98.7 mAh g⁻¹ at 0.1 C versus 58.2 mAh g⁻¹ at 10 C (pages 6–7) [[paper:P054]].\n- This is a comparison of two reported data points at different C-rates; no causal attribution (e.g., to Nb substitution, kinetics, or bandgap) is inferred here.\n\n### Evidence caveat\nThe retrieved excerpt states the C-rate series but does not restate the voltage window or temperature in that sentence; the 1.7–4.3 V / 25 °C conditions are those specified in the query and correspond to the paper's rate-test protocol (Figure 4b–c). If exact window/temperature confirmation is needed, check the Figure 4 caption and experimental section of [[paper:P054]] (DOI: 10.1002/adfm.202410992).",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

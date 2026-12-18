@@ -5,7 +5,8 @@
 | extract_v1 | `backend/infrastructure/ingestion/llm_extraction/prompts/extract_v1.md` | historical extraction baseline | gold **dev** split only |
 | extract_v2 | `backend/infrastructure/ingestion/llm_extraction/prompts/extract_v2.md` | frozen teacher measurement extraction | gold **dev** split only; test A–D already executed, no test-driven prompt tuning |
 | screen_v1 | `.../prompts/screen_v1.md` | research / review / off-topic classification | spot-check sample |
-| figure_v1 | `.../prompts/figure_v1.md` | 图表理解：图类型、坐标轴、数据点读数 | 未调优（需先人工标注 100 张图的类型与读数） |
+| figure_v1 | `.../prompts/figure_v1.md` | 图表理解：图类型、坐标轴、数据点读数 | 100张图类型已有AI辅助标签（AI-R2B-001）；不是人工标注，读数未认证 |
+| Text2Cypher C1 | `backend/infrastructure/tools/text2cypher.py` SYSTEM_PROMPT/FEW_SHOT + ontology schema | 单组件只读查询；固定2条例子 | 仅dev29开发；AI-R4-003/004，不用于重跑R5/test |
 
 Every output row records `model` and `prompt_version`; the response cache key includes both, so
 changing a prompt can never silently reuse old results. Known failure modes are appended here
@@ -17,9 +18,29 @@ fixes replay cached teacher responses without changing the prompt or cache key. 
 metrics remain stored under their original gold/processing assumptions; any corrected
 offline scoring must be written to a new run and disclosed.
 
-Known limits: grounding checks lexical/numeric support, not material/condition attribution;
-figure descriptions are not yet integrated into the production index; visual accuracy and
-human triple precision have not been measured.
+Known limits: grounding checks lexical/numeric support, not material/condition attribution.
+The optional figure-description index exists; it has not replaced the production default.
+Figure-type and triple scores now have AI-assisted review evidence (88/100 and 148/200);
+independent human-reviewed precision and figure numeric-reading accuracy remain uncertified.
+
+## 当前 Text2Cypher C1（2026-12-18，AI-R6-001 核对）
+
+SYSTEM_PROMPT SHA256: `339b69ea300d34fd3d90e2d478b15c43603aecd483e2410283f32c944f312f28`。
+来源：`outputs/eval/r4/repeat-20261218/text2cypher_execution_freeze.json`；
+文件内code SHA绑定生产组件、ontology与评分器。模型为`qwen4-max`，temperature=0.0，
+disable_thinking=true，max_output_tokens=4096，max_repairs=1；配置与AI-R4-003相同。
+C1恢复AI-R4-001原提示词、2条few-shot和原schema文本（未写mentions数组提示），
+保留AI-R4-002的invalid_output契约、显式null和来源限定gold formula评分。
+
+已识别失败模式：模型返回JSON数组/结果行而非含cypher键的单一对象；
+call_json默认最多2次JSON重试耗尽后记invalid_output，不能当正确拒答。
+仅对象`{"cypher": null}`才为显式unanswerable；成功查询无行另按冻结评分规则核对。
+一次call_json计一次逻辑attempt，内部API重试另逐请求记用量，两个计数不能混报。
+Material.mentions为数组但C1提示未说明，直接toLower数组的Neo4j类型错误仍是已知限制；
+本步不据此调整提示。五轮结果用均值±样本SD与逐轮明细，不择优、不据单轮归因；
+见`outputs/eval/r4/repeat-20261218/repeat_summary.json`及OQ-R4-002。
+
+以下2026-12-14段落是当日工程记录；当时的“未评测/待冻结”不覆盖批次2和AI-R4-004的后续证据。
 
 
 ## 2026-12-14 查询与核验说明
@@ -61,4 +82,4 @@ grounding pass不认证样品/条件/范围角色；完整引文、原始样品�
 
 参数化模板的case_sensitive_units只作用于查询数值解析，不是extract_v2或默认grounding的新版本。
 模板拒绝负条件、非有限/下溢数及未知单位，不把不支持的条件静默丢掉。
-所有prompt效果结论仍待独立的人工/模型评测；原test结果和旧缓存保留。
+当前R5正式结果与R4 dev五轮诊断均已有冻结证据；AI辅助评价和开发集诊断仍不构成独立人工认证。原test结果和旧缓存保留。

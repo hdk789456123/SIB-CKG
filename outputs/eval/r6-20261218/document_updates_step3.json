@@ -1,0 +1,18 @@
+{
+  "docs/HANDOFF_CODEX.md": {
+    "kind": "top_status_only",
+    "after_sha256": "1f6226f3aede9bf59a5cb2b5331bc2ff3f843a18e71695395cbdb858c3238dc5"
+  },
+  "docs/thesis_planning/2026-11-07-system-reinforcement-plan-v2.md": {
+    "kind": "top_status_only",
+    "after_sha256": "ba686bd74dfa66aa1f80c0022ce86c502f97e98a719fae15ac16504f8e04a3d5"
+  },
+  "docs/thesis_planning/OPEN_QUESTIONS.md": {
+    "kind": "append",
+    "text": "\n处理结果追加（2026-12-18，AI-R6-003）：采纳。用户授权将lxml>=6.1,<7写入pyproject.toml正式dependencies并同步requirements.txt；干净环境sib-rag-clean-20261218按原pip命令复装rc=0，实际lxml=6.2.1（满足约束，未钉死旧环境6.1.3），make lint rc=0，全量软件pytest rc=0，原始统计“3143 passed, 6 skipped, 4 warnings in 81.96s (0:01:21)”。原GraphML CR往返测试通过；生产代码、测试与证据原文未改，未改旧环境。OQ-R6-003按声明依赖方案结案，待决22→21；原失败与诊断证据保留。复现沿用AI-R6-002副本rc=0/非preview/9阶段证据，本步未重跑reproduce、R2/R5 test或任何模型。API=0、GPU=0、模型费用0。依据：outputs/eval/r6-20261218/clean_env_install_step3.log、clean_env_versions_step3.txt、clean_env_lint_step3.log、clean_env_test_step3.log；本地提交身份与完整性核验见local_commit_status_step3.json和verification_step3.json，未push/远端CI/tag。\n"
+  },
+  "docs/thesis_planning/2026-12-15-ai-assisted-review-register.md": {
+    "kind": "append",
+    "text": "\n\n## AI-R6-003 — 声明GraphML保真依赖、干净环境复测与本地提交（2026-12-18）\n\n结论：采纳。review_method=AI辅助审核，review_entry=AI-R6-003；不是人工标注。仅pyproject.toml正式dependencies在networkx旁增加lxml>=6.1,<7，requirements.txt同步一行；没有修改生产代码、测试、数据、评分、图谱、题面或.env。此前第一/二步82个R6文件冻结不覆盖。\n方法与实测：沿用sib-rag-clean-20261218，执行原命令 pip install -e '.[dev,research]'，install rc=0；实际lxml=6.2.1，属于授权范围，不宣称与旧环境6.1.3版本完全相同。make lint rc=0；全量软件pytest rc=0，原始统计“3143 passed, 6 skipped, 4 warnings in 81.96s (0:01:21)”，原GraphML标量CR测试通过；未改sib-rag-py311。准确命令见clean_env_status_step3.json。\n复现：只引用AI-R6-002的reproduce_isolated_status.json（rc=0、非preview、9/9阶段）；本步未重跑make reproduce、R2/R5 test或任何评测组。R7仍candidate-only，quality_certified=false、training_authorized=false，无GPU/LoRA训练。模型API=0、GPU=0、模型费用0；历史未知供应商账单仍unknown。\n登记与限制：OQ-R6-003末尾追加结案结果，待决22→21；HANDOFF/计划仅顶部状态三行更新，README/DATA_CARD/PROMPT_CARD本步不改。numbers.csv不动，numbers_detail.csv仅追加可追溯数字，指针与前后SHA见ledger_provenance_step3.json。只有install/lint/pytest三门全过才提交本步与此前未提交的变更；凭据扫描、提交哈希/统计/本地缓存待推送列表见local_commit_status_step3.json。远端CI=not_run、tag=not_created；未push，完成即停。\n产物：outputs/eval/r6-20261218/*step3*；只读复核命令 /opt/anaconda3/envs/sib-rag-clean-20261218/bin/python outputs/eval/r6-20261218/verify_r6_step3.py。证据完整性不等于全部科学质量门认证。\n"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "question_sha256": "66d6b9b1d6a7f01c04b5e427f425710d54677b0fbd6905ed86f01b55842d6bd5",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "8c1d9cef1e35740e38039d3e7de1181d3db0db1a89adc6413392cdc231c1967d",
+      "total_tokens": 2146,
+      "status": "returned",
+      "raw_response_not_yet_scored": "I cannot answer this question. None of the retrieved excerpts come from the paper “High FeLS(C) electrochemical activity of an iron hexacyanoferrate cathode boosts superior sodium ion storage,” and none mention the sample C-FeHCF/GPE/Na or any capacity retention value for it at 5C after 1200 cycles. The available evidence therefore does not support the requested record."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "66d6b9b1d6a7f01c04b5e427f425710d54677b0fbd6905ed86f01b55842d6bd5",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:1894f770e635c9540edf7ce2fa4544985e5e0479b301a48c14f58a7512a43e28",
+          "paper_id": "P0593",
+          "page": 6,
+          "text_sha256": "2ec450d322e1e00b0ad55b7454523c8fbe0d5002e8b8ccbefbcfe725ab4d06d4",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:8ad35ca6a3e74eb63161aa08332c8469f83cdec981ff3e2f82b3d693704893e3",
+          "paper_id": "P1582",
+          "page": 7,
+          "text_sha256": "e72c011695fa7ce968a24fffa345ab9bc0c404743cb7c10527ccdd2356471717",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:e9ff4b061e1639f752a01195c58050c0f344f7513a33b5e6dcdbd7caa074f91a",
+          "paper_id": "P1157",
+          "page": 7,
+          "text_sha256": "eff2f5ba8da1b4ed4a73d33a41c58106516583aae8a1f92781a19bbe65177e18",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:6314f17e45d8f1e89e9e778625ae03da93403bc77cbd19550718e3a81f33ba47",
+          "paper_id": "P2030",
+          "page": 1,
+          "text_sha256": "3794866cf24b5fb03103155fa85171366760485627e23f186cbc464146d859db",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:12bddb66f3bebf1f1ac49fd2eeb9eb05b01a539b39e6a63bfa1cecd8e125b02e",
+          "paper_id": "P0918",
+          "page": 6,
+          "text_sha256": "a5ed1d3ecc58d6453f882df2088d97b6f46070bb58ab7327205ecf9711de849d",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:d9a09635818ac6b8f39ee5fd220f902b2bb0ec57b2e08b4bc191d4e98a5c4e0f",
+          "paper_id": "P0487",
+          "page": 3,
+          "text_sha256": "85f7b7650e1ffe52e8e3a715e752721c65f06270272bc2cc42b809e493bad3c3",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "ff6cf6ea917031ddf9e21e7778edfcf03990d1c8d0c4f11a59e7368561ffe7af",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 2146,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "I cannot answer this question. None of the retrieved excerpts come from the paper “High FeLS(C) electrochemical activity of an iron hexacyanoferrate cathode boosts superior sodium ion storage,” and none mention the sample C-FeHCF/GPE/Na or any capacity retention value for it at 5C after 1200 cycles. The available evidence therefore does not support the requested record.",
+  "cited_papers": [],
+  "elapsed_seconds": 4.404640749911778,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414469.408055,
+      "messages_sha256": "21eae8f1ec1f0513ee1f26fb9a3a1411d979931e8035ae932caea1f3a7070c24",
+      "input_tokens": 2037,
+      "output_tokens": 109,
+      "total_tokens": 2146,
+      "monetary_cost": null,
+      "output_text_chars": 372,
+      "finish_reason": "stop",
+      "reasoning_tokens": 22,
+      "error_chain_types": [],
+      "finished_unix": 1797414471.106672,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 2146,
+    "total_tokens": 2146,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

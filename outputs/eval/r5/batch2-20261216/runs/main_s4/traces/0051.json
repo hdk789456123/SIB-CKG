@@ -1,0 +1,322 @@
+{
+  "question_sha256": "ea193c9f46c675224acfc589231087f46417f14d276de3d6a21964cffc36b147",
+  "status": "completed",
+  "raw_answer_not_yet_scored": "## Answer\n\n**Absolute difference ≈ 29.2 mAh g⁻¹** (116.4 − 87.2), for the two NVP/NSC‑75 records tagged at 0.5C and 100C in the source paper.\n\n### Material context\n- **Cathode family:** NASICON‑type polyanion phosphate, Na₃V₂(PO₄)₃ (NVP), surface‑engineered with N,S‑co‑doped carbon dots (\"NSC\"); NVP/NSC‑75 is the intermediate carbon‑content variant [[paper:P069]].\n\n### The two reported measurements (as tagged in the source)\n\n| Condition | Reported specific discharge capacity | Reporting context in the text |\n|---|---|---|\n| 0.5 C | **116.4 mAh g⁻¹** | Capacity recovered when the current density is returned to 0.5C after cycling at high rates (p. 7) [[paper:P069]] |\n| 100 C | **87.2 mAh g⁻¹** | \"Even at a very high current density of 100C, an initial specific discharge capacity of 87.2 mAh g⁻¹ … exhibited by NVP/NSC‑75\" [[paper:P069]] |\n\n**Arithmetic:** |116.4 − 87.2| = **29.2 mAh g⁻¹**; descriptively, the 100C value is ~74.9% of the 0.5C value.\n\n### Comparison caveats (no causal claim)\n- These are **two differently conditioned reports**, not a matched pair from one rate step: the 0.5C figure is a *post‑high‑rate recovery* value, while the 87.2 mAh g⁻¹ figure is an *initial* 100C discharge value. The difference is therefore a numerical comparison only, not a measure of rate‑induced capacity loss.\n- The same paper's rate series (p. 6) lists 116.7, 114.4, 113.2, 108.6, 102.9, 98.8, 91.0, 87.1, 83.2 mAh g⁻¹ from 0.5C to 100C [[paper:P069]]. If that series is used instead (116.7 at 0.5C vs. 83.2 at the top rate), the difference would be 33.5 mAh g⁻¹; the rate labels for the last entries are truncated in the retrieved text, so this alternative is **not verified** here.\n- Evidence [1] attributes 87.2 mAh g⁻¹ at 100C to \"NVP/NSC\" generically (10 000‑cycle context), whereas the traceable record assigns it to NVP/NSC‑75 at cycle 1 — a labeling inconsistency worth noting.\n\n### Evidence trace\n- 0.5C record: `Measurement:source:672514627c9e…`, source_line 5035, `Evidence:P069:2a926e108f0ecf9f`; text at p. 7 [[paper:P069]].\n- 100C record: `Measurement:source:dc7c9a263004…`, source_line 5052, `Evidence:P069:827fabf42dd4f061` (c_rate = 100, cycle_number = 1) [[paper:P069]].\n- DOI: 10.1039/d3sc05593k; both records `grounding_status=pass`, `claim_support=not_assessed`.",
+  "answer_sha256": "17414475aa79594b3ab0c2d989db0a734625c8403ae3e02a0cf85f7cdf1377f9",
+  "cited_papers": [
+    "P069"
+  ],
+  "available_papers": [
+    "P069",
+    "P2141",
+    "P2190",
+    "P2289"
+  ],
+  "cited_graph_aggregates": [],
+  "available_graph_aggregates": [],
+  "workflow_traces": [
+    {
+      "name": "planner",
+      "detail": "task_type=quantitative_query, focus=Figure showing rate performance curves,Table listing electrochemical data for NVP/NSC-75,Text describing capacity values at extreme rates",
+      "status": "completed"
+    },
+    {
+      "name": "retrieve",
+      "detail": "mode=default, documents=10",
+      "status": "completed"
+    },
+    {
+      "name": "graph_query",
+      "detail": "status=ok, method=template:source_record_lookup, rows=2",
+      "status": "completed"
+    },
+    {
+      "name": "evidence_gate",
+      "detail": "mode=local_grounded, local=sufficient, external=skipped, run_mcp=False",
+      "status": "completed"
+    },
+    {
+      "name": "mcp",
+      "detail": "skipped=policy, focus=Figure showing rate performance curves,Table listing electrochemical data for NVP/NSC-75,Text describing capacity values at extreme rates, evidence_policy_run=False",
+      "status": "completed"
+    },
+    {
+      "name": "answer",
+      "detail": "result_keys=answer,evidence_policy",
+      "status": "completed"
+    },
+    {
+      "name": "verify",
+      "detail": "phase=initial, judge_mode=llm_judge, confidence=1.0",
+      "status": "completed"
+    }
+  ],
+  "elapsed_seconds": 30.693585665896535,
+  "degradations": [],
+  "retrievals": [
+    {
+      "query_sha256": "ea193c9f46c675224acfc589231087f46417f14d276de3d6a21964cffc36b147",
+      "documents": [
+        {
+          "chunk_id": "retrieval:ca96f3fb53a0881982347aa122fd7610055053f19425078c317f204dfd2d49be",
+          "paper_id": "P069",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.962
+        },
+        {
+          "chunk_id": "retrieval:4314f90da1ace5576129c87228e56f56dd9651a467c54cf093b18af045041c67",
+          "paper_id": "P069",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.9524
+        },
+        {
+          "chunk_id": "retrieval:1939ab6c63f2e3f0c5062a56dedbc1dac3b5ffd7fe3b97ffaf61c7f148aeddea",
+          "paper_id": "P069",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.8876
+        },
+        {
+          "chunk_id": "retrieval:26754381c8fcee2cd6b9c5f42aa11b3ea2c3739575124c3ad39814d072d3d1ba",
+          "paper_id": "P2190",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.7092
+        },
+        {
+          "chunk_id": "retrieval:ce7d0d4185f5345ff23d2b58507601559077af8f9d572f941d8d9c2412fd7c05",
+          "paper_id": "P2289",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.5474
+        },
+        {
+          "chunk_id": "figure-description-0db1323fb6a50d643dbac00f",
+          "paper_id": "P2141",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0768
+        },
+        {
+          "chunk_id": "retrieval:eafbd691f0e751be53926d37f3b5a8eef057fbc6eb99433f4e5612c0764466d6",
+          "paper_id": "P2095",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.0325
+        },
+        {
+          "chunk_id": "figure-description-be478eed9d7079498eee5bbc",
+          "paper_id": "P0631",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.025
+        },
+        {
+          "chunk_id": "figure-description-51ae90e012864968a3195421",
+          "paper_id": "P097",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.02
+        },
+        {
+          "chunk_id": "figure-description-421c36eeaedfb09a6882968c",
+          "paper_id": "P2203",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0185
+        }
+      ],
+      "graph_evidence": [
+        "Evidence:P069:2a926e108f0ecf9f",
+        "Evidence:P069:273a3f48d97d97bd",
+        "Evidence:P069:827fabf42dd4f061"
+      ]
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "66a1b7351a88da85359e1f646e833695015469c120fa20a202d32b6e2a0d1ff5",
+      "allowed_papers": [
+        "P069",
+        "P2141",
+        "P2190",
+        "P2289"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P069]]",
+          "source_name": "Boosting the interfacial dynamics and thermodynamics in polyanion cathode by carbon dots for ultrafast-charging sodium ion batteries",
+          "content_sha256": "6304eb800e667cd1928f0b7ab9b9df356e14a3a044973a3a3a20c708b2bc94f8"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P069]]",
+          "source_name": "Boosting the interfacial dynamics and thermodynamics in polyanion cathode by carbon dots for ultrafast-charging sodium ion batteries",
+          "content_sha256": "344ee062252161f1a37a5d4da824ea986179f539161baea56e22dc22bcd23817"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P069]]",
+          "source_name": "Boosting the interfacial dynamics and thermodynamics in polyanion cathode by carbon dots for ultrafast-charging sodium ion batteries",
+          "content_sha256": "89050c812dcc737bd3a9a3a7eb34b0173d999f80beac9b7a3c19aa510813c06c"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P069]]",
+          "source_name": "Boosting the interfacial dynamics and thermodynamics in polyanion cathode by carbon dots for ultrafast-charging sodium ion batteries",
+          "content_sha256": "06d8f278cad213e3d0643d262cc50275a4aaff1b2b05780d75c18dda3ca28f9d"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P069]]",
+          "source_name": "Boosting the interfacial dynamics and thermodynamics in polyanion cathode by carbon dots for ultrafast-charging sodium ion batteries",
+          "content_sha256": "4b6d2b38b1e410d8f73c64f80887dc59ea1f0e7d8e79dc03875c212ecff7b4ba"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P2190]]",
+          "source_name": "Cation‐Anion Co‐doped Na3V2(PO4)3 Cathode for Robust and High‐Performance Sodium‐Ion Storage",
+          "content_sha256": "388338b3eb5bebc922048981930bd7070d00c4ce9a66dfe23fbc7285d403dc36"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P2289]]",
+          "source_name": "Optimization Strategies of Na3V2(PO4)3 Cathode Materials for Sodium-Ion Batteries",
+          "content_sha256": "cfe43047b012ad002f4eafdae291333cecb4a47962491e55dae173b2eaaa4d30"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 8,
+          "publication_marker": "[[paper:P2141]]",
+          "source_name": "β-NaVP2O7 as a Superior Electrode Material for Na-Ion Batteries",
+          "content_sha256": "a662fdfea3a2efcb6af75efe98d4340b73e02b4413f4bdcc4e6ea996369a9b66"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P069]]",
+          "source_name": "Boosting the interfacial dynamics and thermodynamics in polyanion cathode by carbon dots for ultrafast-charging sodium ion batteries",
+          "content_sha256": "e94b19bc14fa0baa76622244f692f883cc7da1a98e5e544481538598cfce3b6f"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P069]]",
+          "source_name": "Boosting the interfacial dynamics and thermodynamics in polyanion cathode by carbon dots for ultrafast-charging sodium ion batteries",
+          "content_sha256": "c49abda46d2ddf247d4bcd6b7dade08eb564fbb387adf23e4353d7c91f5bb292"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P069]]",
+          "source_name": "Boosting the interfacial dynamics and thermodynamics in polyanion cathode by carbon dots for ultrafast-charging sodium ion batteries",
+          "content_sha256": "e227c0609ed7507cc6c7f6438f99d047caf81b112655e8801ef9f7d3a6be6ee3"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797484991.0057442,
+      "messages_sha256": "31501b6c4f7ceacdddba054a9a064d02b8ba02ac48e4eabf222f8ef8677a66bc",
+      "input_tokens": 351,
+      "output_tokens": 191,
+      "total_tokens": 542,
+      "monetary_cost": null,
+      "output_text_chars": 578,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797484993.087635,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797485007.214866,
+      "messages_sha256": "2eae958817383435a7ce876858a79230908ae73cae83c3988292b1141671470b",
+      "input_tokens": 8044,
+      "output_tokens": 1319,
+      "total_tokens": 9363,
+      "monetary_cost": null,
+      "output_text_chars": 2291,
+      "finish_reason": "stop",
+      "reasoning_tokens": 437,
+      "error_chain_types": [],
+      "finished_unix": 1797485020.427205,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797485020.445158,
+      "messages_sha256": "6b87751545e8277a0551a384655c313c7d688497220e5fb7b1189ca13977eb55",
+      "input_tokens": 3472,
+      "output_tokens": 36,
+      "total_tokens": 3508,
+      "monetary_cost": null,
+      "output_text_chars": 89,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797485021.688004,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 3,
+    "blocked_before_invoke": 0,
+    "returned": 3,
+    "failed_or_pending": 0,
+    "known_usage_n": 3,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 13413,
+    "total_tokens": 13413,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": 13413,
+  "graph_query_rows": [
+    {
+      "question_sha256": "ea193c9f46c675224acfc589231087f46417f14d276de3d6a21964cffc36b147",
+      "status": "verified",
+      "query_status": "ok",
+      "graph_hit": true,
+      "method": "template:source_record_lookup",
+      "measurement_ids": [
+        "source:599d22e260e820f50d16becc131dd30a6c78db69b16e48cf638d362a38cf04d2",
+        "source:672514627c9e75d9964e733050d595b14b955202b917038a39f7476bd82715ef"
+      ],
+      "rows": 2,
+      "unique_measurements": 2,
+      "all_returned_rows_bound": true,
+      "source_semantics_certified": false
+    }
+  ],
+  "monetary_cost": null
+}

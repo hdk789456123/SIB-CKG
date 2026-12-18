@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: not supported by the retrieved corpus\n\n**Cathode family:** Prussian blue analogues (PBAs / hexacyanoferrates, NaₓM[Fe(CN)₆]·nH₂O).\n**Queried material:** Na₂PtFe(CN)₆·2H₂O (Pt‑site PBA).\n\n**Finding:** No retrieved passage or table reports Na₂PtFe(CN)₆·2H₂O, and therefore no specific capacity at 0.1 C in the 1.5–4.5 V window can be grounded. The PBA performance table in the corpus lists Ni-, Zn-, Cu-, Fe-, Mn- and Co-based hexacyanoferrates only — no Pt-containing analogue appears [[paper:P087]] (p. 7, PBA performance summary table). A numerical value for this compound would be fabricated.\n\n### What the corpus does support (nearest neighbours, not the queried compound)\n\n| Material (family: PBA) | Voltage / potential | Capacity & rate | Evidence |\n|---|---|---|---|\n| Na₀.₈₄Ni[Fe(CN)₆]₀.₇₁·6H₂O | 3.1 V vs Na⁺/Na | 66 mA h g⁻¹ at 20 mA g⁻¹ | [[paper:P087]] p. 7 table |\n| Na₂Zn₃[Fe(CN)₆]₂·xH₂O | 3.3 V | 56.4 mA h g⁻¹ at 10 mA g⁻¹ | [[paper:P087]] p. 7 table |\n| Na₁.₉₆Mn[Mn(CN)₆]₀.₉₉·2H₂O | 2.8 / 3.6 V | 209 mA h g⁻¹ at 40 mA g⁻¹ | [[paper:P087]] p. 7 table |\n| Monoclinic Na₂FeFe(CN)₆·2H₂O (M‑NaFeHCF) | 2.0–3.9 V | 84 mA h g⁻¹ at C/4.5 (~1.1 Na per formula unit) | [[paper:P2203]] p. 5, Fig. 2b–c |\n\nNote that the Na₂M[Fe(CN)₆]·2H₂O stoichiometry in the query matches the Na₂FeFe(CN)₆·2H₂O end-member, but that entry is Fe-, not Pt-based, and was cycled in 2.0–3.9 V at C/4.5 — not 0.1 C in 1.5–4.5 V [[paper:P2203]].\n\n### Why the 1.5–4.5 V / 0.1 C condition is a mismatch signal\nIn this corpus, \"1.5–4.5 V at 0.1 C\" is a **layered-oxide** test protocol (e.g., O3‑NaFe₀.₅Mn₀.₅O₂, 160.4 mA h g⁻¹ at 0.1 C) [[paper:P1014]] (p. 27 comparison table); PBA entries are instead reported at fixed currents (mA g⁻¹) or C-rates within ~2–4 V windows [[paper:P087]]. The query appears to combine a non-existent Pt-PBA formula with a layered-oxide test condition.\n\n### Evidence trace\n- Searched PBA composition/performance tables: [[paper:P087]] p. 7 (three retrieved table fragments) — no Pt entry.\n- Na₂FeFe(CN)₆·2H₂O rate data: [[paper:P2203]] p. 5 text (Fig. 2b,c).\n- 1.5–4.5 V @ 0.1 C protocol context: [[paper:P1014]] p. 27 table (layered oxides, background only).\n\n**Recommended next step:** verify the intended formula (likely Na₂FeFe(CN)₆·2H₂O or Na₂Mn[Fe(CN)₆]·2H₂O) or supply the source reporting a Pt-substituted PBA; the current corpus cannot answer as posed.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

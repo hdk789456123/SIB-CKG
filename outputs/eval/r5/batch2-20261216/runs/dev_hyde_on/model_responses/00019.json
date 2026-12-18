@@ -1,0 +1,37 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\"score\":0,\"reason\":\"证据已给出该条件下的容量值，回答却拒绝作答\",\"evidence_ids\":[1],\"failure_type\":\"answer_correctable\"}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 34,
+      "prompt_tokens": 3811,
+      "total_tokens": 3845,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 34
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 1536,
+        "image_tokens": 0,
+        "text_tokens": 3811
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "deepseek-v4.1-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-30d23c1a-894e-931a-b0aa-96cf40b35633"
+  }
+}

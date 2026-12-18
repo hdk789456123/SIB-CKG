@@ -284,3 +284,26 @@ def test_zero_rows_do_not_claim_verified_graph_hit(graph_row, status):
     assert tool.calls[0]['status'] == status
     assert tool.calls[0]['graph_hit'] is False
     assert tool.calls[0]['rows'] == 0
+
+
+def test_multiple_supports_bind_the_exact_measurement_evidence_pair(graph_row):
+    files, row, _ = graph_row
+    nodes = [json.loads(line) for line in files['nodes'].read_text().splitlines()]
+    edges = [json.loads(line) for line in files['edges'].read_text().splitlines()]
+    old = next(n for n in nodes if n['_label'] == 'Evidence')
+    extra = {**old, 'id': 'Evidence:second', '_key': 'second', 'chunk_id': 'c2',
+             'quotes': ['A second independent source quote.']}
+    nodes.append(extra)
+    measurement = next(n for n in nodes if n['_label'] == 'Measurement')
+    edges.extend([
+        {'source': measurement['id'], 'relation': 'SUPPORTED_BY', 'target': extra['id'],
+         'quote': extra['quotes'][0]},
+        {'source': extra['id'], 'relation': 'FROM', 'target': 'Publication:P101'},
+    ])
+    files['nodes'].write_text(''.join(json.dumps(n) + '\n' for n in nodes))
+    files['edges'].write_text(''.join(json.dumps(e) + '\n' for e in edges))
+    attestor = BoundGraphRowAttestor(files['nodes'], files['edges'])
+    second = {**row, 'evidence_id': 'second', 'chunk_id': 'c2', 'evidence': extra['quotes'][0]}
+    assert attestor.verify([row, second])['unique_measurements'] == 1
+    with pytest.raises(GraphQueryBindingError, match='differs'):
+        attestor.verify([{**second, 'evidence': row['evidence']}])

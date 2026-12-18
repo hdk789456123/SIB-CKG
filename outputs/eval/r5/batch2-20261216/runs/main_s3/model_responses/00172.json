@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: the difference cannot be computed from the retrieved evidence\n\n**Material / family.** NFPP‑E is the iron‑based NASICON‑type mixed phosphate–pyrophosphate cathode (Na₄Fe₃(PO₄)₂P₂O₇ family) reported in \"NASICON‑type air‑stable and all‑climate cathode for sodium‑ion batteries with low cost and high‑power density\" [[paper:P073]].\n\n**What the retrieved passage actually reports.** The only NFPP‑E capacity values in the retrieved text are from the *all‑climate* (low‑temperature) test at **−20 °C**, not the 1.9–4.1 V rate series:\n\n| Condition (as retrieved) | Reported specific capacity |\n|---|---|\n| −20 °C, 0.1 C | 95.0 mAh g⁻¹ [[paper:P073]] (p. 6) |\n| −20 °C, 0.2 C | 84.7 mAh g⁻¹ [[paper:P073]] (p. 6) |\n| 50 °C vs. room temperature | \"almost no difference\" (no numeric values given) [[paper:P073]] (p. 6) |\n\n**Missing inputs.** Neither of the two requested data points — NFPP‑E at **0.05 C, 1.9–4.1 V** and at **20 C, 1.9–4.1 V** — appears in the retrieved excerpt (the passage covers temperature‑dependent cycling and references Supplementary Fig. 16 for the charge/discharge curves). No figure panel or table containing the 1.9–4.1 V rate‑capability series for NFPP‑E was returned.\n\n**Therefore:** |C(0.05 C) − C(20 C)| is **not determinable** from the current evidence. Substituting the −20 °C 0.1 C/0.2 C values, or values from other NFPP papers (e.g., 72.7 mAh g⁻¹ at 0.2 C [[paper:P1903]]; 57.9 mAh g⁻¹ at 20 C for a different electrode/voltage window [[paper:P0621]]), would be invalid — different samples, voltage windows (1.7–4.3 V, 2.0–4.0 V), and temperatures.\n\n**To close the gap:** retrieve the room‑temperature rate‑capability figure/table of [[paper:P073]] measured in the 1.9–4.1 V window (the panel plotting 0.05 C → 20 C for NFPP‑E). Once both numbers are read from that panel, the answer is simply the absolute value of their difference, reported in mAh g⁻¹.\n\n**Scope note.** This is a descriptive comparison of two reported measurements at different C‑rates; the difference is an arithmetic contrast, not evidence that rate change *causes* a particular capacity loss.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

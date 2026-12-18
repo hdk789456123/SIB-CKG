@@ -1,0 +1,258 @@
+{
+  "question_sha256": "588826e8dbfe6853b3ccdc28bb40d2a6dd9d7f9eef16983db508db17dc4be4e4",
+  "status": "completed",
+  "raw_answer_not_yet_scored": "## Answer: not supported by the retrieved corpus\n\n**No value can be reported.** None of the eight retrieved passages contains Na₀.₆₇IrO₂ (or any Ir‑bearing layered oxide), so the specific capacity at 0.1 C in the 1.5–4.5 V window is **not verifiable from the current evidence**. Reporting a number here would be unsupported.\n\n### What was checked (evidence trace)\n\n| Evidence | Location | Content checked | Ir phase present? |\n|---|---|---|---|\n| [[paper:P1729]] | p. 4, comparison table | Practical capacity / rate table for Na₀.₆₇[Li₀.₁(Mn,Ni,Co)₀.₉]O₂, Na₂/₃Ni₁/₃Mn₂/₃O₂, Na₀.₇₈Ni₀.₂₃Mn₀.₆₉O₂, NaₓCo₀.₁Mn₀.₉O₂, Na₀.₆Li₀.₂Mn₀.₈O₂ | No |\n| [[paper:P1014]] | p. 27, cathode summary table | P2/O3 Mn‑based entries incl. 1.5–4.5 V rows (e.g. O3‑NaFe₀.₅Mn₀.₅O₂, 160.4 mAh g⁻¹ at 0.1 C) | No |\n| [[paper:P1258]] | p. 20, performance table | Li/Mg‑substituted and coated P2 phases, voltage windows 1.5–4.6 V | No |\n| [[paper:P1395]] | p. 5, Table 1 | P2 Ni–Fe–Mn cathodes, incl. 1.5–4.5 V entry (NaNi₁/₃Fe₁/₃Mn₁/₃O₂, 123 mAh g⁻¹ at 100 mA g⁻¹) | No |\n| [[paper:P0477]], [[paper:P1450]], [[paper:P0753]], [[paper:P2312]] | pp. 10, 7, 11, 2 | CEI, high‑Na P2 design, entropy‑mediated oxides, phosphate cathodes | No |\n\n### Scope note\n- **Cathode family in question:** Na‑deficient layered transition‑metal oxide (NaₓTMO₂, P2‑type at x ≈ 0.67); Na₀.₆₇IrO₂ would be a 4d/5d noble‑metal variant used mainly as a model system for anionic (oxygen) redox, not a practical SIB cathode.\n- **Requested metrics:** first/specific discharge capacity (mAh g⁻¹), rate = 0.1 C, window = 1.5–4.5 V vs Na⁺/Na — all three fields are absent for this formula in the retrieved tables.\n\n### Suggested next step\nRe‑query the corpus with the exact formula string (`Na0.67IrO2`, `Na₂/₃IrO₂`, `iridate`, `Ir-based layered`) and target primary studies on oxygen redox in Na–Ir–O phases; the current retrieval returned only Mn/Ni/Fe‑based P2/O3 comparison tables, which cannot substitute for the Ir data point.",
+  "answer_sha256": "965d9347506946e649b45f2b41268b889ad6e17809c94420d7ee8da3316519d6",
+  "cited_papers": [
+    "P0477",
+    "P0753",
+    "P1014",
+    "P1258",
+    "P1395",
+    "P1450",
+    "P1729",
+    "P2312"
+  ],
+  "available_papers": [
+    "P0477",
+    "P0753",
+    "P1014",
+    "P1258",
+    "P1395",
+    "P1450",
+    "P1729",
+    "P2312"
+  ],
+  "cited_graph_aggregates": [],
+  "available_graph_aggregates": [],
+  "workflow_traces": [
+    {
+      "name": "planner",
+      "detail": "task_type=fact_qa, focus=Na0.67IrO2 electrochemical performance,specific capacity values,rate capability tables,voltage range specifications",
+      "status": "completed"
+    },
+    {
+      "name": "retrieve",
+      "detail": "mode=default, documents=8",
+      "status": "completed"
+    },
+    {
+      "name": "evidence_gate",
+      "detail": "mode=local_grounded, local=sufficient, external=skipped, run_mcp=False",
+      "status": "completed"
+    },
+    {
+      "name": "mcp",
+      "detail": "skipped=policy, focus=Na0.67IrO2 electrochemical performance,specific capacity values,rate capability tables,voltage range specifications, evidence_policy_run=False",
+      "status": "completed"
+    },
+    {
+      "name": "answer",
+      "detail": "result_keys=answer,evidence_policy",
+      "status": "completed"
+    },
+    {
+      "name": "verify",
+      "detail": "phase=initial, judge_mode=keyword, confidence=0.1339",
+      "status": "completed"
+    }
+  ],
+  "elapsed_seconds": 25.264054625062272,
+  "degradations": [],
+  "retrievals": [
+    {
+      "query_sha256": "588826e8dbfe6853b3ccdc28bb40d2a6dd9d7f9eef16983db508db17dc4be4e4",
+      "documents": [
+        {
+          "chunk_id": "retrieval:44ba032416c85d75761c94275999932f522ab9d201b675186864e1d29c7d6203",
+          "paper_id": "P1729",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.8555
+        },
+        {
+          "chunk_id": "retrieval:e46e6275fdbe0b2f4d2d4bc31d701433e39a6d3047e2c2df26b13f777ec77291",
+          "paper_id": "P1014",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.768
+        },
+        {
+          "chunk_id": "retrieval:28b2723cb61bd60480ac473b30bc036f539ca26b5dda6e31413d590439113581",
+          "paper_id": "P0477",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.6426
+        },
+        {
+          "chunk_id": "retrieval:62624deafddd13effd2c5bb7636cab2c17f245e4c123d47ee2262e0771f78fbe",
+          "paper_id": "P1258",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.5836
+        },
+        {
+          "chunk_id": "retrieval:cbb07e80575cb958a79c8fd20c736eda9dc308223130519367135483c3a7504c",
+          "paper_id": "P1450",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.3569
+        },
+        {
+          "chunk_id": "retrieval:56091860555901247d56fbecb5e0f7e98007d4f409877979a7c165a4059f4ea1",
+          "paper_id": "P1395",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.2758
+        },
+        {
+          "chunk_id": "retrieval:4dc3959edf58f56c737f1550cfd001107a9cf50ba201ec1e521286598a7a5e00",
+          "paper_id": "P0753",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.0168
+        },
+        {
+          "chunk_id": "retrieval:8b5fffb2e534f9883706ddc712d85efe036509713fff28da55b0e7a3df7fb011",
+          "paper_id": "P2312",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.0136
+        }
+      ],
+      "graph_evidence": []
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "baf3afa0542b17a99146d2dafa67acf36f1121e7bb292c90bc48b43f41966df8",
+      "allowed_papers": [
+        "P0477",
+        "P0753",
+        "P1014",
+        "P1258",
+        "P1395",
+        "P1450",
+        "P1729",
+        "P2312"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P1729]]",
+          "source_name": "Suppressing oxygen redox in layered oxide cathode of sodium-ion batteries with ribbon superstructure and solid-solution behavior",
+          "content_sha256": "c58a1450076cab24f819f96d111e901ad38ac9fafb818982987df625c9fdb2af"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P1014]]",
+          "source_name": "Insights into degradation mechanisms and engineering strategies of layered manganese-based oxide cathodes for sodium-ion battery",
+          "content_sha256": "6069dea45f950e65e0d15da67a7f5b4f1a92d9ce8c3573eb3371c70e7bca4105"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P0477]]",
+          "source_name": "Critical review on cathode electrolyte interphase towards stabilization for sodium-ion batteries",
+          "content_sha256": "ce56ba402b046fed08b97f9e0f937681db2e46e5a88df983a93e2690a06d6195"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P1258]]",
+          "source_name": "Multiscale structural engineering of layered oxide cathode materials for sodium-ion batteries: From atomic modulation to electrode architecture",
+          "content_sha256": "d47ca9452025be2e20f7cad806b0b62fa650ae69e43c2dc2237ad67288e87cb0"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P1450]]",
+          "source_name": "Rational Design of High-Na P2-Type Cathodes for Sodium-Ion Batteries: Unveiling Phase Formation Principles and Composition–Structure–Performance Correlations",
+          "content_sha256": "83349d872289a3486091302aebacfdabf57371015d0a41016dbb1a58e40d31c5"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P1395]]",
+          "source_name": "P2‐Type Na0.67Ni0.23Fe0.1Mn0.67O2 Cathode Material with Suppressed P2−O2 Phase Transition for Sodium‐Ion Batteries",
+          "content_sha256": "d1e47329adffec111affe62bcbf3df1c1305e1d2ed50dffb552a4bb96b42a4d8"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P0753]]",
+          "source_name": "Entropy-mediated layered oxide cathodes: Synergistic channel expansion and strain control for sodium-ion batteries at cryogenic conditions",
+          "content_sha256": "06f99e86e0542864847892c50abd0e14c71fb60bb0fc75e5cbcc461a08b9f8fe"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 8,
+          "publication_marker": "[[paper:P2312]]",
+          "source_name": "Progress in Sodium‐Ion Batteries: A Focus on Phosphate‐Based Cathodes and Their Interaction With Electrolytes",
+          "content_sha256": "3ccc72c667d01b7277cdb4602a8b3237f155d7974114b952dab717da69c98687"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797511819.094271,
+      "messages_sha256": "c2b918ca0206af23b27103006b86feefe47d94a9fc20eeffa07808cd088e9a42",
+      "input_tokens": 311,
+      "output_tokens": 175,
+      "total_tokens": 486,
+      "monetary_cost": null,
+      "output_text_chars": 478,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797511821.205052,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797511832.8974369,
+      "messages_sha256": "b4d8ed8e950d0234d2bf48a97a5ca89dba8dd02af67e796bd4676425a130d734",
+      "input_tokens": 5511,
+      "output_tokens": 1025,
+      "total_tokens": 6536,
+      "monetary_cost": null,
+      "output_text_chars": 1975,
+      "finish_reason": "stop",
+      "reasoning_tokens": 243,
+      "error_chain_types": [],
+      "finished_unix": 1797511844.339635,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 2,
+    "blocked_before_invoke": 0,
+    "returned": 2,
+    "failed_or_pending": 0,
+    "known_usage_n": 2,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 7022,
+    "total_tokens": 7022,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": 7022,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

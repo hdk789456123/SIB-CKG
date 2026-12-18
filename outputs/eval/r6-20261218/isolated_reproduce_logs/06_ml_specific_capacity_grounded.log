@@ -1,0 +1,32 @@
+{
+  "mean_baseline": {
+    "mae_mean": 32.15784597316207,
+    "mae_std": 0.7168689222115818,
+    "r2_mean": -0.001710696822845792,
+    "r2_std": 0.0014752819478330774,
+    "folds": 5
+  },
+  "ridge": {
+    "mae_mean": 30.324945902895127,
+    "mae_std": 3.965715447842836,
+    "r2_mean": -1.9301446290419808,
+    "r2_std": 3.824551258211869,
+    "folds": 5
+  },
+  "random_forest": {
+    "mae_mean": 22.16075552016446,
+    "mae_std": 0.6338636220455547,
+    "r2_mean": 0.4626050822672772,
+    "r2_std": 0.028832353117895,
+    "folds": 5
+  },
+  "gradient_boosting": {
+    "mae_mean": 22.010067337411655,
+    "mae_std": 0.6642932385933285,
+    "r2_mean": 0.48644550596160985,
+    "r2_std": 0.030190746124674955,
+    "folds": 5
+  }
+}
+held-out interval validation: {"rows": 15226, "papers": 1712, "coverage": 0.7613949822671746, "paper_balanced_coverage": 0.7517564194298487, "mean_width": 68.52591294031517, "median_width": 66.72730506742309, "paper_balanced_mean_width": 70.38533161278492, "raw_coverage": 0.7613949822671746, "raw_lower_above_upper_count": 0, "raw_lower_above_upper_fraction": 0.0, "raw_median_outside_bounds_fraction": 0.0010508340995665309, "bounds_adjusted_fraction": 0.0010508340995665309}
+explanation: method=shap.TreeExplainer, figures=4, four SHAP plots complete=True

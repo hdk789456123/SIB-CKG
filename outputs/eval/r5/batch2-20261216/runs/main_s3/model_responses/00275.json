@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer\n\n**Publication:** *Sodium Rich Vanadium Oxy‑Fluorophosphate – Na₃.₂Ni₀.₂V₁.₈(PO₄)₂F₂O – as Advanced Cathode for Sodium Ion Batteries* (Advanced Science; DOI: 10.1002/advs.202301091) [[paper:P064]]\n\n## Material and cathode family\n- **Formula:** Na₃.₂Ni₀.₂V₁.₈(PO₄)₂F₂O — a Na‑rich, Ni/F co‑substituted **vanadium oxy‑fluorophosphate (NASICON‑type polyanionic phosphate)** cathode, prepared by a sol–gel route (as tabulated in the review) [[paper:P2308]].\n- **Redox centers:** V (with Ni, F substitution); multi‑electron V‑based polyanion chemistry.\n\n## Key electrochemical properties matching the query\n| Property | Value | Conditions |\n|---|---|---|\n| Initial (1st‑cycle) reversible specific capacity | **117 mAh/g** | 1C, 2.5–4.5 V, room temperature (~25 °C) |\n| Long‑term capacity | 107 mAh/g | after 900 cycles @ 1C (~85 % retention) |\n\n## Supporting evidence\n1. **Primary report (exact condition match):** \"Na3.2Ni0.2V1.8(PO4)2F2O delivers an initial reversible capacity of 117 mAh/g between 2.5 and 4.5 V under the 1C rate at room temperature\" — traceable graph evidence [1], source line 5005; `evidence_id=Evidence:P064:ecd9425200ee97b5`, `chunk_id=ecd9425200ee97b5`; recorded conditions `c_rate=1.0; voltage_low_V=2.5; voltage_high_V=4.5; cycle_number=1; temperature_C=25.0` [[paper:P064]].\n2. **Cycling corroboration:** \"a stable discharge capacity of 107 mAh/g after 900 cycles\" — graph evidence [4], source line 5012 [[paper:P064]].\n3. **Independent secondary confirmation:** review table entry (p. 48) lists Na₃.₂Ni₀.₂V₁.₈(PO₄)₂F₂O, sol–gel, Ni/F doping, window **2.5–4.5 V**, \"**117 mAh/g @ 1C**, 107 mAh/g after 900 cycles @ 1C; 85 % after 900 cycles @ 1C,\" citing its ref. [310] [[paper:P2308]].\n\n## Caveat on internal consistency\nThe same paper's rate‑capability sentence assigns 117 mAh/g to C/10 and C/5 and 113 mAh/g to 1C (\"117, 117, 116, 113, 110, and 105 mAh/g at … C/10, C/5, C/3, 1C, 2C, 5C\") [[paper:P064]] (graph evidence [2], [3], [5]). The **1C / 2.5–4.5 V / cycle 1 = 117 mAh/g** record specifically traces to the initial‑reversible‑capacity statement in evidence [1], not to the rate series.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

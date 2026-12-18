@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Bottom line\n\n**No value can be reported: Na₀.₇TlMnO₂ does not appear anywhere in the retrieved corpus.** None of the eight retrieved passages (spanning six publications) contains this formula, a thallium-containing layered oxide, or any capacity measured at 0.1 C in a 1.5–4.5 V window for such a material. The premise of the question is therefore unsupported by the available evidence, and any number would be fabricated.\n\nNote also that \"Tl\" (thallium) is not a reported substituent in any of the retrieved P2/O3 Mn-based cathode tables — the formula is likely a transcription error for a Li/Mg/Ti-substituted P2 phase.\n\n## What the corpus actually contains (nearest neighbours, not matches)\n\n| Cathode family | Material | Window | Capacity / rate | Source |\n|---|---|---|---|---|\n| P2, Li/Mg co-substituted Mn-based | Na₀.₇Mg₀.₁₅Li₀.₁Mn₀.₇₅O₂ | 1.5–4.6 V | 266 mAh g⁻¹ at 10 mA g⁻¹; 80.9% after 50 cycles at 100 mA g⁻¹ | [[paper:P1258]] p. 20, summary table |\n| P2, surface-modified Mn-based | P2-Na₂/₃MnO₂@SA | 1.5–4.0 V | 154.2 mAh g⁻¹ at 100 mA g⁻¹; 75% over 500 cycles at 1 A g⁻¹ | [[paper:P1258]] p. 20, summary table |\n| P2, Ni–Fe–Mn | NaNi₀.₃₃Fe₀.₃₃Mn₀.₃₃O₂ | **1.5–4.5 V** | 123 mAh g⁻¹ at 100 mA g⁻¹; 43% after 150 cycles | [[paper:P1395]] p. 5, Table 1 |\n| P2, high-Na Li/Fe/Ni/Mn | N0.8LFNMO | 2.5–4.3 V | 101.2 mAh g⁻¹ on return to 0.1 C; 69.6 mAh g⁻¹ at 10 C (68.2% of 0.1 C) | [[paper:P1450]] p. 6, Fig. 4e |\n| P2, ribbon-superstructure Li–Mn | Na₀.₆₇[Li₀.₁(Mn₀.₇Ni₀.₂Co₀.₁)₀.₉]O₂ | 2.1–4.3 V | 115.2 mAh g⁻¹ at 10 mA g⁻¹ | [[paper:P1729]] p. 4, comparison table |\n\nThe only entry using the exact 1.5–4.5 V window is NaNi₀.₃₃Fe₀.₃₃Mn₀.₃₃O₂ (123 mAh g⁻¹), but it is a different composition and is cycled at 100 mA g⁻¹, not 0.1 C [[paper:P1395]]. The closest Na₀.₇-stoichiometry Mn-based phase, Na₀.₇Mg₀.₁₅Li₀.₁Mn₀.₇₅O₂, is tested to 4.6 V, not 4.5 V [[paper:P1258]]. Neither should be substituted for the queried material.\n\n## Evidence trace\n\n- Searched retrieved text and tables from [[paper:P1450]] (pp. 6–7), [[paper:P1729]] (p. 4 table), [[paper:P1012]] (p. 12 table), [[paper:P1258]] (p. 20 table), [[paper:P1782]] (p. 16 table), [[paper:P1395]] (p. 5 Table 1).\n- Match on formula \"Na0.7TlMnO2\": **0 hits**. Match on Tl-containing cathode compositions: **0 hits**. Match on the combined condition (0.1 C **and** 1.5–4.5 V): **0 hits**.\n\n## Suggested next step\n\nConfirm the intended formula (e.g., a Li/Ti/Mg-substituted P2 Na₀.₇MnO₂ variant) or supply the source publication, then re-query. If the target is a Tl-substituted phase, it lies outside the current parsed corpus and would require new literature ingestion before any capacity value can be asserted.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

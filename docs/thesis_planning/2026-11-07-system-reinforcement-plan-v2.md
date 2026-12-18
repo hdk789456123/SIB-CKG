@@ -1,7 +1,7 @@
 # 系统补强计划 v2：可验证抽取 × 可溯源知识图谱 × 工具增强智能体
-日期：2026-12-15
-当前批次：2（单记录图查询及同10题复测已记录；图验收未达标，2题降级；消融dev19；全量未运行）
-剩余待决项数：15（12项材料来源；OQ-R5-001/002图输入；1项R5放量授权；107项歧义冻结披露）
+日期：2026-12-18
+当前批次：6（第三步）（AI-R6-003 声明lxml依赖与干净环境复测；仅本地提交，不push/CI/tag）
+剩余待决项数：21（OQ-R6-003按实测结案；完成即停）
 
 ## 2026-12-15 R0首个整合工作版与19项裁决完成（AI-R0-007）
 
@@ -1325,3 +1325,50 @@ R0的51对70字段仍待人工；R1筛选抽检51条、R3三元组200条、R2b�
 独立索引已写入256944个绑定来源片段；Chroma稠密向量与紧凑稀疏数组、原文目录已按全部编码分片回放。固定4条真实查询完成本地检索/引用功能冒烟。这不是相关性评测、正式S4或QA准确率；人工审核/GPU训练仍未授权，生产默认配置未切换。
 
 索引：`outputs/indices/20261214-registry-bge-m3-v1/index`；功能证据：`outputs/indices/20261214-registry-bge-m3-v1/pipeline/smoke/smoke.json`；索引manifest SHA256：`a75cbeeff354842b81bef38e2f012621ed94b328d4f29ed850a1c397c66be4db`。0模型API，CPU嵌入推理，无训练。
+
+
+## 2026-12-16 R3图谱离线修复完成（v2.4-material-hygiene）
+
+**触发**：金标准保真审计（`audit_kg_gold_fidelity.py`）报告 `matched_full` 仅 39.6%，`wrong_material` 59 条。
+
+**根因分析**：
+
+1. `wrong_material` 59 条全部是审计脚本的假阳性——gold mention 含全电池后缀（`||HC`/`//HC full cell`）或审计扫描"同值另材料"时不要求 mention 相同，导致把正常的"未提取"误报为"挂错材料"。
+2. 接近一半的 `value_only`（条件不符）来自电压窗口缺失，已由 v2.3 电压回填解决。
+3. `missing`（44 条）与 `value_not_found`（58 条）是抽取 recall 问题，无法离线修复。
+
+**修复内容（零模型调用）**：
+
+| 修复 | 数量 | 说明 |
+|---|---|---|
+| 化学式解析器拒绝 → 升格 `formula` 节点 | 34 个节点 | `O3-/P2-` 前缀、`-δ` 末尾、LaTeX 下标等规范化后可解析 |
+| 化学式正规化后与已有节点重合 → 边重定向 | 19 个节点 | 重复边去重后 −40 条边 |
+| full-cell mention 加入材料别名 | 25 条 | `NNFM-CaTi||HC` → `NNFM-CaTi` 节点 `mentions` |
+
+**审计脚本同步修复**：
+
+- `_norm(gold_mention)` → `_mention_aliases()`：同时匹配 raw 写法与剥离全电池后缀后的写法
+- `missing` 细分为 `value_not_found`（材料可解析但值不在其上，属 recall）与 `wrong_material`（同 mention 字符串挂到不同节点，属真正归属错误）
+
+**修复后 v2.4 金标准保真审计（616 行）**：
+
+| 指标 | v2.0 | v2.3（电压回填） | v2.4（本次） |
+|---|---|---|---|
+| matched_full | 39.6% | 54.5% | 54.5% |
+| found（匹配+条件缺） | — | 84.4% | 84.4% |
+| material_found（材料可解析） | — | — | 93.8% |
+| wrong_material（真正归属错） | 59 条（审计误报） | 52 条（审计误报） | **0 条** |
+| value_not_found（recall 缺失） | — | — | 58 条 |
+| missing（图谱无该篇该属性） | 44 条 | 44 条 | 38 条 |
+
+matched_full 54.5% 未达 R3 验收线 ≥85%。剩余缺口全部是抽取 recall（58+38=96 条），无法靠图谱后处理提升，须等 R2 重抽取后重建图谱。
+
+**产物**：
+
+- `backend/infrastructure/graph/material_backfill.py`（新建，7 单测全通）
+- `scripts/backfill_formula_materials.py`（新建）
+- `data/kg/v2.4-material-hygiene/`（nodes 51091 / edges 106626 / decisions.jsonl / manifest.json）
+- `outputs/thesis/kg_gold_fidelity/v2.4-material-hygiene.json`
+- `outputs/thesis/numbers.csv` +7 行
+- Neo4j 主库 7687 已更新为 v2.4（formula 节点 2574 / paper_scoped 2700）
+- 全仓 3032 passed / 14 skipped / 0 failed；ruff 通过

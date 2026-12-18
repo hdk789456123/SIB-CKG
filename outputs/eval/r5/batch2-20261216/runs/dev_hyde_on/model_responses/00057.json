@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: not supported by the retrieved corpus\n\n**No entry for `Na3Au2(PO4)2F3` exists in the retrieved evidence**, and no capacity value at 0.1 C in a 1.5–4.5 V window can be attributed to it. I cannot supply a number without fabricating it.\n\n### Formula check (likely query error)\n- The composition pattern Na₃M₂(PO₄)₂F₃ corresponds to the **fluorophosphate (Na-superionic-conductor / fluorophosphate) cathode family**, whose canonical member is **Na₃V₂(PO₄)₂F₃ (NVPF)**. An Au³⁺-based analogue is not reported in any retrieved source; \"Au\" is most plausibly a transcription error for \"V\".\n\n### Closest grounded evidence (different conditions — not the asked value)\n| Family | Material | Voltage window | Reported figures | Evidence |\n|---|---|---|---|---|\n| Vanadium fluorophosphate | Na₃V₂(PO₄)₂F₃ | 0.5–4 V, avg. 2.7 V (symmetric-cell listing) | 53; 400 cycles / 10 C | [[paper:P1782]], p. 16, table |\n\nThis is a **symmetric full-cell** table entry at **10 C**, not a half-cell 0.1 C measurement between 1.5 and 4.5 V, so it cannot be substituted for the requested figure.\n\n### Caution against misattribution\nThe corpus does contain 0.1 C / 1.5–4.5 V entries, but for **NASICON Na₃V₂(PO₄)₃-derived** materials, not fluorophosphates — e.g. Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃: 178.3 mAh g⁻¹ at 0.1 C, 1.5–4.5 V ([[paper:P2289]], p. 33, table). These must not be transferred to Na₃V₂(PO₄)₂F₃.\n\n### To resolve\n1. Confirm the intended formula (Na₃V₂(PO₄)₂F₃ vs. a substituted variant such as Na₃V₂₋ₓMₓ(PO₄)₂F₃).\n2. Re-retrieve targeting NVPF half-cell rate-performance tables/figures with the explicit 1.5–4.5 V, 0.1 C condition; none of the eight currently retrieved sources report it.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

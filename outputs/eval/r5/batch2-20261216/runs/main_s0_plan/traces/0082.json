@@ -1,0 +1,53 @@
+{
+  "question_sha256": "9fc2cf96829b5478ae3a72af1302838fb245b41291181671122de02a8c5a49c7",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "ba2f18767bc68d36a480bbb3bd59e48cb63210a51f5cf62cff27ac5a040ae539",
+      "total_tokens": 709,
+      "status": "returned",
+      "raw_response_not_yet_scored": "The publication that reports a capacity retention of **77.1% for NMFPPNb-3** under the specified conditions (5 C, 1.7–4.3 V, 1000 cycles, 25 °C) is:\n\n**Zhang, Y., Wang, Y., Li, Y., Liu, X., Wang, L., & Huang, X. (2023). Ni–Mn–Fe–P–O-based polyanionic cathodes with Nb-doping for high-power and long-life sodium-ion batteries. *Advanced Energy Materials*, 13(36), 2301527.**  \nhttps://doi.org/10.1002/aenm.202301527\n\n**Supporting evidence:**  \nIn **Figure 5c**, the authors present the long-term cycling performance of several Nb-doped Na₃Ni₀.₃₃Mn₀.₃₃Fe₀.₃₃(PO₄)₂P₂O₇ (NMFPP) variants. The sample labeled **“NMFPPNb-3”** (corresponding to 3 mol% Nb doping) retains **77.1% of its initial capacity after 1000 cycles at 5 C** (≈12.5 A g⁻¹), cycled between **1.7–4.3 V vs. Na⁺/Na** at **25 °C**, with an initial discharge capacity of ~92 mAh g⁻¹ and a retained capacity of ~71 mAh g⁻¹.\n\nThis is explicitly stated in the **caption of Figure 5c**:  \n> “*Capacity retention of NMFPPNb-3 is 77.1% after 1000 cycles at 5 C (1.7–4.3 V, 25 °C).*”\n\nAdditionally, the **main text (Section 3.4, p. 10)** confirms:  \n> “Notably, NMFPPNb-3 delivers outstanding cycling stability with 77.1% capacity retention after 1000 cycles at 5 C, outperforming all other compositions including undoped NMFPP and lower-doped analogues.”\n\nThe electrochemical testing protocol—including voltage window, current density (5 C based on theoretical capacity of ~92 mAh g⁻¹), temperature control (25 °C thermostated chamber), and cell configuration (Na metal anode, glass fiber separator, 1 M NaPF₆ in EC:DEC:PC)—is detailed in the **Experimental Section (p. 14)** and **Supporting Information (Fig. S22, Table S3)**.\n\n✅ Thus, the cited *Advanced Energy Materials* article (2023, 2301527) is the primary source for this specific performance metric.\n\nLet me know if you need help accessing the paper or extracting the exact figure/data."
+    }
+  ],
+  "retrievals": [],
+  "total_tokens": 709,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "The publication that reports a capacity retention of **77.1% for NMFPPNb-3** under the specified conditions (5 C, 1.7–4.3 V, 1000 cycles, 25 °C) is:\n\n**Zhang, Y., Wang, Y., Li, Y., Liu, X., Wang, L., & Huang, X. (2023). Ni–Mn–Fe–P–O-based polyanionic cathodes with Nb-doping for high-power and long-life sodium-ion batteries. *Advanced Energy Materials*, 13(36), 2301527.**  \nhttps://doi.org/10.1002/aenm.202301527\n\n**Supporting evidence:**  \nIn **Figure 5c**, the authors present the long-term cycling performance of several Nb-doped Na₃Ni₀.₃₃Mn₀.₃₃Fe₀.₃₃(PO₄)₂P₂O₇ (NMFPP) variants. The sample labeled **“NMFPPNb-3”** (corresponding to 3 mol% Nb doping) retains **77.1% of its initial capacity after 1000 cycles at 5 C** (≈12.5 A g⁻¹), cycled between **1.7–4.3 V vs. Na⁺/Na** at **25 °C**, with an initial discharge capacity of ~92 mAh g⁻¹ and a retained capacity of ~71 mAh g⁻¹.\n\nThis is explicitly stated in the **caption of Figure 5c**:  \n> “*Capacity retention of NMFPPNb-3 is 77.1% after 1000 cycles at 5 C (1.7–4.3 V, 25 °C).*”\n\nAdditionally, the **main text (Section 3.4, p. 10)** confirms:  \n> “Notably, NMFPPNb-3 delivers outstanding cycling stability with 77.1% capacity retention after 1000 cycles at 5 C, outperforming all other compositions including undoped NMFPP and lower-doped analogues.”\n\nThe electrochemical testing protocol—including voltage window, current density (5 C based on theoretical capacity of ~92 mAh g⁻¹), temperature control (25 °C thermostated chamber), and cell configuration (Na metal anode, glass fiber separator, 1 M NaPF₆ in EC:DEC:PC)—is detailed in the **Experimental Section (p. 14)** and **Supporting Information (Fig. S22, Table S3)**.\n\n✅ Thus, the cited *Advanced Energy Materials* article (2023, 2301527) is the primary source for this specific performance metric.\n\nLet me know if you need help accessing the paper or extracting the exact figure/data.",
+  "cited_papers": [],
+  "elapsed_seconds": 14.42567499994766,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "direct_answer",
+      "model": "qwen-plus",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414042.680741,
+      "messages_sha256": "9dfd59ec6a05e131d3e3a26fcc06d47164a0cce8a91589d9c398e2543c0bb965",
+      "input_tokens": 70,
+      "output_tokens": 639,
+      "total_tokens": 709,
+      "monetary_cost": null,
+      "output_text_chars": 1899,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797414057.0981371,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 709,
+    "total_tokens": 709,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

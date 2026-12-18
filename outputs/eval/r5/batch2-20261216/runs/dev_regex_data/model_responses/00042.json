@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: no such value is present in the corpus\n\n**The parsed corpus contains no record of Na₃Th₂(PO₄)₃**, and therefore no specific capacity at 0.1 C in a 1.5–4.5 V window can be reported for it. All seven retrieved passages are NASICON/polyanionic summary tables covering V-, Mn-, Ti-, Cr-, Fe-, Zr-, Mg-, Ni-, Y- and high-entropy-substituted systems; none lists a thorium-bearing phase [[paper:P068]] [[paper:P2305]] [[paper:P2289]] [[paper:P1782]] [[paper:P072]].\n\n### Two caveats on the premise\n- **Charge balance:** the Na₃M₂(PO₄)₃ NASICON stoichiometry requires M³⁺ (V³⁺, Fe³⁺, Cr³⁺, Mn³⁺…). Th is essentially exclusively Th⁴⁺, so \"Na₃Th₂(PO₄)₃\" would be charge-imbalanced (11+ vs. 9−). The chemically valid Th-NASICON end-member is **NaTh₂(PO₄)₃** — a possible intended formula, but it too is absent from the retrieved evidence.\n- **Application fit:** Th⁴⁺ is redox-inactive in this voltage range and radioactive, so it appears in the literature as a waste-form/host matrix rather than as an intercalation cathode; no cycling data at 0.1 C would be expected.\n\n### Closest grounded analogues (same family, same test conditions)\nFor reference only — these are **not** the queried compound:\n\n| Family | Material | Window (V) | Capacity @ rate | Evidence |\n|---|---|---|---|---|\n| Mn-based NASICON | Na₃MnTi(PO₄)₃ (Mn⁴⁺/³⁺/²⁺, Ti⁴⁺/³⁺) | 1.5–4.3 | 170 mAh g⁻¹ @ 0.1 C | Table, p. 5 [[paper:P068]] |\n| Mn-based NASICON | Na₃Mn₀.₉₅V₀.₀₅Ti(PO₄)₃ | 1.5–4.3 | 133.6 mAh g⁻¹ @ 0.1 C | Table, p. 5 [[paper:P068]] |\n| High-entropy NASICON | Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃ | **1.5–4.5** | **178.3 mAh g⁻¹ @ 0.1 C** | Table, p. 33 [[paper:P2289]] |\n| Mn-based NASICON | Na₃MnZr(PO₄)₃ | 2.5–4.3 | 105 mAh g⁻¹ @ 0.1 C | Table, p. 5 [[paper:P068]] |\n\nThe Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃ entry is the only retrieved row matching the exact 1.5–4.5 V / 0.1 C condition set [[paper:P2289]].\n\n### Evidence trace\nDense-retrieved table fragments: Mn-polyanionic review p. 5; Na₃V₂(PO₄)₃ optimization review p. 33 (two rows); Na₃V₂(PO₄)₃ advances review p. 13; symmetric-cell review p. 16; thermal-stability paper p. 9 (figure labels only). No external evidence was supplied. Keyword coverage for \"Th\"/\"thorium\" is nil across these passages.\n\n**Recommendation:** confirm the intended formula (likely NaTh₂(PO₄)₃, or a mis-transcribed Na₃M₂(PO₄)₃ such as Na₃MnTi(PO₄)₃ / Na₃Cr₂(PO₄)₃) before a capacity value is entered into SIB-CKG; do not populate the field from the analogues above.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

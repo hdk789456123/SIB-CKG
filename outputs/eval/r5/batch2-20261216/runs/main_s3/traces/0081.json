@@ -1,0 +1,269 @@
+{
+  "question_sha256": "3c7fdf2830a173a42bb520b4588b88702e352db4623ffaafb872ae900c8bd2da",
+  "status": "completed",
+  "raw_answer_not_yet_scored": "## Answer\n\n**Publication:** *A distinctive strategy of Sb doped quaternary oxide cathodes materials toward energy storage of electric equipment for sodium-ion batteries* [[paper:P0171]] — the value appears on **page 6**, referring to **Fig. S6(c)** (Supporting Information).\n\n## Material / cathode family\n- **Family:** layered Na‑ion transition‑metal oxide cathode — Sb‑doped **quaternary Na–Ni–Mn–Ti oxide (\"NMT\")**, doping series **NMTSb_x**.\n- **Material in question:** **NMTSb₀.₀₁** (lowest Sb doping level in the series).\n\n## Key electrochemical metric\n| Material | Rate | Cycles | Capacity retention | Evidence location |\n|---|---|---|---|---|\n| **NMTSb₀.₀₁** | **8C** (1C = 240 mA g⁻¹) | **200** | **33.3 %** | Fig. S6(c), p. 6 [[paper:P0171]] |\n| NMTSb₀.₀₂ | 8C | 200 | 45.5 % | Fig. S6(d), p. 6 [[paper:P0171]] |\n| NMTSb₀.₀₃ | 8C | 200 | 66.7 % (best) | Fig. S5, p. 6 [[paper:P0171]] |\n| NMTSb₀.₀₇ | 8C | 200 | 28.7 % | Fig. S5, p. 6 [[paper:P0171]] |\n\n## Supporting evidence (quoted)\n- Evidence [3], p. 6: \"…the charge‑discharge curves of the first five cycles for **NMTSb₀.₀₁** and NMTSb₀.₀₂ cathode materials at 1 C are showed in Fig. S6(a) and (b). The corresponding **capacity retention of the 200 cycles are shown in Fig. S6(c) and (d)**…\" [[paper:P0171]]\n- Evidence [1], p. 6 (continuation): \"It could maintain **33.3%**, 45.5% **at 8C (1 C = 240 mA g⁻¹)** severally, which are both inferior to NMTSb cathode.\" [[paper:P0171]]\n- Context, Evidence [3]: \"The best capacity retention is seen in the NMTSb₀.₀₃ electrode, which has 66.7% retention rate, while there is only 28.7% for the NMTSb₀.₀₇…\" (8C, 200 cycles, Fig. S5) [[paper:P0171]]\n\nThe 33.3 % / 45.5 % pair maps in order to NMTSb₀.₀₁ / NMTSb₀.₀₂, matching Fig. S6(c)/(d) respectively.\n\n## Disambiguation note\nA different retrieved paper also reports \"33.3 %\", but for **NNMO (P2‑Na₀.₆₇Ni₀.₃₃Mn₀.₆₇O₂) at 1C after 200 cycles**, not NMTSb₀.₀₁ at 8C — so it is not the source of this metric [[paper:P0582]].\n\n**Caveat:** the numeric value is taken from the article text on p. 6; the underlying curve is in Supporting Information Fig. S6(c), which was not itself retrieved as an image, so no figure-level reading was verified.",
+  "answer_sha256": "c91699592523685c497ad354b5f05c0d164a1015ddebed9a1a3904d1902e2ee0",
+  "cited_papers": [
+    "P0171",
+    "P0582"
+  ],
+  "available_papers": [
+    "P0171",
+    "P0391",
+    "P0582",
+    "P097",
+    "P1157",
+    "P2074",
+    "P2234"
+  ],
+  "cited_graph_aggregates": [],
+  "available_graph_aggregates": [],
+  "workflow_traces": [
+    {
+      "name": "planner",
+      "detail": "task_type=fact_qa, focus=NMTSb0.01 capacity retention data,8C rate performance after 200 cycles,Source traceability and citation details",
+      "status": "completed"
+    },
+    {
+      "name": "retrieve",
+      "detail": "mode=default, documents=8",
+      "status": "completed"
+    },
+    {
+      "name": "evidence_gate",
+      "detail": "mode=local_grounded, local=sufficient, external=skipped, run_mcp=False",
+      "status": "completed"
+    },
+    {
+      "name": "mcp",
+      "detail": "skipped=policy, focus=NMTSb0.01 capacity retention data,8C rate performance after 200 cycles,Source traceability and citation details, evidence_policy_run=False",
+      "status": "completed"
+    },
+    {
+      "name": "answer",
+      "detail": "result_keys=answer,evidence_policy",
+      "status": "completed"
+    },
+    {
+      "name": "verify",
+      "detail": "phase=initial, judge_mode=llm_judge, confidence=1.0",
+      "status": "completed"
+    }
+  ],
+  "elapsed_seconds": 37.53220549994148,
+  "degradations": [],
+  "retrievals": [
+    {
+      "query_sha256": "3c7fdf2830a173a42bb520b4588b88702e352db4623ffaafb872ae900c8bd2da",
+      "documents": [
+        {
+          "chunk_id": "retrieval:13b94e4c3d0ae1450133e9dbd3432dfe6d6ab8e4d84695d4c76f6e76484c28f8",
+          "paper_id": "P0171",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.9093
+        },
+        {
+          "chunk_id": "retrieval:fe5c2ed213d6ebc324d029274d7ba62957c5a1eb712ce4530b5c7f615d2997ed",
+          "paper_id": "P0391",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.5053
+        },
+        {
+          "chunk_id": "retrieval:3804b1df825b2306fe145cc4f5ad49bf5251c5a4e6712a8d960b5139ac286ce4",
+          "paper_id": "P0171",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.4618
+        },
+        {
+          "chunk_id": "figure-description-c8e684c5506ea1b970b69d99",
+          "paper_id": "P1157",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0623
+        },
+        {
+          "chunk_id": "retrieval:a48772fabf6ab4c8c193e96432f2c17a2693fd00c0f655006e3151ef65171161",
+          "paper_id": "P0582",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.0356
+        },
+        {
+          "chunk_id": "figure-description-3fc543377634e302c88ac512",
+          "paper_id": "P2074",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0183
+        },
+        {
+          "chunk_id": "figure-description-8ba914a291d620bc4952de2e",
+          "paper_id": "P097",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0155
+        },
+        {
+          "chunk_id": "figure-description-6523f3e8d38def6046fc08c5",
+          "paper_id": "P2234",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0049
+        }
+      ],
+      "graph_evidence": []
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "bd4af24bbd821e6e5e8af77c213921aa9f08efab25d4369002a22e08816ebb97",
+      "allowed_papers": [
+        "P0171",
+        "P0391",
+        "P0582",
+        "P097",
+        "P1157",
+        "P2074",
+        "P2234"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P0171]]",
+          "source_name": "A distinctive strategy of Sb doped quaternary oxide cathodes materials toward energy storage of electric equipment for sodium-ion batteries",
+          "content_sha256": "3d55161e6174abf396e8ac7c69e654ad30314acb5d3f91971cbb6b5bc2d5f591"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P0391]]",
+          "source_name": "Co-operative Interaction of Multiple Ions for P2-Type Sodium-Ion Battery Cathodes at High-Voltage Cyclability",
+          "content_sha256": "5b08225ffcf89b3a71824b18a6ed9bdc9b7ddfbbb4624edb4c3a287cedd55362"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P0171]]",
+          "source_name": "A distinctive strategy of Sb doped quaternary oxide cathodes materials toward energy storage of electric equipment for sodium-ion batteries",
+          "content_sha256": "595d6095245e56abc42c1aca99512beb676c4d1ced8ba9daf8b0d59dc28a4773"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P1157]]",
+          "source_name": "Mg doping enhances the structural stability and Na⁺ transport kinetics of P2-type transition-metal oxide cathode materials",
+          "content_sha256": "f02e4cc34ead09f9d3d40c62864ee8eb3850c3988a04bea2a291196170d3fd0c"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P0582]]",
+          "source_name": "Dual‐Pillar Effect in P2‐Type Na0.67Ni0.33Mn0.67O2 Through Na Site Substitution Achieve Superior Electrochemical and Air/Water Dual‐Stability as Cathode for Sodium‐Ion Batteries",
+          "content_sha256": "3e9824a496166d1da50bae84f9d74a549b224107118b68e49de1dfb7e3c87f27"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P2074]]",
+          "source_name": "Enhanced cycling stability and rate capability of Na0.75Ni0.33Mn0.67O2 cathode material by Zn/F co-doping for sodium-ion batteries",
+          "content_sha256": "7f68afad1aa4bac5903c7a6b9286608637f29eee3d62eeab73bc6bef9633d9b6"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P097]]",
+          "source_name": "In operando Synchrotron XRD/XAS Investigation of Sodium Insertion into the Prussian Blue Analogue Cathode Material Na1.32Mn[Fe(CN)6]0.83Â·z H2O",
+          "content_sha256": "5a34ace553d503f5d31ca36c59863e33c86e6f86e38fece623af5004e82a7958"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 8,
+          "publication_marker": "[[paper:P2234]]",
+          "source_name": "High voltage and superior cyclability of indium hexacyanoferrate cathodes for aqueous Na-ion batteries enabled by superconcentrated NaClO4 electrolytes",
+          "content_sha256": "bc3e1e5f95f05156eab92a0e95fe41a791f031447cda698ac7e5d2453a6c3fc9"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797429880.0516732,
+      "messages_sha256": "985a8fe7ea4061ca3621610ee581a3b7156ffcf44ac795fc8648d679db63db37",
+      "input_tokens": 315,
+      "output_tokens": 175,
+      "total_tokens": 490,
+      "monetary_cost": null,
+      "output_text_chars": 495,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797429881.7922392,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797429904.6290839,
+      "messages_sha256": "fdc11b4390acbd2ccae0d61dd5f05966789693dcfbba6f8ee09abe7f1e843972",
+      "input_tokens": 8479,
+      "output_tokens": 1216,
+      "total_tokens": 9695,
+      "monetary_cost": null,
+      "output_text_chars": 2194,
+      "finish_reason": "stop",
+      "reasoning_tokens": 372,
+      "error_chain_types": [],
+      "finished_unix": 1797429917.2314088,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797429917.248051,
+      "messages_sha256": "630250213c7ddcd00e66ff89d290c42a888ef4576d8691199dfd6f82d5934b57",
+      "input_tokens": 3940,
+      "output_tokens": 38,
+      "total_tokens": 3978,
+      "monetary_cost": null,
+      "output_text_chars": 88,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797429918.219262,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 3,
+    "blocked_before_invoke": 0,
+    "returned": 3,
+    "failed_or_pending": 0,
+    "known_usage_n": 3,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 14163,
+    "total_tokens": 14163,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": 14163,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

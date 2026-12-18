@@ -1,0 +1,116 @@
+{
+  "question_sha256": "ee849a5913dbee0cc2d00fe715be89dd3b538240f5bdcf2fd62a5b6da9068ba7",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "96aa31a981078b3295f5615455290255212b86285d5aa01dbed2da185134c24b",
+      "total_tokens": 1683,
+      "status": "returned",
+      "raw_response_not_yet_scored": "I cannot answer this question from the retrieved excerpts. None of the provided sources mention Na₀.₇AuO₂ or report any capacity value for it.\n\nThe excerpts cover other cathode systems and, in most cases, only figure captions or conditions rather than capacity values:\n- NMCMO-x cycling between 1.5 and 4.5 V at 0.1C, with no capacity figure given [E1]\n- P2-type Na materials tested between 1.5–4.1 V and 1.5–4.3 V [E2]\n- A P2 material with 202 mAh g⁻¹ initial discharge capacity at 17.3 mA g⁻¹ (not stated as 0.1C or 1.5–4.5 V) [E3]\n- P2-NLCMO/P2-NCMO measured at 0.1C between 1.5 and 4.5 V, but no numeric capacity reported [E4]\n- Zr-substituted material cycled at 0.1C between 2.0 and 4.5 V [E5]\n- O3-type NLFR/NFR tested between 1.5 and 4.5 V at fixed specific currents [E6]\n\nTo answer, a source explicitly reporting Na₀.₇AuO₂ capacity under those conditions would be needed."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "ee849a5913dbee0cc2d00fe715be89dd3b538240f5bdcf2fd62a5b6da9068ba7",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:b345827bf54831b0843728508e612e078f6b7a568f22a6dcc180d4c22b5ce516",
+          "paper_id": "P1597",
+          "page": 5,
+          "text_sha256": "b07f68046b3d8c42798e1f1a86b2b7ccb6fe8fea3b5501af5963c692c331d086",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:3ff9b05382337cf905cefd0532c6cb85eca1bbcf34b07f5652dd20416de0dab5",
+          "paper_id": "P1873",
+          "page": 10,
+          "text_sha256": "22881e395a76532bd6b0da43f118d59c464e3966c0a26a7513a78b1c68b13c04",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:61d88d710f325cfd22c25ec0ce943701775d2ecd2457e3f8382ab2bf1f11916b",
+          "paper_id": "P1082",
+          "page": 15,
+          "text_sha256": "70622250dde520fb0b61aeff7871ccb0f98c8efee57d06c9c431abaf9040e5fb",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:e7dd87e3df1ae83383167f1b95b3c0aa214b2d201741b6cc08be6f362b645203",
+          "paper_id": "P0323",
+          "page": 4,
+          "text_sha256": "e8829010d54e0fbd7dd439c627860580d1bad80f9771e7c3df726f3dbd8b82bf",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:efef20db592438ff3d1f23c77293b930531743884c3fd9981f55190777e8b9a4",
+          "paper_id": "P0693",
+          "page": 5,
+          "text_sha256": "305670bcc853e9afcf194620b08ee858b7ae7fcb0a6e1afd9c9c6e1773f3b6ba",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:2c7b0de2ef41e28066da4fbbd88e097cbfbb3e01b0684a6410af1b53184f1b0c",
+          "paper_id": "P0788",
+          "page": 3,
+          "text_sha256": "c69094ff9d27f8bec0a42813dab78d419be27363eb1d528c066f1f4c5ef74e66",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "63024e11fb9002996ad245f2447ecfc790587436ff2d5bb8010e90b693faf0e2",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 1683,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "I cannot answer this question from the retrieved excerpts. None of the provided sources mention Na₀.₇AuO₂ or report any capacity value for it.\n\nThe excerpts cover other cathode systems and, in most cases, only figure captions or conditions rather than capacity values:\n- NMCMO-x cycling between 1.5 and 4.5 V at 0.1C, with no capacity figure given [E1]\n- P2-type Na materials tested between 1.5–4.1 V and 1.5–4.3 V [E2]\n- A P2 material with 202 mAh g⁻¹ initial discharge capacity at 17.3 mA g⁻¹ (not stated as 0.1C or 1.5–4.5 V) [E3]\n- P2-NLCMO/P2-NCMO measured at 0.1C between 1.5 and 4.5 V, but no numeric capacity reported [E4]\n- Zr-substituted material cycled at 0.1C between 2.0 and 4.5 V [E5]\n- O3-type NLFR/NFR tested between 1.5 and 4.5 V at fixed specific currents [E6]\n\nTo answer, a source explicitly reporting Na₀.₇AuO₂ capacity under those conditions would be needed.",
+  "cited_papers": [
+    "P1597",
+    "P1873",
+    "P1082",
+    "P0323",
+    "P0693",
+    "P0788"
+  ],
+  "elapsed_seconds": 6.0123162909876555,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414700.6947021,
+      "messages_sha256": "a1d9922777bfec8dbbc6666d6d6898183bfc16622e299e6f235dde85388bca63",
+      "input_tokens": 1333,
+      "output_tokens": 350,
+      "total_tokens": 1683,
+      "monetary_cost": null,
+      "output_text_chars": 879,
+      "finish_reason": "stop",
+      "reasoning_tokens": 48,
+      "error_chain_types": [],
+      "finished_unix": 1797414704.9675782,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 1683,
+    "total_tokens": 1683,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

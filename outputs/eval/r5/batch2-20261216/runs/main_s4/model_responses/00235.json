@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Identify Na4FeOs(PO4)2P2O7 in corpus\",\n    \"Extract capacity at 0.1C (1.5-4.5V)\"\n  ],\n  \"retrieval_focus\": [\n    \"specific_capacity\",\n    \"rate_performance\",\n    \"voltage_window\"\n  ],\n  \"expected_output_format\": \"value_with_units\",\n  \"entities\": [\n    \"Na4FeOs(PO4)2P2O7\",\n    \"0.1C\",\n    \"1.5-4.5 V\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 155,
+      "prompt_tokens": 316,
+      "total_tokens": 471,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 155
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 316
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-fa9988f4-e816-9c55-a2bb-6297897b9248"
+  }
+}

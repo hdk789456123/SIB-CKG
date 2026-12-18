@@ -1,0 +1,37 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\"score\":0,\"reason\":\"证据均非目标论文，无法支持该比容量\",\"evidence_ids\":[1,2,3,4,5,6],\"failure_type\":\"evidence_insufficient\"}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 43,
+      "prompt_tokens": 2751,
+      "total_tokens": 2794,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 43
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 384,
+        "image_tokens": 0,
+        "text_tokens": 2751
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "deepseek-v4.1-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-907badf4-9b11-9d84-8042-afc795e011bd"
+  }
+}

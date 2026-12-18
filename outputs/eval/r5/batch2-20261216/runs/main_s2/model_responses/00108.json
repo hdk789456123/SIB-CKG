@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Search the parsed literature corpus for the compound Na3Xe2(PO4)3 or closely related sodium polyanionic phosphate cathode compositions.\",\n    \"Locate electrochemical performance data reported at 0.1C within a voltage window of 1.5 to 4.5 V.\",\n    \"Extract the specific capacity value associated with that composition, rate, and voltage range.\",\n    \"Verify whether the value is supported by a table, figure, caption, or main text statement in the corpus.\",\n    \"If no direct evidence is found, report that the specific capacity cannot be determined from the available parsed corpus.\"\n  ],\n  \"retrieval_focus\": [\n    \"Na3Xe2(PO4)3\",\n    \"sodium-ion battery cathode\",\n    \"polyanionic compound\",\n    \"phosphate\",\n    \"specific capacity\",\n    \"0.1C\",\n    \"1.5 to 4.5 V\",\n    \"electrochemical performance\",\n    \"charge-discharge curve\",\n    \"capacity table\",\n    \"figure caption\",\n    \"parsed literature corpus\"\n  ],\n  \"expected_output_format\": \"answer\",\n  \"entities\": [\n    \"Na3Xe2(PO4)3\",\n    \"sodium-ion battery\",\n    \"cathode material\",\n    \"polyanionic phosphate\",\n    \"specific capacity\",\n    \"0.1C\",\n    \"1.5 V\",\n    \"4.5 V\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 954,
+      "prompt_tokens": 423,
+      "total_tokens": 1377,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 598,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 355
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 423
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-59ee3137-11be-98bd-b0f2-14d15de6f42d"
+  }
+}

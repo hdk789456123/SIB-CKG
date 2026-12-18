@@ -1,0 +1,309 @@
+{
+  "question_sha256": "d77349638cca671fd6f4a61f1d35f2c1b1501ef1855f0c821b190a742e22ba8b",
+  "status": "completed",
+  "raw_answer_not_yet_scored": "## Short answer\n\nIn NNFM‑CaTi the two dopants reinforce **different sub‑lattices of the O3 stacking**: Ca²⁺ sits in the **Na (alkali‑metal) layer** and acts on the *inter‑slab* problem (TMO₂ slab gliding / Na‑layer spacing), while Ti⁴⁺ sits in the **transition‑metal layer** and acts on the *intra‑slab* problem (TM–O bond strength and lattice‑oxygen retention). Together they form a \"dual‑site‑reinforced oxygen framework\" that suppresses slab sliding, irreversible oxygen loss, adverse phase transitions and microcracking [[paper:P0131]].\n\n## Material / family\n\n- **Family:** O3‑type layered transition‑metal oxide cathode for sodium‑ion batteries.\n- **Material:** NNFM (Na–Ni–Fe–Mn O3 baseline) co‑substituted with **Ca(II) at Na sites + Ti(IV) at TM sites** → **NNFM‑CaTi**; NNFM‑Ca is the single‑site (Na‑site only) comparator [[paper:P0131]].\n\n## Site‑resolved roles\n\n**1. Ca²⁺ at Na sites — interlayer / stacking stabilizer**\n- Ca(II) was *screened as the optimal Na‑site dopant* from a candidate set using three explicit design criteria: **high bond dissociation energy, matched ionic radius, compatible electronegativity** [[paper:P0131]] (p. 12, conclusion).\n- Functionally it is credited (jointly with Ti) with **mitigating unfavorable sliding of the TMO₂ layer**, i.e. resisting the inter‑slab glide that drives O3 phase transitions; the same conclusion sentence begins to discuss the **spacing of the sodium‑ion diffusion** layer, but the retrieved text is truncated there [[paper:P0131]].\n- *Mechanistic analogy (other papers, not claims of P0131):* in a K/Ti dual‑doped system, alkali‑site K⁺ expands the interlayer distance via a **pillar effect** that blocks P2–OP4 / O3–O′3 transitions [[paper:P1369]]; in Mo/Ca co‑substituted NaNi₁/₃Fe₁/₃Mn₁/₃O₂, Ca preferentially occupies **Na sites** and builds a **CaO₆ prismatic \"interlock\"** [[paper:P1352]]. These support the pillar/interlock interpretation of the Ca role but should not be quoted as P0131's own wording.\n\n**2. Ti⁴⁺ at TM sites — oxygen‑framework / bond‑strength stabilizer**\n- Ti(IV) is the designated **TM‑site partner dopant** chosen to \"maximize doping effectiveness\" with Ca [[paper:P0131]].\n- Its contribution is the **suppression of irreversible lattice oxygen loss**, i.e. anchoring the oxygen sublattice inside the TMO₂ slab, which in turn alleviates adverse phase transition and microcrack formation [[paper:P0131]].\n- *Mechanistic analogy:* Ti⁴⁺ at TM sites \"reinforces the lattice by forming **robust Ti–O bonds**, thereby alleviating internal strain,\" and the strengthened Ti–O framework immobilizes Mn³⁺ and mitigates Jahn–Teller distortion [[paper:P1369]].\n\n**3. Why the pair is complementary**\nNa‑site Ca addresses *mechanical/stacking* failure between slabs; TM‑site Ti addresses *chemical/oxygen* failure within slabs. The paper attributes the improved cycling stability of NNFM to this **dual‑site‑reinforced oxygen framework**, which simultaneously curbs slab sliding and oxygen release — the two upstream causes of phase transition, microcracks and interfacial degradation [[paper:P0131]].\n\n## Supporting electrochemistry (NNFM‑CaTi, graph‑extracted from P0131)\n\n| Metric | Value | Conditions | Evidence |\n|---|---|---|---|\n| Capacity retention | **80.89 %** (vs NNFM‑Ca 75.75 %) | 1 C, 2.0–4.0 V, 500 cycles | Evidence:P0131:99e444ff86b35ef6 (line 387) [[paper:P0131]] |\n| Rate capacity | **108.73 mAh g⁻¹** (vs 104.13) | 10 C, 2.0–4.0 V | Evidence:P0131:99e444ff86b35ef6 (line 396) [[paper:P0131]] |\n| Normalized retention | **74.63 %** (vs 74.02 %) | 10 C, 2.0–4.0 V | Evidence:P0131:99e444ff86b35ef6 (line 398) [[paper:P0131]] |\n| Initial discharge | **162.48 mAh g⁻¹** (up from 141.55) | 2.0–4.2 V, cycle 1 | Evidence:P0131:b393647ff279b611 (line 400) [[paper:P0131]] |\n| Discharge after 200 cycles | **120.70 mAh g⁻¹** | 1 C, 2.0–4.2 V | Evidence:P0131:b393647ff279b611 (line 401) [[paper:P0131]] |\n\nThe Ca‑only vs Ca+Ti comparison (80.89 % vs 75.75 % at 1 C/500 cycles) is the direct experimental signature that the **TM‑site Ti adds stabilization beyond the Na‑site Ca alone** [[paper:P0131]].\n\n## Evidence limits\n\nThe retrieved P0131 text is only the title and a truncated conclusion paragraph; it states the *joint* outcomes (anti‑sliding, anti‑oxygen‑loss) and the dopant‑selection criteria, but does **not** in the retrieved span give a site‑by‑site mechanistic decomposition (e.g. DFT bond energies, Ca–O pillar geometry, Ti–O covalency, or the full Na‑layer‑spacing argument). The explicit pillar/interlock and Ti–O bond rationales above come from the analogous K/Ti and Mo/Ca papers [[paper:P1369]] [[paper:P1352]] and are labeled as analogies. The exact NNFM stoichiometry and Ca/Ti doping levels are not present in the retrieved evidence.",
+  "answer_sha256": "d16ad9fff2212bcc519996e1437caf7fddaab59f3f95e6759f519140f4ce4f38",
+  "cited_papers": [
+    "P0131",
+    "P1352",
+    "P1369"
+  ],
+  "available_papers": [
+    "P0131",
+    "P0631",
+    "P1352",
+    "P1369",
+    "P2203",
+    "P2234"
+  ],
+  "cited_graph_aggregates": [],
+  "available_graph_aggregates": [],
+  "workflow_traces": [
+    {
+      "name": "planner",
+      "detail": "task_type=fact_qa, focus=doping site specific effects,structural stability mechanisms,phase transition suppression,lattice parameter changes",
+      "status": "completed"
+    },
+    {
+      "name": "retrieve",
+      "detail": "mode=default, documents=8",
+      "status": "completed"
+    },
+    {
+      "name": "evidence_gate",
+      "detail": "mode=local_grounded, local=sufficient, external=skipped, run_mcp=False",
+      "status": "completed"
+    },
+    {
+      "name": "mcp",
+      "detail": "skipped=policy, focus=doping site specific effects,structural stability mechanisms,phase transition suppression,lattice parameter changes, evidence_policy_run=False",
+      "status": "completed"
+    },
+    {
+      "name": "answer",
+      "detail": "result_keys=answer,evidence_policy",
+      "status": "completed"
+    },
+    {
+      "name": "verify",
+      "detail": "phase=initial, judge_mode=llm_judge, confidence=0.5",
+      "status": "completed"
+    }
+  ],
+  "elapsed_seconds": 37.05589608300943,
+  "degradations": [],
+  "retrievals": [
+    {
+      "query_sha256": "d77349638cca671fd6f4a61f1d35f2c1b1501ef1855f0c821b190a742e22ba8b",
+      "documents": [
+        {
+          "chunk_id": "retrieval:9eae745f2f34352c1ee217231d8866d3d832009aedfa88362994a0d4abdd4d7c",
+          "paper_id": "P0131",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.9539
+        },
+        {
+          "chunk_id": "retrieval:41d149084dfca7c4e7a58acf7b45a157b3a5b1616534da365c71f360867597bc",
+          "paper_id": "P0131",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.6926
+        },
+        {
+          "chunk_id": "retrieval:064ec142e8117a519857e8740467cd4e7ee57493f56508937977fca430fa3021",
+          "paper_id": "P1369",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.5818
+        },
+        {
+          "chunk_id": "retrieval:227828893213a4aeaaf775f1ac9530eebffde1e526bd46084f75baa5724bb00f",
+          "paper_id": "P1352",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.5267
+        },
+        {
+          "chunk_id": "figure-description-446a47b12b02bf0e82527dba",
+          "paper_id": "P2203",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0261
+        },
+        {
+          "chunk_id": "figure-description-be478eed9d7079498eee5bbc",
+          "paper_id": "P0631",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0235
+        },
+        {
+          "chunk_id": "figure-description-38a2ab7b1bd4f7526ea9e480",
+          "paper_id": "P2234",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0042
+        },
+        {
+          "chunk_id": "figure-description-6523f3e8d38def6046fc08c5",
+          "paper_id": "P2234",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0041
+        }
+      ],
+      "graph_evidence": [
+        "Evidence:P0131:99e444ff86b35ef6",
+        "Evidence:P0131:99e444ff86b35ef6",
+        "Evidence:P0131:99e444ff86b35ef6",
+        "Evidence:P0131:b393647ff279b611",
+        "Evidence:P0131:b393647ff279b611"
+      ]
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "1feef3a37b560d13d6a20a2df372039d185dd396cbed0186aae80eb411d24b34",
+      "allowed_papers": [
+        "P0131",
+        "P0631",
+        "P1352",
+        "P1369",
+        "P2203",
+        "P2234"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P0131]]",
+          "source_name": "Dual-site reinforcement unlocks high-energy O3-type layered cathodes for sodium-ion batteries",
+          "content_sha256": "0a39debb94a493a1c17d08d9ed78044c36490e5861732d3dc88101502de281ce"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P0131]]",
+          "source_name": "Dual-site reinforcement unlocks high-energy O3-type layered cathodes for sodium-ion batteries",
+          "content_sha256": "0c5f7d272617c83f013c029ade9c6092dba43016a3ca8031109f15c177f31625"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P1369]]",
+          "source_name": "P2/O3 biphasic layered oxide cathodes induced by dual-site doping for durable sodium-ion batteries",
+          "content_sha256": "4ad9f62462bb3408b9c3c1750c96f77b96345826d6dbf072b881f559e1c1e346"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P1352]]",
+          "source_name": "Oxygen-framework stabilization and stress-relief engineering via Mo/Ca co-substitution for durable sodium layered oxide cathodes",
+          "content_sha256": "180560bf61a3e849883c73d366f5f9a14829cc85ce40a8cab1f732126347ea25"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P2203]]",
+          "source_name": "Monoclinic Sodium Iron Hexacyanoferrate Cathode and Non-Flammable Glyme-Based Electrolyte for Inexpensive Sodium-Ion Batteries",
+          "content_sha256": "7f7de83d4b0dd44519c8969a8934fb375451c864efbb7f54adb80111e81f0708"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P0631]]",
+          "source_name": "Elucidating Highly Activated Transition Metal Redox Chemistry in Low‐Nickel O3‐Type Layered Oxide Cathodes for Sodium‐Ion Batteries",
+          "content_sha256": "0c39b1a1f8b4941ceb23b6161d9bd8c3615944b78553525332adb3e2f5d596dc"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P2234]]",
+          "source_name": "High voltage and superior cyclability of indium hexacyanoferrate cathodes for aqueous Na-ion batteries enabled by superconcentrated NaClO4 electrolytes",
+          "content_sha256": "6e01a4af6a7b900483fda1c1fb40f60229ee430170380525404b32966de88d79"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 8,
+          "publication_marker": "[[paper:P2234]]",
+          "source_name": "High voltage and superior cyclability of indium hexacyanoferrate cathodes for aqueous Na-ion batteries enabled by superconcentrated NaClO4 electrolytes",
+          "content_sha256": "bc3e1e5f95f05156eab92a0e95fe41a791f031447cda698ac7e5d2453a6c3fc9"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P0131]]",
+          "source_name": "Dual-site reinforcement unlocks high-energy O3-type layered cathodes for sodium-ion batteries",
+          "content_sha256": "a81f141f7510afaf2188b05271b9ff04580eedc3de0d2b4dfb3d4c2cd3c88bd2"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P0131]]",
+          "source_name": "Dual-site reinforcement unlocks high-energy O3-type layered cathodes for sodium-ion batteries",
+          "content_sha256": "19b467468a138c1e7802909d88b92ceedad9261bee95f46bdd7ce145813dc7f9"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P0131]]",
+          "source_name": "Dual-site reinforcement unlocks high-energy O3-type layered cathodes for sodium-ion batteries",
+          "content_sha256": "2d99b57cd7347a275416b715d642940abb3732cd7d5b2cbe78430d357ee07917"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P0131]]",
+          "source_name": "Dual-site reinforcement unlocks high-energy O3-type layered cathodes for sodium-ion batteries",
+          "content_sha256": "21288efc82d833f940f353f36c303b53a9ca2bc1ab7ae0d0b4a7319c1258bdde"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P0131]]",
+          "source_name": "Dual-site reinforcement unlocks high-energy O3-type layered cathodes for sodium-ion batteries",
+          "content_sha256": "b5068ee12bfb2ebad4c214a8f2e01684232e46565722b21df6fefd19b288ad58"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797429179.8699589,
+      "messages_sha256": "67070da79cab3cdfeea880b6cfc6b6fb71fd5d2b279a7259365fc2c702ff23c3",
+      "input_tokens": 320,
+      "output_tokens": 173,
+      "total_tokens": 493,
+      "monetary_cost": null,
+      "output_text_chars": 545,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797429181.8367202,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797429193.588423,
+      "messages_sha256": "9efb81163cd1249ccfd4c0da7e1e4f7892b1f46284dc71694201ac00a9e653e4",
+      "input_tokens": 12327,
+      "output_tokens": 2257,
+      "total_tokens": 14584,
+      "monetary_cost": null,
+      "output_text_chars": 4752,
+      "finish_reason": "stop",
+      "reasoning_tokens": 724,
+      "error_chain_types": [],
+      "finished_unix": 1797429216.2385821,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797429216.255573,
+      "messages_sha256": "3b8da4c1b4231290b15d1527b8f870a0e1e7280b7d3d9241559deb84db094b5f",
+      "input_tokens": 3866,
+      "output_tokens": 42,
+      "total_tokens": 3908,
+      "monetary_cost": null,
+      "output_text_chars": 108,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797429217.265234,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 3,
+    "blocked_before_invoke": 0,
+    "returned": 3,
+    "failed_or_pending": 0,
+    "known_usage_n": 3,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 18985,
+    "total_tokens": 18985,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": 18985,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

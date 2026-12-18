@@ -1,0 +1,100 @@
+{
+  "review_entry": "AI-R6-001",
+  "date": "2026-12-18",
+  "scope": "batch6_step1_only",
+  "environment": "/opt/anaconda3/envs/sib-rag-clean-20261218",
+  "clean_environment_acceptance": "fail",
+  "remote_CI": "not_run",
+  "tag": "not_created",
+  "R7": "not_started",
+  "API_calls": 0,
+  "GPU": 0,
+  "cost_CNY": 0,
+  "changed_existing_files": [
+    "README.md",
+    "docs/DATA_CARD.md",
+    "docs/HANDOFF_CODEX.md",
+    "docs/PROMPT_CARD.md",
+    "docs/thesis_planning/2026-11-07-system-reinforcement-plan-v2.md",
+    "docs/thesis_planning/2026-12-15-ai-assisted-review-register.md",
+    "docs/thesis_planning/OPEN_QUESTIONS.md",
+    "outputs/thesis/numbers_detail.csv"
+  ],
+  "documentation_changes": {
+    "README.md": {
+      "added": 46,
+      "deleted": 23
+    },
+    "docs/DATA_CARD.md": {
+      "added": 39,
+      "deleted": 9
+    },
+    "docs/PROMPT_CARD.md": {
+      "added": 26,
+      "deleted": 5
+    },
+    "docs/HANDOFF_CODEX.md": {
+      "added": 2,
+      "deleted": 2
+    },
+    "docs/thesis_planning/2026-11-07-system-reinforcement-plan-v2.md": {
+      "added": 2,
+      "deleted": 2
+    },
+    "docs/thesis_planning/2026-12-15-ai-assisted-review-register.md": {
+      "added": 15,
+      "deleted": 0
+    },
+    "docs/thesis_planning/OPEN_QUESTIONS.md": {
+      "added": 15,
+      "deleted": 0
+    }
+  },
+  "new_open_questions": [
+    "OQ-R6-001",
+    "OQ-R6-002"
+  ],
+  "remaining_open_questions": 23,
+  "new_output_directories": [
+    "outputs/eval/r6-20261218",
+    "outputs/overnight/r6-clean-20261218-ai-r6-001"
+  ],
+  "artifacts_sha256": {
+    "outputs/eval/r6-20261218/check_document_sources.py": "f0eab9a03b17bf81aa286c693c61f5e07fee2f8d8a282bb05b9d9842d300f53a",
+    "outputs/eval/r6-20261218/clean_checks_status.json": "8990b504a7c24856263105775316d65ef7da7e045b1f3bac980788567049ca26",
+    "outputs/eval/r6-20261218/clean_env_install.log": "0ff6227a531993209950ce73de830d8ba7ff75db79d2413321657afb23996372",
+    "outputs/eval/r6-20261218/clean_env_lint.log": "9a35a1ca493007abde6c91c1264cba899d481a9618c6e033078f214e4c1a194c",
+    "outputs/eval/r6-20261218/clean_env_packages.json": "2229a68295eebfe55276c7c67ebc06f5ebf4ade419d468c8e389ddc628b0bc70",
+    "outputs/eval/r6-20261218/clean_env_reproduce.log": "e3cbfa11874acefb661dc3f6b37151fc204ae0420792d135e29c3446777edfef",
+    "outputs/eval/r6-20261218/clean_env_reproduce_status.json": "2503f87699460982761f1b4317b83e88ff3d2c70761a41c14e12574c0cd1a626",
+    "outputs/eval/r6-20261218/clean_env_test.log": "0015aea07439a14f3f111233692454b59fc5ead5a05075084a77ebd7cda66033",
+    "outputs/eval/r6-20261218/clean_env_versions.txt": "d3103b37d8ac3f19a9f501716266181ea157f403fb71584cb791c5319b828d6e",
+    "outputs/eval/r6-20261218/current_prompt_check.json": "1c9551215728982cc5f5d50d47dbff5725e7365619a382df695a6384ecb20bc3",
+    "outputs/eval/r6-20261218/doc_change_counts.json": "ab5f0078dc17167b5b18428dd24de4ccbfaf95ce94fcc962f4cd54470f7fd30f",
+    "outputs/eval/r6-20261218/docs_diff.md": "b905aaa575d90adb9dba177399b8afa25f81d5b094caab9e98afc01cae4d2172",
+    "outputs/eval/r6-20261218/document_source_facts.json": "98214b90eb798b9d8450a0650c97e72cc9f82ba3cfe930dcdeee92fab6b8d67b",
+    "outputs/eval/r6-20261218/finalize_evidence.py": "af18573de65daa8e813d5fd2f787239f52fc1a5705cfa0178a5bd4ad5bc43a5a",
+    "outputs/eval/r6-20261218/install_status.json": "5f6d8a2e9c7a87fa6fc13862795c4ba85b6f3f1976314cded4036e0fe8fd272b",
+    "outputs/eval/r6-20261218/ledger_provenance.json": "fdc102724ba3caf55406f2f8c74b7879342df07c4aef1a1a262b4259d7de2b17",
+    "outputs/eval/r6-20261218/prepare_guard.py": "e0bf15e453e5a88cebee96a094124c8c3b71275d29d4d7a90c847723808b9603",
+    "outputs/eval/r6-20261218/quality_gates.json": "d609d538254a72c6761c028790481b74e77032d3c9ce16fd35668f69377a711f",
+    "outputs/eval/r6-20261218/reproduce_readonly.sb": "d875f55751a646fcd3ac6df0c54f8dc9d4d33f435be385c8fcd504bd3aefe9ed",
+    "outputs/eval/r6-20261218/run_clean_checks.py": "329fd363dacf852f94d4f086f69c7943505ce54113193341d91276531a496f05",
+    "outputs/eval/r6-20261218/step1_guard.json": "718436f5bfee92c40026b8e56cd08bf7be919831a51334d35168135323ccd488",
+    "outputs/eval/r6-20261218/update_cards.py": "19343900c9e4b38949b89d62ec33e15819bcb6816b0d14285677b26efe51099f",
+    "outputs/eval/r6-20261218/update_readme.py": "ca3f2681b697a95b118fd7689a3cdfd3781ad80ddfc2e620ad180e90cf80fd89",
+    "outputs/eval/r6-20261218/verify_r6_step1.py": "6868c4c1ca62400ba5cbdc4400501dde1ddc41b9b5eaf2ee2ed8e0077ed1df7f"
+  },
+  "external_artifacts_sha256": {
+    "outputs/overnight/r6-clean-20261218-ai-r6-001/status.json": "6fc22b7a5bc309ac97d5de7e26841bd9598c0cd90e92da927f32c389dd5bd745"
+  },
+  "manifest_excludes": "this manifest and verification outputs to avoid cyclic hashes; verifier independently rechecks changed documents and protected inputs",
+  "verification_command": "/opt/anaconda3/bin/python outputs/eval/r6-20261218/verify_r6_step1.py",
+  "existing_file_changes_expected": {
+    "documentation": 7,
+    "ledger_append": 1,
+    "production_code": 0,
+    "data": 0,
+    "frozen_outputs": 0
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "question_sha256": "c4d731c127ac6ab9c126cfaac2f9f3ea5de4da46de7fb0a2033bc8f495e4eacd",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "f1dce9cac29b594abc27962e89ac7326cd28d05c17cd8783c99959e551cf2c95",
+      "total_tokens": 608,
+      "status": "returned",
+      "raw_response_not_yet_scored": "I can't establish this record reliably — I don't have access to the paper's reported initial Coulombic efficiency value for MnHCF@PEDOT-20, and providing a number would mean fabricating it."
+    }
+  ],
+  "retrievals": [],
+  "total_tokens": 608,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "I can't establish this record reliably — I don't have access to the paper's reported initial Coulombic efficiency value for MnHCF@PEDOT-20, and providing a number would mean fabricating it.",
+  "cited_papers": [],
+  "elapsed_seconds": 4.597328208037652,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "direct_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797510767.406772,
+      "messages_sha256": "bbbb23794674b6e6bf16ec450bf48754460cb78805507f71af746ca2ab3632c9",
+      "input_tokens": 306,
+      "output_tokens": 302,
+      "total_tokens": 608,
+      "monetary_cost": null,
+      "output_text_chars": 189,
+      "finish_reason": "stop",
+      "reasoning_tokens": 255,
+      "error_chain_types": [],
+      "finished_unix": 1797510772.000376,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 608,
+    "total_tokens": 608,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

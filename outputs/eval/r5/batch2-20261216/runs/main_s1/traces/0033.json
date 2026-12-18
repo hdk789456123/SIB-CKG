@@ -1,0 +1,109 @@
+{
+  "question_sha256": "2c17d13f9e24c254d811ba2acf7ba59742aea12959749b940c01dab9948163e3",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "6b05306c748fce2da94bfdad7c5035e7f7912ffd092aa9f0a8516bb48a5a2ac2",
+      "total_tokens": 2731,
+      "status": "returned",
+      "raw_response_not_yet_scored": "{\"record\": {\"material\": \"Na3.2Ni0.2V1.8(PO4)2F2O\", \"property\": \"specific_capacity\", \"value\": 117, \"unit\": \"mAh/g\", \"conditions\": {\"c_rate\": 1, \"voltage_low_V\": 2.5, \"voltage_high_V\": 4.5, \"cycle_number\": 1}}}"
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "2c17d13f9e24c254d811ba2acf7ba59742aea12959749b940c01dab9948163e3",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:4c50f70fcc61429a9a7efb5850068dce6c236b8b7d462977cf1146a53d6f196a",
+          "paper_id": "P064",
+          "page": 6,
+          "text_sha256": "302417b7fb28f7b10b31647e1416d0577e9f9613db6fea65469f529018d79990",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:d60aa6e1f1fdcaa73ef6ad1b5f1c3ed145c3daaa2984ea57da56c3025c9b8514",
+          "paper_id": "P064",
+          "page": 1,
+          "text_sha256": "035f7bd9d98beb5dfdb80cde4e6e283c228de1cdb77cf6f2a23b6cf46bba652e",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:6ad2c0273189b6e6a24abb9a46ac65be6cd66c2cfdcf218644e5321452075fdb",
+          "paper_id": "P064",
+          "page": 4,
+          "text_sha256": "4f638c9fb38210caeedfef53393ed1d0a25534d66ed22987ee55117ee97550be",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:e6508c16938b5524181ce73a63ee954a989cf9cc005668c54a260601f7a775bb",
+          "paper_id": "P064",
+          "page": 1,
+          "text_sha256": "afe1ef8850548f36ddaf78cc31a131c5ff7bdfe4ed5fb8b866adafb9d5f4520b",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:94749b8c5928aaa0be67fbcaf71c3de5fe9ae529c77e4def42f0fd90b5d07f08",
+          "paper_id": "P064",
+          "page": 1,
+          "text_sha256": "b2b8e4c1574608dbd2c66f3595873a79f28d42ecb9fe12bf21a5f006c7cd394d",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:8488ea5f052bf6324027eb1f7a8ccebfafadea279396237bcd9feca33c457c3c",
+          "paper_id": "P064",
+          "page": 5,
+          "text_sha256": "eb439856c7b34ddb4b016247bf6cb6c9bbc62fef4dc0dfa49291511a45da571a",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "9459a53eac4b034a030b772a97bf3e06263d5f9e8a56487c7f48521323abdfcf",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 2731,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "{\"record\": {\"material\": \"Na3.2Ni0.2V1.8(PO4)2F2O\", \"property\": \"specific_capacity\", \"value\": 117, \"unit\": \"mAh/g\", \"conditions\": {\"c_rate\": 1, \"voltage_low_V\": 2.5, \"voltage_high_V\": 4.5, \"cycle_number\": 1}}}",
+  "cited_papers": [],
+  "elapsed_seconds": 7.351395166944712,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414507.746001,
+      "messages_sha256": "744047d97293424ef9d590522cc2579f3981fd90beea72472210026c44d2f4ce",
+      "input_tokens": 2500,
+      "output_tokens": 231,
+      "total_tokens": 2731,
+      "monetary_cost": null,
+      "output_text_chars": 208,
+      "finish_reason": "stop",
+      "reasoning_tokens": 140,
+      "error_chain_types": [],
+      "finished_unix": 1797414511.21232,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 2731,
+    "total_tokens": 2731,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

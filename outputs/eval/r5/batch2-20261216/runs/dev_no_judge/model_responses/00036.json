@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: not supported by the retrieved corpus\n\n**No record of Na₀.₇TlMnO₂ (a thallium-substituted P2 layered oxide) appears in any of the eight retrieved passages**, and therefore no specific capacity at 0.1 C in 1.5–4.5 V can be reported for it. The retrieved set covers P2 Na₀.₈/Na₀.₆₇Li–Fe–Ni–Mn–O (\"N0.8LFNMO\"/\"N0.67LFNMO\") [[paper:P1450]], ribbon-superstructure Li/Mn-rich P2 oxides [[paper:P1729]], O3 Ni–Mn-based reviews [[paper:P1012]], multiscale-engineering compilations [[paper:P1258]], symmetric-cell anode tables [[paper:P1782]], and P2 Na₀.₆₇Ni₀.₂₃Fe₀.₁Mn₀.₆₇O₂ [[paper:P1395]] — none lists a Tl-containing composition.\n\n**Cathode family context:** all candidate matches are P2-type layered transition-metal oxides (NaₓTMO₂), the family in which a Na₀.₇TMO₂ stoichiometry would sit.\n\n### Closest grounded data points (not the queried material)\n\n| Material (family) | Voltage window | Rate | Capacity | Evidence |\n|---|---|---|---|---|\n| Na₀.₇Mg₀.₁₅Li₀.₁Mn₀.₇₅O₂ (P2, Na₀.₇ Li/Mg–Mn) | 1.5–4.6 V | 10 mA g⁻¹ | 266 mAh g⁻¹ | [[paper:P1258]] p.20 table |\n| Na₀.₇₈Ni₀.₂₃Mn₀.₆₉O₂ (P2 Ni–Mn) | 2.0–4.5 V | 0.1 C | 138 mAh g⁻¹ | [[paper:P1729]] p.4 table |\n| NaNi₀.₃₃Fe₀.₃₃Mn₀.₃₃O₂ (O3/P2 Ni–Fe–Mn) | 1.5–4.5 V | 100 mA g⁻¹ | 123 mAh g⁻¹ (first) | [[paper:P1395]] p.5 Table 1 |\n\nOnly the second row matches the **0.1 C** rate condition, but its window is 2.0–4.5 V and its composition is Ni–Mn, not Tl–Mn.\n\n### Evidence trace / caveat\n- Query terms searched against retrieved text and tables: \"Na0.7\", \"Tl\", \"1.5–4.5 V\", \"0.1 C\" — no Tl-bearing phase returned.\n- \"Tl\" may be an OCR/transcription artifact (e.g., for \"Ti\" or \"Li\"); even Na–Ti–Mn entries in the corpus are anode-side symmetric-cell materials (e.g., Na₀.₆₆Li₀.₂Mn₀.₅Ti₀.₅O₂, 0.6–3.2 V, 61 mAh g⁻¹ at 0.2 C [[paper:P1782]] p.16 table), not a 1.5–4.5 V cathode test.\n\n**Recommendation:** confirm the intended formula (Tl vs. Ti/Li) or supply the source publication; the requested 0.1 C / 1.5–4.5 V capacity cannot be grounded from the present evidence.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

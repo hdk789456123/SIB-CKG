@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer\n\n**Absolute difference ≈ 31.6 mA h g⁻¹** (94.4 − 62.8).\n\n| Reported measurement (NMFPPNb‑2‖HC full cell) | Discharge specific capacity |\n|---|---|\n| 0.1 C | 94.4 mA h g⁻¹ |\n| 5 C | 62.8 mA h g⁻¹ |\n| **|Δ|** | **31.6 mA h g⁻¹** |\n\n## Material and context\n\n- **Cathode family:** Mn–Fe based NASICON-type phosphate/pyrophosphate (multivalent-cation, Nb-substituted).\n- **Material/formula:** NMFPPNb‑2, Na₄(Mn₀.₅Fe₀.₅)₂.₉₄Nb₀.₀₆(PO₄)₂P₂O₇ (graph record, paper P054).\n- **Full-cell rate series (as reported):** 94.4, 91.2, 86.5, 81.7, 75.6, 62.8 mA h g⁻¹ at 0.1, 0.2, 0.5, 1, 2, 5 C — Figure 7d,e, p. 10 [[paper:P054]].\n- **Normalization:** the paper states full-cell capacity is calculated **on cathode mass**, so both values share the same basis and are directly subtractable [[paper:P054]].\n- **Background only:** hard carbon (HC) serves as the counter electrode; the reported cycling test at 1 C retained 87.2% after 150 cycles (Figure 7f,g) [[paper:P054]].\n\n## Comparison notes (no causal inference)\n\n- This is a **descriptive difference between two reported rate points** in the same rate-capability sequence; it is not an estimate of a rate-induced capacity loss, since the two measurements are separate test conditions (and rate tests are typically sequential, with possible history effects).\n- **Condition caveat:** the retrieved passage (p. 10) reports the rate series but does not restate the 1.7–4.3 V window or 25 °C in the extracted text; those conditions are taken from the query's specification of the full-cell test. The numeric values themselves are directly grounded [[paper:P054]].\n- Do not confuse with the **half-cell** series for the same material (101.1 mA h g⁻¹ at 0.1 C; 78.8 at 5 C), which is a different cell configuration and would give a different difference (22.3 mA h g⁻¹) [[paper:P054]].\n\n**Evidence trace:** paper_id=P054, DOI 10.1002/adfm.202410992; retrieved text p. 10, Figure 7d,e (full-cell rate performance); graph measurement records rows 4934–4938 (half-cell series, used only to disambiguate) [[paper:P054]].",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

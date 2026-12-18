@@ -1,0 +1,1942 @@
+{
+  "quality_certified": false,
+  "review_method": "AI辅助审核",
+  "review_entry": "AI-R3B-001",
+  "judgment_scope": "仅解释采纳/保留/排除；不是改模型、改数据或改SHAP值",
+  "tasks": {
+    "specific_capacity": {
+      "population_rows": 15226,
+      "sample_rows": 200,
+      "actual_seed": 0,
+      "requested_seed_in_description": 20261212,
+      "seed_handling": "原文件实际seed=0，按0复现位置；不重采样，不改原元数据",
+      "sample_positions_verified": true,
+      "max_additivity_error": 2.2737367544323206e-13,
+      "max_mean_abs_importance_error": 3.552713678800501e-15,
+      "feature_statistics": {
+        "c_rate": {
+          "observed": 11205,
+          "missing": 4021,
+          "unique": 73,
+          "min": 0.01,
+          "max": 200.0,
+          "mode_fraction": 0.25220883534136546,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 15.897337645339558
+        },
+        "n_dopants": {
+          "observed": 15226,
+          "missing": 0,
+          "unique": 10,
+          "min": 0.0,
+          "max": 9.0,
+          "mode_fraction": 0.38158413240509653,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 5.9018297477535695
+        },
+        "log_cycle_number": {
+          "observed": 5920,
+          "missing": 9306,
+          "unique": 77,
+          "min": 0.0,
+          "max": 4.0,
+          "mode_fraction": 0.6418918918918919,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 5.098903690449306
+        },
+        "log_current_density": {
+          "observed": 3122,
+          "missing": 12104,
+          "unique": 172,
+          "min": 0.6766936096248666,
+          "max": 4.6020599913279625,
+          "mode_fraction": 0.10602178090967329,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 3.2278517514394407
+        },
+        "el_Mn": {
+          "observed": 15226,
+          "missing": 0,
+          "unique": 873,
+          "min": 0.0,
+          "max": 0.6200759848030394,
+          "mode_fraction": 0.145934585577302,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 2.779867289034769
+        },
+        "voltage_high_V": {
+          "observed": 5479,
+          "missing": 9747,
+          "unique": 40,
+          "min": 0.4,
+          "max": 4.8,
+          "mode_fraction": 0.24858550830443513,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 2.1887633459638307
+        },
+        "voltage_low_V": {
+          "observed": 5408,
+          "missing": 9818,
+          "unique": 40,
+          "min": -0.5,
+          "max": 4.2,
+          "mode_fraction": 0.6231508875739645,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 1.9016326202536447
+        },
+        "struct_O3": {
+          "observed": 15226,
+          "missing": 0,
+          "unique": 2,
+          "min": 0.0,
+          "max": 1.0,
+          "mode_fraction": 0.5945093918297649,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 1.6918391969390267
+        },
+        "el_Ni": {
+          "observed": 15226,
+          "missing": 0,
+          "unique": 651,
+          "min": 0.0,
+          "max": 0.9920634920634921,
+          "mode_fraction": 0.38329173781689213,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 1.4788743378658842
+        },
+        "family_polyanion": {
+          "observed": 15226,
+          "missing": 0,
+          "unique": 2,
+          "min": 0.0,
+          "max": 1.0,
+          "mode_fraction": 0.8817154866675424,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 1.2526002070032447
+        },
+        "el_V": {
+          "observed": 15226,
+          "missing": 0,
+          "unique": 57,
+          "min": 0.0,
+          "max": 0.75,
+          "mode_fraction": 0.929200052541705,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 1.2402200490489894
+        },
+        "el_Li": {
+          "observed": 15226,
+          "missing": 0,
+          "unique": 242,
+          "min": 0.0,
+          "max": 0.3333333333333333,
+          "mode_fraction": 0.8356758176802838,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 1.0581041048055655
+        },
+        "el_Cu": {
+          "observed": 15226,
+          "missing": 0,
+          "unique": 257,
+          "min": 0.0,
+          "max": 1.0,
+          "mode_fraction": 0.7956127676343098,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 0.9747657363930468
+        },
+        "el_O": {
+          "observed": 15226,
+          "missing": 0,
+          "unique": 377,
+          "min": 0.0,
+          "max": 1.0,
+          "mode_fraction": 0.22382766320767108,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 0.8271363499169888
+        },
+        "el_P": {
+          "observed": 15226,
+          "missing": 0,
+          "unique": 46,
+          "min": 0.0,
+          "max": 1.0,
+          "mode_fraction": 0.890581899382635,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 0.8202997905036908
+        },
+        "el_Fe": {
+          "observed": 15226,
+          "missing": 0,
+          "unique": 513,
+          "min": 0.0,
+          "max": 0.25,
+          "mode_fraction": 0.537895704715618,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 0.6739297398789591
+        },
+        "el_Ti": {
+          "observed": 15226,
+          "missing": 0,
+          "unique": 263,
+          "min": 0.0,
+          "max": 0.2040816326530612,
+          "mode_fraction": 0.8134769473269408,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 0.5663972078438418
+        },
+        "temperature_C": {
+          "observed": 912,
+          "missing": 14314,
+          "unique": 30,
+          "min": -45.0,
+          "max": 900.0,
+          "mode_fraction": 0.3793859649122807,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 0.5505622231623405
+        },
+        "el_Na": {
+          "observed": 15226,
+          "missing": 0,
+          "unique": 452,
+          "min": 0.0,
+          "max": 1.0,
+          "mode_fraction": 0.2126625508997767,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 0.5236343394791448
+        },
+        "struct_P2": {
+          "observed": 15226,
+          "missing": 0,
+          "unique": 2,
+          "min": 0.0,
+          "max": 1.0,
+          "mode_fraction": 0.52009720215421,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 0.40698261979567296
+        },
+        "has_composite": {
+          "observed": 15226,
+          "missing": 0,
+          "unique": 2,
+          "min": 0.0,
+          "max": 1.0,
+          "mode_fraction": 0.957835281754893,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 0.3262185163669988
+        },
+        "struct_NASICON": {
+          "observed": 15226,
+          "missing": 0,
+          "unique": 2,
+          "min": 0.0,
+          "max": 1.0,
+          "mode_fraction": 0.9324182319716274,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 0.23865578152798492
+        },
+        "el_Mg": {
+          "observed": 15226,
+          "missing": 0,
+          "unique": 204,
+          "min": 0.0,
+          "max": 1.0,
+          "mode_fraction": 0.859122553526862,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 0.18168008586718476
+        },
+        "struct_tunnel": {
+          "observed": 15226,
+          "missing": 0,
+          "unique": 2,
+          "min": 0.0,
+          "max": 1.0,
+          "mode_fraction": 0.9915276500722449,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 0.04860983021043624
+        },
+        "struct_P3": {
+          "observed": 15226,
+          "missing": 0,
+          "unique": 2,
+          "min": 0.0,
+          "max": 1.0,
+          "mode_fraction": 0.972087219230264,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 0.04132285237848107
+        },
+        "family_layered_oxide": {
+          "observed": 15226,
+          "missing": 0,
+          "unique": 2,
+          "min": 0.0,
+          "max": 1.0,
+          "mode_fraction": 0.8060554314987521,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 0.03598066049349955
+        },
+        "el_K": {
+          "observed": 15226,
+          "missing": 0,
+          "unique": 56,
+          "min": 0.0,
+          "max": 0.18699186991869918,
+          "mode_fraction": 0.9735321161171681,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 0.018703616529292543
+        }
+      },
+      "flagged_input_rows": [
+        {
+          "training_row_position": 2257,
+          "paper_id": "P0440",
+          "formula": "O3@P2",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 5947,
+          "source_quote": "the designed O3@P2 cathode yields a high reversible capacity (122.5 mAh/g at 1 C)"
+        },
+        {
+          "training_row_position": 2258,
+          "paper_id": "P0440",
+          "formula": "O3@20%P2",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 5954,
+          "source_quote": "Even at 10 C, the reversible capacity of the O3@20%P2 cathode is 59.1 mAh/g after 1000 cycles"
+        },
+        {
+          "training_row_position": 2396,
+          "paper_id": "P0463",
+          "formula": "Na2/3Ni1/3Mn2/3O2",
+          "flags": [
+            "temperature_gt150_source_may_be_calcination"
+          ],
+          "source_prediction_row": 6334,
+          "source_quote": "At 900°C, the sample with intermediate Na2CO3 content delivers the highest initial discharge capacity of 79.4 mAh/g at 2.0-4.0 V (1C)."
+        },
+        {
+          "training_row_position": 3035,
+          "paper_id": "P0552",
+          "formula": "Na0.95",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 7916,
+          "source_quote": "The initial charge capacities for Na (where x=1,0.95, 0.9,0.85, and 0.8) are 124.6, 126.1, 129.8, 133.7, and 137.8 mAh/g, respectively."
+        },
+        {
+          "training_row_position": 3036,
+          "paper_id": "P0552",
+          "formula": "Na0.9",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 7917,
+          "source_quote": "The initial charge capacities for Na (where x=1,0.95, 0.9,0.85, and 0.8) are 124.6, 126.1, 129.8, 133.7, and 137.8 mAh/g, respectively."
+        },
+        {
+          "training_row_position": 3037,
+          "paper_id": "P0552",
+          "formula": "Na0.85",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 7918,
+          "source_quote": "The initial charge capacities for Na (where x=1,0.95, 0.9,0.85, and 0.8) are 124.6, 126.1, 129.8, 133.7, and 137.8 mAh/g, respectively."
+        },
+        {
+          "training_row_position": 3038,
+          "paper_id": "P0552",
+          "formula": "Na0.85",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 7919,
+          "source_quote": "Na0.8 shows the highest discharge capacity at 110.9 mAh/g, whereas Na0.85,Na0.9,Na0.95, and Na1 have discharge capacities of 108.9, 106.2, 103, and 102.1 mAh/g , respectively."
+        },
+        {
+          "training_row_position": 3039,
+          "paper_id": "P0552",
+          "formula": "Na0.9",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 7920,
+          "source_quote": "Na0.8 shows the highest discharge capacity at 110.9 mAh/g, whereas Na0.85,Na0.9,Na0.95, and Na1 have discharge capacities of 108.9, 106.2, 103, and 102.1 mAh/g , respectively."
+        },
+        {
+          "training_row_position": 3040,
+          "paper_id": "P0552",
+          "formula": "Na0.95",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 7921,
+          "source_quote": "Na0.8 shows the highest discharge capacity at 110.9 mAh/g, whereas Na0.85,Na0.9,Na0.95, and Na1 have discharge capacities of 108.9, 106.2, 103, and 102.1 mAh/g , respectively."
+        },
+        {
+          "training_row_position": 3043,
+          "paper_id": "P0552",
+          "formula": "Na0.85",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 7929,
+          "source_quote": "A similar trend is observed at 3C, where Na0.8 maintains the highest discharge capacity at 108.1 mAh/g <sup>1</sup>. The discharge capacities of the other samples (Na0.85, Na0.9, Na0.95, and Na1) are 106.1, 103.3, 100, and 98.2 mAh/g , respectively."
+        },
+        {
+          "training_row_position": 3044,
+          "paper_id": "P0552",
+          "formula": "Na0.9",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 7930,
+          "source_quote": "A similar trend is observed at 3C, where Na0.8 maintains the highest discharge capacity at 108.1 mAh/g <sup>1</sup>. The discharge capacities of the other samples (Na0.85, Na0.9, Na0.95, and Na1) are 106.1, 103.3, 100, and 98.2 mAh/g , respectively."
+        },
+        {
+          "training_row_position": 3045,
+          "paper_id": "P0552",
+          "formula": "Na0.95",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 7931,
+          "source_quote": "A similar trend is observed at 3C, where Na0.8 maintains the highest discharge capacity at 108.1 mAh/g <sup>1</sup>. The discharge capacities of the other samples (Na0.85, Na0.9, Na0.95, and Na1) are 106.1, 103.3, 100, and 98.2 mAh/g , respectively."
+        },
+        {
+          "training_row_position": 4840,
+          "paper_id": "P0782",
+          "formula": "Na1.1",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 12223,
+          "source_quote": "Na1.1 delivers first-cycle charge/discharge capacities of ∼220/224 mAh/g"
+        },
+        {
+          "training_row_position": 4841,
+          "paper_id": "P0782",
+          "formula": "Na1.2",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 12226,
+          "source_quote": "whereas its discharge capacity drops from ∼271 to ∼242 mAh/g"
+        },
+        {
+          "training_row_position": 4842,
+          "paper_id": "P0782",
+          "formula": "Na1.2",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 12227,
+          "source_quote": "whereas its discharge capacity drops from ∼271 to ∼242 mAh/g"
+        },
+        {
+          "training_row_position": 5174,
+          "paper_id": "P0859",
+          "formula": "O3@2% P2",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 13257,
+          "source_quote": "the initial CE and discharge capacity of O3@2% P2, O3@5% P2, and O3@15% P2 cathodes are 97.8% and 143.7 mAh/g 98.0% and 141.4 mAh/g , and 99.7% and 134.5 mAh/g , respectively"
+        },
+        {
+          "training_row_position": 5175,
+          "paper_id": "P0859",
+          "formula": "O3@5% P2",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 13259,
+          "source_quote": "the initial CE and discharge capacity of O3@2% P2, O3@5% P2, and O3@15% P2 cathodes are 97.8% and 143.7 mAh/g 98.0% and 141.4 mAh/g , and 99.7% and 134.5 mAh/g , respectively"
+        },
+        {
+          "training_row_position": 5176,
+          "paper_id": "P0859",
+          "formula": "O3@15% P2",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 13261,
+          "source_quote": "the initial CE and discharge capacity of O3@2% P2, O3@5% P2, and O3@15% P2 cathodes are 97.8% and 143.7 mAh/g 98.0% and 141.4 mAh/g , and 99.7% and 134.5 mAh/g , respectively"
+        },
+        {
+          "training_row_position": 5177,
+          "paper_id": "P0859",
+          "formula": "O3@40% P2",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 13262,
+          "source_quote": "O3@40% P2 cathode delivers the lowest reversible capacity (108.1 mAh/g)"
+        },
+        {
+          "training_row_position": 5178,
+          "paper_id": "P0859",
+          "formula": "O3@5% P2",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 13264,
+          "source_quote": "achieving a high capacity of 103.7 mAh/g Fig. 3b"
+        },
+        {
+          "training_row_position": 5179,
+          "paper_id": "P0859",
+          "formula": "O3@5% P2",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 13265,
+          "source_quote": "delivering a high reversible capacity of 119.4 mAh/g after 150 cycles at 1 C"
+        },
+        {
+          "training_row_position": 5182,
+          "paper_id": "P0859",
+          "formula": "O3@5% P2",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 13272,
+          "source_quote": "delivers a high discharge capacity of 108.2 mAh/g after 200th cycles (2 C)"
+        },
+        {
+          "training_row_position": 5183,
+          "paper_id": "P0859",
+          "formula": "O3@5% P2",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 13274,
+          "source_quote": "Even at a high rate of 5 C, the reversible capacity of the cell is 83.6 mAh/g after 400 cycles"
+        },
+        {
+          "training_row_position": 5185,
+          "paper_id": "P0859",
+          "formula": "O3@5% P2",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 13290,
+          "source_quote": "the aged O3@5% P2 cathode delivers a high discharge capacity of 132.7 mAh/g"
+        },
+        {
+          "training_row_position": 5186,
+          "paper_id": "P0859",
+          "formula": "O3@5% P2",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 13291,
+          "source_quote": "aged O3@5% P2 also exhibits excellent rate capability (96.1 mAh/g at 15 C)"
+        },
+        {
+          "training_row_position": 5187,
+          "paper_id": "P0859",
+          "formula": "O3@5% P2",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 13292,
+          "source_quote": "maintaining a high capacity of 105.7 mAh/g after 150 cycles at 1 C"
+        },
+        {
+          "training_row_position": 5943,
+          "paper_id": "P0941",
+          "formula": "O3@P2 cathode",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 15154,
+          "source_quote": "the designed O3@P2 cathode has a high reversible capacity (157.7 mAh/g at 0.1C)"
+        },
+        {
+          "training_row_position": 5944,
+          "paper_id": "P0941",
+          "formula": "O3@P2 cathode",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 15155,
+          "source_quote": "excellent rate performance (78.3 mAh/g at 10C)"
+        },
+        {
+          "training_row_position": 5945,
+          "paper_id": "P0941",
+          "formula": "O3@NaMM-1",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 15156,
+          "source_quote": "The O3@NaMM-1 cathode afords an initial discharge speciﬁc capacity of 157.7 mA/g ... at 0.1C"
+        },
+        {
+          "training_row_position": 5947,
+          "paper_id": "P0941",
+          "formula": "O3@NaMM-2",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 15160,
+          "source_quote": "and O3@NaMM-2 (131.1 mA/g)"
+        },
+        {
+          "training_row_position": 5948,
+          "paper_id": "P0941",
+          "formula": "O3@NaMM-1",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 15162,
+          "source_quote": "delivering discharge capacities of ... 151.1 ... mAh/g at current densities of ... 0.2 ... C, respectively."
+        },
+        {
+          "training_row_position": 5949,
+          "paper_id": "P0941",
+          "formula": "O3@NaMM-1",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 15163,
+          "source_quote": "delivering discharge capacities of ... 147.1 ... mAh/g at current densities of ... 0.3 ... C, respectively."
+        },
+        {
+          "training_row_position": 5950,
+          "paper_id": "P0941",
+          "formula": "O3@NaMM-1",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 15164,
+          "source_quote": "delivering discharge capacities of ... 140.2 ... mAh/g at current densities of ... 0.5 ... C, respectively."
+        },
+        {
+          "training_row_position": 5951,
+          "paper_id": "P0941",
+          "formula": "O3@NaMM-1",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 15165,
+          "source_quote": "delivering discharge capacities of ... 129.7 ... mAh/g at current densities of ... 1 ... C, respectively."
+        },
+        {
+          "training_row_position": 5952,
+          "paper_id": "P0941",
+          "formula": "O3@NaMM-1",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 15166,
+          "source_quote": "delivering discharge capacities of ... 117.2 ... mAh/g at current densities of ... 2 ... C, respectively."
+        },
+        {
+          "training_row_position": 5953,
+          "paper_id": "P0941",
+          "formula": "O3@NaMM-1",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 15167,
+          "source_quote": "delivering discharge capacities of ... 108.3 ... mAh/g at current densities of ... 3 ... C, respectively."
+        },
+        {
+          "training_row_position": 5954,
+          "paper_id": "P0941",
+          "formula": "O3@NaMM-1",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 15168,
+          "source_quote": "delivering discharge capacities of ... 95.8 ... mAh/g at current densities of ... 5 ... C, respectively."
+        },
+        {
+          "training_row_position": 5955,
+          "paper_id": "P0941",
+          "formula": "O3@NaMM-1",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 15169,
+          "source_quote": "delivering discharge capacities of ... 78.3 mAh/g at current densities of ... 10C, respectively."
+        },
+        {
+          "training_row_position": 5956,
+          "paper_id": "P0941",
+          "formula": "O3@NaMM-1",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 15170,
+          "source_quote": "Aer 150 cycles, O3@NaMM-1 still provides a discharge capacity of 100.0 mAh/g"
+        },
+        {
+          "training_row_position": 5957,
+          "paper_id": "P0941",
+          "formula": "O3@NaMM-1",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 15173,
+          "source_quote": "samples exposed to air for 1 day deliver 146.8 mAh/g at 0.1C"
+        },
+        {
+          "training_row_position": 5958,
+          "paper_id": "P0941",
+          "formula": "O3@NaMM-1",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 15174,
+          "source_quote": "retain 97.1 mAh/g at 5C"
+        },
+        {
+          "training_row_position": 5959,
+          "paper_id": "P0941",
+          "formula": "O3@NaMM-1",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 15175,
+          "source_quote": "the 5-day sample drops to 89.1 mAh/g at 5C"
+        },
+        {
+          "training_row_position": 5960,
+          "paper_id": "P0941",
+          "formula": "O3@NaMM-1",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 15176,
+          "source_quote": "In 1C cycling, the 1- day sample retains 99.5 mAh/g aer 150 cycles"
+        },
+        {
+          "training_row_position": 5961,
+          "paper_id": "P0941",
+          "formula": "O3@NaMM-1",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 15177,
+          "source_quote": "the 5-day sample fades to 94.3 mAh/g"
+        },
+        {
+          "training_row_position": 5962,
+          "paper_id": "P0941",
+          "formula": "O3@NaMM-1",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 15178,
+          "source_quote": "O3@NaMM-1 cathode delivers a specic capacity of 160 mAh/g at 0.1C"
+        },
+        {
+          "training_row_position": 5963,
+          "paper_id": "P0941",
+          "formula": "O3@NaMM-1",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 15181,
+          "source_quote": "reversible capacities of 119.7, 114.4, and 107.8 mAh/g at 0.1, 0.2, and 0.5C, respectively"
+        },
+        {
+          "training_row_position": 5964,
+          "paper_id": "P0941",
+          "formula": "O3@NaMM-1",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 15182,
+          "source_quote": "reversible capacities of 119.7, 114.4, and 107.8 mAh/g at 0.1, 0.2, and 0.5C, respectively"
+        },
+        {
+          "training_row_position": 5965,
+          "paper_id": "P0941",
+          "formula": "O3@NaMM-1",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 15183,
+          "source_quote": "reversible capacities of 119.7, 114.4, and 107.8 mAh/g at 0.1, 0.2, and 0.5C, respectively"
+        },
+        {
+          "training_row_position": 7465,
+          "paper_id": "P1180",
+          "formula": "Na72Fe0",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 19095,
+          "source_quote": "The Na80Fe5, Na76Fe10, Na76Fe5, Na76Fe0, and Na72Fe0 exhibit initial discharge capacities of 146, 142, 139, 133, and 136 mAh/g"
+        },
+        {
+          "training_row_position": 8252,
+          "paper_id": "P1282",
+          "formula": "Na0.45",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 21112,
+          "source_quote": "Na0.45 exhibits a higher capacity of 168.9 mAh/g"
+        },
+        {
+          "training_row_position": 8253,
+          "paper_id": "P1282",
+          "formula": "Na0.40",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 21113,
+          "source_quote": "the capacity decreases to 149.3 mAh/g"
+        },
+        {
+          "training_row_position": 8445,
+          "paper_id": "P1314",
+          "formula": "O3/P2-Na0.8",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 21594,
+          "source_quote": "the rate performance of the O3/P2-Na0.8 (84.3 mAh/g at 2C"
+        },
+        {
+          "training_row_position": 8446,
+          "paper_id": "P1314",
+          "formula": "O3/P2-Na0.7",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 21595,
+          "source_quote": "the rate performance of the O3/P2-Na0.7 (70.8 mAh/g at 2~C~"
+        },
+        {
+          "training_row_position": 8448,
+          "paper_id": "P1314",
+          "formula": "O3/P2-Na0.8",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 21598,
+          "source_quote": "The initial discharge capacities of the O3- NFNM, O3/P2-Na0.85, O3/P2-Na0.8, and O3/P2-Na0.7 electrodes within the voltage range of 2.0-4.1 V are ... 125.1 mAh/g"
+        },
+        {
+          "training_row_position": 8449,
+          "paper_id": "P1314",
+          "formula": "O3/P2-Na0.7",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 21599,
+          "source_quote": "The initial discharge capacities of the O3- NFNM, O3/P2-Na0.85, O3/P2-Na0.8, and O3/P2-Na0.7 electrodes within the voltage range of 2.0-4.1 V are ... and 102.9 mAh/g"
+        },
+        {
+          "training_row_position": 8451,
+          "paper_id": "P1314",
+          "formula": "O3/P2-Na0.8",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 21605,
+          "source_quote": "the discharge capacity at 2 C after 500 cycles is ... 36.5 ... for ... O3/P2-Na0.8"
+        },
+        {
+          "training_row_position": 8452,
+          "paper_id": "P1314",
+          "formula": "O3/P2-Na0.7",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 21606,
+          "source_quote": "the discharge capacity at 2 C after 500 cycles is ... and 56.8 mAh/g for ... O3/P2-Na0.7"
+        },
+        {
+          "training_row_position": 8761,
+          "paper_id": "P1364",
+          "formula": "Mg0.102",
+          "flags": [
+            "single_element_formula_Mg"
+          ],
+          "source_prediction_row": 22350,
+          "source_quote": "These initial capacities for NFM, NFM-Nb, NFM-Mg, and NFM-MgNb were recorded as 189.4, 178.7, 169.5, and 162.3mAhg-1 respectively"
+        },
+        {
+          "training_row_position": 8763,
+          "paper_id": "P1364",
+          "formula": "Mg0.102",
+          "flags": [
+            "single_element_formula_Mg"
+          ],
+          "source_prediction_row": 22353,
+          "source_quote": "NFM, NFM-Nb, NFM-Mg, and NFM-MgNb initially furnished capacities of 146.1, 138.6, 129.7, and 124.2 mAh/g: , respectively."
+        },
+        {
+          "training_row_position": 8765,
+          "paper_id": "P1364",
+          "formula": "Mg0.102",
+          "flags": [
+            "single_element_formula_Mg"
+          ],
+          "source_prediction_row": 22361,
+          "source_quote": "Upon increment of 5C, the capacities of NFM, NFM-Nb, NFM-Mg, and NFM-MgNb reached 33.0, 65.5, 77.9, and 90.5mAh g-1"
+        },
+        {
+          "training_row_position": 8767,
+          "paper_id": "P1364",
+          "formula": "Mg0.102",
+          "flags": [
+            "single_element_formula_Mg"
+          ],
+          "source_prediction_row": 22365,
+          "source_quote": "After returning to 0.1C, the measured capacities were 105.5, 123.6, 128.6, and 138.3mAh g-1"
+        },
+        {
+          "training_row_position": 10057,
+          "paper_id": "P1581",
+          "formula": "O3/P2-NNMO",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 25571,
+          "source_quote": "the O3/P2-NNMO cathodes exhibit a higher discharge capacity of 117.2 mAh/g"
+        },
+        {
+          "training_row_position": 11357,
+          "paper_id": "P1752",
+          "formula": "Cu1@NNFM",
+          "flags": [
+            "single_element_formula_Cu"
+          ],
+          "source_prediction_row": 28797,
+          "source_quote": "Cu1@NNFM, Cu2@NNFM, and Cu3@NNFM exhibited charge/discharge capacities of 179.92/164.97"
+        },
+        {
+          "training_row_position": 11362,
+          "paper_id": "P1752",
+          "formula": "Cu1@NNFM",
+          "flags": [
+            "single_element_formula_Cu"
+          ],
+          "source_prediction_row": 28810,
+          "source_quote": "Cu1@NNFM, Cu2@NNFM, and Cu3@NNFM showed similar values of 158.2, 156.4, and 156.0 mAh/g , respectively"
+        },
+        {
+          "training_row_position": 11364,
+          "paper_id": "P1752",
+          "formula": "Cu3@NNFM",
+          "flags": [
+            "single_element_formula_Cu"
+          ],
+          "source_prediction_row": 28812,
+          "source_quote": "Cu1@NNFM, Cu2@NNFM, and Cu3@NNFM showed similar values of 158.2, 156.4, and 156.0 mAh/g , respectively"
+        },
+        {
+          "training_row_position": 11366,
+          "paper_id": "P1752",
+          "formula": "Cu1@NNFM",
+          "flags": [
+            "single_element_formula_Cu"
+          ],
+          "source_prediction_row": 28815,
+          "source_quote": "discharge capacities of Cu1@NNFM, Cu2@NNFM, and Cu3@NNFM after 100 cycles were 91.1, 103.8, and 70.6mAhg-1 , respectively"
+        },
+        {
+          "training_row_position": 11368,
+          "paper_id": "P1752",
+          "formula": "Cu3@NNFM",
+          "flags": [
+            "single_element_formula_Cu"
+          ],
+          "source_prediction_row": 28817,
+          "source_quote": "discharge capacities of Cu1@NNFM, Cu2@NNFM, and Cu3@NNFM after 100 cycles were 91.1, 103.8, and 70.6mAhg-1 , respectively"
+        },
+        {
+          "training_row_position": 11369,
+          "paper_id": "P1752",
+          "formula": "Cu2@NNFM-NP",
+          "flags": [
+            "single_element_formula_Cu"
+          ],
+          "source_prediction_row": 28819,
+          "source_quote": "Cu2@NNFM-NP exhibited a first discharge capacity (155.9 mAh/g)"
+        },
+        {
+          "training_row_position": 11803,
+          "paper_id": "P1818",
+          "formula": "Na0.72",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 29943,
+          "source_quote": "delivering a reversible capacity of 97.4 mAh/g at 60 ◦C/5C with 77.1 % capacity retention after 100 cycles (2.0-4.4 V)"
+        },
+        {
+          "training_row_position": 11804,
+          "paper_id": "P1818",
+          "formula": "Na0.72",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 29946,
+          "source_quote": "Na0.72 demonstrates superior rate capability, with specific capacities of 132.0 (0.1C)"
+        },
+        {
+          "training_row_position": 11805,
+          "paper_id": "P1818",
+          "formula": "Na0.72",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 29947,
+          "source_quote": "119.6 (0.5C)"
+        },
+        {
+          "training_row_position": 11806,
+          "paper_id": "P1818",
+          "formula": "Na0.72",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 29948,
+          "source_quote": "110.5 (1C)"
+        },
+        {
+          "training_row_position": 11807,
+          "paper_id": "P1818",
+          "formula": "Na0.72",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 29949,
+          "source_quote": "92.0 (5C)"
+        },
+        {
+          "training_row_position": 11808,
+          "paper_id": "P1818",
+          "formula": "Na0.72",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 29950,
+          "source_quote": "78.8 (10C)"
+        },
+        {
+          "training_row_position": 11809,
+          "paper_id": "P1818",
+          "formula": "Na0.72",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 29951,
+          "source_quote": "and 60.9 mAh/g (20C)"
+        },
+        {
+          "training_row_position": 11810,
+          "paper_id": "P1818",
+          "formula": "Na0.72",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 29952,
+          "source_quote": "Meanwhile, Na maintains excellent performance with capacities of 135.2, 125.7, 116.2, 96.4, 82.1, and 64.6 mAh/g across 0.1 to 20C"
+        },
+        {
+          "training_row_position": 11811,
+          "paper_id": "P1818",
+          "formula": "Na0.72",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 29953,
+          "source_quote": "Meanwhile, Na maintains excellent performance with capacities of 135.2, 125.7, 116.2, 96.4, 82.1, and 64.6 mAh/g across 0.1 to 20C"
+        },
+        {
+          "training_row_position": 11812,
+          "paper_id": "P1818",
+          "formula": "Na0.72",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 29954,
+          "source_quote": "Meanwhile, Na maintains excellent performance with capacities of 135.2, 125.7, 116.2, 96.4, 82.1, and 64.6 mAh/g across 0.1 to 20C"
+        },
+        {
+          "training_row_position": 11813,
+          "paper_id": "P1818",
+          "formula": "Na0.72",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 29955,
+          "source_quote": "Meanwhile, Na maintains excellent performance with capacities of 135.2, 125.7, 116.2, 96.4, 82.1, and 64.6 mAh/g across 0.1 to 20C"
+        },
+        {
+          "training_row_position": 11814,
+          "paper_id": "P1818",
+          "formula": "Na0.72",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 29956,
+          "source_quote": "Meanwhile, Na maintains excellent performance with capacities of 135.2, 125.7, 116.2, 96.4, 82.1, and 64.6 mAh/g across 0.1 to 20C"
+        },
+        {
+          "training_row_position": 11815,
+          "paper_id": "P1818",
+          "formula": "Na0.72",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 29957,
+          "source_quote": "Meanwhile, Na maintains excellent performance with capacities of 135.2, 125.7, 116.2, 96.4, 82.1, and 64.6 mAh/g across 0.1 to 20C"
+        },
+        {
+          "training_row_position": 13070,
+          "paper_id": "P2008",
+          "formula": "Na1",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 33232,
+          "source_quote": "while the Na1 only has 60 mAh/g and 46 mAh/g, respectively"
+        },
+        {
+          "training_row_position": 13071,
+          "paper_id": "P2008",
+          "formula": "Na1",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 33233,
+          "source_quote": "while the Na1 only has 60 mAh/g and 46 mAh/g, respectively"
+        },
+        {
+          "training_row_position": 13072,
+          "paper_id": "P2008",
+          "formula": "Na0.55",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 33237,
+          "source_quote": "corresponding to the extraction of 0.339 mol Na+ when a specific capacity of 100 mAh/g was achieved."
+        }
+      ],
+      "reviewed_features": 27,
+      "scope": "final fitted model training sample, not causal or held-out evidence"
+    },
+    "capacity_retention": {
+      "population_rows": 7543,
+      "sample_rows": 200,
+      "actual_seed": 0,
+      "requested_seed_in_description": 20261212,
+      "seed_handling": "原文件实际seed=0，按0复现位置；不重采样，不改原元数据",
+      "sample_positions_verified": true,
+      "max_additivity_error": 2.4158453015843406e-13,
+      "max_mean_abs_importance_error": 1.7763568394002505e-15,
+      "feature_statistics": {
+        "n_dopants": {
+          "observed": 7543,
+          "missing": 0,
+          "unique": 10,
+          "min": 0.0,
+          "max": 9.0,
+          "mode_fraction": 0.3812806575633037,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 6.412913588385535
+        },
+        "log_cycle_number": {
+          "observed": 6477,
+          "missing": 1066,
+          "unique": 120,
+          "min": 0.0,
+          "max": 4.778151250383644,
+          "mode_fraction": 0.306777829241933,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 2.585017930864024
+        },
+        "el_Mn": {
+          "observed": 7543,
+          "missing": 0,
+          "unique": 848,
+          "min": 0.0,
+          "max": 0.6200759848030394,
+          "mode_fraction": 0.11109638075036457,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 1.8248742801851607
+        },
+        "voltage_high_V": {
+          "observed": 2264,
+          "missing": 5279,
+          "unique": 27,
+          "min": 0.4,
+          "max": 4.8,
+          "mode_fraction": 0.25618374558303886,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 1.2549634925257795
+        },
+        "el_Ni": {
+          "observed": 7543,
+          "missing": 0,
+          "unique": 620,
+          "min": 0.0,
+          "max": 0.9920634920634921,
+          "mode_fraction": 0.3127402890096779,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 1.1564084388899334
+        },
+        "el_Na": {
+          "observed": 7543,
+          "missing": 0,
+          "unique": 452,
+          "min": 0.0,
+          "max": 1.0,
+          "mode_fraction": 0.2225904812408856,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 1.1432665720729391
+        },
+        "c_rate": {
+          "observed": 4987,
+          "missing": 2556,
+          "unique": 45,
+          "min": 0.05,
+          "max": 166.7,
+          "mode_fraction": 0.40765991578103067,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 0.8828808178935172
+        },
+        "el_Fe": {
+          "observed": 7543,
+          "missing": 0,
+          "unique": 480,
+          "min": 0.0,
+          "max": 0.2105263157894737,
+          "mode_fraction": 0.5334747447965,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 0.729381287888924
+        },
+        "family_layered_oxide": {
+          "observed": 7543,
+          "missing": 0,
+          "unique": 2,
+          "min": 0.0,
+          "max": 1.0,
+          "mode_fraction": 0.8463476070528967,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 0.5605444786786115
+        },
+        "el_Cu": {
+          "observed": 7543,
+          "missing": 0,
+          "unique": 250,
+          "min": 0.0,
+          "max": 1.0,
+          "mode_fraction": 0.7971629325202174,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 0.5436730716062079
+        },
+        "el_O": {
+          "observed": 7543,
+          "missing": 0,
+          "unique": 359,
+          "min": 0.0,
+          "max": 1.0,
+          "mode_fraction": 0.23240090149807768,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 0.5425264837924074
+        },
+        "el_Li": {
+          "observed": 7543,
+          "missing": 0,
+          "unique": 237,
+          "min": 0.0,
+          "max": 1.0,
+          "mode_fraction": 0.8340182951080471,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 0.5288224119436749
+        },
+        "el_Ti": {
+          "observed": 7543,
+          "missing": 0,
+          "unique": 265,
+          "min": 0.0,
+          "max": 0.2040816326530612,
+          "mode_fraction": 0.7929205886252154,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 0.46872284206241405
+        },
+        "temperature_C": {
+          "observed": 479,
+          "missing": 7064,
+          "unique": 30,
+          "min": -45.0,
+          "max": 950.0,
+          "mode_fraction": 0.31524008350730687,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 0.4470832825209253
+        },
+        "log_current_density": {
+          "observed": 1385,
+          "missing": 6158,
+          "unique": 95,
+          "min": 0.6989700043360189,
+          "max": 4.0,
+          "mode_fraction": 0.2216606498194946,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 0.32270148659070697
+        },
+        "family_polyanion": {
+          "observed": 7543,
+          "missing": 0,
+          "unique": 2,
+          "min": 0.0,
+          "max": 1.0,
+          "mode_fraction": 0.9235052366432454,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 0.3085114309538324
+        },
+        "voltage_low_V": {
+          "observed": 2164,
+          "missing": 5379,
+          "unique": 27,
+          "min": 0.0,
+          "max": 4.1,
+          "mode_fraction": 0.660351201478743,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 0.1514448463219018
+        },
+        "el_V": {
+          "observed": 7543,
+          "missing": 0,
+          "unique": 48,
+          "min": 0.0,
+          "max": 0.25,
+          "mode_fraction": 0.9581068540368554,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 0.1161599260944582
+        },
+        "el_P": {
+          "observed": 7543,
+          "missing": 0,
+          "unique": 40,
+          "min": 0.0,
+          "max": 1.0,
+          "mode_fraction": 0.9326527906668435,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 0.10639892965394536
+        },
+        "struct_O3": {
+          "observed": 7543,
+          "missing": 0,
+          "unique": 2,
+          "min": 0.0,
+          "max": 1.0,
+          "mode_fraction": 0.5650271775155774,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 0.07658902776359029
+        },
+        "el_Mg": {
+          "observed": 7543,
+          "missing": 0,
+          "unique": 206,
+          "min": 0.0,
+          "max": 1.0,
+          "mode_fraction": 0.8614609571788413,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 0.0726270999348392
+        },
+        "struct_P2": {
+          "observed": 7543,
+          "missing": 0,
+          "unique": 2,
+          "min": 0.0,
+          "max": 1.0,
+          "mode_fraction": 0.5119978788280525,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 0.04577325443138326
+        },
+        "struct_tunnel": {
+          "observed": 7543,
+          "missing": 0,
+          "unique": 2,
+          "min": 0.0,
+          "max": 1.0,
+          "mode_fraction": 0.9921781784435901,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 0.04051707517754937
+        },
+        "el_K": {
+          "observed": 7543,
+          "missing": 0,
+          "unique": 52,
+          "min": 0.0,
+          "max": 0.18699186991869918,
+          "mode_fraction": 0.9789208537717089,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 0.019506266211949473
+        },
+        "struct_P3": {
+          "observed": 7543,
+          "missing": 0,
+          "unique": 2,
+          "min": 0.0,
+          "max": 1.0,
+          "mode_fraction": 0.9709664589685801,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 0.0080425845087363
+        },
+        "has_composite": {
+          "observed": 7543,
+          "missing": 0,
+          "unique": 2,
+          "min": 0.0,
+          "max": 1.0,
+          "mode_fraction": 0.964072650139202,
+          "sample_nonzero_SHAP": 200,
+          "mean_abs_SHAP_recomputed": 0.0037281404397638057
+        },
+        "struct_NASICON": {
+          "observed": 7543,
+          "missing": 0,
+          "unique": 2,
+          "min": 0.0,
+          "max": 1.0,
+          "mode_fraction": 0.9630120641654514,
+          "sample_nonzero_SHAP": 0,
+          "mean_abs_SHAP_recomputed": 0.0
+        }
+      },
+      "flagged_input_rows": [
+        {
+          "training_row_position": 169,
+          "paper_id": "P0161",
+          "formula": "Na1",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 916,
+          "source_quote": "capacity retention of aged material from 84.9% of Na1"
+        },
+        {
+          "training_row_position": 172,
+          "paper_id": "P0161",
+          "formula": "Na1",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 919,
+          "source_quote": "enhanced rate performance from 54.7% to 70.8% capacity retention at 2000 mA/g"
+        },
+        {
+          "training_row_position": 1239,
+          "paper_id": "P0440",
+          "formula": "O3@P2",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 5948,
+          "source_quote": "excellent cycling capability (76.4 % capacity retention after 1000 cycles at 10 C)"
+        },
+        {
+          "training_row_position": 1240,
+          "paper_id": "P0440",
+          "formula": "O3@P2",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 5949,
+          "source_quote": "with 73.3 % of the initial capacity retained after 500 cycles at 1 C"
+        },
+        {
+          "training_row_position": 1241,
+          "paper_id": "P0440",
+          "formula": "O3@20%P2",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 5950,
+          "source_quote": "Especially, the O3@20%P2 cathode shows much better cycling perfor mance with an optimized capacity retention of 73.3 % after 500 cycles at 1~C~(1~C~=100~mA~g-1)"
+        },
+        {
+          "training_row_position": 1242,
+          "paper_id": "P0440",
+          "formula": "O3@20%P2",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 5953,
+          "source_quote": "Consequently, the O3@20% P2 cathode retains 59.2 % of its capacity after 1000 cycles (5 C)."
+        },
+        {
+          "training_row_position": 1243,
+          "paper_id": "P0440",
+          "formula": "O3@20%P2",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 5958,
+          "source_quote": "the O3@20%P2 cathode ... possesses high-capacity retention of 87.5 % after 300 cycles"
+        },
+        {
+          "training_row_position": 1244,
+          "paper_id": "P0440",
+          "formula": "O3@20%P2",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 5959,
+          "source_quote": "showcasing exceptional high-rate performance with 76.4 % capacity retention after 1000 cycles at 10 C"
+        },
+        {
+          "training_row_position": 1327,
+          "paper_id": "P0463",
+          "formula": "Na2/3Ni1/3Mn2/3O2",
+          "flags": [
+            "temperature_gt150_source_may_be_calcination"
+          ],
+          "source_prediction_row": 6335,
+          "source_quote": "At 950~°C, , the low-Na 02CO3 sample exhibits the most balanced performance, achieving 83.8% capacity retention after 200 cycles"
+        },
+        {
+          "training_row_position": 1622,
+          "paper_id": "P0537",
+          "formula": "Na0.76Ni0.31Zn0.07Mn0.50Ti0.12O2",
+          "flags": [
+            "temperature_gt150_source_may_be_calcination"
+          ],
+          "source_prediction_row": 7788,
+          "source_quote": "the capacity retention of NNZMT after 100 cycles increases from 57.3% to 94.6%"
+        },
+        {
+          "training_row_position": 1623,
+          "paper_id": "P0537",
+          "formula": "Na0.76Ni0.31Zn0.07Mn0.50Ti0.12O2",
+          "flags": [
+            "temperature_gt150_source_may_be_calcination"
+          ],
+          "source_prediction_row": 7789,
+          "source_quote": "the capacity retention of NNZMT after 100 cycles increases from 57.3% to 94.6%"
+        },
+        {
+          "training_row_position": 1624,
+          "paper_id": "P0537",
+          "formula": "Na0.76Ni0.31Zn0.07Mn0.50Ti0.12O2",
+          "flags": [
+            "temperature_gt150_source_may_be_calcination"
+          ],
+          "source_prediction_row": 7790,
+          "source_quote": "the capacity retention of NNZMT after 100 cycles is reduced to 87.6%"
+        },
+        {
+          "training_row_position": 1647,
+          "paper_id": "P0552",
+          "formula": "Na0.85",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 7924,
+          "source_quote": "After 200 cycles at 0.5~C~, the capacity retention rates for Na0.8,Na0.85,Na0.9,Na0.95, and Na1 are 81.9, 79, 76.2, 74.8, and 72.3%, respectively."
+        },
+        {
+          "training_row_position": 1648,
+          "paper_id": "P0552",
+          "formula": "Na0.9",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 7925,
+          "source_quote": "After 200 cycles at 0.5~C~, the capacity retention rates for Na0.8,Na0.85,Na0.9,Na0.95, and Na1 are 81.9, 79, 76.2, 74.8, and 72.3%, respectively."
+        },
+        {
+          "training_row_position": 1649,
+          "paper_id": "P0552",
+          "formula": "Na0.95",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 7926,
+          "source_quote": "After 200 cycles at 0.5~C~, the capacity retention rates for Na0.8,Na0.85,Na0.9,Na0.95, and Na1 are 81.9, 79, 76.2, 74.8, and 72.3%, respectively."
+        },
+        {
+          "training_row_position": 1652,
+          "paper_id": "P0552",
+          "formula": "Na0.85",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 7934,
+          "source_quote": "After 500 cycles at a current density of 3C, their capacity retention rates are 75.8, 75.3, 71.9, 70.2, and 63.9%, respectively."
+        },
+        {
+          "training_row_position": 1653,
+          "paper_id": "P0552",
+          "formula": "Na0.9",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 7935,
+          "source_quote": "After 500 cycles at a current density of 3C, their capacity retention rates are 75.8, 75.3, 71.9, 70.2, and 63.9%, respectively."
+        },
+        {
+          "training_row_position": 1654,
+          "paper_id": "P0552",
+          "formula": "Na0.95",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 7936,
+          "source_quote": "After 500 cycles at a current density of 3C, their capacity retention rates are 75.8, 75.3, 71.9, 70.2, and 63.9%, respectively."
+        },
+        {
+          "training_row_position": 2760,
+          "paper_id": "P0859",
+          "formula": "O3@5% P2",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 13266,
+          "source_quote": "with a capacity retention of 85.3%"
+        },
+        {
+          "training_row_position": 2763,
+          "paper_id": "P0859",
+          "formula": "O3@5% P2",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 13273,
+          "source_quote": "retaining 81.9% of its initial capacity"
+        },
+        {
+          "training_row_position": 3083,
+          "paper_id": "P0941",
+          "formula": "O3@NaMM-1",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 15171,
+          "source_quote": "with a capacity retention of 74.1%. As shown in Fig. S7"
+        },
+        {
+          "training_row_position": 3084,
+          "paper_id": "P0941",
+          "formula": "O3@NaMM-1",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 15172,
+          "source_quote": "even aer 500 charge/discharge cycles at a 10C high rate, the O3@NaMM-1 cathode still exhibits a capacity retention rate of 74.7%"
+        },
+        {
+          "training_row_position": 3085,
+          "paper_id": "P0941",
+          "formula": "O3@NaMM-1",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 15184,
+          "source_quote": "capacity retention rate of 80% aer 120 cycles at 0.5C"
+        },
+        {
+          "training_row_position": 4348,
+          "paper_id": "P1314",
+          "formula": "O3/P2-Na0.8",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 21601,
+          "source_quote": "The remaining capacity of O3/P2-Na0.8 (97.8 mAh/g. , capacity retention is 84.7%)"
+        },
+        {
+          "training_row_position": 4349,
+          "paper_id": "P1314",
+          "formula": "O3/P2-Na0.7",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 21602,
+          "source_quote": "and O3/P2-Na0.7 (83.8 mAh/g, capacity retention is 85.3%)"
+        },
+        {
+          "training_row_position": 4505,
+          "paper_id": "P1364",
+          "formula": "Mg0.102",
+          "flags": [
+            "single_element_formula_Mg"
+          ],
+          "source_prediction_row": 22357,
+          "source_quote": "After 100cycles, the capacity retention values for NFM, NFM-Nb, NFM-Mg, and NFM-MgNb were measured at 46.3 %, 67.0 %, 70.1 %, and 87.8 %, respectively."
+        },
+        {
+          "training_row_position": 5211,
+          "paper_id": "P1581",
+          "formula": "O3/P2-NNMO",
+          "flags": [
+            "single_element_formula_O"
+          ],
+          "source_prediction_row": 25572,
+          "source_quote": "excellent cycling stability with a capacity retention of 75% after 100 cycles at 1 C"
+        },
+        {
+          "training_row_position": 5503,
+          "paper_id": "P1653",
+          "formula": "Na0.8Mn0.53Fe0.14Ni0.33O2",
+          "flags": [
+            "temperature_gt150_source_may_be_calcination"
+          ],
+          "source_prediction_row": 26997,
+          "source_quote": "MFN-D exhibited superior cyclability across all synthesis temperatures, retaining over 88 % of its initial capacity after 50 cycles at 700~°C and 800°C."
+        },
+        {
+          "training_row_position": 5504,
+          "paper_id": "P1653",
+          "formula": "Na0.8Mn0.53Fe0.14Ni0.33O2",
+          "flags": [
+            "temperature_gt150_source_may_be_calcination"
+          ],
+          "source_prediction_row": 26998,
+          "source_quote": "MFN-D exhibited superior cyclability across all synthesis temperatures, retaining over 88 % of its initial capacity after 50 cycles at 700~°C and 800°C."
+        },
+        {
+          "training_row_position": 5505,
+          "paper_id": "P1653",
+          "formula": "Na0.8Mn0.53Fe0.14Ni0.33O2",
+          "flags": [
+            "temperature_gt150_source_may_be_calcination"
+          ],
+          "source_prediction_row": 27008,
+          "source_quote": "At1C, the capacity retention for MFN-C,D, , and E calcined at 800°C was 76 %, 89 %, and 81 %, respectively"
+        },
+        {
+          "training_row_position": 5883,
+          "paper_id": "P1752",
+          "formula": "Cu1@NNFM",
+          "flags": [
+            "single_element_formula_Cu"
+          ],
+          "source_prediction_row": 28806,
+          "source_quote": "retention values of 85.4%, 88.4%, 89.4%, and 87.8% were obtained for the pristine, Cu1@NNFM, Cu2@NNFM, and Cu3@NNFM, respectively"
+        },
+        {
+          "training_row_position": 5885,
+          "paper_id": "P1752",
+          "formula": "Cu3@NNFM",
+          "flags": [
+            "single_element_formula_Cu"
+          ],
+          "source_prediction_row": 28808,
+          "source_quote": "retention values of 85.4%, 88.4%, 89.4%, and 87.8% were obtained for the pristine, Cu1@NNFM, Cu2@NNFM, and Cu3@NNFM, respectively"
+        },
+        {
+          "training_row_position": 5888,
+          "paper_id": "P1752",
+          "formula": "Cu2@NNFM-NP",
+          "flags": [
+            "single_element_formula_Cu"
+          ],
+          "source_prediction_row": 28820,
+          "source_quote": "its capacity retention after 100 cycles was only 49.93%"
+        },
+        {
+          "training_row_position": 6091,
+          "paper_id": "P1818",
+          "formula": "Na0.72",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 29944,
+          "source_quote": "with 77.1 % capacity retention after 100 cycles (2.0-4.4 V)"
+        },
+        {
+          "training_row_position": 6092,
+          "paper_id": "P1818",
+          "formula": "Na0.77",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 29945,
+          "source_quote": "resulting in structural collapse and rapid capacity decay (47.1 %)"
+        },
+        {
+          "training_row_position": 6093,
+          "paper_id": "P1818",
+          "formula": "Na0.67",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 29958,
+          "source_quote": "After 100 cycles at 25°C, Na0.67, Na0.72, Na0.77, and Na0.82 exhibit capacity retention rates of 66.7~%, , 80.9 %, 70.2 %, and 89.4 %, respectively."
+        },
+        {
+          "training_row_position": 6094,
+          "paper_id": "P1818",
+          "formula": "Na0.72",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 29959,
+          "source_quote": "After 100 cycles at 25°C, Na0.67, Na0.72, Na0.77, and Na0.82 exhibit capacity retention rates of 66.7~%, , 80.9 %, 70.2 %, and 89.4 %, respectively."
+        },
+        {
+          "training_row_position": 6095,
+          "paper_id": "P1818",
+          "formula": "Na0.77",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 29960,
+          "source_quote": "After 100 cycles at 25°C, Na0.67, Na0.72, Na0.77, and Na0.82 exhibit capacity retention rates of 66.7~%, , 80.9 %, 70.2 %, and 89.4 %, respectively."
+        },
+        {
+          "training_row_position": 6096,
+          "paper_id": "P1818",
+          "formula": "Na0.82",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 29961,
+          "source_quote": "After 100 cycles at 25°C, Na0.67, Na0.72, Na0.77, and Na0.82 exhibit capacity retention rates of 66.7~%, , 80.9 %, 70.2 %, and 89.4 %, respectively."
+        },
+        {
+          "training_row_position": 6444,
+          "paper_id": "P1898",
+          "formula": "Li0.30",
+          "flags": [
+            "single_element_formula_Li"
+          ],
+          "source_prediction_row": 31560,
+          "source_quote": "The capacity retentions correlate closely with the average coulombic efficiencies (over 500 cycles), which decrease monotonically with the Li content from 99.78 % to 99.13 % between Li0.00 and Li0.30."
+        },
+        {
+          "training_row_position": 6814,
+          "paper_id": "P2008",
+          "formula": "Na0.55",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 33226,
+          "source_quote": "Na0.55 has a capacity retention of 83.4% after 300 cycles"
+        },
+        {
+          "training_row_position": 6815,
+          "paper_id": "P2008",
+          "formula": "Na0.65",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 33227,
+          "source_quote": "while Na0.65, Na0.83, and Na1 retain 80.7%, 68.9%, and 64.1%, respec tively"
+        },
+        {
+          "training_row_position": 6816,
+          "paper_id": "P2008",
+          "formula": "Na0.83",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 33228,
+          "source_quote": "while Na0.65, Na0.83, and Na1 retain 80.7%, 68.9%, and 64.1%, respec tively"
+        },
+        {
+          "training_row_position": 6817,
+          "paper_id": "P2008",
+          "formula": "Na1",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 33229,
+          "source_quote": "while Na0.65, Na0.83, and Na1 retain 80.7%, 68.9%, and 64.1%, respec tively"
+        },
+        {
+          "training_row_position": 6818,
+          "paper_id": "P2008",
+          "formula": "Na0.55",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 33234,
+          "source_quote": "The capacity retention at 5 C (600 mA g-1) is 90.8% for 1000 cycles"
+        },
+        {
+          "training_row_position": 6819,
+          "paper_id": "P2008",
+          "formula": "Na0.55",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 33235,
+          "source_quote": "and 74.3% for 2000 cycles"
+        },
+        {
+          "training_row_position": 6820,
+          "paper_id": "P2008",
+          "formula": "Na1",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 33236,
+          "source_quote": "significantly higher than that in Na1 (61.8% for 900 cycles)"
+        },
+        {
+          "training_row_position": 6821,
+          "paper_id": "P2008",
+          "formula": "Na0.55",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 33238,
+          "source_quote": "Fig. 5j illustrates the voltage retentions of Na0.55, Na0.65, Na0.83, and Na1 over 200 cycles at 1 C (120 mA/g) rate are 96.5%,94.6%, 92.2%, and 91.8%, respectively."
+        },
+        {
+          "training_row_position": 6822,
+          "paper_id": "P2008",
+          "formula": "Na0.65",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 33239,
+          "source_quote": "Fig. 5j illustrates the voltage retentions of Na0.55, Na0.65, Na0.83, and Na1 over 200 cycles at 1 C (120 mA/g) rate are 96.5%,94.6%, 92.2%, and 91.8%, respectively."
+        },
+        {
+          "training_row_position": 6823,
+          "paper_id": "P2008",
+          "formula": "Na0.83",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 33240,
+          "source_quote": "Fig. 5j illustrates the voltage retentions of Na0.55, Na0.65, Na0.83, and Na1 over 200 cycles at 1 C (120 mA/g) rate are 96.5%,94.6%, 92.2%, and 91.8%, respectively."
+        },
+        {
+          "training_row_position": 6824,
+          "paper_id": "P2008",
+          "formula": "Na1",
+          "flags": [
+            "single_element_formula_Na"
+          ],
+          "source_prediction_row": 33241,
+          "source_quote": "Fig. 5j illustrates the voltage retentions of Na0.55, Na0.65, Na0.83, and Na1 over 200 cycles at 1 C (120 mA/g) rate are 96.5%,94.6%, 92.2%, and 91.8%, respectively."
+        }
+      ],
+      "reviewed_features": 27,
+      "scope": "final fitted model training sample, not causal or held-out evidence"
+    }
+  },
+  "local_source_sha256": {
+    "data/processed/mineru/P0141_a_high_entropy_approach_to_activate_the_oxygen_redox_activit-856c90653d3e/full.md": "41b80bc38c914be3148191a15b17c3e8d027fdf99aba89a0c5ff7f2c7e10df8e",
+    "data/processed/mineru/P0114_p2_type_na0_6mg0_2cu0_1mn0_7o2_cathode_materials_with_enhanc-cf020b599581/full.md": "1c0b748d9a008e2ebd69e1bfc9899206fcfbcbb6b704f657316aaa50f620688f",
+    "data/processed/mineru/P0440_constructing_coherent_o3_p2_heterostructures_enables_enhance-fa7bdc52dc1f/full.md": "bc6ed7119ffd7b974d4ebce85ff7b5bbffbad975650136a4553911e613723bd6",
+    "data/processed/mineru/P0463_coupled_effects_of_sodium_salt_chemistry_and_calcination_tem-56b6576fffc5/full.md": "b258ee36640abaaaf556ec8bab177260f4825aca23b6a62a8267bb77f74f4920",
+    "data/processed/mineru/P0537_designing_ultrastable_p2_o3_type_layered_oxides_for_sodium_i-935e1728e0be/full.md": "534c98d4194ac462302ef1bb7e2ce7b2909a8206eb550889510a8c72d4b72470",
+    "data/processed/mineru/P1752_surface_enriched_copper_doping_via_polyacrylic_acid_mediated-b6d3ecab53b8/full.md": "13e2ddc20e190ad4e2d358d5240771deb15c01ab8fbd695d9cb8404e173bf052"
+  },
+  "code_sources": [
+    "backend/infrastructure/ml/features.py",
+    "backend/infrastructure/ml/dataset.py"
+  ]
+}

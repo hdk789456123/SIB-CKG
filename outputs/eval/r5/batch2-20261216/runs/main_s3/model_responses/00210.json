@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: not supported by the retrieved corpus\n\n**No specific capacity can be reported for Na₂PtFe(CN)₆·2H₂O at 0.1 C in 1.5–4.5 V — the parsed evidence contains no such compound or measurement.**\n\n### What the evidence actually covers\n\n**Cathode family: Prussian blue analogues (PBAs), NaₓM[Fe(CN)₆]·nH₂O**\nThe PBA performance summary table lists transition-metal M sites of Fe, Mn, Co, Ni, Zn and Cu only — e.g. Na₀.₆₁Fe[Fe(CN)₆]₀.₉₄·□₀.₀₆·2.79H₂O (170 mAh g⁻¹ at 25 mA g⁻¹), Na₁.₇₂Mn[Fe(CN)₆]₀.₉₉·2.0H₂O (134 mAh g⁻¹), Na₁.₉₆Mn[Mn(CN)₆]₀.₉₉·2H₂O (209 mAh g⁻¹ at 40 mA g⁻¹), Na₀.₈₄Ni[Fe(CN)₆]₀.₇₁·6H₂O (66 mAh g⁻¹), Na₂Zn₃[Fe(CN)₆]₂·xH₂O (56.4 mAh g⁻¹), Cu₃[Fe(CN)₆]₂ (44 mAh g⁻¹). **No Pt-containing hexacyanoferrate appears**, and these entries are reported as plateau potentials vs Na⁺/Na with capacities at fixed current densities, not as a 1.5–4.5 V / 0.1 C specification [[paper:P087]] (p. 7, PBA electrochemical performance table).\n\nA separate monoclinic Na₂Fe(CN)₆·2H₂O-type study reports 84 mAh g⁻¹ at C/4.5, but in a **3.9–2.0 V** window (avg. discharge 3.03 V), not 1.5–4.5 V [[paper:P2203]] (p. 5).\n\n### Where the queried test conditions do appear (different family)\nThe 1.5–4.5 V window at 0.1 C is characteristic of **layered oxide** cathodes in this corpus, not PBAs:\n- O3-NaFe₀.₅Mn₀.₅O₂ — 1.5–4.5 V, **160.4 mAh g⁻¹ at 0.1 C** [[paper:P1014]] (p. 27, comparison table)\n- NaNi₀.₃₃Fe₀.₃₃Mn₀.₃₃O₂ — 1.5–4.5 V, 123 mAh g⁻¹ at 100 mA g⁻¹ [[paper:P1395]] (p. 5, Table 1)\n\n### Evidence trace / caveat\n- Retrieved set: PBA review table (3 chunks, P087 p. 7), monoclinic NaFe(CN)₆·2H₂O text (P2203 p. 5), layered-oxide tables (P1014 p. 27; P1395 p. 5; P2087 p. 6).\n- The formula \"Na₂PtFe(CN)₆·2H₂O\" has **zero matches** in these chunks. Pt is not among the reported B-site metals, and a Pt-substituted PBA would be electrochemically and economically atypical for SIB cathodes.\n\n**Recommendation:** verify the intended formula — plausible intended targets are Na₂Mn[Mn(CN)₆]·2H₂O / Na₂Fe[Fe(CN)₆]·2H₂O (PBA) or a 1.5–4.5 V layered oxide. If a Pt-based PBA is genuinely intended, additional source retrieval is required before any capacity value is asserted.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

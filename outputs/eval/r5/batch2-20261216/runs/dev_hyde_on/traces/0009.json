@@ -1,0 +1,353 @@
+{
+  "question_sha256": "7aa98f3f1da50099e63e3948e58480b5b9cc96026506ccf750b4fc55887fe63b",
+  "status": "operational_error",
+  "raw_answer_not_yet_scored": "## Answer: not determinable from the retrieved evidence\n\nThe target publication — **“A water-stable high-voltage P3-type cathode for sodium-ion batteries”** — is not among the retrieved sources, and no retrieved passage reports the NCMT//hard-carbon full-cell rate series (2C value and the 0.1C recovery point) needed for the subtraction. I therefore cannot give a numeric difference without fabricating values.\n\n### What the evidence does contain (near-misses, not substitutes)\n\n| Evidence | Material / cell | Reported values | Why it does not answer the query |\n|---|---|---|---|\n| [3] “Bi-directional local lattice modulation enables O3-type”, p.20 [[paper:P0301]] | **O3-type** NCMT vs. NCMTZSn₀.₀₂, **half-cell** rate test | NCMTZSn₀.₀₂: 96.8 mAh g⁻¹ at 5C; **149.2 mAh g⁻¹ on return to 0.1C** (94.1% of initial); NCMT <55 mAh g⁻¹ at 5C | Wrong paper and wrong phase family (O3, not P3); the 149.2 mAh g⁻¹ recovery point belongs to the Sn-doped variant, not NCMT; no 2C value and no hard-carbon full cell |\n| [8] “Synergistic Vacancy Engineering… P2-Type Sodium Cathodes”, p.9, Fig. 5c–d [[paper:P1783]] | **P2-type** NCMT//HC vs. NLCMT//HC full cells, 1.9–4.4 V, anode:cathode mass ratio 1:1.2 | NCMT//HC initial discharge **85.2 mAh g⁻¹ at 0.1C**; NLCMT//HC 152.1 mAh g⁻¹ at 0.1C | Different paper/phase (P2); this is the *initial* 0.1C point, not the post-rate recovery point, and no 2C capacity for NCMT//HC is given |\n\nOther retrieved items concern unrelated cathodes (NNMC-2%Ti//HC [[paper:P0545]], Fe-doped P2 [[paper:P0347]], NCM2//HC [[paper:P0764]], NFMO-Al₂O₃ [[paper:P0716]], NASICON symmetric cell [[paper:P2221]], P2/O3 fraction study [[paper:P0492]]) and carry no NCMT//HC rate data.\n\n### Evidence trace / what is needed\n- **Cathode family of interest:** layered Na–Co–Mn–Ti oxide (NCMT), **P3-type** in the queried work; hard carbon is background anode only.\n- **Required data point pair:** from the NCMT//hard-carbon full-cell rate-capability panel of the P3 water-stable paper — (i) discharge specific capacity at **2C**, and (ii) discharge specific capacity at the **0.1C step after the rate series** (recovery point).\n- **Computation once available:** |C₀.₁C,recovery − C₂C| in mAh g⁻¹ (cathode-mass basis, as the paper defines it).\n\nIf you can supply the rate-performance figure/text from that P3 paper (or its paper ID), I can extract both points and return the absolute difference.",
+  "error_type": "SystemOperationalError",
+  "failure_code": "required_component_degraded",
+  "elapsed_seconds": 39.48903258307837,
+  "degradations": [
+    {
+      "component": "hyde",
+      "code": "empty_generation",
+      "error_type": null
+    },
+    {
+      "component": "hyde",
+      "code": "empty_generation",
+      "error_type": null
+    },
+    {
+      "component": "hyde",
+      "code": "empty_generation",
+      "error_type": null
+    },
+    {
+      "component": "hyde",
+      "code": "empty_generation",
+      "error_type": null
+    },
+    {
+      "component": "judge",
+      "code": "invalid_compact_response",
+      "error_type": "ValueError"
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "7aa98f3f1da50099e63e3948e58480b5b9cc96026506ccf750b4fc55887fe63b",
+      "documents": [
+        {
+          "chunk_id": "retrieval:c571639a1afb3e521f0a462a5fbb1044790b2c6bfea86a293ac9423560a5f0db",
+          "paper_id": "P0545",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.8148
+        },
+        {
+          "chunk_id": "retrieval:432d3f510c474ba61f19b089858f1667e28760e0b38f24eee6ebefc4181c87f9",
+          "paper_id": "P0347",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.792
+        },
+        {
+          "chunk_id": "retrieval:16b80dcd81ac1ebff7a40dfd44f64c477009fb9d4c929c40160bcec6dbd77a7f",
+          "paper_id": "P0301",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.6338
+        },
+        {
+          "chunk_id": "retrieval:c3d6bdba44a4444e06258ce2086c1f933296dfbb02ace305d97c35660114c2e7",
+          "paper_id": "P0492",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.5477
+        },
+        {
+          "chunk_id": "figure-description-a014a7a81461d2486c267ca7",
+          "paper_id": "P2221",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.2726
+        },
+        {
+          "chunk_id": "figure-description-cc48a44b6f31b94f692aa450",
+          "paper_id": "P0716",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.1966
+        },
+        {
+          "chunk_id": "retrieval:b7819a73f4aaa82db1c53ae9102f350ffefa32f026807562f7847305da875f15",
+          "paper_id": "P0764",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.1847
+        },
+        {
+          "chunk_id": "retrieval:74a2aaa6c636bbac2fee805ed0cf3e7c3fade85b6f9410aa532944d7d9743196",
+          "paper_id": "P1783",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.141
+        },
+        {
+          "chunk_id": "retrieval:4c5b1eaf79b60c6dc6d8db38e774e4d597bc9f99c89fc04f862e28f72f63d420",
+          "paper_id": "P0358",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.0997
+        },
+        {
+          "chunk_id": "figure-description-be478eed9d7079498eee5bbc",
+          "paper_id": "P0631",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0356
+        }
+      ],
+      "graph_evidence": []
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "cb4a1d6fe84bce938c99d270ebbc0ef9767c833ab8674ad361180c6a30d7f333",
+      "allowed_papers": [
+        "P0301",
+        "P0347",
+        "P0492",
+        "P0545",
+        "P0716",
+        "P0764",
+        "P1783",
+        "P2221"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P0545]]",
+          "source_name": "Doping and thermal treatment strategies to construct layered oxide: an excellent air-stable cathode for sodium-ion batteries",
+          "content_sha256": "c42410ed13d71688b24f41d954d281acb2bc81fd3238defc5217cee89fff675b"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P0347]]",
+          "source_name": "Boosting the electrochemical performance of P2-type Mn-based cathode for SIBs by Fe-doping",
+          "content_sha256": "fea79e774b45154a53187c97ad7959073a2abdad51ff327889ae170967acd16e"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P0301]]",
+          "source_name": "Bi-directional local lattice modulation enables O3-type",
+          "content_sha256": "5b1814e74ab3763bdffeb1fa7b0d37b30b2082e5f28267fb6b1e79a103002868"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P0492]]",
+          "source_name": "Deciphering the role of optimal P2/O3 phase fraction in enhanced cyclability and specific capacity of layered oxide cathodes",
+          "content_sha256": "0da79d3003c0917a9086ccd3f00dfb0eb8a83e61290d360af4527be98f5c0c81"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P2221]]",
+          "source_name": "Symmetric sodium-ion batteries based on the phosphate material of NASICON-structured Na3Co0.5Mn0.5Ti(PO4)3",
+          "content_sha256": "32fd92759b128c1d960773befbae9f814e221d5cb22810359f5c2c7ef8b5bf62"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P0716]]",
+          "source_name": "Enhancing storage performance of P2-type Na2/3Fe1/2Mn1/2O2 cathode materials by Al2O3 coating",
+          "content_sha256": "d487e0b83a9ba69d0b4a0831201ad5185921ae9028fe0e0deab5f5ee982c703e"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P0764]]",
+          "source_name": "Explore the effect of Co Doping on P2-Na0.67MnO2 prepared by hydrothermal method as cathode materials for sodium ion batteries",
+          "content_sha256": "7f5d947c85c7073ed50b4d0c677443c73c04e5872ce4c4485cbf16eefddd4c13"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 8,
+          "publication_marker": "[[paper:P1783]]",
+          "source_name": "Synergistic Vacancy Engineering and Electronic Reconstruction Enables Reversible Oxygen Redox in P2‐Type Sodium Cathodes With Ultralow Strain",
+          "content_sha256": "50b1d634e55a34a05f52ccf8243e1008d7d6eddb61509f3d205d2f6324fa313f"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797515739.195542,
+      "messages_sha256": "e37f6fc62755e1a5eae1502bc970dbf296c3bf45cd3a0b58f66028dc40ca2efd",
+      "input_tokens": 338,
+      "output_tokens": 183,
+      "total_tokens": 521,
+      "monetary_cost": null,
+      "output_text_chars": 624,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797515741.252073,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "hyde",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797515741.260173,
+      "messages_sha256": "3b7ef280cf2089cfec565b3234aadff98a4f825b7acb63c4f06d46a90227221f",
+      "input_tokens": 157,
+      "output_tokens": 120,
+      "total_tokens": 277,
+      "monetary_cost": null,
+      "output_text_chars": 0,
+      "finish_reason": "length",
+      "reasoning_tokens": 120,
+      "error_chain_types": [],
+      "finished_unix": 1797515742.685506,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "hyde",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797515747.536018,
+      "messages_sha256": "3b7ef280cf2089cfec565b3234aadff98a4f825b7acb63c4f06d46a90227221f",
+      "input_tokens": 157,
+      "output_tokens": 120,
+      "total_tokens": 277,
+      "monetary_cost": null,
+      "output_text_chars": 0,
+      "finish_reason": "length",
+      "reasoning_tokens": 120,
+      "error_chain_types": [],
+      "finished_unix": 1797515748.883456,
+      "error_type": null
+    },
+    {
+      "position": 4,
+      "component": "hyde",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797515752.004416,
+      "messages_sha256": "3b7ef280cf2089cfec565b3234aadff98a4f825b7acb63c4f06d46a90227221f",
+      "input_tokens": 157,
+      "output_tokens": 120,
+      "total_tokens": 277,
+      "monetary_cost": null,
+      "output_text_chars": 0,
+      "finish_reason": "length",
+      "reasoning_tokens": 120,
+      "error_chain_types": [],
+      "finished_unix": 1797515753.294375,
+      "error_type": null
+    },
+    {
+      "position": 5,
+      "component": "hyde",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797515754.4141738,
+      "messages_sha256": "3b7ef280cf2089cfec565b3234aadff98a4f825b7acb63c4f06d46a90227221f",
+      "input_tokens": 157,
+      "output_tokens": 120,
+      "total_tokens": 277,
+      "monetary_cost": null,
+      "output_text_chars": 0,
+      "finish_reason": "length",
+      "reasoning_tokens": 120,
+      "error_chain_types": [],
+      "finished_unix": 1797515756.0504582,
+      "error_type": null
+    },
+    {
+      "position": 6,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797515762.343911,
+      "messages_sha256": "e8c8339468ad5a297ca47f4765ab33c147b3e7b961b9d724bafc6e371816f2e1",
+      "input_tokens": 5203,
+      "output_tokens": 1182,
+      "total_tokens": 6385,
+      "monetary_cost": null,
+      "output_text_chars": 2409,
+      "finish_reason": "stop",
+      "reasoning_tokens": 409,
+      "error_chain_types": [],
+      "finished_unix": 1797515777.835266,
+      "error_type": null
+    },
+    {
+      "position": 7,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797515777.851161,
+      "messages_sha256": "3254f3c6850026970cbf4d7f5f2761f9b50e108ac62228bbc4fef2d02ca4c476",
+      "input_tokens": 3424,
+      "output_tokens": 41,
+      "total_tokens": 3465,
+      "monetary_cost": null,
+      "output_text_chars": 91,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797515778.6648362,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 7,
+    "blocked_before_invoke": 0,
+    "returned": 7,
+    "failed_or_pending": 0,
+    "known_usage_n": 7,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 11479,
+    "total_tokens": 11479,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": 11479,
+  "graph_query_rows": [
+    {
+      "question_sha256": "7aa98f3f1da50099e63e3948e58480b5b9cc96026506ccf750b4fc55887fe63b",
+      "status": "unsupported",
+      "query_status": "unsupported",
+      "graph_hit": false,
+      "method": "template:unsupported_material_missing",
+      "measurement_ids": [],
+      "rows": 0,
+      "unique_measurements": 0,
+      "all_returned_rows_bound": true,
+      "source_semantics_certified": false
+    }
+  ],
+  "monetary_cost": null
+}

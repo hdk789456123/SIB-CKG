@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Locate paper 'High FeLS(C) electrochemical activity...'\",\n    \"Find capacity data for sample C-FeHCF at 2C\",\n    \"Extract specific capacity value after 400 cycles\"\n  ],\n  \"retrieval_focus\": [\n    \"Figure showing cycling performance at 2C\",\n    \"Table summarizing capacities of FeHCF variants\",\n    \"Text description of C-FeHCF stability\"\n  ],\n  \"expected_output_format\": \"JSON record\",\n  \"entities\": [\n    \"C-FeHCF\",\n    \"iron hexacyanoferrate\",\n    \"sodium ion battery\",\n    \"specific capacity\",\n    \"2C rate\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 184,
+      "prompt_tokens": 541,
+      "total_tokens": 725,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 184
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 541
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-74fe0a18-af06-93d0-8222-141357cf55fd"
+  }
+}

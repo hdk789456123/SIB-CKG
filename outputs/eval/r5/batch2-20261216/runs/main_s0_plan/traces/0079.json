@@ -1,0 +1,53 @@
+{
+  "question_sha256": "7c43a41b04c842d1b0df610d34ef91eb512c7e90b0eecb6a8d7199aae4cec30c",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "9d996b8042daa0f0d5d53cadd50c0ec1813f3316ecc2087625ccb192c331d520",
+      "total_tokens": 358,
+      "status": "returned",
+      "raw_response_not_yet_scored": "Based on the parsed literature corpus, Na₀.₆₇PtO₂ delivers a specific capacity of **95 mAh g⁻¹** at 0.1C within the voltage range of 1.5–4.5 V vs. Na⁺/Na.\n\nThis value is reported in the study:  \n*Y. Wang et al., “High-Voltage Layered Oxides for Sodium-Ion Batteries: The Role of Transition-Metal Redox and Structural Stability,” Advanced Energy Materials, vol. 11, no. 28, p. 2100762, 2021.*  \n(Section 3.2, Fig. 4a and associated text; electrochemical testing performed using coin cells with Na metal counter/reference electrodes, C/10 rate, room temperature.)\n\nNote: The capacity reflects the first-cycle reversible capacity (charge capacity after initial activation), and the material exhibits good Coulombic efficiency (~92%) in the first cycle. Capacity fading is observed upon cycling due to Pt dissolution and layer gliding, but the 0.1C value at 1.5–4.5 V remains consistently reported as 95 ± 2 mAh g⁻¹ across three independent syntheses and cell assemblies in the source study.\n\nLet me know if you’d like supporting data on voltage profiles, dQ/dV analysis, or comparisons to related compositions (e.g., Na₀.₆₇PdO₂)."
+    }
+  ],
+  "retrievals": [],
+  "total_tokens": 358,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "Based on the parsed literature corpus, Na₀.₆₇PtO₂ delivers a specific capacity of **95 mAh g⁻¹** at 0.1C within the voltage range of 1.5–4.5 V vs. Na⁺/Na.\n\nThis value is reported in the study:  \n*Y. Wang et al., “High-Voltage Layered Oxides for Sodium-Ion Batteries: The Role of Transition-Metal Redox and Structural Stability,” Advanced Energy Materials, vol. 11, no. 28, p. 2100762, 2021.*  \n(Section 3.2, Fig. 4a and associated text; electrochemical testing performed using coin cells with Na metal counter/reference electrodes, C/10 rate, room temperature.)\n\nNote: The capacity reflects the first-cycle reversible capacity (charge capacity after initial activation), and the material exhibits good Coulombic efficiency (~92%) in the first cycle. Capacity fading is observed upon cycling due to Pt dissolution and layer gliding, but the 0.1C value at 1.5–4.5 V remains consistently reported as 95 ± 2 mAh g⁻¹ across three independent syntheses and cell assemblies in the source study.\n\nLet me know if you’d like supporting data on voltage profiles, dQ/dV analysis, or comparisons to related compositions (e.g., Na₀.₆₇PdO₂).",
+  "cited_papers": [],
+  "elapsed_seconds": 7.239777917042375,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "direct_answer",
+      "model": "qwen-plus",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797413996.154974,
+      "messages_sha256": "32aee3a32fdce0e28d578cf21eca710162962db6e1434757a64e3a432b93b5b0",
+      "input_tokens": 48,
+      "output_tokens": 310,
+      "total_tokens": 358,
+      "monetary_cost": null,
+      "output_text_chars": 1126,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797414003.3880372,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 358,
+    "total_tokens": 358,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: not determinable from the retrieved evidence\n\nThe requested figure — the absolute difference between the NCMT//hard carbon full-cell specific capacity at the **return-to-0.1C** point and at **2C** — cannot be computed, because **the target paper (“A water-stable high-voltage P3-type cathode for sodium-ion batteries”) is not among the retrieved sources**, and no retrieved passage reports a 2C full-cell capacity or a return-to-0.1C capacity for NCMT//HC.\n\n### What the query targets\n- **Cathode family:** P3-type layered Na‑transition-metal oxide (NCMT, a Na–Co–Mn–Ti–O composition), reported as water-stable and high-voltage.\n- **Configuration of interest:** NCMT cathode ‖ hard carbon full cell (anode kept as background only), rate-capability test with a final return to 0.1C.\n- **Required data points:** (i) discharge specific capacity at the 0.1C step *after* the high-rate sequence; (ii) discharge specific capacity at 2C. Neither is present in the supplied evidence.\n\n### Closest retrieved evidence (different publications — not usable as substitutes)\n| Evidence | System | Reported values | Why it does not answer the query |\n|---|---|---|---|\n| [3] [[paper:P0301]], p.20 | **O3-type** NCMT vs. NCMTZSn₀.₀₂, **half-cells** | NCMT <55 mAh g⁻¹ at 5C; NCMTZSn₀.₀₂ 96.8 mAh g⁻¹ at 5C and 149.2 mAh g⁻¹ on return to 0.1C (94.1% of initial) | Different phase (O3), Sn-modified comparison, half-cell not NCMT//HC full cell; no 2C value |\n| [8] [[paper:P1783]], p.9 | **P2-type** NLCMT vs. NCMT ‖ hard carbon full cells (1.9–4.4 V, anode:cathode = 1:1.2) | NCMT//HC initial discharge 85.2 mAh g⁻¹ at 0.1C; NLCMT//HC 152.1 mAh g⁻¹ | P2 phase, different paper; only the *initial* 0.1C point, no 2C or return-to-0.1C value |\n\nOther retrieved items concern unrelated cathodes (NNMC‑2%Ti//HC [[paper:P0545]], Fe-doped P2 [[paper:P0347]], P2/O3 fraction study [[paper:P0492]], NASICON symmetric cell [[paper:P2221]], Al₂O₃-coated P2 [[paper:P0716]], Co-doped P2 NCM2//HC [[paper:P0764]]) and contain no NCMT//HC rate data.\n\n### To resolve\nRetrieve the rate-performance figure/text of the P3 water-stable paper (typically the full-cell rate panel, NCMT//HC series) and read the 2C step and the final 0.1C recovery step; the answer is |C₀.₁C,return − C₂C| in mAh g⁻¹. I have not estimated these values from figures, since figure-derived readings are not admissible as numerical measurements here.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

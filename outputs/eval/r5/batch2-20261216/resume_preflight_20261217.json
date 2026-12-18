@@ -1,0 +1,65 @@
+{
+  "status": "passed",
+  "connectivity": {
+    "status": "passed",
+    "endpoint_hostname_sha256": "2c8ceabdcc05c527b3ee16206b207f50705ea5806d1958142fa449b652df311b",
+    "attempts": [
+      {
+        "attempt": 1,
+        "status": "passed",
+        "addresses": 2,
+        "tls": "TLSv1.3",
+        "elapsed_s": 0.121
+      },
+      {
+        "attempt": 2,
+        "status": "passed",
+        "addresses": 2,
+        "tls": "TLSv1.3",
+        "elapsed_s": 0.098
+      },
+      {
+        "attempt": 3,
+        "status": "passed",
+        "addresses": 2,
+        "tls": "TLSv1.3",
+        "elapsed_s": 0.16
+      }
+    ],
+    "model_api_calls": 0,
+    "http_requests": 0,
+    "generation_models_constructed": 0
+  },
+  "graphs": [
+    {
+      "protocol": "common.json",
+      "port": 7687,
+      "nodes": 51091,
+      "edges": 106626,
+      "content_sha256": "51945a9651095e13eee8bf6398d8a0739fd82620553ecff433ab1fe96fce8138",
+      "dedicated_database_matches_bound_graph": true,
+      "scientific_quality_certified": false
+    },
+    {
+      "protocol": "regex.json",
+      "port": 17687,
+      "nodes": 40553,
+      "edges": 79637,
+      "content_sha256": "27249d763f9565a83e1af1ef65a7d94dc6a060f135318e7070b7a8487f22de2c",
+      "dedicated_database_matches_bound_graph": true,
+      "scientific_quality_certified": false
+    },
+    {
+      "protocol": "unlinked.json",
+      "port": 27687,
+      "nodes": 79737,
+      "edges": 112745,
+      "content_sha256": "1dda06082b8696bb8f0a9e74346ed2939d2759962b30b39f759754ee23277dd5",
+      "dedicated_database_matches_bound_graph": true,
+      "scientific_quality_certified": false
+    }
+  ],
+  "model_api_calls": 0,
+  "graph_writes": 0,
+  "protected_files_unchanged": 36
+}

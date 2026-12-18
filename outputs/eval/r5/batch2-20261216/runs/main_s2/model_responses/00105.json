@@ -1,0 +1,35 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: No corpus evidence supports this value — the premise appears unverifiable\n\n**Family:** NASICON-type polyanionic cathodes (Na₄MnM(PO₄)₃ series)\n**Queried formula:** Na₄MnIr(PO₄)₃ — **not present anywhere in the retrieved evidence.**\n\n### What the corpus actually contains\nThe most relevant parsed table (Mn-based polyanionic cathode summary, p. 5) lists the Na₄MnM(PO₄)₃ family with M = V, Cr, Al, and Mg/Cu-substituted variants — **no Ir-containing member** [[paper:P068]]:\n\n| Material | Redox couples | Window (V) | Capacity (rate) |\n|---|---|---|---|\n| Na₄MnV(PO₄)₃ | Mn³⁺/²⁺, V⁴⁺/³⁺ | 2.5–3.8 | 109.9 mAh g⁻¹ (0.2 C) |\n| Na₄MnCr(PO₄)₃ | Mn⁴⁺/³⁺/²⁺ | 1.5–4.3 | 108.4 mAh g⁻¹ (0.1 C) |\n| Na₄MnCr(PO₄)₃ | Mn⁴⁺/³⁺/²⁺, Cr⁴⁺/³⁺ | 1.4–4.6 | 160.5 mAh g⁻¹ (0.05 C) |\n| Na₄MnAl(PO₄)₃ | Mn⁴⁺/³⁺/²⁺ | 1.5–4.3 | 90 mAh g⁻¹ (0.1 C) |\n| Na₄Mn₀.₉Mg₀.₁Cr(PO₄)₃ | Mn⁴⁺/³⁺/²⁺, Cr⁴⁺/³⁺ | 1.4–4.6 | 154.6 mAh g⁻¹ (0.1 C) |\n\nSource: Mn-based polyanionic cathodes review, p. 5, summary table [[paper:P068]].\n\n### On the exact 1.5–4.5 V / 0.1 C condition\nThe only retrieved entry matching **both** 1.5–4.5 V and 0.1 C is a different, high-entropy V-based NASICON: Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃, **178.3 mAh g⁻¹ at 0.1 C** (69.48% retention after 5000 cycles at 5 C) — Na₃V₂(PO₄)₃ optimization review, p. 33, performance table [[paper:P2289]]. This is **not** transferable to the queried formula.\n\n### Assessment\n- No passage, table, or figure in the retrieved set reports Na₄MnIr(PO₄)₃, and no Ir redox chemistry appears in the NASICON chemical-map or characterization tables [[paper:P2240]] [[paper:P052]].\n- The GraphRAG context returned covers unrelated layered-oxide (NaNMF442) and Mn/Fe-based communities, with no Ir node — so it provides no fallback support.\n- Iridium is not a documented B-site substituent in this NASICON family in the parsed corpus; the query likely reflects a formula error (e.g., intended Na₄MnCr(PO₄)₃ or Na₄MnAl(PO₄)₃) or a material outside corpus coverage.\n\n**Recommendation:** confirm the intended substituent M. If Na₄MnCr(PO₄)₃ was meant, the grounded value is **108.4 mAh g⁻¹ at 0.1 C, but over 1.5–4.3 V (not 4.5 V)** [[paper:P068]]; widening to 1.4–4.6 V engages Cr⁴⁺/³⁺ and yields 160.5 mAh g⁻¹ at 0.05 C [[paper:P068]], consistent with the multi-electron behavior and 566 Wh kg⁻¹ theoretical energy density discussed in the NaSICON chemical map [[paper:P2240]].",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 1347,
+      "prompt_tokens": 6711,
+      "total_tokens": 8058,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 320,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 6711
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen4-max",
+    "system_fingerprint": null,
+    "id": "chatcmpl-a3915347-f6e3-970b-929c-606ba99e955f"
+  }
+}

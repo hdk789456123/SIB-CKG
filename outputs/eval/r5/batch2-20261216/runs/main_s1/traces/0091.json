@@ -1,0 +1,112 @@
+{
+  "question_sha256": "82a55bf6f20b988ade64b635adff5f6614d4c6234a8346c28b38d0a1995713e1",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "e63ff9a317cb2dc14140f2491e23d614f47e10ab80627c24e2ab36a42728625e",
+      "total_tokens": 2181,
+      "status": "returned",
+      "raw_response_not_yet_scored": "**Publication:** *\"Multivalent Cation Incorporated into Manganese‐Iron Based NASICON Cathodes for High Voltage Sodium‐Ion Batteries\"* — this is the source that reports a discharge specific capacity of 98.7 mA h g⁻¹ for NFMPP at a low rate of 0.1 C [E5].\n\n**Caveat on the stated conditions:** The retrieved excerpt confirms only the value (98.7 mA h g⁻¹) and the rate (0.1 C) [E5]; it does not state the 1.7–4.3 V window or the 25 °C temperature for that measurement, so those specific conditions cannot be verified from the available evidence.\n\nNote also that the 1.7–4.3 V / 0.1 C conditions appear in a *different* publication, \"Robust iron-based cathode for ultralong-lasting Na-ion battery with a wide operation-temperature\" [E3], but that paper reports 116.1 mAh g⁻¹ for NFMPP at 0.1 C, not 98.7 mAh g⁻¹ [E4]. Thus the 98.7 mAh/g figure should not be attributed to that source."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "82a55bf6f20b988ade64b635adff5f6614d4c6234a8346c28b38d0a1995713e1",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:61d88d710f325cfd22c25ec0ce943701775d2ecd2457e3f8382ab2bf1f11916b",
+          "paper_id": "P1082",
+          "page": 15,
+          "text_sha256": "70622250dde520fb0b61aeff7871ccb0f98c8efee57d06c9c431abaf9040e5fb",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:f125ca38ee7634baf2e44196cae73a63d23e51673126bafa9d75771c6c229368",
+          "paper_id": "P1560",
+          "page": 6,
+          "text_sha256": "cc264d525ab5be0d79d6b884af79c92d0603f1c8cc0a9cbd051a6a1fbd819a2c",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:f2d240bfcc936f882cfa410459b783ad435e57a5dd701c8f53b408d025b204b7",
+          "paper_id": "P1546",
+          "page": 6,
+          "text_sha256": "ed235d6d4dc3a894a75b127ac0cd4b1282f294ce49f0719b507a5d86e3852402",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:02407716c221f0eed0f2c9a81780d2005ce65e80922f4d805c28bec48c00076d",
+          "paper_id": "P1546",
+          "page": 4,
+          "text_sha256": "946e0c1e74e64c5961786e841cdb167acdda318b75afbbb91ea76e53d373fbcf",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:2d1b545f2832a1ede25fb1be96b6adc7128ad1b9be67980a76b769b81f828165",
+          "paper_id": "P054",
+          "page": 6,
+          "text_sha256": "5b98649ace6148f85ac3baf90700703f09630f41f1667a12bb275206066b1a21",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:d0c96342b8197c76c678b608018e24cc43e6ac33c80b318b8245316441f52d70",
+          "paper_id": "P0813",
+          "page": 1,
+          "text_sha256": "00c2545670855da55acc2602a46bf62f2558bb6f3e31931b17d1791e11d66036",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "48ba467d3309237e078f4f69a37726eb5b6a7386882d0d0be9148c47d245513a",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 2181,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "**Publication:** *\"Multivalent Cation Incorporated into Manganese‐Iron Based NASICON Cathodes for High Voltage Sodium‐Ion Batteries\"* — this is the source that reports a discharge specific capacity of 98.7 mA h g⁻¹ for NFMPP at a low rate of 0.1 C [E5].\n\n**Caveat on the stated conditions:** The retrieved excerpt confirms only the value (98.7 mA h g⁻¹) and the rate (0.1 C) [E5]; it does not state the 1.7–4.3 V window or the 25 °C temperature for that measurement, so those specific conditions cannot be verified from the available evidence.\n\nNote also that the 1.7–4.3 V / 0.1 C conditions appear in a *different* publication, \"Robust iron-based cathode for ultralong-lasting Na-ion battery with a wide operation-temperature\" [E3], but that paper reports 116.1 mAh g⁻¹ for NFMPP at 0.1 C, not 98.7 mAh g⁻¹ [E4]. Thus the 98.7 mAh/g figure should not be attributed to that source.",
+  "cited_papers": [
+    "P054",
+    "P1546"
+  ],
+  "elapsed_seconds": 9.636654041940346,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414869.765331,
+      "messages_sha256": "3ec156905230b82bc7142d43f1e14381b88ac24a558732c1d75f289766755750",
+      "input_tokens": 1582,
+      "output_tokens": 599,
+      "total_tokens": 2181,
+      "monetary_cost": null,
+      "output_text_chars": 882,
+      "finish_reason": "stop",
+      "reasoning_tokens": 334,
+      "error_chain_types": [],
+      "finished_unix": 1797414876.6037278,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 2181,
+    "total_tokens": 2181,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

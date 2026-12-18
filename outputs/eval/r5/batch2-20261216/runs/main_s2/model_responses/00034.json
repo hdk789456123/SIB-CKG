@@ -1,0 +1,37 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"unsupported_claims\": [\n    {\n      \"claim\": \"我没有在本地知识库和外部补充检索中找到足够可靠的证据\",\n      \"issue\": \"The reference to an external supplementary search is not supported by the provided evidence; the evidence contains only unrelated sources and no target paper.\",\n      \"action\": \"revise\"\n    }\n  ],\n  \"revised_answer\": \"无法确定所请求的记录。\"\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 1254,
+      "prompt_tokens": 3434,
+      "total_tokens": 4688,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 1164,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 89
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "image_tokens": 0,
+        "text_tokens": 3434
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "deepseek-v4.1-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-b5a6e4e4-16a4-945b-a3b3-fbe9358e6e0e"
+  }
+}

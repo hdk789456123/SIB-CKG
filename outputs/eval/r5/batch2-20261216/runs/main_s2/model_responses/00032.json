@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Identify the paper titled “Sodium Rich Vanadium Oxy‐Fluorophosphate – Na3.2Ni0.2V1.8(PO4)2F2O – as Advanced Cathode for Sodium Ion Batteries”\",\n    \"Locate the reported specific capacity for Na3.2Ni0.2V1.8(PO4)2F2O at 1C, 2.5–4.5 V, after 1 cycle\",\n    \"Extract the exact sample label, value, unit, and conditions\"\n  ],\n  \"retrieval_focus\": [\n    \"paper title\",\n    \"Na3.2Ni0.2V1.8(PO4)2F2O\",\n    \"specific capacity\",\n    \"1C\",\n    \"2.5–4.5 V\",\n    \"after 1 cycle\"\n  ],\n  \"expected_output_format\": \"json\",\n  \"entities\": [\n    \"Na3.2Ni0.2V1.8(PO4)2F2O\",\n    \"specific capacity\",\n    \"1C\",\n    \"2.5 V\",\n    \"4.5 V\",\n    \"1 cycle\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 4883,
+      "prompt_tokens": 696,
+      "total_tokens": 5579,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 4585,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 297
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 696
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-440827ab-ec03-9854-9ce4-1a14f7dbf675"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"claims\": [\n    {\n      \"claim\": \"No retrieved table, figure, caption, or text passage contains \\\"Na3Xe2(PO4)3\\\".\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [1, 2, 3, 4, 5, 6],\n      \"reasoning\": \"None of the provided snippets mentions Na3Xe2(PO4)3; all NASICON/polyanionic examples shown use Na3M2(PO4)3-type frameworks with V, Mn, Ti, Fe, Cr, etc.\"\n    },\n    {\n      \"claim\": \"The formula Na3Xe2(PO4)3 appears invalid because Xe is a noble gas that does not form the octahedral M2(PO4)3 NASICON framework or provide a redox couple.\",\n      \"verdict\": \"not_supported\",\n      \"evidence_ids\": [],\n      \"reasoning\": \"The provided evidence does not discuss xenon chemistry, NASICON framework requirements for Xe, or any Xe redox activity in this context.\"\n    },\n    {\n      \"claim\": \"The queried string is most plausibly an OCR/typo artifact for Na3V2(PO4)3 or a substituted derivative.\",\n      \"verdict\": \"not_supported\",\n      \"evidence_ids\": [2, 3, 4],\n      \"reasoning\": \"The evidence shows Na3V2(PO4)3 and substituted NASICONs are common, but it does not provide evidence that the specific Na3Xe2(PO4)3 string is an OCR/typo artifact.\"\n    },\n    {\n      \"claim\": \"Na3V2(PO4)3 at 0.1 C and 1.5–4.5 V is not present in the provided corpus.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [1, 2, 4],\n      \"reasoning\": \"Provided NVP/NVP-derivative data use other voltage windows/rates; no snippet reports Na3V2(PO4)3 at 0.1 C over 1.5–4.5 V.\"\n    },\n    {\n      \"claim\": \"NVP entries report narrower voltage windows such as 2.0–4.0 V and 2.5–4.0 V and rates including 0.5–20 C.\",\n      \"verdict\": \"partially_supported\",\n      \"evidence_ids\": [1, 2],\n      \"reasoning\": \"Evidence [2] shows NVP-derivative windows 2.0–4.0 V and 2.5–4.0 V and rates 1 C/20 C; evidence [1] shows 0.5 C/10 C entries. The specific 2.3–3.9 V window is not shown.\"\n    },\n    {\n      \"claim\": \"The only entry in the provided evidence matching both 1.5–4.5 V and 0.1 C is Na3.5Fe0.5V0.5Cr0.5Ti0.5(PO4)3.\",\n      \"verdict\": \"partially_supported\",\n      \"evidence_ids\": [3],\n      \"reasoning\": \"Evidence [3] shows that exact compound with 178.3 mAh/g at 0.1 C over 1.5–4.5 V, but the provided snippets are not exhaustive enough to prove it is the only such entry.\"\n    },\n    {\n      \"claim\": \"Na3.5Fe0.5V0.5Cr0.5Ti0.5(PO4)3 delivers 178.3 mAh/g at 0.1 C over 1.5–4.5 V and retains 69.48% after 5000 cycles at 5 C.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [3],\n      \"reasoning\": \"Evidence [3] directly lists this composition, voltage window, capacity, rate, and retention.\"\n    },\n    {\n      \"claim\": \"Na3MnTi(PO4)3 delivers 170 mAh/g at 0.1 C over 1.5–4.3 V.\",\n      \"verdict\": \"not_supported\",\n      \"evidence_ids\": [1, 3],\n      \"reasoning\": \"Evidence [1] lists Na3MnTi(PO4)3 but with 114 mAh/g at 0.2 C over 2.5–4.2 V and a truncated 1.5–4.x entry; evidence [3] has a related Na3.2MnTi0.8V0.2(PO4)3 at 172.5 mAh/g over 1.5–4.4 V, not the claimed compound/conditions.\"\n    },\n    {\n      \"claim\": \"Na3Mn0.95V0.05Ti(PO4)3 delivers 133.6 mAh/g at 0.1 C over 1.5–4.3 V.\",\n      \"verdict\": \"not_supported\",\n      \"evidence_ids\": [],\n      \"reasoning\": \"No provided snippet contains this composition or those performance values.\"\n    },\n    {\n      \"claim\": \"Na3V2(PO4)3 is widely reported with about 117 mAh/g theoretical or about 112 mAh/g practical capacity in about 2.3–3.9 V, not 1.5–4.5 V.\",\n      \"verdict\": \"partially_supported\",\n      \"evidence_ids\": [2, 4],\n      \"reasoning\": \"Evidence [2] shows NVP derivatives around 112.5–113 mAh/g with narrower windows, but it does not provide the exact 117/112 values or the 2.3–3.9 V window.\"\n    },\n    {\n      \"claim\": \"The specific capacity of Na3Xe2(PO4)3 at 0.1 C between 1.5 and 4.5 V cannot be determined from the available parsed corpus.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [1, 2, 3, 4, 5, 6],\n      \"reasoning\": \"No provided evidence reports Na3Xe2(PO4)3 or its electrochemical performance under those conditions.\"\n    }\n  ],\n  \"overall_confidence\": 0.82\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 6859,
+      "prompt_tokens": 2968,
+      "total_tokens": 9827,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 5485,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 1373
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "image_tokens": 0,
+        "text_tokens": 2968
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "deepseek-v4.1-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-1308d3db-714a-9582-b370-966f6b159101"
+  }
+}

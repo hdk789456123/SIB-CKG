@@ -1,0 +1,37 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\"score\":0.5,\"reason\":\"引文仅支持部分材料容量，未含133.3或P0561数据\",\"evidence_ids\":[2,1,4,5],\"failure_type\":\"evidence_insufficient\"}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 48,
+      "prompt_tokens": 4151,
+      "total_tokens": 4199,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 48
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 384,
+        "image_tokens": 0,
+        "text_tokens": 4151
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "deepseek-v4.1-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-35fe30b8-4ec4-993c-af68-564ad5f5b5f3"
+  }
+}

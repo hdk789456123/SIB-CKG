@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer\n\n**Publication:** *Boosting the interfacial dynamics and thermodynamics in polyanion cathode by carbon dots for ultrafast-charging sodium ion batteries* — paper_id **P069**, DOI **10.1039/d3sc05593k** [[paper:P069]]\n\n### Supporting evidence (verbatim, p. 8)\n> \"The cycling performance of the NVP/NSC electrodes at the rate of 1C is displayed in Fig. S10,† and the specific discharge capacities of **106.5**, 115.2 and 108.9 mA h g⁻¹ after 100 cycles are exhibited by **NVP/NSC-50**, NVP/NSC-75, and NVP/NSC-100, respectively.\" [[paper:P069]]\n\nAll three query conditions match exactly: value = 106.5 mAh g⁻¹, rate = 1C (defined in the same passage as 1C = 117 mA g⁻¹), cycle number = 100, sample = NVP/NSC-50 (retrieved evidence [1], page 8; data plotted in Fig. S10, ESI).\n\n### Material and cathode family\n- **Family:** NASICON-type polyanion cathode, Na₃V₂(PO₄)₃ (NVP), surface-modified with N,S co-doped carbon derived from carbon dots (NSC); \"-50/-75/-100\" denote the sample series in this work [[paper:P069]].\n- **Role of coating (as framed by the paper):** boosting interfacial dynamics/thermodynamics for ultrafast charging [[paper:P069]].\n\n### Other reported metrics for NVP/NSC-50 (same source, for context)\n| Condition | Capacity | Retention |\n|---|---|---|\n| 1C, 100 cycles | **106.5 mAh g⁻¹** | — [[paper:P069]] |\n| 10C, 2000 cycles | 78.9 mAh g⁻¹ | 74.5% [[paper:P069]] |\n| 20C, 10 000 cycles | 48.6 mAh g⁻¹ | 47.0% [[paper:P069]] |\n\nPeer samples at 1C/100 cycles: NVP/NSC-75 = 115.2, NVP/NSC-100 = 108.9 mAh g⁻¹; the paper notes NVP/NSC-75 and -100 show markedly better long-term stability [[paper:P069]].\n\n### Disambiguation\nThe review *Nanostructured coating strategies of cathode for improved sodium ion battery performance* discusses a similarly named **NVP@NSC** composite, but reports 113.0 mAh g⁻¹ at 1C and 82.1% retention after 5000 cycles at 50C — **not** the 106.5 mAh g⁻¹ / 1C / 100-cycle datum [[paper:P1278]]. It is therefore not the source of the queried value.\n\n### Evidence trace\n- Text evidence: P069, page 8, section root (retrieved evidence [1] and [5]); figure reference Fig. S10 (ESI) for the 1C cycling curves.\n- Graph record: `Evidence:P069:273a3f48d97d97bd`, chunk_id `273a3f48d97d97bd`, source_line 5040 — this KG row encodes the **10C/2000-cycle** measurement (78.9 mAh g⁻¹) for NVP/NSC-50, not the 1C/100-cycle value; the 106.5 mAh g⁻¹ claim is grounded in the page-8 text quote above [[paper:P069]].",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: Not found in the retrieved corpus\n\n**No specific capacity value for Na₂PtCo(CN)₆ at 0.1C (1.5–4.5 V) can be grounded in the available evidence.** None of the six retrieved passages mention this formula, or any hexacyanometallate/Prussian-blue-analogue (PBA) cathode at all.\n\n### Material family context (background only)\nNa₂PtCo(CN)₆ has the stoichiometry of a **Prussian blue analogue / hexacyanometallate** (Na₂M[M′(CN)₆] framework), which is a distinct cathode family from the layered oxides that dominate the retrieved evidence. Note also that \"Pt\" on the CN-coordinated B-site is atypical for reported SIB PBAs (Fe, Mn, Co, Ni are the usual occupants), so the formula may be a transcription variant worth verifying before retrieval is retried.\n\n### Evidence trace — what the corpus actually returned\nAll hits are **layered oxide cathodes**, not PBAs:\n\n| Evidence | Material / family | Reported condition | Marker |\n|---|---|---|---|\n| [1] p.3, Fig. 2f / Fig. S8 | P2-Na₀.₆₇Ni₀.₁₁Cu₀.₂₂Mn₀.₆₇O₂ (NNCM) | **157.8 mAh g⁻¹ at 0.1C, 1.5–4.5 V** | [[paper:P1064]] |\n| [2] p.4, Fig. 3a,b | Na-layer K⁺-pillared NMO / CeO₂-coated | 168.3–189.9 mAh g⁻¹ at 0.1C, **1.5–4.0 V** | [[paper:P1251]] |\n| [3] p.6, Fig. 3d | O3 NFM@P5 (Na₃PO₄/P3 dual coating) | 131.2 mAh g⁻¹ at 0.1C | [[paper:P0985]] |\n| [4] p.5, Fig. 3c | High-entropy NaNFCMTC-1 | 117.4 mAh g⁻¹ at 0.1C | [[paper:P0786]] |\n| [5] p.4, Fig. 3g | Compositionally graded P2 CG-NaNCMO | 150 mAh g⁻¹ at 0.2C (no 0.1C point) | [[paper:P0420]] |\n| [6] p.16, Fig. 6 | P2/O3 biphasic NMCF-0.85 | 130.1 mAh g⁻¹ at 0.2C, 2.0–4.2 V | [[paper:P1456]] |\n\nThe only passage matching the exact **0.1C / 1.5–4.5 V** test window is [1] (157.8 mAh g⁻¹), but that value belongs to **P2-Na₀.₆₇Ni₀.₁₁Cu₀.₂₂Mn₀.₆₇O₂**, not to Na₂PtCo(CN)₆, and must not be transferred to the queried compound [[paper:P1064]].\n\n### Recommended next step\nRe-query the corpus with PBA-specific terms — \"Prussian blue analogue\", \"hexacyanocobaltate\", \"Na₂MCo(CN)₆\", \"Fe(CN)₆\", or the corrected B-site metal — and confirm the intended formula. If no PBA records exist in the parsed corpus, this fact should be logged as an evidence gap rather than filled from layered-oxide data.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

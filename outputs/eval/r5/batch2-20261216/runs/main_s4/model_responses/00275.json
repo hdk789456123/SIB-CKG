@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer\n\n**Publication:** *A distinctive strategy of Sb doped quaternary oxide cathodes materials toward energy storage of electric equipment for sodium-ion batteries* [[paper:P0171]] (p. 6, discussion of Fig. S6(a–d)).\n\n## Material and cathode family\n- **Family:** layered transition-metal oxide cathode for sodium-ion batteries — Sb-doped Na–Ni–Mn–Ti **quaternary oxide** series, denoted **NMTSb_x** (x = 0.01, 0.02, 0.03, 0.07).\n- **Material in question:** **NMTSb₀.₀₁** (lowest Sb doping level reported in the series).\n\n## Key electrochemical claim\n| Material | Rate | Cycles | Capacity retention |\n|---|---|---|---|\n| **NMTSb₀.₀₁** | **8C** (1C = 240 mA g⁻¹) | **200** | **33.3 %** |\n| NMTSb₀.₀₂ | 8C | 200 | 45.5 % |\n| NMTSb₀.₀₃ | 8C | 200 | 66.7 % (best) |\n| NMTSb₀.₀₇ | 8C | 200 | 28.7 % |\n\n## Evidence trace\n- [[paper:P0171]], p. 6: \"the charge–discharge curves of the first five cycles for **NMTSb₀.₀₁** and NMTSb₀.₀₂ cathode materials at 1 C are showed in Fig. S6(a) and (b). The corresponding capacity retention of the 200 cycles are shown in **Fig. S6(c) and (d)**. It could maintain **33.3 %, 45.5 % at 8C (1C = 240 mA g⁻¹)** severally, which are both inferior to NMTSb cathode.\" → the first value (33.3 %) maps to NMTSb₀.₀₁, the second (45.5 %) to NMTSb₀.₀₂.\n- Same page, Fig. S5 context: \"The best capacity retention is seen in the NMTSb₀.₀₃ electrode, which has 66.7 % retention rate, while there is only 28.7 % for the NMTSb₀.₀₇\" — confirms the 8C/200-cycle test protocol for the series [[paper:P0171]].\n\n## Caveats\n- The source text is internally inconsistent about rate labeling: the Fig. S6(a,b) curves are described as \"at 1 C\" while the retention values are stated \"at 8C.\" The 33.3 % figure is explicitly tied to **8C, 200 cycles** in the sentence quoted [[paper:P0171]].\n- **Not to be confused with** the 33.3 % retention reported for undoped **NNMO** (P2-Na₀.₆₇Ni₀.₃₃Mn₀.₆₇O₂) after 200 cycles **at 1C** in the dual-pillar Na-site-substitution study — same number, different material and rate [[paper:P0582]].",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

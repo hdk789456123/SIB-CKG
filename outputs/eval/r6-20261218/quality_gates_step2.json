@@ -1,0 +1,84 @@
+{
+  "review_entry": "AI-R6-002",
+  "date": "2026-12-18",
+  "previous_gate_file": "quality_gates.json (AI-R6-001 unchanged)",
+  "clean_environment_acceptance": "fail",
+  "reproduce_acceptance": "pass",
+  "quality_certified": false,
+  "API_calls": 0,
+  "GPU": 0,
+  "cost_CNY": 0,
+  "gates": {
+    "clean_environment_installation": {
+      "status": "pass",
+      "returncode": 0,
+      "attempts": 1,
+      "elapsed_seconds": 448.9,
+      "source_file": "clean_env_install_retry.log"
+    },
+    "local_lint": {
+      "status": "pass",
+      "command": [
+        "make",
+        "lint",
+        "PY=/opt/anaconda3/envs/sib-rag-clean-20261218/bin/python"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 0.352,
+      "log": "clean_env_lint_retry.log"
+    },
+    "local_pytest": {
+      "status": "fail",
+      "statistics": "1 failed, 3142 passed, 6 skipped, 4 warnings in 112.18s (0:01:52)",
+      "command": [
+        "/opt/anaconda3/envs/sib-rag-clean-20261218/bin/python",
+        "-m",
+        "pytest",
+        "-q"
+      ],
+      "returncode": 1,
+      "elapsed_seconds": 116.796,
+      "log": "clean_env_test_retry.log"
+    },
+    "local_reproduce": {
+      "status": "pass",
+      "returncode": 0,
+      "preview": false,
+      "completed_stages": 9,
+      "stages_total": 9,
+      "clone": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218",
+      "source_file": "reproduce_isolated_status.json"
+    },
+    "remote_CI": {
+      "status": "not_run",
+      "reason": "requires subsequent user confirmation; no push or remote CI this step"
+    },
+    "v1.0-thesis_tag": {
+      "status": "not_run",
+      "lifecycle": "not_created",
+      "reason": "remote CI not passed; tag not authorized"
+    },
+    "local_commit": {
+      "status": "not_run",
+      "lifecycle": "not_created",
+      "reason": "both local acceptance gates required; no commit on failed pytest"
+    },
+    "R7_data_preparation": {
+      "status": "pass",
+      "lifecycle": "prepared_candidate_only",
+      "source_audit_technical_pass": true,
+      "quality_certified": false,
+      "training_authorized": false,
+      "gpu_training": false,
+      "source_counts": {
+        "source_batches": 7433,
+        "train_examples": 2268,
+        "material_targets_source_located_claim_unassessed": 5051,
+        "measurement_targets_value_grounded_semantics_unassessed": 10851,
+        "native_empty_targets": 57,
+        "val_examples": 102
+      },
+      "location": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/overnight/r6-clean-repro-20261218/lora_data"
+    }
+  }
+}

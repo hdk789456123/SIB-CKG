@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer (with a formula caveat)\n\n**No entry for \"Na₀.₄₄ThO₂\" exists in the retrieved corpus.** Thorium is not a reported Na‑ion cathode redox center; the string is almost certainly a parsing artifact of the Ti‑substituted tunnel oxide **Na₀.₄₄[Mn₀.₄₄Ti₀.₅₆]O₂**, the only Na₀.₄₄‑based titanate in the evidence.\n\n**Reported value for that material:**\n\n| Item | Value |\n|---|---|\n| Cathode family | Tunnel-type Na₀.₄₄MnO₂-derived oxide (Mn/Ti substituted) |\n| Formula | Na₀.₄₄[Mn₀.₄₄Ti₀.₅₆]O₂ |\n| Specific capacity @ 0.1C | **110 mAh g⁻¹** |\n| Voltage window | **1.5–3.8 V** (not 1.5–4.5 V) |\n| Average voltage | ~2.6 V |\n| Energy density | 286 Wh kg⁻¹ |\n\n**Evidence trace:** comparison table, p. 7 of \"LiMPO₄ and derived NaMPO₄ (M = Mn, Fe, Mg)…\" [[paper:P2105]], row `Na0.44[Mn0.44Ti0.56]O2` (originally ref. [41] therein).\n\n## Important qualification on the voltage window\n\nThe 110 mAh g⁻¹ @0.1C figure is explicitly bounded to **1.5–3.8 V**; the corpus provides **no 0.1C capacity for any Na₀.₄₄ tunnel oxide cycled to 4.5 V**. The 1.5–4.5 V condition in the question therefore cannot be verified. For context only, the nearest 0.1C/4.5 V-upper-limit entry is a different family — P2/O3-type Na₀.₇₈Ni₀.₂₃Mn₀.₆₉O₂, 138 mAh g⁻¹ (0.1C, 2.0–4.5 V) [[paper:P1729]] (p. 4 comparison table) — which should not be substituted for the queried composition.\n\n**Recommendation:** confirm whether the intended formula is Na₀.₄₄[Mn₀.₄₄Ti₀.₅₆]O₂ (or plain Na₀.₄₄MnO₂) and whether the target window is 1.5–3.8 V; if a genuine 1.5–4.5 V test is required, additional source retrieval is needed.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

@@ -1,0 +1,112 @@
+{
+  "question_sha256": "544d9e4dc2f573fae6e9832e46091a1a7fcd290c2ba41d1e24c4c5c7b801935a",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "3a7f7f516a7970288bc6b898fc0fa5dde8a1b4249a99a298525a12d9703f9456",
+      "total_tokens": 2096,
+      "status": "returned",
+      "raw_response_not_yet_scored": "The publication is **\"Boosting the interfacial dynamics and thermodynamics in polyanion cathode by carbon dots for ultrafast-charging sodium ion batteries\"**. It reports that, at 1C after 100 cycles, NVP/NSC-50, NVP/NSC-75, and NVP/NSC-100 exhibit specific discharge capacities of 106.5, 115.2, and 108.9 mA h g⁻¹, respectively — i.e., 108.9 mAh/g for NVP/NSC-100 [E1].\n\nNote: the 108.9 mAh g⁻¹ value appearing in [E3] refers to the initial capacity of a different material (the LEO layered-oxide cathode), not NVP/NSC-100, so it does not support this claim."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "544d9e4dc2f573fae6e9832e46091a1a7fcd290c2ba41d1e24c4c5c7b801935a",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:f9efcac2db6778ff74057ad926a4d1514a4885f446401b46c61f806c9b69cdb5",
+          "paper_id": "P069",
+          "page": 8,
+          "text_sha256": "d78ef88c085d7341678af957fcb5c4d4a5ba7ff6e2faac2f8a67cb6e22a6a6a9",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:8151a3830ce0c56dd48b1f44353ac986703c7bfb838c569567bccf76af9fd9a4",
+          "paper_id": "P0743",
+          "page": 6,
+          "text_sha256": "717f79ded848190d3023a9118a26c4c8f77f8ce86b63734db99c7f0fd59c70fd",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:26eef6d06c94cdd576e26cd379bfecb2849f6927e5dbb2f87ec73b86917b4976",
+          "paper_id": "P0872",
+          "page": 4,
+          "text_sha256": "33a271b994ea748b5bfe2c8781b30d22dde09c2d514adcf270307ece37ae7279",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:82b18e8fe0da5a466e1ee96912be4d35ee0f2226fc2e325ec8325307e117b6e4",
+          "paper_id": "P1227",
+          "page": 6,
+          "text_sha256": "a48af5e86e9b2df8c5d0be48ac6fc5489fc583698c351ccf9b50445b8c941698",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:f70cd232bdc830114d411733f8182e8ec0a6d1b3f538dc3350e1b5895a7cae20",
+          "paper_id": "P1217",
+          "page": 5,
+          "text_sha256": "93ae9cfb2a878591740db4e829514fe44e407e5d439f20366ab78b5097261ee5",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:c2b950e727791541aa770fff6e1b1306263e5b866eb1c92e19d7afe43a5bc258",
+          "paper_id": "P0676",
+          "page": 2,
+          "text_sha256": "f5eb2b6c4c08fe3827258d4646c0967c967a0d3d0b504f56381d7135d64d7939",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "0f78d6be30ed455d61df4fb257029ca01ed3bd2622e2d9b36166061147f3d258",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 2096,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "The publication is **\"Boosting the interfacial dynamics and thermodynamics in polyanion cathode by carbon dots for ultrafast-charging sodium ion batteries\"**. It reports that, at 1C after 100 cycles, NVP/NSC-50, NVP/NSC-75, and NVP/NSC-100 exhibit specific discharge capacities of 106.5, 115.2, and 108.9 mA h g⁻¹, respectively — i.e., 108.9 mAh/g for NVP/NSC-100 [E1].\n\nNote: the 108.9 mAh g⁻¹ value appearing in [E3] refers to the initial capacity of a different material (the LEO layered-oxide cathode), not NVP/NSC-100, so it does not support this claim.",
+  "cited_papers": [
+    "P069",
+    "P0872"
+  ],
+  "elapsed_seconds": 4.057927374960855,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414827.497121,
+      "messages_sha256": "c10649b74b4dff9fcf999f0f9f598b98c28bda69ba4c4a56b40fb3bbd6bc0cde",
+      "input_tokens": 1894,
+      "output_tokens": 202,
+      "total_tokens": 2096,
+      "monetary_cost": null,
+      "output_text_chars": 558,
+      "finish_reason": "stop",
+      "reasoning_tokens": 4,
+      "error_chain_types": [],
+      "finished_unix": 1797414830.342895,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 2096,
+    "total_tokens": 2096,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

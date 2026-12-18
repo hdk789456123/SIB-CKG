@@ -1,0 +1,382 @@
+{
+  "review_method": "AI辅助审核",
+  "review_entry": "AI-R2B-002",
+  "quality_certified": false,
+  "plan_acceptance_claimed": false,
+  "candidate_images": 100,
+  "description_images": 99,
+  "missing_description_ids": [
+    "F017"
+  ],
+  "qrels_sha256": "f65125bbb77f0d6e8ab8f1b669591c761444ff2fc10fe9b4acdd56eeca73b643",
+  "frozen_question_changes": 0,
+  "external_model_API_calls": 0,
+  "blocked_network_attempts": [],
+  "methods": {
+    "clip": {
+      "status": "ok",
+      "queries": 10,
+      "macro_recall_at_5": 0.1799206349206349,
+      "ranked_queries": 10,
+      "cases": [
+        {
+          "query_id": "Q001",
+          "relevant": 6,
+          "hits": 0,
+          "hit_ids": [],
+          "recall_at_5": 0.0,
+          "top5": [
+            "F042",
+            "F053",
+            "F062",
+            "F054",
+            "F059"
+          ]
+        },
+        {
+          "query_id": "Q002",
+          "relevant": 6,
+          "hits": 2,
+          "hit_ids": [
+            "F009",
+            "F054"
+          ],
+          "recall_at_5": 0.3333333333333333,
+          "top5": [
+            "F096",
+            "F032",
+            "F054",
+            "F061",
+            "F009"
+          ]
+        },
+        {
+          "query_id": "Q003",
+          "relevant": 9,
+          "hits": 3,
+          "hit_ids": [
+            "F051",
+            "F063",
+            "F066"
+          ],
+          "recall_at_5": 0.3333333333333333,
+          "top5": [
+            "F051",
+            "F063",
+            "F060",
+            "F066",
+            "F067"
+          ]
+        },
+        {
+          "query_id": "Q004",
+          "relevant": 14,
+          "hits": 1,
+          "hit_ids": [
+            "F053"
+          ],
+          "recall_at_5": 0.07142857142857142,
+          "top5": [
+            "F096",
+            "F054",
+            "F061",
+            "F006",
+            "F053"
+          ]
+        },
+        {
+          "query_id": "Q005",
+          "relevant": 4,
+          "hits": 1,
+          "hit_ids": [
+            "F100"
+          ],
+          "recall_at_5": 0.25,
+          "top5": [
+            "F019",
+            "F060",
+            "F053",
+            "F008",
+            "F100"
+          ]
+        },
+        {
+          "query_id": "Q006",
+          "relevant": 3,
+          "hits": 0,
+          "hit_ids": [],
+          "recall_at_5": 0.0,
+          "top5": [
+            "F073",
+            "F016",
+            "F025",
+            "F018",
+            "F086"
+          ]
+        },
+        {
+          "query_id": "Q007",
+          "relevant": 3,
+          "hits": 0,
+          "hit_ids": [],
+          "recall_at_5": 0.0,
+          "top5": [
+            "F051",
+            "F063",
+            "F060",
+            "F068",
+            "F067"
+          ]
+        },
+        {
+          "query_id": "Q008",
+          "relevant": 9,
+          "hits": 1,
+          "hit_ids": [
+            "F018"
+          ],
+          "recall_at_5": 0.1111111111111111,
+          "top5": [
+            "F018",
+            "F096",
+            "F001",
+            "F053",
+            "F061"
+          ]
+        },
+        {
+          "query_id": "Q009",
+          "relevant": 10,
+          "hits": 1,
+          "hit_ids": [
+            "F060"
+          ],
+          "recall_at_5": 0.1,
+          "top5": [
+            "F069",
+            "F060",
+            "F100",
+            "F068",
+            "F096"
+          ]
+        },
+        {
+          "query_id": "Q010",
+          "relevant": 5,
+          "hits": 3,
+          "hit_ids": [
+            "F024",
+            "F079",
+            "F093"
+          ],
+          "recall_at_5": 0.6,
+          "top5": [
+            "F079",
+            "F001",
+            "F018",
+            "F024",
+            "F093"
+          ]
+        }
+      ]
+    },
+    "vlm_description": {
+      "status": "ok",
+      "queries": 10,
+      "macro_recall_at_5": 0.5241269841269841,
+      "ranked_queries": 10,
+      "cases": [
+        {
+          "query_id": "Q001",
+          "relevant": 6,
+          "hits": 4,
+          "hit_ids": [
+            "F037",
+            "F039",
+            "F061",
+            "F077"
+          ],
+          "recall_at_5": 0.6666666666666666,
+          "top5": [
+            "F077",
+            "F061",
+            "F037",
+            "F062",
+            "F039"
+          ]
+        },
+        {
+          "query_id": "Q002",
+          "relevant": 6,
+          "hits": 3,
+          "hit_ids": [
+            "F009",
+            "F054",
+            "F099"
+          ],
+          "recall_at_5": 0.5,
+          "top5": [
+            "F009",
+            "F099",
+            "F054",
+            "F061",
+            "F086"
+          ]
+        },
+        {
+          "query_id": "Q003",
+          "relevant": 9,
+          "hits": 4,
+          "hit_ids": [
+            "F021",
+            "F051",
+            "F076",
+            "F098"
+          ],
+          "recall_at_5": 0.4444444444444444,
+          "top5": [
+            "F098",
+            "F051",
+            "F076",
+            "F021",
+            "F022"
+          ]
+        },
+        {
+          "query_id": "Q004",
+          "relevant": 14,
+          "hits": 4,
+          "hit_ids": [
+            "F033",
+            "F058",
+            "F064",
+            "F085"
+          ],
+          "recall_at_5": 0.2857142857142857,
+          "top5": [
+            "F085",
+            "F033",
+            "F064",
+            "F011",
+            "F058"
+          ]
+        },
+        {
+          "query_id": "Q005",
+          "relevant": 4,
+          "hits": 4,
+          "hit_ids": [
+            "F046",
+            "F080",
+            "F095",
+            "F100"
+          ],
+          "recall_at_5": 1.0,
+          "top5": [
+            "F046",
+            "F080",
+            "F095",
+            "F100",
+            "F009"
+          ]
+        },
+        {
+          "query_id": "Q006",
+          "relevant": 3,
+          "hits": 2,
+          "hit_ids": [
+            "F088",
+            "F089"
+          ],
+          "recall_at_5": 0.6666666666666666,
+          "top5": [
+            "F025",
+            "F088",
+            "F089",
+            "F078",
+            "F060"
+          ]
+        },
+        {
+          "query_id": "Q007",
+          "relevant": 3,
+          "hits": 1,
+          "hit_ids": [
+            "F022"
+          ],
+          "recall_at_5": 0.3333333333333333,
+          "top5": [
+            "F022",
+            "F063",
+            "F064",
+            "F066",
+            "F076"
+          ]
+        },
+        {
+          "query_id": "Q008",
+          "relevant": 9,
+          "hits": 4,
+          "hit_ids": [
+            "F015",
+            "F018",
+            "F045",
+            "F072"
+          ],
+          "recall_at_5": 0.4444444444444444,
+          "top5": [
+            "F072",
+            "F018",
+            "F045",
+            "F089",
+            "F015"
+          ]
+        },
+        {
+          "query_id": "Q009",
+          "relevant": 10,
+          "hits": 5,
+          "hit_ids": [
+            "F020",
+            "F031",
+            "F038",
+            "F060",
+            "F078"
+          ],
+          "recall_at_5": 0.5,
+          "top5": [
+            "F060",
+            "F031",
+            "F020",
+            "F038",
+            "F078"
+          ]
+        },
+        {
+          "query_id": "Q010",
+          "relevant": 5,
+          "hits": 2,
+          "hit_ids": [
+            "F079",
+            "F093"
+          ],
+          "recall_at_5": 0.4,
+          "top5": [
+            "F093",
+            "F084",
+            "F079",
+            "F041",
+            "F038"
+          ]
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "AI辅助qrels，非人工盲审；沿用此前看图标签，参考不独立。",
+    "十题为图类型检索，不代表数值读图或任意科学问答。",
+    "同一英文问题无改写；中文CLIP对英文的适配影响可比性。",
+    "VLM侧为既有描述索引（含原图注和来源上下文），非纯描述文本消融。",
+    "F017保留为相关图，但VLM缺描述；Recall@5分母保留全部相关图。"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: No supporting value found — the premise is unverified\n\n**Na₃Th₂(SO₄)₃ does not appear anywhere in the retrieved corpus**, and no capacity at 0.1 C in a 1.5–4.5 V window can be attributed to it. I cannot supply a number without fabricating it.\n\n### Why the formula is suspect\n- **Cathode family:** none assignable. The retrieved records cover NASICON/alluaudite-type **phosphates and fluorophosphates** [[paper:P068]] [[paper:P2289]] [[paper:P2305]] [[paper:P1782]] [[paper:P072]] and **layered oxides** [[paper:P1729]] — no Th-bearing or sulfate-polyanion Na cathode is listed.\n- Thorium is a radioactive actinide with no reported Na-ion cathode redox chemistry in this corpus; a Th₂(SO₄)₃ framework is not a documented SIB cathode family. The formula is most likely a corrupted/garbled rendering of a NASICON composition (e.g., Na₃MnTi(PO₄)₃ / Na₃V₂(PO₄)₃-type).\n\n### Evidence trace (what was actually checked)\n| Evidence | Location | Content relevant to query |\n|---|---|---|\n| [[paper:P068]] | p. 5, Mn-polyanion comparison table | Na₃MnTi(PO₄)₃, Mn⁴⁺/³⁺/²⁺ + Ti⁴⁺/³⁺, **1.5–4.3 V, 170 mAh g⁻¹ at 0.1 C**; Na₃Mn₀.₉₅V₀.₀₅Ti(PO₄)₃, 1.5–4.3 V, 133.6 mAh g⁻¹ at 0.1 C |\n| [[paper:P2289]] | p. 33, doped-NVP table | 0.1 C entries only for Na₃V₁.₉₃Y₀.₀₇(PO₄)₃ (125.2 mAh g⁻¹, 2.3–4.1 V) |\n| [[paper:P1729]] | p. 4, layered-oxide table | Na₀.₇₈Ni₀.₂₃Mn₀.₆₉O₂, 138 mAh g⁻¹ at 0.1 C but **2.0–4.5 V** |\n| [[paper:P2305]], [[paper:P1782]], [[paper:P072]] | p. 13 table; p. 16 table; p. 9 figure | Doped-NVP, symmetric-cell anodes, NVP/NVM thermal stability — no Th or sulfate phase |\n\n### Closest corpus matches (not answers to the question)\nIf the intended material was a Mn/Ti NASICON, the nearest 0.1 C datapoint is **Na₃MnTi(PO₄)₃: 170 mAh g⁻¹ at 0.1 C over 1.5–4.3 V** (Mn⁴⁺/³⁺/²⁺ plus Ti⁴⁺/³⁺; D_Na⁺ = 2.44×10⁻¹⁰ cm² s⁻¹ by CV) [[paper:P068]]. Note the upper cutoff is **4.3 V, not 4.5 V**, so even this is not a match to the stated window.\n\n**Recommendation:** confirm the intended formula (likely Na₃MnTi(PO₄)₃ or another Na₃MᴵᴵMᴵⱽ(PO₄)₃ NASICON) and the exact voltage window; a targeted re-retrieval on sulfate-polyanion Na cathodes would be needed before any Th-based claim could be grounded.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

@@ -1,0 +1,37 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\"score\":0,\"reason\":\"证据均非目标论文，未给出所需容量保持率\",\"evidence_ids\":[1,2,3,4,5,6],\"failure_type\":\"evidence_insufficient\"}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 44,
+      "prompt_tokens": 2386,
+      "total_tokens": 2430,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 44
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 768,
+        "image_tokens": 0,
+        "text_tokens": 2386
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "deepseek-v4.1-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-95abd917-d66c-9ab7-9bd1-8eb609a0bb78"
+  }
+}

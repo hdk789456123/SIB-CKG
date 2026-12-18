@@ -1,0 +1,37 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\"score\":0.5,\"reason\":\"容量、倍率与循环数据有据，但电压窗口和首效条件未在证据中直接给出\",\"evidence_ids\":[2,3],\"failure_type\":\"evidence_insufficient\"}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 49,
+      "prompt_tokens": 4053,
+      "total_tokens": 4102,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 49
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 384,
+        "image_tokens": 0,
+        "text_tokens": 4053
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "deepseek-v4.1-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-e3b237b1-37be-9dec-aa19-6132dce8db82"
+  }
+}

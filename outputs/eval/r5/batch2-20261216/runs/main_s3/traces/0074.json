@@ -1,0 +1,252 @@
+{
+  "question_sha256": "84c10e20f99bb615d1a0a3db4b474b0d4f347262e6fe634c8dbd1648435b83fb",
+  "status": "completed",
+  "raw_answer_not_yet_scored": "## Answer: No supporting record found — the premise appears to be unsupported\n\n**Cathode family:** Prussian blue analogues (PBAs), Na₂MFe(CN)₆ type (M = transition metal).\n\n**Finding:** The parsed corpus contains **no entry for Na₂IrFe(CN)₆**, and therefore no specific capacity at 0.1 C in a 1.5–4.5 V window can be grounded. Iridium is not among the transition metals reported in any retrieved PBA table (Ni, Cu, Mn, Fe, Co only). I cannot supply a number for this formula.\n\n### What the corpus does support (nearest neighbours, not the queried compound)\n\n| Material | Reversible capacity | Rate / cycling | Evidence |\n|---|---|---|---|\n| Na₂NiFe(CN)₆ | 65 mA h g⁻¹ at 65 mA g⁻¹ | 61 mA h g⁻¹ at 10 C; 87% @5 C after 500 cycles | [[paper:P087]], p. 15, PBA performance table |\n| Na₂CuFe(CN)₆ | 59 mA h g⁻¹ at 60 mA g⁻¹ | 38 mA h g⁻¹ at higher rate (row truncated) | [[paper:P087]], p. 15, same table |\n\nNote: these entries are reported at **specific current (mA g⁻¹)**, not at a stated C-rate, and the table does not list a voltage window — so neither the \"0.1 C\" nor the \"1.5–4.5 V\" condition can be verified for them either.\n\n### On the 1.5–4.5 V window\nThe only retrieved record explicitly using **1.5–4.5 V** is a **layered oxide**, not a PBA: NaNi₀.₃₃Fe₀.₃₃Mn₀.₃₃O₂, 123 mAh g⁻¹ first capacity at 100 mA g⁻¹, 43% retention after 150 cycles ([[paper:P1395]], p. 5, Table 1). This should not be transferred to a hexacyanoferrate.\n\n### Likely explanation / suggested correction\n\"Ir\" is plausibly a transcription error for **Ni** (Na₂NiFe(CN)₆) or **Cu**. If you confirm the intended formula, the values above can be cited directly; if Na₂IrFe(CN)₆ is genuinely intended, it is absent from the current corpus and would require new source ingestion.\n\n**Evidence trace:** [[paper:P087]] p. 7 and p. 15 PBA summary tables (Na₂NiFe(CN)₆, Na₂CuFe(CN)₆, Mn/Fe PBAs); [[paper:P1395]] p. 5 Table 1 (1.5–4.5 V layered oxide); [[paper:P1287]] p. 22 table (Ni–Fe–Mn PBA/oxide entries, 0–1.2 V and 2.0–4.0 V windows). No Ir-containing phase appears in any of these.",
+  "answer_sha256": "727523b2a6877a1a1c339f25eef67d94b05982baf48de19bf28f96830c6ab8c3",
+  "cited_papers": [
+    "P087",
+    "P1287",
+    "P1395"
+  ],
+  "available_papers": [
+    "P0786",
+    "P087",
+    "P1287",
+    "P1395",
+    "P2087"
+  ],
+  "cited_graph_aggregates": [],
+  "available_graph_aggregates": [],
+  "workflow_traces": [
+    {
+      "name": "planner",
+      "detail": "task_type=fact_qa, focus=Prussian blue analogs,Electrochemical performance tables,Capacity vs rate curves",
+      "status": "completed"
+    },
+    {
+      "name": "retrieve",
+      "detail": "mode=default, documents=7",
+      "status": "completed"
+    },
+    {
+      "name": "evidence_gate",
+      "detail": "mode=local_grounded, local=sufficient, external=skipped, run_mcp=False",
+      "status": "completed"
+    },
+    {
+      "name": "mcp",
+      "detail": "skipped=policy, focus=Prussian blue analogs,Electrochemical performance tables,Capacity vs rate curves, evidence_policy_run=False",
+      "status": "completed"
+    },
+    {
+      "name": "answer",
+      "detail": "result_keys=answer,evidence_policy",
+      "status": "completed"
+    },
+    {
+      "name": "verify",
+      "detail": "phase=initial, judge_mode=llm_judge, confidence=1.0",
+      "status": "completed"
+    }
+  ],
+  "elapsed_seconds": 25.88278966699727,
+  "degradations": [],
+  "retrievals": [
+    {
+      "query_sha256": "84c10e20f99bb615d1a0a3db4b474b0d4f347262e6fe634c8dbd1648435b83fb",
+      "documents": [
+        {
+          "chunk_id": "retrieval:883212158be9411530e147a15826d2e47009c61b981488f3295707eb28e8a224",
+          "paper_id": "P1287",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.6281
+        },
+        {
+          "chunk_id": "retrieval:c0bcea201fd5029698bbe4429b1603cda2361b21176c277a3980b64c79fc8013",
+          "paper_id": "P087",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.5006
+        },
+        {
+          "chunk_id": "retrieval:73e3145c4f0f3caf8cd2d81e4d8c84a7c1f0d771e954465c9ce1b63f83977f5c",
+          "paper_id": "P087",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.4155
+        },
+        {
+          "chunk_id": "retrieval:fda164132198b8a51104e002885946a8b791b27a9832cb72c65e539ca4f9e116",
+          "paper_id": "P0786",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.3348
+        },
+        {
+          "chunk_id": "retrieval:deabed4916bdf01135ea3725d35aa272503533a23c7c0c5aaa27f577d79032d8",
+          "paper_id": "P087",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.31
+        },
+        {
+          "chunk_id": "retrieval:b62bd4d9ecd203d0c7158835241db353bad1588ebfc2e103b7467746bda1fe20",
+          "paper_id": "P2087",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.1216
+        },
+        {
+          "chunk_id": "retrieval:56091860555901247d56fbecb5e0f7e98007d4f409877979a7c165a4059f4ea1",
+          "paper_id": "P1395",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.0489
+        }
+      ],
+      "graph_evidence": []
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "00e6306597170d1024fd545945dfbb5468d78749141014c710df19e444a907a8",
+      "allowed_papers": [
+        "P0786",
+        "P087",
+        "P1287",
+        "P1395",
+        "P2087"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P1287]]",
+          "source_name": "Ni-Fe-Mn ternary sodium-ion battery cathode materials: Research status, key challenges and industrialization prospects",
+          "content_sha256": "85431509b4436b57a5e1c6ba63e6c2e7aa93600d8be51153adc6e0a587f258eb"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P087]]",
+          "source_name": "Prussian Blue Cathode Materials for Sodium‐Ion Batteries and Other Ion Batteries",
+          "content_sha256": "85e1406e8b001bc380638237eee6f786db00fa53ecc26c22e864803499fc2e2e"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P087]]",
+          "source_name": "Prussian Blue Cathode Materials for Sodium‐Ion Batteries and Other Ion Batteries",
+          "content_sha256": "dfd3c6b0cd418edfb981939cfd9e1060d8fe13f8f96c292d953ae29c5b8a40a7"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P0786]]",
+          "source_name": "Fast Na+ Kinetics and Suppressed Voltage Hysteresis Enabled by a High‐Entropy Strategy for Sodium Oxide Cathodes",
+          "content_sha256": "3d9fc6f72a08a4815d52afb592b9d79191db53387aecdf1efaa9ab2ffb02a362"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P087]]",
+          "source_name": "Prussian Blue Cathode Materials for Sodium‐Ion Batteries and Other Ion Batteries",
+          "content_sha256": "baece583b0e178bd3ef2c394968cb18a7751d7023ad4697477eef1cbeaa2074b"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P2087]]",
+          "source_name": "P2–Na0.67Ni0.33Mn0.67–xFexO2 with Superior Na+ Diffusion and Cycle Stability at High Voltage for Sodium-Ion Batteries",
+          "content_sha256": "b188ab0e94f71eb6a82da12daae9717b845d2bab5a46e35b3503d868c63abf95"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P1395]]",
+          "source_name": "P2‐Type Na0.67Ni0.23Fe0.1Mn0.67O2 Cathode Material with Suppressed P2−O2 Phase Transition for Sodium‐Ion Batteries",
+          "content_sha256": "d1e47329adffec111affe62bcbf3df1c1305e1d2ed50dffb552a4bb96b42a4d8"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797429666.7531662,
+      "messages_sha256": "1c204dfcfe3560df20e5c82d89ae144138e12d102353b3bbbbabe5f3fe1f776b",
+      "input_tokens": 311,
+      "output_tokens": 164,
+      "total_tokens": 475,
+      "monetary_cost": null,
+      "output_text_chars": 440,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797429668.415832,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797429682.140142,
+      "messages_sha256": "4986be8e7372d5cef019f0fe52830afd3be5d01a006f482b7de66361d1cab1f5",
+      "input_tokens": 4585,
+      "output_tokens": 1011,
+      "total_tokens": 5596,
+      "monetary_cost": null,
+      "output_text_chars": 2056,
+      "finish_reason": "stop",
+      "reasoning_tokens": 282,
+      "error_chain_types": [],
+      "finished_unix": 1797429692.107884,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797429692.1178088,
+      "messages_sha256": "c1a0d5d3db15cba6e4882cc05927dfb5c9dac4c4a6ca8c368c2bf2d44dac3ff5",
+      "input_tokens": 3277,
+      "output_tokens": 37,
+      "total_tokens": 3314,
+      "monetary_cost": null,
+      "output_text_chars": 84,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797429692.9712121,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 3,
+    "blocked_before_invoke": 0,
+    "returned": 3,
+    "failed_or_pending": 0,
+    "known_usage_n": 3,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 9385,
+    "total_tokens": 9385,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": 9385,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

@@ -1,0 +1,112 @@
+{
+  "question_sha256": "4d60fc796b7b164e54ea5c0a4f99f199a484d373cc72f1dbf8bb02a886cbcf10",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "2a5c77f26fa3224691023ab8557972efa05e6caf0ca30c61a292a19c7c23a298",
+      "total_tokens": 1773,
+      "status": "returned",
+      "raw_response_not_yet_scored": "**Publication:** *A High‐Energy NASICON‐Type Cathode Material for Na‐Ion Batteries*\n\n**Supporting evidence:** This paper reports that NMCP, tested as a positive electrode in a Na half-cell, shows a voltage–capacity curve for the first two cycles between 1.5 and 4.5 V at C/20 (1C = 110 mAh g⁻¹), delivering a first charge capacity of 141 mAh g⁻¹ and a **discharge capacity of 130 mAh g⁻¹**, corresponding to 2.6 Na extraction and 2.35 Na reinsertion [E2]. The accompanying figure caption confirms the 1.5–4.5 V cycling window at C/20 for the NMCP|Na metal half-cell [E1].\n\n**Note on a possible distractor:** Another excerpt also cites a specific capacity of 130 mAh/g, but for a different (layered oxide) cathode and a different window (2–4.2 V, with >70% retention after 100 cycles), so it does not match the stated conditions [E4]."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "4d60fc796b7b164e54ea5c0a4f99f199a484d373cc72f1dbf8bb02a886cbcf10",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:153154281eff7060a92c8f824c6907e08db235b1c05ef3e850e0787ccda95d84",
+          "paper_id": "P061",
+          "page": 4,
+          "text_sha256": "6ae87249832ee6d3d2aba4707bcd0dddacfd8d6af9c114b8e1de8376afb2eaa9",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:303c96ec52476e79131f22a939e2a08482b54d29ac5a385fadbc5aa9fdf5e0d2",
+          "paper_id": "P061",
+          "page": 3,
+          "text_sha256": "d96437ffd5b37e96ccd4620e35f29cab8ffb675c443280084def3a9ce49313e0",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:61d88d710f325cfd22c25ec0ce943701775d2ecd2457e3f8382ab2bf1f11916b",
+          "paper_id": "P1082",
+          "page": 15,
+          "text_sha256": "70622250dde520fb0b61aeff7871ccb0f98c8efee57d06c9c431abaf9040e5fb",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:4ee1eede6d5ca4c5833eb18e60e908c15a49589814fd771a482779f6b70f6e9d",
+          "paper_id": "P2021",
+          "page": 2,
+          "text_sha256": "85e4bd963bca43be8f4e429a76d89dfeacfbdb99b2b901bd4edfd1791a3e72ed",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:d0c96342b8197c76c678b608018e24cc43e6ac33c80b318b8245316441f52d70",
+          "paper_id": "P0813",
+          "page": 1,
+          "text_sha256": "00c2545670855da55acc2602a46bf62f2558bb6f3e31931b17d1791e11d66036",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:0679ccb4528cccde065ffc3942b498bdb764d04a4e8a5fd7fce1fc3b4ff1b57f",
+          "paper_id": "P0934",
+          "page": 1,
+          "text_sha256": "1a91918ec47617f4425c0d708fdd35fb8a63198bf4baae7166a1c8d6f6cf300b",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "2b99b71916911c3bd97c1a92ba039de79f833fd803cac2706a9d34d554d83363",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 1773,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "**Publication:** *A High‐Energy NASICON‐Type Cathode Material for Na‐Ion Batteries*\n\n**Supporting evidence:** This paper reports that NMCP, tested as a positive electrode in a Na half-cell, shows a voltage–capacity curve for the first two cycles between 1.5 and 4.5 V at C/20 (1C = 110 mAh g⁻¹), delivering a first charge capacity of 141 mAh g⁻¹ and a **discharge capacity of 130 mAh g⁻¹**, corresponding to 2.6 Na extraction and 2.35 Na reinsertion [E2]. The accompanying figure caption confirms the 1.5–4.5 V cycling window at C/20 for the NMCP|Na metal half-cell [E1].\n\n**Note on a possible distractor:** Another excerpt also cites a specific capacity of 130 mAh/g, but for a different (layered oxide) cathode and a different window (2–4.2 V, with >70% retention after 100 cycles), so it does not match the stated conditions [E4].",
+  "cited_papers": [
+    "P061",
+    "P2021"
+  ],
+  "elapsed_seconds": 5.370194375049323,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414821.906882,
+      "messages_sha256": "5a812315311fb811c57c74ad1e012cffadeed7c52d798fa3e1aac9065794002f",
+      "input_tokens": 1435,
+      "output_tokens": 338,
+      "total_tokens": 1773,
+      "monetary_cost": null,
+      "output_text_chars": 833,
+      "finish_reason": "stop",
+      "reasoning_tokens": 88,
+      "error_chain_types": [],
+      "finished_unix": 1797414826.263781,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 1773,
+    "total_tokens": 1773,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

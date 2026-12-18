@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Identify NFMZ sample in specified paper\",\n    \"Extract specific capacity at 0.1C, 2-4V, cycle 1, 25°C\"\n  ],\n  \"retrieval_focus\": [\n    \"Figure showing charge/discharge curves for NFMZ\",\n    \"Table summarizing electrochemical performance metrics\",\n    \"Experimental section detailing testing conditions\"\n  ],\n  \"expected_output_format\": \"JSON object with record key\",\n  \"entities\": [\n    \"NFMZ\",\n    \"Li/Zr co-doping\",\n    \"O3-type cathode\",\n    \"specific capacity\",\n    \"0.1C\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 174,
+      "prompt_tokens": 554,
+      "total_tokens": 728,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 174
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 554
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-f0c96f9b-d299-9709-b0dd-bfff03d45e0e"
+  }
+}

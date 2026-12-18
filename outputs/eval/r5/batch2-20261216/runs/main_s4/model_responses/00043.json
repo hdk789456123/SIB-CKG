@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Locate paper by title and authors.\",\n    \"Find specific capacity of CoHCF at 0.2C, 25°C.\"\n  ],\n  \"retrieval_focus\": [\n    \"specific_capacity\",\n    \"CoHCF\",\n    \"0.2C\",\n    \"25 °C\"\n  ],\n  \"expected_output_format\": \"json_record\",\n  \"entities\": [\n    \"CoHCF\",\n    \"Prussian blue analogue\",\n    \"nickel substitution\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 140,
+      "prompt_tokens": 544,
+      "total_tokens": 684,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 140
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 544
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-94a82bc7-3cde-9e11-9991-4c5401824873"
+  }
+}

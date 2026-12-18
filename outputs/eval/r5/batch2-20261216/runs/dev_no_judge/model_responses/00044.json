@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: Not supported by the retrieved corpus\n\n**No capacity value for Na₂PtCo(CN)₆ at 0.1C (1.5–4.5 V) can be grounded in the available evidence.** None of the six retrieved passages mention this compound, or any Pt-containing hexacyanometallate.\n\n### Material identification\n- **Requested material:** Na₂PtCo(CN)₆ — nominally a **Prussian blue analogue (PBA) / hexacyanometallate** framework cathode (Na-rich, Co–N≡C–Pt bridged).\n- **Retrieved corpus coverage:** exclusively **layered transition-metal oxides** (P2, O3, P2/O3 biphasic, high-entropy). No PBA family entries were returned.\n\n### Evidence trace (what was actually retrieved)\n| Evidence | Material / family | Conditions reported | Marker |\n|---|---|---|---|\n| [1] p.3, Fig. 2f / Fig. S8 | P2-Na₀.₆₇Ni₀.₁₁Cu₀.₂₂Mn₀.₆₇O₂ (NNCM) | **1.5–4.5 V**, 0.1C → 157.8 mAh g⁻¹ | [[paper:P1064]] |\n| [2] p.4, Fig. 3a,b | Na-layer K⁺-pillared Mn oxide + CeO₂ coat | 1.5–**4.0** V, 0.1C → 168.3–189.9 mAh g⁻¹ | [[paper:P1251]] |\n| [3] p.6, Fig. 3d | O3 NFM@P5 (Na₃PO₄/P3 dual coat) | 0.1C → 131.2 mAh g⁻¹ | [[paper:P0985]] |\n| [4] p.5, Fig. 3c | High-entropy NaNFCMTC-1 | 0.1C → 117.4 mAh g⁻¹ | [[paper:P0786]] |\n| [5] p.4, Fig. 3g | Compositionally graded P2 CG-NaNCMO | 0.2C → 150 mAh g⁻¹ | [[paper:P0420]] |\n| [6] p.16, Fig. 6a | P2/O3 biphasic NMCF-0.85 | 2.0–4.2 V, 0.2C → 130.1 mAh g⁻¹ | [[paper:P1456]] |\n\n### Important caveat on the near-match\nEvidence [1] is the **only** passage matching the exact 0.1C / 1.5–4.5 V test window, reporting **157.8 mAh g⁻¹** — but this belongs to the layered oxide P2-Na₀.₆₇Ni₀.₁₁Cu₀.₂₂Mn₀.₆₇O₂, **not** Na₂PtCo(CN)₆ [[paper:P1064]]. This value must not be transferred to the queried PBA; the retrieval appears to have matched on the *electrochemical test conditions* rather than the *material formula*.\n\n### Recommended next step\nRe-query the corpus with formula/family-level terms — \"Na2PtCo(CN)6\", \"Prussian blue analogue\", \"hexacyanoplatinate\", \"Pt-based PBA cathode\" — or confirm whether a PBA-family record exists in SIB-CKG at all. Until such a record is retrieved, the specific capacity should be recorded as **unknown / not-in-corpus**, not imputed from layered-oxide data.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

@@ -1,0 +1,35 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: not supported by the parsed corpus\n\n**No evidence in the retrieved corpus reports any capacity for \"Na₂OsMn(CN)₆\"**, at 0.1 C or otherwise. No osmium-containing hexacyanometalate (Prussian blue analogue) appears in any retrieved passage, table, or graph node, so the requested value cannot be verified and should not be quoted.\n\nTwo issues to flag before any number is used:\n- **Formula plausibility:** \"Os\" (osmium) is not a reported A-site cation in Na-ion Prussian blue analogues; the formula is likely a corruption of a Na–Mn hexacyanomanganate, e.g. Na₂Mn[Mn(CN)₆]. Even under that reading, the exact 0.1 C / 1.5–4.5 V condition is absent from the retrieved evidence.\n- **Condition mismatch:** the 1.5–4.5 V window at 0.1 C in this corpus belongs to **layered oxide** cathodes, not to Prussian blue analogues (which are typically cycled ~2–4.2 V and reported at current densities in mA g⁻¹).\n\n## Closest grounded evidence (nearest neighbours, not the asked material)\n\n| Family | Material | Reported capacity / conditions | Evidence trace |\n|---|---|---|---|\n| Prussian blue analogue (Mn–Mn hexacyanide) | Na₁.₉₆Mn[Mn(CN)₆]₀.₉₉·2H₂O | **209 mA h g⁻¹ at 40 mA g⁻¹**; 156 mA h g⁻¹ at 5 C; plateaus 2.8 V / 3.6 V; 75% retention after 100 cycles at 2 C | \"Prussian Blue Cathode Materials for Sodium-Ion Batteries and Other Ion Batteries\", p. 7, summary table (ref. [39] therein) [[paper:P087]] |\n| Prussian blue analogue (Mn–Fe) | R-Na₁.₈₉Mn[Fe(CN)₆]₀.₉₇ | 150 mA h g⁻¹ at 15 mA g⁻¹; 121 mA h g⁻¹ at 20 C; 3.5 V | same table, p. 7 [[paper:P087]] |\n| O3 layered oxide | NaFe₀.₅Mn₀.₅O₂ | **160.4 mA h g⁻¹ at 0.1 C, 1.5–4.5 V**; 46.7% after 50 cycles at 1 C | layered Mn-based oxide review, p. 27, comparison table (ref. [56]) [[paper:P1014]] |\n| P2 layered oxide | Na₀.₆₇Ni₀.₁₁Cu₀.₂₂Mn₀.₆₇O₂ (NNCM) | **157.8 mA h g⁻¹ at 0.1 C, 1.5–4.5 V** | K-doping paper, p. 3, Fig. 2f / Fig. S8 [[paper:P1064]] |\n\n## Recommendation\n\nTo answer the original question, retrieve the primary Prussian-blue-analogue source containing the Na–Mn hexacyanomanganate cycling data (the PBA review's table cites it as ref. [39], but the underlying paper is not in the current evidence set), and confirm the exact stoichiometry, C-rate definition, and voltage window. Until then, the specific capacity of \"Na₂OsMn(CN)₆\" at 0.1 C in 1.5–4.5 V is **unresolved in this corpus**.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 1268,
+      "prompt_tokens": 6705,
+      "total_tokens": 7973,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 403,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 6705
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen4-max",
+    "system_fingerprint": null,
+    "id": "chatcmpl-f00a0d1f-ec08-9224-ae32-fa7e340f75c1"
+  }
+}

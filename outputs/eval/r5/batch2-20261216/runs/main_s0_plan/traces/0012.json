@@ -1,0 +1,53 @@
+{
+  "question_sha256": "82c055a9bbf1d5da488a99c09038ab92996cb895eaa2cdff4bca2996476e30c2",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "b2ac1d5cad2e56c9f80cf67828a11337d2f5466da1ea1a1f71e4d653226005f9",
+      "total_tokens": 336,
+      "status": "returned",
+      "raw_response_not_yet_scored": "{\"record\": {\"material\": \"CoHCF\", \"property\": \"specific_capacity\", \"value\": 135.0, \"unit\": \"mAh/g\", \"conditions\": {\"c_rate\": 0.2, \"temperature_C\": 25}}}"
+    }
+  ],
+  "retrievals": [],
+  "total_tokens": 336,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "{\"record\": {\"material\": \"CoHCF\", \"property\": \"specific_capacity\", \"value\": 135.0, \"unit\": \"mAh/g\", \"conditions\": {\"c_rate\": 0.2, \"temperature_C\": 25}}}",
+  "cited_papers": [],
+  "elapsed_seconds": 1.479635415947996,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "direct_answer",
+      "model": "qwen-plus",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797413622.7093272,
+      "messages_sha256": "fad61ad87833017a58fd935d32fa20a53f0a0c31b4aba4c29cf422ee7bf4398c",
+      "input_tokens": 281,
+      "output_tokens": 55,
+      "total_tokens": 336,
+      "monetary_cost": null,
+      "output_text_chars": 151,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797413624.1803148,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 336,
+    "total_tokens": 336,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

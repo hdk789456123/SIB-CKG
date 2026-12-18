@@ -1,0 +1,112 @@
+{
+  "question_sha256": "65ca1a32145f9a61f1d380db1b4f09d532c0df998f86a940587344f1ff102a7b",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "240433906a9dd894434a81b77117fb90133f66410fd510bbb3a5fa40bf1e0fc2",
+      "total_tokens": 2071,
+      "status": "returned",
+      "raw_response_not_yet_scored": "**Publication:** *Boosting the interfacial dynamics and thermodynamics in polyanion cathode by carbon dots for ultrafast-charging sodium ion batteries* [E1]\n\n**Supporting evidence:** This paper reports the cycling performance of the NVP/NSC electrodes at 1C (Fig. S10), stating that specific discharge capacities of **106.5**, 115.2 and 108.9 mA h g⁻¹ after 100 cycles are exhibited by **NVP/NSC-50**, NVP/NSC-75, and NVP/NSC-100, respectively [E1].\n\nNote: The 106.5 mAh/g value appearing in [E2] refers to a different material (a La/Al co-doped P2-type Na₀.₆₇Mn₀.₆₇Fe₀.₃₃O₂ cathode at 5C), not NVP/NSC-50, so it does not support the question's claim."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "65ca1a32145f9a61f1d380db1b4f09d532c0df998f86a940587344f1ff102a7b",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:f9efcac2db6778ff74057ad926a4d1514a4885f446401b46c61f806c9b69cdb5",
+          "paper_id": "P069",
+          "page": 8,
+          "text_sha256": "d78ef88c085d7341678af957fcb5c4d4a5ba7ff6e2faac2f8a67cb6e22a6a6a9",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:6d8d1ec576694233d0ae0f94f320d0bf2fca63f4dea27ac78b23d3f8e166bf85",
+          "paper_id": "P1981",
+          "page": 1,
+          "text_sha256": "0c6c7bd7933b59987e8be4f4e36a26ff96a8a711aa873eaa4d0131b8159780fe",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:8151a3830ce0c56dd48b1f44353ac986703c7bfb838c569567bccf76af9fd9a4",
+          "paper_id": "P0743",
+          "page": 6,
+          "text_sha256": "717f79ded848190d3023a9118a26c4c8f77f8ce86b63734db99c7f0fd59c70fd",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:82b18e8fe0da5a466e1ee96912be4d35ee0f2226fc2e325ec8325307e117b6e4",
+          "paper_id": "P1227",
+          "page": 6,
+          "text_sha256": "a48af5e86e9b2df8c5d0be48ac6fc5489fc583698c351ccf9b50445b8c941698",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:f70cd232bdc830114d411733f8182e8ec0a6d1b3f538dc3350e1b5895a7cae20",
+          "paper_id": "P1217",
+          "page": 5,
+          "text_sha256": "93ae9cfb2a878591740db4e829514fe44e407e5d439f20366ab78b5097261ee5",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:c2b950e727791541aa770fff6e1b1306263e5b866eb1c92e19d7afe43a5bc258",
+          "paper_id": "P0676",
+          "page": 2,
+          "text_sha256": "f5eb2b6c4c08fe3827258d4646c0967c967a0d3d0b504f56381d7135d64d7939",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "fabbdc1220f89aa2a45cf09d61641a004fe738cdb4ff023e0c13822c2843d0fd",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 2071,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "**Publication:** *Boosting the interfacial dynamics and thermodynamics in polyanion cathode by carbon dots for ultrafast-charging sodium ion batteries* [E1]\n\n**Supporting evidence:** This paper reports the cycling performance of the NVP/NSC electrodes at 1C (Fig. S10), stating that specific discharge capacities of **106.5**, 115.2 and 108.9 mA h g⁻¹ after 100 cycles are exhibited by **NVP/NSC-50**, NVP/NSC-75, and NVP/NSC-100, respectively [E1].\n\nNote: The 106.5 mAh/g value appearing in [E2] refers to a different material (a La/Al co-doped P2-type Na₀.₆₇Mn₀.₆₇Fe₀.₃₃O₂ cathode at 5C), not NVP/NSC-50, so it does not support the question's claim.",
+  "cited_papers": [
+    "P069",
+    "P1981"
+  ],
+  "elapsed_seconds": 5.455836166976951,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414858.015615,
+      "messages_sha256": "030587d3c999ac043d2dd32204a12b0e40fa4a01c1776b856dedfb518c98a582",
+      "input_tokens": 1803,
+      "output_tokens": 268,
+      "total_tokens": 2071,
+      "monetary_cost": null,
+      "output_text_chars": 651,
+      "finish_reason": "stop",
+      "reasoning_tokens": 37,
+      "error_chain_types": [],
+      "finished_unix": 1797414861.075381,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 2071,
+    "total_tokens": 2071,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

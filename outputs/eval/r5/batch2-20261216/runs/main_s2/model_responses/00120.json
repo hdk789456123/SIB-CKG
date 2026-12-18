@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Search the parsed literature corpus for Na3Ir2(PO4)3 as a sodium-ion battery cathode material.\",\n    \"Identify electrochemical performance data measured at 0.1C within the 1.5-4.5 V voltage window.\",\n    \"Extract the reported specific capacity value and units.\",\n    \"Confirm the evidence source, including figure, table, or text section where the capacity is reported.\"\n  ],\n  \"retrieval_focus\": [\n    \"Na3Ir2(PO4)3\",\n    \"sodium-ion cathode\",\n    \"specific capacity\",\n    \"0.1C rate\",\n    \"1.5-4.5 V voltage window\",\n    \"charge-discharge curve\",\n    \"galvanostatic cycling\",\n    \"polyanionic compound\",\n    \"electrochemical performance\",\n    \"figure evidence\",\n    \"table evidence\"\n  ],\n  \"expected_output_format\": \"A concise factual answer giving the specific capacity value with units, followed by the supporting evidence source or location in the corpus if available.\",\n  \"entities\": [\n    \"Na3Ir2(PO4)3\",\n    \"sodium-ion battery cathode\",\n    \"specific capacity\",\n    \"0.1C\",\n    \"1.5-4.5 V\",\n    \"polyanionic compound\",\n    \"charge-discharge profile\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 618,
+      "prompt_tokens": 423,
+      "total_tokens": 1041,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 285,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 332
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 423
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-e1faaa52-5bef-976b-a78d-ea92fe15353b"
+  }
+}

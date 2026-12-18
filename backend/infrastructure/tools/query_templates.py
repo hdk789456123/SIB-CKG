@@ -73,6 +73,10 @@ AGGREGATE_MEMBER_MAP = MEASUREMENT_SOURCE_MAP.replace(
 FAMILY_STATISTICS_QUERY = (
     "MATCH (m:Material)-[:HAS_MEASUREMENT]->(x:Measurement {property: $property}) "
     + MEASUREMENT_RETURN_EVIDENCE.split("RETURN ", 1)[0]
+    # Multiple supporting Evidence nodes do not create additional measurements.
+    + "WITH m, x, support, e, p ORDER BY e.evidence_id "
+    "WITH m, x, head(collect({support: support, e: e, p: p})) AS witness "
+    "WITH m, x, witness.support AS support, witness.e AS e, witness.p AS p "
     + "WITH m.family AS family, x.property AS property, x.unit AS unit, "
     "count(x) AS n, avg(x.value) AS mean, min(x.value) AS min, max(x.value) AS max, "
     f"collect({AGGREGATE_MEMBER_MAP}) AS source_rows "
@@ -117,20 +121,22 @@ TEMPLATES: dict[str, QueryTemplate] = {
             "source_record_lookup",
             "Source/sample/property lookup with exact requested conditions; unknown fields never match.",
             "MATCH (m:Material)-[:HAS_MEASUREMENT]->(x:Measurement {property: $property}) "
-            "WHERE (toLower(replace(coalesce(x.material_mention, m.label), ' ', '')) = $sample "
-            "OR toLower(replace(m.label, ' ', '')) = $sample) "
+            "WHERE any(alias IN [m.label, m.formula] + coalesce(m.mentions, []) "
+            "WHERE toLower(replace(alias, ' ', '')) = $sample) "
+            "AND ($material_bindings IS NULL OR any(binding IN $material_bindings WHERE binding.material_id = m.material_id AND binding.paper_id = x.paper_id)) "
             "AND EXISTS { MATCH (x)-[:SUPPORTED_BY]->(:Evidence)-[:FROM]->(pub:Publication) "
-            "WHERE toLower(replace(replace(replace(pub.title, '‐', '-'), '−', '-'), '–', '-')) = $paper_title } "
+            "WHERE toLower(replace(replace(replace(replace(pub.title, ' ', ' '), '‐', '-'), '−', '-'), '–', '-')) = $paper_title } "
             "AND any(condition IN $conditions WHERE "
             "(condition.c_rate IS NULL OR x.c_rate = condition.c_rate) "
             "AND (condition.current_density_mA_g IS NULL OR x.current_density_mA_g = condition.current_density_mA_g) "
             "AND (condition.voltage_low_V IS NULL OR x.voltage_low_V = condition.voltage_low_V) "
             "AND (condition.voltage_high_V IS NULL OR x.voltage_high_V = condition.voltage_high_V) "
             "AND (condition.cycle_number IS NULL OR x.cycle_number = condition.cycle_number) "
+            "AND (condition.cycle_number IS NOT NULL OR x.cycle_number IS NULL) "
             "AND (condition.temperature_C IS NULL OR x.temperature_C = condition.temperature_C)) "
             + MEASUREMENT_RETURN_EVIDENCE
             + " ORDER BY measurement_id LIMIT 200",
-            ("property", "sample", "paper_title", "conditions"),
+            ("property", "sample", "paper_title", "conditions", "material_bindings"),
         ),
         QueryTemplate(
             "measurements_of_material",
@@ -201,6 +207,72 @@ TEMPLATES: dict[str, QueryTemplate] = {
         ),
     )
 }
+
+
+# Exact value/unit lookup returns the original measurement plus Publication fields,
+# never an invented citation or a derived aggregate. An omitted cycle count requires
+# a NULL cycle count: a baseline request must not silently select an aged measurement.
+_RECORD_CONDITIONS = (
+    "(condition.c_rate IS NULL OR x.c_rate = condition.c_rate) "
+    "AND (condition.current_density_mA_g IS NULL OR x.current_density_mA_g = condition.current_density_mA_g) "
+    "AND (condition.voltage_low_V IS NULL OR x.voltage_low_V = condition.voltage_low_V) "
+    "AND (condition.voltage_high_V IS NULL OR x.voltage_high_V = condition.voltage_high_V) "
+    "AND (condition.cycle_number IS NULL OR x.cycle_number = condition.cycle_number) "
+    "AND (condition.cycle_number IS NOT NULL OR x.cycle_number IS NULL) "
+    "AND (condition.temperature_C IS NULL OR x.temperature_C = condition.temperature_C)"
+)
+_MATERIAL_BINDING = (
+    "any(binding IN $material_bindings WHERE binding.material_id = m.material_id "
+    "AND binding.paper_id = x.paper_id) "
+)
+TEMPLATES["publication_by_measurement"] = QueryTemplate(
+    "publication_by_measurement", "Exact reported value and conditions to publication with raw evidence.",
+    "MATCH (m:Material)-[:HAS_MEASUREMENT]->(x:Measurement {property: $property}) "
+    "WHERE $sample IS NOT NULL AND " + _MATERIAL_BINDING
+    + "AND x.unit = $unit AND abs(x.value - $value) <= $value_tolerance "
+    + "AND any(condition IN $conditions WHERE " + _RECORD_CONDITIONS + ") "
+    + MEASUREMENT_RETURN_EVIDENCE + " ORDER BY publication_id, measurement_id LIMIT 200",
+    ("property", "sample", "conditions", "value", "unit", "value_tolerance", "material_bindings"),
+)
+TEMPLATES["corpus_record_lookup"] = QueryTemplate(
+    "corpus_record_lookup", "One literal formula in the corpus; aliases are never expanded across papers.",
+    "MATCH (m:Material)-[:HAS_MEASUREMENT]->(x:Measurement {property: $property}) "
+    "WHERE any(alias IN [m.label, m.formula] "
+    "WHERE toLower(replace(alias, ' ', '')) = $sample) "
+    + "AND any(condition IN $conditions WHERE " + _RECORD_CONDITIONS + ") "
+    + MEASUREMENT_RETURN_EVIDENCE + " ORDER BY measurement_id LIMIT 200",
+    ("property", "sample", "conditions"),
+)
+TEMPLATES["source_record_comparison"] = QueryTemplate(
+    "source_record_comparison", "Return raw records for both conditions, binding a returning point to its own quote.",
+    "UNWIND $conditions AS condition "
+    "MATCH (m:Material)-[:HAS_MEASUREMENT]->(x:Measurement {property: $property}) "
+    "WHERE $sample IS NOT NULL AND " + _MATERIAL_BINDING
+    + "AND " + _RECORD_CONDITIONS + " "
+    + MEASUREMENT_RETURN_EVIDENCE.split("RETURN ", 1)[0]
+    + "WITH m, x, support, e, p, condition "
+    "WHERE toLower(replace(replace(replace(replace(p.title, ' ', ' '), '‐', '-'), '−', '-'), '–', '-')) = $paper_title "
+    "AND (condition.returning_rate IS NULL OR support.quote =~ condition.returning_pattern) "
+    + "RETURN " + MEASUREMENT_RETURN_EVIDENCE.split("RETURN ", 1)[1]
+    + " ORDER BY measurement_id LIMIT 200",
+    ("property", "sample", "paper_title", "conditions", "material_bindings"),
+)
+
+
+TEMPLATES["listed_record_lookup"] = QueryTemplate(
+    "listed_record_lookup", "Raw rows for each explicitly listed source entry, without derived ranking.",
+    "UNWIND $entries AS entry "
+    "WITH entry, entry.condition AS condition "
+    "MATCH (m:Material)-[:HAS_MEASUREMENT]->(x:Measurement {property: $property}) "
+    "WHERE any(binding IN entry.material_bindings WHERE binding.material_id = m.material_id "
+    "AND binding.paper_id = x.paper_id) AND " + _RECORD_CONDITIONS + " "
+    + MEASUREMENT_RETURN_EVIDENCE.split("RETURN ", 1)[0]
+    + "WITH m, x, support, e, p, entry "
+    "WHERE toLower(replace(replace(replace(replace(p.title, ' ', ' '), '‐', '-'), '−', '-'), '–', '-')) = entry.paper_title "
+    + "RETURN " + MEASUREMENT_RETURN_EVIDENCE.split("RETURN ", 1)[1]
+    + " ORDER BY measurement_id LIMIT 200",
+    ("property", "entries"),
+)
 
 
 def render_parameters(name: str, **values: object) -> dict[str, object]:

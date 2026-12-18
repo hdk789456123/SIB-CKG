@@ -1,0 +1,84 @@
+{
+  "id": "A017",
+  "category": "numeric",
+  "question": "In the paper titled “Structural and Electrochemical Sodium (De)intercalation Properties of Carbon‐Coated NASICON‐Na3+yV2−yMny(PO4)3 Cathodes for Na‐Ion Batteries”, what specific capacity is reported for the sample NVP (γ=0) at 1C, between 2.75 and 4.2 V, after 50 cycles?",
+  "cypher": "MATCH (m:Material)-[:HAS_MEASUREMENT]->(x:Measurement {property: 'specific_capacity'}) MATCH (m)-[:REPORTED_IN]->(p:Publication) WHERE p.title CONTAINS 'Structural and Electrochemical Sodium' AND p.title CONTAINS 'NASICON' AND x.c_rate = 1 AND x.voltage_low_V = 2.75 AND x.voltage_high_V = 4.2 AND x.cycle_number = 50 AND (toLower(coalesce(m.label, '')) CONTAINS 'nvp' OR toLower(coalesce(m.formula, '')) CONTAINS 'na3v2(po4)3' OR toLower(coalesce(m.canonical, '')) CONTAINS 'na3v2(po4)3') OPTIONAL MATCH (x)-[support:SUPPORTED_BY]->(e:Evidence) OPTIONAL MATCH (e)-[:FROM]->(pub:Publication) RETURN m.label AS material, m.formula AS formula, m.family AS family, m.material_id AS material_id, x.measurement_id AS measurement_id, x.property AS property, x.value AS value, x.unit AS unit, x.value_raw AS value_raw, x.current_density_mA_g AS current_density_mA_g, x.c_rate AS c_rate, x.voltage_low_V AS voltage_low_V, x.voltage_high_V AS voltage_high_V, x.cycle_number AS cycle_number, x.temperature_C AS temperature_C, coalesce(pub.pub_id, x.paper_id) AS paper_id, pub.pub_id AS publication_id, pub.title AS paper_title, pub.doi AS doi, pub.year AS year, x.grounding_status AS grounding_status, x.confidence AS confidence, x.claim_support AS claim_support, x.data_origin AS data_origin, x.training_eligible AS training_eligible, x.measurement_identity AS measurement_identity, x.material_mention AS material_mention, x.sample_key AS sample_key, x.source_record_json AS source_record_json, x.source_input_sha256 AS source_input_sha256, x.source_line_number AS source_line_number, x.source_record_sha256 AS source_record_sha256, x.extraction_run_id AS extraction_run_id, x.graph_version AS graph_version, x.ontology AS ontology, CASE WHEN trim(coalesce(support.quote, '')) <> '' THEN support.quote WHEN size(e.quotes) = 1 THEN head(e.quotes) ELSE null END AS evidence, e.evidence_id AS evidence_id, e.chunk_id AS chunk_id, e.modality AS evidence_modality, e.page AS page, e.section AS section, e.table_id AS table_id, e.figure_id AS figure_id LIMIT 50",
+  "rows": [
+    {
+      "material": "Na3V2(PO4)3",
+      "formula": "Na3V2(PO4)3",
+      "family": "polyanion",
+      "material_id": "mat:Na3O12P3V2",
+      "measurement_id": "source:1d4ac6cb8ac453e08df955038bf7c7623bf519dde98cca9f0cb57a6b297ce8bc",
+      "property": "specific_capacity",
+      "value": 95.0,
+      "unit": "mAh/g",
+      "value_raw": "95 mAh/g",
+      "current_density_mA_g": null,
+      "c_rate": 1.0,
+      "voltage_low_V": 2.75,
+      "voltage_high_V": 4.2,
+      "cycle_number": 50,
+      "temperature_C": null,
+      "paper_id": "P058",
+      "publication_id": "P058",
+      "paper_title": "Structural and Electrochemical Sodium (De)intercalation Properties of Carbon‐Coated NASICON‐Na3+yV2−yMny(PO4)3 Cathodes for Na‐Ion Batteries",
+      "doi": "10.1002/aesr.202200081",
+      "year": 2022,
+      "grounding_status": "pass",
+      "confidence": 1.0,
+      "claim_support": "not_assessed",
+      "data_origin": null,
+      "training_eligible": null,
+      "measurement_identity": "source_row_measurement_v1",
+      "material_mention": "NVP",
+      "sample_key": "26bf2644146adf658050cde3",
+      "source_record_json": "{\"c_rate\":1.0,\"chunk_id\":\"ef3a79a1598eb466\",\"current_density_mA_g\":null,\"cycle_number\":50,\"evidence_quote\":\"whereas the capacity of the NVP is limited to 95 mAh/g\",\"extraction_run_id\":\"20261212-191048_r2_full_corpus_cached_integrity\",\"formula\":\"Na3V2(PO4)3\",\"grounding_similarity\":1.0,\"grounding_status\":\"pass\",\"material_mention\":\"NVP\",\"modality\":\"text\",\"paper_id\":\"P058\",\"plausibility\":\"\",\"property\":\"specific_capacity\",\"source\":\"llm:qwen3.7-plus:extract_v2\",\"temperature_C\":null,\"unit\":\"mAh/g\",\"value\":95.0,\"value_raw\":\"95 mAh/g\",\"voltage_high_V\":4.2,\"voltage_low_V\":2.75}",
+      "source_input_sha256": "0129ad51669e2c7685ef5d6efb2ae5db3e70570e164fe9b4ba92fd367f75cd3b",
+      "source_line_number": 4986,
+      "source_record_sha256": "affd6efde63bfd370b59e924aa77da7c0b5fd3fa68a25bdbd8eb164a2b4744a7",
+      "extraction_run_id": "20261212-191048_r2_full_corpus_cached_integrity",
+      "graph_version": "v2.2-source-measurements-20261213",
+      "ontology": "kg-source-measurements-v2.2",
+      "evidence": "whereas the capacity of the NVP is limited to 95 mAh/g",
+      "evidence_id": "P058:ef3a79a1598eb466",
+      "chunk_id": "ef3a79a1598eb466",
+      "evidence_modality": "text",
+      "page": null,
+      "section": null,
+      "table_id": null,
+      "figure_id": null
+    }
+  ],
+  "status": "ok",
+  "attempts": 1,
+  "errors": [],
+  "row_count": 1,
+  "latency_seconds": 5.002647917019203,
+  "API_calls": [
+    {
+      "item_id": "A017",
+      "started_unix": 1797571315.149585,
+      "input_token_ceiling_method": "UTF8_bytes_plus1024",
+      "request_ceiling_CNY": 0.20444,
+      "response_text": "{\"cypher\": \"MATCH (m:Material)-[:HAS_MEASUREMENT]->(x:Measurement {property: 'specific_capacity'}) MATCH (m)-[:REPORTED_IN]->(p:Publication) WHERE p.title CONTAINS 'Structural and Electrochemical Sodium' AND p.title CONTAINS 'NASICON' AND x.c_rate = 1 AND x.voltage_low_V = 2.75 AND x.voltage_high_V = 4.2 AND x.cycle_number = 50 AND (toLower(coalesce(m.label, '')) CONTAINS 'nvp' OR toLower(coalesce(m.formula, '')) CONTAINS 'na3v2(po4)3' OR toLower(coalesce(m.canonical, '')) CONTAINS 'na3v2(po4)3') OPTIONAL MATCH (x)-[support:SUPPORTED_BY]->(e:Evidence) OPTIONAL MATCH (e)-[:FROM]->(pub:Publication) RETURN m.label AS material, m.formula AS formula, m.family AS family, m.material_id AS material_id, x.measurement_id AS measurement_id, x.property AS property, x.value AS value, x.unit AS unit, x.value_raw AS value_raw, x.current_density_mA_g AS current_density_mA_g, x.c_rate AS c_rate, x.voltage_low_V AS voltage_low_V, x.voltage_high_V AS voltage_high_V, x.cycle_number AS cycle_number, x.temperature_C AS temperature_C, coalesce(pub.pub_id, x.paper_id) AS paper_id, pub.pub_id AS publication_id, pub.title AS paper_title, pub.doi AS doi, pub.year AS year, x.grounding_status AS grounding_status, x.confidence AS confidence, x.claim_support AS claim_support, x.data_origin AS data_origin, x.training_eligible AS training_eligible, x.measurement_identity AS measurement_identity, x.material_mention AS material_mention, x.sample_key AS sample_key, x.source_record_json AS source_record_json, x.source_input_sha256 AS source_input_sha256, x.source_line_number AS source_line_number, x.source_record_sha256 AS source_record_sha256, x.extraction_run_id AS extraction_run_id, x.graph_version AS graph_version, x.ontology AS ontology, CASE WHEN trim(coalesce(support.quote, '')) <> '' THEN support.quote WHEN size(e.quotes) = 1 THEN head(e.quotes) ELSE null END AS evidence, e.evidence_id AS evidence_id, e.chunk_id AS chunk_id, e.modality AS evidence_modality, e.page AS page, e.section AS section, e.table_id AS table_id, e.figure_id AS figure_id LIMIT 50\"\n}",
+      "finish_reason": "stop",
+      "latency_seconds": 4.8674011250259355
+    }
+  ],
+  "neo4j_reads": [
+    {
+      "cypher": "MATCH (m:Material)-[:HAS_MEASUREMENT]->(x:Measurement {property: 'specific_capacity'}) MATCH (m)-[:REPORTED_IN]->(p:Publication) WHERE p.title CONTAINS 'Structural and Electrochemical Sodium' AND p.title CONTAINS 'NASICON' AND x.c_rate = 1 AND x.voltage_low_V = 2.75 AND x.voltage_high_V = 4.2 AND x.cycle_number = 50 AND (toLower(coalesce(m.label, '')) CONTAINS 'nvp' OR toLower(coalesce(m.formula, '')) CONTAINS 'na3v2(po4)3' OR toLower(coalesce(m.canonical, '')) CONTAINS 'na3v2(po4)3') OPTIONAL MATCH (x)-[support:SUPPORTED_BY]->(e:Evidence) OPTIONAL MATCH (e)-[:FROM]->(pub:Publication) RETURN m.label AS material, m.formula AS formula, m.family AS family, m.material_id AS material_id, x.measurement_id AS measurement_id, x.property AS property, x.value AS value, x.unit AS unit, x.value_raw AS value_raw, x.current_density_mA_g AS current_density_mA_g, x.c_rate AS c_rate, x.voltage_low_V AS voltage_low_V, x.voltage_high_V AS voltage_high_V, x.cycle_number AS cycle_number, x.temperature_C AS temperature_C, coalesce(pub.pub_id, x.paper_id) AS paper_id, pub.pub_id AS publication_id, pub.title AS paper_title, pub.doi AS doi, pub.year AS year, x.grounding_status AS grounding_status, x.confidence AS confidence, x.claim_support AS claim_support, x.data_origin AS data_origin, x.training_eligible AS training_eligible, x.measurement_identity AS measurement_identity, x.material_mention AS material_mention, x.sample_key AS sample_key, x.source_record_json AS source_record_json, x.source_input_sha256 AS source_input_sha256, x.source_line_number AS source_line_number, x.source_record_sha256 AS source_record_sha256, x.extraction_run_id AS extraction_run_id, x.graph_version AS graph_version, x.ontology AS ontology, CASE WHEN trim(coalesce(support.quote, '')) <> '' THEN support.quote WHEN size(e.quotes) = 1 THEN head(e.quotes) ELSE null END AS evidence, e.evidence_id AS evidence_id, e.chunk_id AS chunk_id, e.modality AS evidence_modality, e.page AS page, e.section AS section, e.table_id AS table_id, e.figure_id AS figure_id LIMIT 50",
+      "returned_rows": 1,
+      "latency_seconds": 0.13463745801709592
+    }
+  ],
+  "usage_positions": [
+    9
+  ],
+  "score": {
+    "correct": false,
+    "reason": "record_mismatch",
+    "matching_rows": 0
+  }
+}

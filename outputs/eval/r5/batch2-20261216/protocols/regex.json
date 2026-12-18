@@ -1,0 +1,91 @@
+{
+  "schema_version": "controlled_workflow_protocol_v1",
+  "primary": {
+    "model": "qwen4-max",
+    "family": "qwen",
+    "api_key_env": "OPENAI_API_KEY",
+    "base_url_env": "OPENAI_BASE_URL"
+  },
+  "fast": {
+    "model": "qwen3.8-flash",
+    "family": "qwen",
+    "api_key_env": "OPENAI_API_KEY",
+    "base_url_env": "OPENAI_BASE_URL"
+  },
+  "judge": {
+    "model": "deepseek-v4.1-flash",
+    "family": "deepseek",
+    "api_key_env": "OPENAI_API_KEY",
+    "base_url_env": "OPENAI_BASE_URL"
+  },
+  "corpus_manifest": {
+    "path": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/audit/20261214-retrieval-corpus/snapshot_v1/manifest.json",
+    "sha256": "3a7c96a477f6da550dcd4311ccd739f157743f9bfc1a4aa2d319b7800e820ea4"
+  },
+  "graph_nodes": {
+    "path": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/audit/20261214-r5-regex-data-ablation/graph_v1/nodes.jsonl",
+    "sha256": "7ae024ae1f7dc9db763065f82c74ec95e3fb7b18326314de94d2ae7925ff93cd"
+  },
+  "graph_edges": {
+    "path": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/audit/20261214-r5-regex-data-ablation/graph_v1/edges.jsonl",
+    "sha256": "f44a273e74e7ba1c36521359f3bf793036b16c4ded39bd998a29d102282759c1"
+  },
+  "aliases": {
+    "path": "/Users/houdengke/Downloads/develop/sib_ckg/data/kg/aliases.csv",
+    "sha256": "0edb10801f04c91cc37477edafc04f07cc7ea1858f4a6629302d0a9f293ff9a8"
+  },
+  "processed_dir": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/audit/20261214-retrieval-corpus/snapshot_v1",
+  "chroma_dir": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/indices/20261214-registry-bge-m3-v1/index/chroma",
+  "collection_name": "registry_bge_m3",
+  "embedding_model_dir": "/Users/houdengke/.cache/huggingface/hub/models--BAAI--bge-m3/snapshots/5617a9f61b028005a4858fdac845db406aefb181",
+  "reranker_model_dir": "/Users/houdengke/.cache/huggingface/hub/models--BAAI--bge-reranker-v2-m3/snapshots/953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+  "graph_entity_model_dir": "/Users/houdengke/.cache/huggingface/hub/models--BAAI--bge-m3/snapshots/5617a9f61b028005a4858fdac845db406aefb181",
+  "figure_index_dir": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/audit/20261214-r2b-figure-index/index_dense_v6_final",
+  "hyde_enabled": false,
+  "neo4j_uri_env": "NEO4J_URI",
+  "neo4j_user_env": "NEO4J_USER",
+  "neo4j_password_env": "NEO4J_PASSWORD",
+  "encoding_contract": {
+    "path": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/indices/20261214-registry-bge-m3-v1/encoding/contract.json",
+    "sha256": "9cb96f7913a23425b6922a96056cca20e73aa7443e7a398602208bca8b143c52"
+  },
+  "bound_index_dir": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/indices/20261214-registry-bge-m3-v1/index",
+  "reranker_files_sha256": {
+    ".gitattributes": "34448b82c17d60fec9b65b1f093c115ddbaadc04beb1b0140b6bfed2e012a930",
+    "README.md": "c887aa6dd2598f908bf0582ca7068cc816585c7a1b6a07df305b631ede0cb174",
+    "assets/BEIR-bge-en-v1.5.png": "c1e57bfc0bb87408ac0d5084acce36a26914a2ea19f2f9f3560e71be9d4daef6",
+    "assets/BEIR-e5-mistral.png": "5119f2d1b364f79eaa2954bd5efb4a7e56364ee8748571964d800f85683280c4",
+    "assets/CMTEB-retrieval-bge-zh-v1.5.png": "ce02a58c566da5f733b6928cc968865e4d472c8a276546bfce5d0f4452050ed4",
+    "assets/llama-index.png": "62c4fbdeeb44296da80bdd2f0a7a6b5e44f3492072af84fdf3ed99d01a53e596",
+    "assets/miracl-bge-m3.png": "98f40bf0ba104f3efa52ef76da1434fb776834cdc732e6b29d2550672ea2df1b",
+    "config.json": "13dcd6c31d9fec9d1d8e158702072f62d7fa7d312a64b9fe057bec9a08cfe41a",
+    "model.safetensors": "d9e3e081faff1eefb84019509b2f5558fd74c1a05a2c7db22f74174fcedb5286",
+    "sentencepiece.bpe.model": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+    "special_tokens_map.json": "8c785abebea9ae3257b61681b4e6fd8365ceafde980c21970d001e834cf10835",
+    "tokenizer.json": "69564b696052886ed0ac63fa393e928384e0f8caada38c1f4864a9bfbf379c15",
+    "tokenizer_config.json": "7e4c1cc848840aeccdd763458c18dd525eb0f795c992e00ebe9c28554e7db2d4"
+  },
+  "graph_entity_files_sha256": {
+    "1_Pooling/config.json": "e54c164a07274f2eb45bb724f54a79d1efcc90c41573887cd9a29aeee0597352",
+    "README.md": "0b81ccf9134e5874d620a86e6905062ea999e779c34eb1a7e65eaeb7fe00e450",
+    "colbert_linear.pt": "19bfbae397c2b7524158c919d0e9b19393c5639d098f0a66932c91ed8f5f9abb",
+    "config.json": "26159e7ad065073448460117eb24b7a4572f6f4e78eadff65dc0a11c052449fa",
+    "config_sentence_transformers.json": "1eef72430e7194a1e59680e635aed81ffa083f05668dbc5bb1c56c04c0999c38",
+    "modules.json": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+    "pytorch_model.bin": "b5e0ce3470abf5ef3831aa1bd5553b486803e83251590ab7ff35a117cf6aad38",
+    "sentence_bert_config.json": "eb9b44b13c0f52a3b3685c3b1cbdea1ba8b04bea123b98f61610048940776eb1",
+    "sentencepiece.bpe.model": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+    "sparse_linear.pt": "45c93804d2142b8f6d7ec6914ae23a1eee9c6a1d27d83d908a20d2afb3595ad9",
+    "special_tokens_map.json": "8c785abebea9ae3257b61681b4e6fd8365ceafde980c21970d001e834cf10835",
+    "tokenizer.json": "21106b6d7dab2952c1d496fb21d5dc9db75c28ed361a05f5020bbba27810dd08",
+    "tokenizer_config.json": "a62b2b6784f990259fddef5f16388693a8043be4f69179e6a5257eeb3f9abac4"
+  },
+  "figure_index_manifest": {
+    "path": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/audit/20261214-r2b-figure-index/index_dense_v6_final/manifest.json",
+    "sha256": "ad88626fa9a6d46b0e296b495f03aca56d8d4662cee928bc8c0b62c455372f5c"
+  },
+  "regex_data_manifest": {
+    "path": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/audit/20261214-r5-regex-data-ablation/graph_v1/manifest.json",
+    "sha256": "9a7b75cb022e1b93caad460ced0b625bc18b27d9c85396f3db95c649ec74e18e"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer\n\n**Publication:** *\"Enhancing reversible Na-ion intercalation by introducing K-ions into layered vanadyl phosphate for sodium-ion battery cathodes\"* [[paper:P079]] — the 3.5 V average discharge voltage for both KVOP and NaVOP in the 2.0–4.3 V window is reported on **page 6, in the discussion of the galvanostatic charge–discharge (GCD) profiles in figure 3(b)**.\n\n## Cathode family and materials\n- **Family:** layered vanadyl phosphate (VOP, VOPO₄-type layered phosphate) with pre-intercalated alkali ions between the VOP layers.\n- **Materials:** KVOP (K-pre-intercalated VOP) and NaVOP (Na-pre-intercalated VOP), tested as sodium-ion battery cathodes in Na half-cells.\n\n## Key electrochemical properties (as reported)\n| Property | KVOP | NaVOP |\n|---|---|---|\n| Average discharge voltage (2.0–4.3 V vs Na⁺/Na) | **3.5 V** | **3.5 V** |\n| Discharge plateau shape | sloping, 3.3–3.9 V | sloping, 3.3–3.9 V |\n| Initial charge / discharge capacity | 163 / 120 mAh g⁻¹ | 147 / 89 mAh g⁻¹ |\n| 1st-cycle CV redox (anodic / cathodic) | 3.61, 3.70 V / 3.81, 3.44 V | 3.45, 3.77 V / 3.77, 3.39 V |\n\n## Supporting evidence (verbatim)\n1. **Voltage window and cell configuration** — \"The electrochemical performance of Na half-cells was tested using 1 M NaClO₄ in EC:PC (50:50% vol.) as the electrolyte **in the voltage range of 2.0–4.3 V (vs. Na⁺/Na)**. CV curves and GCD profiles of both samples in the initial cycle are shown in figures 3(a) and (b)\" (page 6) [[paper:P079]]. *(Electrolyte given as background only.)*\n2. **Direct statement of the 3.5 V average voltage** — \"The GCD profiles of KVOP and NaVOP are in good agreement with their respective CV curves (figure 3(b)). **Both exhibited a slope discharge plateau between 3.3–3.9 V with a high average voltage of 3.5 V**, which is in consistence with previous reports [13, 48]. KVOP delivered initial charge and discharge capacities of 163 and 120 mAh g⁻¹ respectively, being higher than those of NaVOP (147 mAh g⁻¹ for charging and 89 mAh g⁻¹ for discharging)\" (page 6, figure 3(b)) [[paper:P079]].\n\n## Evidence trace\n- Claim → [[paper:P079]], p. 6, figure 3(b) (GCD profiles; average voltage 3.5 V, plateau 3.3–3.9 V) and figure 3(a) (CV, consistent peak positions); test window 2.0–4.3 V vs Na⁺/Na stated in the same paragraph on p. 6.\n- Mechanistic context from the same source: K⁺–Na⁺ exchange in the first cycle leaves residual K⁺ (0.72 → 0.09 K/P after 1st charge to 4.3 V, p. 8, figure 4(c)), which underlies KVOP's higher capacity at the same ~3.5 V average voltage [[paper:P079]].",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 1066,
+      "prompt_tokens": 5210,
+      "total_tokens": 6276,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 206,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 5210
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen4-max",
+    "system_fingerprint": null,
+    "id": "chatcmpl-c5f52f9f-f79a-9003-93db-e3a5315a716f"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Locate MnHCF@PEDOT-20 capacity at 0.1C, 2-4V, 30°C\"\n  ],\n  \"retrieval_focus\": [\n    \"specific_capacity\",\n    \"MnHCF@PEDOT-20\",\n    \"electrochemical_performance\"\n  ],\n  \"expected_output_format\": \"json_record\",\n  \"entities\": [\n    \"MnHCF@PEDOT-20\",\n    \"sodium-ion battery cathode\",\n    \"Prussian blue analogs\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 150,
+      "prompt_tokens": 554,
+      "total_tokens": 704,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 150
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 554
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-12e478aa-2a71-9cf2-8664-7ddb3065d97d"
+  }
+}

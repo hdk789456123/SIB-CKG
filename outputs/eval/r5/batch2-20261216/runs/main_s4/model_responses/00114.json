@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Locate paper 'High FeLS(C) electrochemical activity...'\",\n    \"Find capacity data for sample C-FeHCF at 2C after 400 cycles\"\n  ],\n  \"retrieval_focus\": [\n    \"specific_capacity\",\n    \"cycle_number\",\n    \"c_rate\",\n    \"sample_label\"\n  ],\n  \"expected_output_format\": \"json_record\",\n  \"entities\": [\n    \"C-FeHCF\",\n    \"iron hexacyanoferrate\",\n    \"sodium ion storage\",\n    \"2C\",\n    \"400 cycles\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 163,
+      "prompt_tokens": 541,
+      "total_tokens": 704,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 163
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 541
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-7a873cd8-98e0-949d-a333-04c9315d93c2"
+  }
+}

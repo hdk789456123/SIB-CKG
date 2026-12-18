@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Locate paper 'NASICON-type air-stable...'\",\n    \"Find capacity retention data for NFPP-E\",\n    \"Extract value at 0.2C, 1.9-4.1V, 250 cycles\"\n  ],\n  \"retrieval_focus\": [\n    \"Figure showing cycling performance of NFPP-E\",\n    \"Text describing capacity retention after 250 cycles\",\n    \"Experimental section defining voltage window and rate\"\n  ],\n  \"expected_output_format\": \"json_record\",\n  \"entities\": [\n    \"NFPP-E\",\n    \"NASICON\",\n    \"Sodium-ion battery cathode\",\n    \"Capacity retention\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 177,
+      "prompt_tokens": 551,
+      "total_tokens": 728,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 177
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 551
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-91a52406-8946-97a7-b1cf-be2ace163ec7"
+  }
+}

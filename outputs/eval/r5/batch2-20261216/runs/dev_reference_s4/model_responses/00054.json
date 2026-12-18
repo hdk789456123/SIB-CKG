@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: No supporting value found in the retrieved corpus\n\n**Cathode family:** NASICON-type polyanionic phosphates, NaₓM M′(PO₄)₃.\n**Queried material:** Na₄RuCr(PO₄)₃ — **not present in any retrieved evidence item.** None of the eight retrieved passages (tables or text) contains a Ru-bearing NASICON, and no capacity value at 0.1 C / 1.5–4.5 V can be attributed to this formula. I therefore cannot report a specific capacity for it.\n\n### Evidence trace (what was actually checked)\n| Evidence | Content relevant to query | Ru phase? |\n|---|---|---|\n| [1] High-entropy strategy review, p. 17 (table) | Na₃VAl(PO₄)₃ 88 mAh g⁻¹ (0.1 C); Na₃VCr(PO₄)₃ 81 mAh g⁻¹ (0.1 C) [[paper:P0659]] | No |\n| [2] Na₃V₂(PO₄)₃ optimization review, p. 33 (table) | Multi-cation NASICONs with voltage windows incl. 1.5–4.5 V [[paper:P2289]] | No |\n| [3] SIB fundamentals review, p. 20 (table) | NASICON capacity/retention entries (NVP, Na₄Fe₃(PO₄)₂(P₂O₇)/C, NVMP/C) [[paper:P0828]] | No |\n| [5] Symmetric SIB review, p. 16 (table) | Na₃V₁.₅Cr₀.₅(PO₄)₃, Na₃TiV(PO₄)₃ (anode-side windows) [[paper:P1782]] | No |\n| [7] Thermal stability of NVP / Na₄VMn(PO₄)₃, p. 9 (figure label \"Na4VMn(PO₄)3-4.5V\") | Na₄**V**Mn(PO₄)₃, not Na₄RuCr [[paper:P072]] | No |\n| [8] Chemical map of NaSICON electrodes, p. 2 (text) | Na₄Cr<sup>III</sup>Mn<sup>II</sup>(PO₄)₃: 160 mAh g⁻¹ theoretical (566 Wh kg⁻¹), only 40 mAh g⁻¹ reported below 1.6 V [[paper:P2240]] | No |\n\n### Closest grounded analogues (do **not** substitute for the queried value)\n- **Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃** — the only retrieved entry matching the exact 1.5–4.5 V window at 0.1 C: **178.3 mAh g⁻¹**, 69.48% retention after 5000 cycles at 5 C [[paper:P2289]] (p. 33 table).\n- **Na₄Cr<sup>III</sup>Mn<sup>II</sup>(PO₄)₃** — same Na₄MM′(PO₄)₃ stoichiometry as the query, but Cr/Mn rather than Ru/Cr: 160 mAh g⁻¹ gravimetric theoretical capacity; only 40 mAh g⁻¹ experimentally reported below 1.6 V vs Na/Na⁺ [[paper:P2240]] (p. 2).\n\n### Caveat / next step\nThe formula may be a transcription variant of a Cr-based Na₄ NASICON (e.g., Na₄CrMn(PO₄)₃ [[paper:P2240]] or Na₄VMn(PO₄)₃ [[paper:P072]]); Ru substitution is not documented anywhere in the parsed evidence. To resolve, please confirm the formula or supply the source paper/table so the 0.1 C, 1.5–4.5 V discharge capacity can be extracted directly rather than inferred.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

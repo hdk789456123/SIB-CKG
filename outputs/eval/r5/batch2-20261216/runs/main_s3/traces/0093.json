@@ -1,0 +1,293 @@
+{
+  "question_sha256": "e808c4798228f742990fbca02e6c7a07ed72600a9c0dac91b64bb208bfbfa25e",
+  "status": "completed",
+  "raw_answer_not_yet_scored": "## Answer\n\n**Publication:** *Enhancing reversible Na-ion intercalation by introducing K-ions into layered vanadyl phosphate for sodium-ion battery cathodes* — paper_id **P079**, DOI 10.1088/2515-7655/ad3c27 [[paper:P079]]\n\n## Material / family\n- **Cathode family:** layered vanadyl phosphate (VOPO₄·nH₂O-type, alkali pre-intercalated)\n- **Materials:** KVOP (KVOPO₄) and NaVOP (NaVOPO₄), tested as sodium-ion battery cathodes in Na half-cells\n\n## Reported value and test conditions\n| Item | Value |\n|---|---|\n| Average (discharge) voltage | **3.5 V** for both KVOP and NaVOP |\n| Voltage window | **2.0–4.3 V vs. Na⁺/Na** |\n| Discharge plateau shape | sloping plateau between 3.3–3.9 V |\n| Cell / electrolyte (background) | Na half-cell, 1 M NaClO₄ in EC:PC (50:50 vol.) |\n| Cycle | initial-cycle GCD, figure 3(b) |\n\n## Supporting evidence\n1. **Value statement (p. 6, discussion of figure 3(b)):** \"The GCD profiles of KVOP and NaVOP are in good agreement with their respective CV curves (figure 3(b)). **Both exhibited a slope discharge plateau between 3.3–3.9 V with a high average voltage of 3.5 V**, which is in consistence with previous reports [13, 48].\" [[paper:P079]]\n2. **Voltage window / conditions (p. 6):** \"The electrochemical performance of Na half-cells was tested using 1 M NaClO₄ in EC:PC (50:50% vol.) as the electrolyte **in the voltage range of 2.0–4.3 V (vs. Na⁺/Na)**.\" [[paper:P079]]\n3. **Graph record (structured):** KVOP (KVOPO₄), `average_voltage = 3.5 V`, conditions `voltage_low_V = 2.0; voltage_high_V = 4.3`; source_line 5083; `evidence_id = Evidence:P079:c4b5782d023e9c64`; grounding_status = pass [[paper:P079]]\n\n## Context and caveat\n- Accompanying initial capacities in the same window: KVOP 163 mAh g⁻¹ charge / 120 mAh g⁻¹ discharge vs. NaVOP 147 / 89 mAh g⁻¹ [[paper:P079]].\n- Do **not** confuse this with the separate rate-capability record from the same paper: KVOP maintains an average discharge voltage of **3.2 V at 1000 mA g⁻¹** (same 2.0–4.3 V window; source_line 5094) — a different current-density condition, not the 3.5 V initial-cycle value [[paper:P079]].",
+  "answer_sha256": "1e5c96a81447f843108a9738299fb9d883e6f8127894dcd3267f1a7b4d6c3afd",
+  "cited_papers": [
+    "P079"
+  ],
+  "available_papers": [
+    "P0238",
+    "P079",
+    "P2218",
+    "P2289"
+  ],
+  "cited_graph_aggregates": [],
+  "available_graph_aggregates": [],
+  "workflow_traces": [
+    {
+      "name": "planner",
+      "detail": "task_type=quantitative_query, focus=KVOP NaVOP average discharge voltage,Sodium-ion cathode voltage profile 2-4.3V,Publication citation and figure reference",
+      "status": "completed"
+    },
+    {
+      "name": "retrieve",
+      "detail": "mode=default, documents=10",
+      "status": "completed"
+    },
+    {
+      "name": "evidence_gate",
+      "detail": "mode=local_grounded, local=sufficient, external=skipped, run_mcp=False",
+      "status": "completed"
+    },
+    {
+      "name": "mcp",
+      "detail": "skipped=policy, focus=KVOP NaVOP average discharge voltage,Sodium-ion cathode voltage profile 2-4.3V,Publication citation and figure reference, evidence_policy_run=False",
+      "status": "completed"
+    },
+    {
+      "name": "answer",
+      "detail": "result_keys=answer,evidence_policy",
+      "status": "completed"
+    },
+    {
+      "name": "verify",
+      "detail": "phase=initial, judge_mode=llm_judge, confidence=1.0",
+      "status": "completed"
+    }
+  ],
+  "elapsed_seconds": 26.013516290928237,
+  "degradations": [],
+  "retrievals": [
+    {
+      "query_sha256": "e808c4798228f742990fbca02e6c7a07ed72600a9c0dac91b64bb208bfbfa25e",
+      "documents": [
+        {
+          "chunk_id": "retrieval:d4360b19d4cff54c9d19704d2258f63aebad6d0a6494d5fd0b819dc1fdbeb150",
+          "paper_id": "P079",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.4849
+        },
+        {
+          "chunk_id": "retrieval:7c2b6e35723d714a210ebe7f63ebd57e162d65f80c918193666648cf8aa90f2b",
+          "paper_id": "P079",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.4021
+        },
+        {
+          "chunk_id": "retrieval:df13bbf36e8af849b523799b37d21902004e9fac1a50fae9e51c65e93ee50191",
+          "paper_id": "P079",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.2879
+        },
+        {
+          "chunk_id": "retrieval:9c62467a6bb21580006caccafd0b0a1cbc73f5e8e8f6d15db77ae7afe7500191",
+          "paper_id": "P079",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.2775
+        },
+        {
+          "chunk_id": "retrieval:26dfd63f224aab228e5eed4fd22f2aa96fb2edcb8094ac89a968b0b36bf88e3b",
+          "paper_id": "P079",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.0795
+        },
+        {
+          "chunk_id": "figure-description-593e8c72ea74aebaf44a9fd5",
+          "paper_id": "P0238",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0501
+        },
+        {
+          "chunk_id": "retrieval:3ff1a6a85bc47247c2b60db7b15590b582b66304e58db7cf4a60c2f58e66c938",
+          "paper_id": "P2289",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.0493
+        },
+        {
+          "chunk_id": "figure-description-f245fb4bac34e0b520996806",
+          "paper_id": "P2218",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0337
+        },
+        {
+          "chunk_id": "retrieval:d716058b199c5d34471e30d1e70661a37a2e340547f8acae53024cf281a2c1b2",
+          "paper_id": "P2033",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.026
+        },
+        {
+          "chunk_id": "figure-description-7296d250e0e914b9fd216b1f",
+          "paper_id": "P1485",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0235
+        }
+      ],
+      "graph_evidence": [
+        "Evidence:P079:c4b5782d023e9c64",
+        "Evidence:P079:c4b5782d023e9c64"
+      ]
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "0a8a6b950610a5c1d406ef70932aa447b2811951182801008c8aa65884bd1620",
+      "allowed_papers": [
+        "P0238",
+        "P079",
+        "P2218",
+        "P2289"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P079]]",
+          "source_name": "Enhancing reversible Na-ion intercalation by introducing K-ions into layered vanadyl phosphate for sodium-ion battery cathodes",
+          "content_sha256": "9426d320acab589778e605cc06998ce2c35b652a29b1fc367aa47202337239b7"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P079]]",
+          "source_name": "Enhancing reversible Na-ion intercalation by introducing K-ions into layered vanadyl phosphate for sodium-ion battery cathodes",
+          "content_sha256": "e83542388d0ae534453098f348b153513b11b8fd8dd2aaf90487aa14298d49ec"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P079]]",
+          "source_name": "Enhancing reversible Na-ion intercalation by introducing K-ions into layered vanadyl phosphate for sodium-ion battery cathodes",
+          "content_sha256": "8e0f8378fbf52da3a433f6e5f8eb3a967d62326bcaf4552a1834c6c05ee450ff"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P079]]",
+          "source_name": "Enhancing reversible Na-ion intercalation by introducing K-ions into layered vanadyl phosphate for sodium-ion battery cathodes",
+          "content_sha256": "d9d260b0c536fc5458c5ff02ee8678fd75e76c8b19259922273e97bbdf08d751"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P079]]",
+          "source_name": "Enhancing reversible Na-ion intercalation by introducing K-ions into layered vanadyl phosphate for sodium-ion battery cathodes",
+          "content_sha256": "cf4326ae7715b56a5cf111cc7b5a6b5c5eece8f74ce69b46c8694bddbe287833"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P0238]]",
+          "source_name": "Effect of Cu substitution on anion redox behaviour in P3-type sodium manganese oxides",
+          "content_sha256": "7cb203122b3d058025f54ceb575bf81466bdf8b55015ce229e32b76b4bb5b683"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P2289]]",
+          "source_name": "Optimization Strategies of Na3V2(PO4)3 Cathode Materials for Sodium-Ion Batteries",
+          "content_sha256": "9a2a7e82d7dd5b330c3765ccb413c41f1c079f5e9fccab317593555478c143b1"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 8,
+          "publication_marker": "[[paper:P2218]]",
+          "source_name": "A high rate and stable electrode consisting of a Na3V2O2X(PO4)2F3−2X–rGO composite with a cellulose binder for sodium-ion batteries",
+          "content_sha256": "fe1eb0765f98b46ab0efb8fb66d4bfe98f964725afa2ba53f3a94febd26a461b"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P079]]",
+          "source_name": "Enhancing reversible Na-ion intercalation by introducing K-ions into layered vanadyl phosphate for sodium-ion battery cathodes",
+          "content_sha256": "d91077fc8d98dc375436e56f91a49b60ce67981168b31ccfcca9494f479a7c22"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P079]]",
+          "source_name": "Enhancing reversible Na-ion intercalation by introducing K-ions into layered vanadyl phosphate for sodium-ion battery cathodes",
+          "content_sha256": "52cadda0e381906adc16becd83e276551bdfd9dba13ebe87635b01320075d944"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797430246.301783,
+      "messages_sha256": "0c72f33872b6cb4571967ea04fe423084e71a61860684c66565661d47766d284",
+      "input_tokens": 311,
+      "output_tokens": 174,
+      "total_tokens": 485,
+      "monetary_cost": null,
+      "output_text_chars": 529,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797430248.246038,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797430262.60098,
+      "messages_sha256": "71796927f71134e81d4c2532fef6d2f646e90ca74767e823bd19c5bcccea6cbf",
+      "input_tokens": 7506,
+      "output_tokens": 977,
+      "total_tokens": 8483,
+      "monetary_cost": null,
+      "output_text_chars": 2102,
+      "finish_reason": "stop",
+      "reasoning_tokens": 254,
+      "error_chain_types": [],
+      "finished_unix": 1797430271.8193212,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797430271.833045,
+      "messages_sha256": "b11c0890c13b7f7668e375d143b5a0d1b41b3f39ea370a1b7744f5c8a97b6ee0",
+      "input_tokens": 3334,
+      "output_tokens": 49,
+      "total_tokens": 3383,
+      "monetary_cost": null,
+      "output_text_chars": 100,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797430272.595934,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 3,
+    "blocked_before_invoke": 0,
+    "returned": 3,
+    "failed_or_pending": 0,
+    "known_usage_n": 3,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 12351,
+    "total_tokens": 12351,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": 12351,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

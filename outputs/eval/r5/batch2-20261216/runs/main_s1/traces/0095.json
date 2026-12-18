@@ -1,0 +1,115 @@
+{
+  "question_sha256": "824cd5e90ec98cd4f7f898e568224a73524c22c85ca28f4415ed4f9bfbeac60d",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "91bc90a8fd7f914e5e6667b4ad2f8af125c1fb03b026867f22f0dc57b414e73e",
+      "total_tokens": 1544,
+      "status": "returned",
+      "raw_response_not_yet_scored": "**Publication:** *Dissecting the chemical strain in inactive components of sodium-ion battery cathodes*\n\n**Supporting evidence:** This paper reports cycling and rate performance in coin cells of the freestanding composite cathode (NFM), stating that \"the specific capacity reached 114.2 mAh g⁻¹ at a 0.1 C rate, closely approaching the theoretical capacity (120 mAh g⁻¹) for charge/discharge of NFM cathode\" [E1]. The same source notes that raising the rates to 0.2, 0.5, 1, and 2 C gave 109.1, 102.8, 94.8, and 77.9 mAh g⁻¹, respectively [E1], and that returning to 0.1 C restored 109.9 mAh g⁻¹, demonstrating high reversibility of the freestanding cathode [E2].\n\nNo other retrieved excerpt reports this value [E3][E4][E5][E6]."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "824cd5e90ec98cd4f7f898e568224a73524c22c85ca28f4415ed4f9bfbeac60d",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:302667f488110976839844077f4c85560909fd9c1736bcdece9b3e7b11d3ef05",
+          "paper_id": "P0107",
+          "page": 2,
+          "text_sha256": "cfff352964fe23af25368260ed33dddf9f325cbdfb2e1364e24bf9f1244f7af9",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:fc1d3e7a7171488e0a3664a0fbee0c749f0690a237ec3a3fad7a586147965e0d",
+          "paper_id": "P0107",
+          "page": 2,
+          "text_sha256": "6304fd95a025259cb753b76beeb8b08ad9283274fac489a2eca2f7d2df82baf8",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:61d88d710f325cfd22c25ec0ce943701775d2ecd2457e3f8382ab2bf1f11916b",
+          "paper_id": "P1082",
+          "page": 15,
+          "text_sha256": "70622250dde520fb0b61aeff7871ccb0f98c8efee57d06c9c431abaf9040e5fb",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:d0c96342b8197c76c678b608018e24cc43e6ac33c80b318b8245316441f52d70",
+          "paper_id": "P0813",
+          "page": 1,
+          "text_sha256": "00c2545670855da55acc2602a46bf62f2558bb6f3e31931b17d1791e11d66036",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:0679ccb4528cccde065ffc3942b498bdb764d04a4e8a5fd7fce1fc3b4ff1b57f",
+          "paper_id": "P0934",
+          "page": 1,
+          "text_sha256": "1a91918ec47617f4425c0d708fdd35fb8a63198bf4baae7166a1c8d6f6cf300b",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:0a46a12ff3157cd9693e3692a99b8f630caf3cb3808f557f36c1b01377268202",
+          "paper_id": "P0943",
+          "page": 1,
+          "text_sha256": "09de838ecf5d5709557f9ca9d9828e763d64dd387d0685b3871a73f8719e63f7",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "73cfdbde9240bf4c1b1d7e2f1ee34600f36c62607a31022979457d71f2002ec0",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 1544,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "**Publication:** *Dissecting the chemical strain in inactive components of sodium-ion battery cathodes*\n\n**Supporting evidence:** This paper reports cycling and rate performance in coin cells of the freestanding composite cathode (NFM), stating that \"the specific capacity reached 114.2 mAh g⁻¹ at a 0.1 C rate, closely approaching the theoretical capacity (120 mAh g⁻¹) for charge/discharge of NFM cathode\" [E1]. The same source notes that raising the rates to 0.2, 0.5, 1, and 2 C gave 109.1, 102.8, 94.8, and 77.9 mAh g⁻¹, respectively [E1], and that returning to 0.1 C restored 109.9 mAh g⁻¹, demonstrating high reversibility of the freestanding cathode [E2].\n\nNo other retrieved excerpt reports this value [E3][E4][E5][E6].",
+  "cited_papers": [
+    "P0107",
+    "P1082",
+    "P0813",
+    "P0934",
+    "P0943"
+  ],
+  "elapsed_seconds": 4.629005708033219,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414899.36897,
+      "messages_sha256": "bcb231bfdcecb14674a4b4ca776750d820563907318e9b33542d2fdb7299f63a",
+      "input_tokens": 1292,
+      "output_tokens": 252,
+      "total_tokens": 1544,
+      "monetary_cost": null,
+      "output_text_chars": 728,
+      "finish_reason": "stop",
+      "reasoning_tokens": 24,
+      "error_chain_types": [],
+      "finished_unix": 1797414903.138705,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 1544,
+    "total_tokens": 1544,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

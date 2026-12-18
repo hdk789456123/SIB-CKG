@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Locate MnHCF@PEDOT-20 capacity at 0.1C in paper\",\n    \"Verify voltage range and temperature conditions\"\n  ],\n  \"retrieval_focus\": [\n    \"Figure showing charge/discharge profiles or rate capability\",\n    \"Text describing specific capacity values for MnHCF@PEDOT samples\"\n  ],\n  \"expected_output_format\": \"json_record\",\n  \"entities\": [\n    \"MnHCF@PEDOT-20\",\n    \"specific_capacity\",\n    \"0.1C\",\n    \"30 °C\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 156,
+      "prompt_tokens": 554,
+      "total_tokens": 710,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 156
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 554
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-a6cfe457-1626-9fca-bd4f-944eab0bed42"
+  }
+}

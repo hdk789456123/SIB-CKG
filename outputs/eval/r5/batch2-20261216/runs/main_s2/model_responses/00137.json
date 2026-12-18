@@ -1,0 +1,35 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Bottom line\n\n**No specific capacity can be reported — the parsed corpus contains no record of Na₃Au₂(SO₄)₃, at 0.1C or any other rate.** The retrieved evidence set has zero mentions of this formula, so any mAh g⁻¹ value offered for it would be fabricated.\n\n## Evidence check\n\n| Retrieved source | Cathode family covered | Contains Na₃Au₂(SO₄)₃? |\n|---|---|---|\n| Optimization Strategies of Na₃V₂(PO₄)₃ Cathode Materials, p. 33 (comparison table) | NASICON phosphates, Cr/Al-doped NVP [[paper:P2289]] | No |\n| Manganese-based polyanionic cathodes, p. 5 (comparison table) | Mn-based NASICON phosphates [[paper:P068]] | No |\n| NASICON-Na₃V₂(PO₄)₃ recent advances, p. 13 (table) | Doped NVP (Mg, K, Ni) [[paper:P2305]] | No |\n| Sr-doped O3-NaNi…, p. 9 (table) | O3 layered oxides [[paper:P1607]] | No |\n| Suppressing oxygen redox…, p. 4 (table) | Layered oxides / ribbon-superstructure [[paper:P1729]] | No |\n| Layered oxide cathodes review, p. 21 (text) | Layered oxides [[paper:P0627]] | No |\n\nThe corpus spans **NASICON phosphates and layered oxides**; no gold-bearing sulfate cathode appears in any table, figure summary, or graph entity list (graph entities retrieved are NaNMF442, NFM variants, NZP@NFM, FMA@3FP — all Fe/Mn/Ni-based).\n\n## Formula plausibility flag\n\nNa₃Au₂(SO₄)₃ is not a known Na-ion cathode: Au³⁺/Au²⁺ redox in a sulfate framework is not an established intercalation couple, and Au cost precludes practical use. The formula most likely reflects a transcription error for a NASICON/alluaudite-type analogue (e.g., Na₃V₂(PO₄)₃-, Na₃Cr₂(PO₄)₃-, or Fe-sulfate-based chemistries). Please confirm the intended composition before extraction.\n\n## Closest corpus entries matching the *conditions* (not the material)\n\nThese are **not** answers for Na₃Au₂(SO₄)₃ — they are the nearest 0.1C, wide-window polyanionic data points available:\n\n- **Na₃MnTi(PO₄)₃** (Mn⁴⁺/³⁺/²⁺, Ti⁴⁺/³⁺): **170 mAh g⁻¹ at 0.1C, 1.5–4.3 V**; D_Na⁺ = 2.44×10⁻¹⁰ cm² s⁻¹ (CV) — Mn-based polyanionic cathodes, p. 5 table, ref. [42] [[paper:P068]]\n- **Na₃V₁.₅Cr₀.₅(PO₄)₃**: **163.2 mAh g⁻¹ at 0.1C, 1.0–4.2 V**; 87.5% after 1000 cycles at 1C — NVP optimization review, p. 33 table, ref. [124] [[paper:P2289]]\n\nNeither uses a 1.5–4.5 V window, and neither is a sulfate.\n\n## To resolve\n\nRe-query with the corrected formula, or supply the source document reporting Na₃Au₂(SO₄)₃; the extraction target (0.1C, 1.5–4.5 V, mAh g⁻¹) can then be pulled with page/table identifiers.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 1345,
+      "prompt_tokens": 6449,
+      "total_tokens": 7794,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 433,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 6449
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen4-max",
+    "system_fingerprint": null,
+    "id": "chatcmpl-e8056e4c-fd86-90db-b264-c961bd490686"
+  }
+}

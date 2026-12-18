@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: not retrievable from the current corpus evidence\n\n**No specific capacity for \"Na₀.₇TlMnO₂\" at 0.1 C in 1.5–4.5 V can be grounded in the retrieved evidence.** None of the eight retrieved passages/tables contains this composition, and none reports a 0.1 C measurement in a 1.5–4.5 V window for it.\n\n### Evidence trace (what was actually checked)\n| Evidence | Source / locator | Compositions covered | Match? |\n|---|---|---|---|\n| [1] | Comparison table, p. 4 [[paper:P1729]] | Na₀.₆₇[Li₀.₁(Mn,Ni,Co)₀.₉]O₂, Na₂/₃Ni₁/₃Mn₂/₃O₂, Na₀.₇₈Ni₀.₂₃Mn₀.₆₉O₂, NaₓCo₀.₁Mn₀.₉O₂, Na₀.₆Li₀.₂Mn₀.₈O₂ | No |\n| [3] | Table 1, p. 5 [[paper:P1395]] | P2 Ni–Fe–Mn(–Ti) oxides | No |\n| [7] | Performance table, p. 20 [[paper:P1258]] | Li/Mg/Cu-substituted P2 Mn oxides, polyanions, coated Na₂/₃MnO₂ | No |\n| [2][4][6] | pp. 6–7 [[paper:P1450]] | Na₀.₈LFNMO / Na₀.₆₇LFNMO (2.5–4.3 / 2.5–4.5 V) | No |\n| [5] | Table, p. 16 [[paper:P1782]] | Anode-side materials (background only) | No |\n| [8] | p. 21 [[paper:P0627]] | Na₀.₉Cu₀.₂₂Fe₀.₃Mn₀.₄₈O₂ | No |\n\n### Formula caveat\n\"Tl\" (thallium) is not a reported transition-metal substituent in any retrieved P2/O3 Mn-based cathode entry. The query most likely intends a **Ti-** or **Li-substituted Na₀.₇MnO₂-type layered oxide** (e.g., Na₀.₇Ti₀.₁Mn₀.₉O₂ or Na₀.₇Li₀.₁Mn₀.₉O₂). Please confirm the intended stoichiometry before a value is asserted.\n\n### Nearest grounded analogues (P2/P3 layered Mn-based cathodes — *not* the queried material)\n- **Na₀.₇₈Ni₀.₂₃Mn₀.₆₉O₂**: 138 mAh g⁻¹ at **0.1 C, 2.0–4.5 V**; ~120 mAh g⁻¹ at cycle 20 (86.9%) — Table, p. 4 [[paper:P1729]]\n- **Na₀.₇Mg₀.₁₅Li₀.₁Mn₀.₇₅O₂**: 266 mAh g⁻¹ at 10 mA g⁻¹, **1.5–4.6 V**; 80.9% after 50 cycles at 100 mA g⁻¹ — Table, p. 20 [[paper:P1258]]\n- **NaNi₀.₃₃Fe₀.₃₃Mn₀.₃₃O₂**: 123 mAh g⁻¹ at 100 mA g⁻¹, **1.5–4.5 V**; 43% retention over 150 cycles — Table 1, p. 5 [[paper:P1395]]\n- **Na₀.₆Li₀.₂Mn₀.₈O₂**: 115 mAh g⁻¹ at 10 mA g⁻¹, 2.0–4.5 V — Table, p. 4 [[paper:P1729]]\n\n**Recommendation for SIB-CKG:** record this as an unresolved/unverified query (composition not present in corpus) rather than assigning a capacity value; re-run retrieval with the corrected formula (Ti vs. Li vs. Tl) and target the 0.1 C / 1.5–4.5 V rate-window fields.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

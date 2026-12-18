@@ -1,0 +1,35 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: No such value exists in the corpus\n\n**The queried compound Na₃Th₂(SO₄)₃ is not present in any retrieved evidence, and no specific capacity at 0.1 C (1.5–4.5 V) can be reported for it.** I cannot supply a number without fabricating it.\n\n### Why the query cannot be grounded\n\n| Check | Finding |\n|---|---|\n| Formula match in retrieved tables/text | No occurrence of Th, thorium, or SO₄-based NASICON cathodes in evidence [1]–[6] |\n| Corpus scope | Mn-based polyanionic phosphates [[paper:P068]], doped Na₃V₂(PO₄)₃ [[paper:P2289]] [[paper:P2305]], layered oxides [[paper:P1729]], symmetric-cell phosphates/pyrophosphates [[paper:P1782]], NVP thermal stability [[paper:P072]] |\n| Graph context | Only NaNMF442 (layered oxide) properties bound to [[paper:P0101]]; no Th/SO₄ entity |\n| Chemical plausibility | Na₃Th₂(SO₄)₃ is not charge-balanced (3 Na⁺ + 2 Th⁴⁺ = +11 vs. 3 SO₄²⁻ = −6), and Th⁴⁺ has no accessible redox couple for Na⁺ (de)intercalation — inconsistent with a cathode assignment |\n\n### Closest actually reported data (different materials — not an answer to the query)\n\nIf the intended target was a NASICON-type Na₃M₂(XO₄)₃ cathode measured near 0.1 C in a wide window, the corpus reports:\n\n- **Na₃MnTi(PO₄)₃** — Mn⁴⁺/³⁺/²⁺ + Ti⁴⁺/³⁺, **1.5–4.3 V, 170 mAh g⁻¹ at 0.1 C**, D_Na = 2.44×10⁻¹⁰ cm² s⁻¹ (CV) — polyanionic/NASICON family [[paper:P068]]\n- **Na₃Mn₀.₉₅V₀.₀₅Ti(PO₄)₃** — 1.5–4.3 V, 133.6 mAh g⁻¹ at 0.1 C (EIS, 1.02×10⁻¹¹) [[paper:P068]]\n- **Na₃MnZr(PO₄)₃** — 2.5–4.3 V, 105 mAh g⁻¹ at 0.1 C [[paper:P068]]\n\nNote that none of these use the exact 1.5–4.5 V window specified in the question.\n\n### Recommended next step\nPlease confirm the intended formula (e.g., Na₃MnTi(PO₄)₃, Na₃V₂(PO₄)₃, or a sulfate-polyanion such as Na₂Fe₂(SO₄)₃/alluaudite). If Na₃Th₂(SO₄)₃ genuinely appears in a source document, that document is not in the current retrieved set and would need to be re-indexed before any capacity claim can be traced.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 1275,
+      "prompt_tokens": 6352,
+      "total_tokens": 7627,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 503,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 6352
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen4-max",
+    "system_fingerprint": null,
+    "id": "chatcmpl-419f3ec2-a624-9b3e-bb85-879421b1e238"
+  }
+}

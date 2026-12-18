@@ -1,0 +1,115 @@
+{
+  "question_sha256": "d77349638cca671fd6f4a61f1d35f2c1b1501ef1855f0c821b190a742e22ba8b",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "7d21c8b3ebb416e7e92817a3f1bcce1f4ff995877e703ae0c1e28881e0b8b828",
+      "total_tokens": 1219,
+      "status": "returned",
+      "raw_response_not_yet_scored": "I cannot answer this question from the provided excerpts.\n\nThe only excerpts from the paper in question contain just its title [E1] and its keyword list (dual-site engineering, phase transition, lattice oxygen loss, O3-type layered oxide cathode, high-energy sodium-ion batteries) [E4]. Neither describes the specific function of Ca occupying Na sites versus Ti occupying transition-metal sites in NNFM-CaTi, so any account of their distinct stabilizing roles (e.g., pillaring effects, suppression of phase transitions, or mitigation of oxygen loss) would be unsupported speculation.\n\nThe one excerpt that does discuss differentiated dual-site dopant roles [E6] concerns a different material and dopant — Li at Na and transition-metal sites in P2-Na₀.₇Li₀.₀₃[Mg₀.₁₅Li₀.₀₇Mn₀.₇₅]O₂ — and cannot be transferred to the Ca/Ti O3 system asked about. The remaining excerpts [E2], [E3], [E5] are titles of other papers (dual-site co-doping, Zn doping, and surface reinforcement via ionic interdiffusion) and provide no relevant mechanistic detail.\n\nTo answer, excerpts from the body of the NNFM-CaTi paper describing the Ca_Na and Ti_TM site occupations and their respective effects would be needed."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "d77349638cca671fd6f4a61f1d35f2c1b1501ef1855f0c821b190a742e22ba8b",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:9eae745f2f34352c1ee217231d8866d3d832009aedfa88362994a0d4abdd4d7c",
+          "paper_id": "P0131",
+          "page": 1,
+          "text_sha256": "0a39debb94a493a1c17d08d9ed78044c36490e5861732d3dc88101502de281ce",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:6499636cca28272c76a3ec07b515b70fca18925e5bbe3f23901867aad424f388",
+          "paper_id": "P2063",
+          "page": 1,
+          "text_sha256": "ff920bcff85445eb90c2a9a44c2ba49684c15da644ebfdbf35c61e0633b2bb68",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:7b66c450754b8a1c5bc35afa7aa7e8cc0fb10be603211ef1b78a16b9d934dfbb",
+          "paper_id": "P1623",
+          "page": 1,
+          "text_sha256": "09b311f3024371b03479e5cb9a57397a4ee7cc8034a72bdd269946ad335a52ff",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:e004bf812e51a23a970423a81ce466a1c782cd27d9608a3cb7128496c9c781d0",
+          "paper_id": "P0131",
+          "page": 1,
+          "text_sha256": "2a4bc3dddb32e32fb4b12e1e3fa5c5ac923ee071012b1b779663d0e3baaaf408",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:f1a8ab67a5ce8e1963da535e142384d28781e71edcbb056b008e5d329884d285",
+          "paper_id": "P1629",
+          "page": 1,
+          "text_sha256": "3a41a494dff6ec34297691f9819772947acd05583539d38efe3415d25e58e5d5",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:1144badfdf0d2f7bfe8cee7d693e9d633cd17f3e9ac052149bc1af771c46fca9",
+          "paper_id": "P0491",
+          "page": 6,
+          "text_sha256": "39749332e29c7dc6322c28a9e43e8c330697cd1eacecf396fda623b76d546539",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "e169f97ab6e9725f3d372cdba1af25b80e3c0acadea4bdf303efb3c6afb73084",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 1219,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "I cannot answer this question from the provided excerpts.\n\nThe only excerpts from the paper in question contain just its title [E1] and its keyword list (dual-site engineering, phase transition, lattice oxygen loss, O3-type layered oxide cathode, high-energy sodium-ion batteries) [E4]. Neither describes the specific function of Ca occupying Na sites versus Ti occupying transition-metal sites in NNFM-CaTi, so any account of their distinct stabilizing roles (e.g., pillaring effects, suppression of phase transitions, or mitigation of oxygen loss) would be unsupported speculation.\n\nThe one excerpt that does discuss differentiated dual-site dopant roles [E6] concerns a different material and dopant — Li at Na and transition-metal sites in P2-Na₀.₇Li₀.₀₃[Mg₀.₁₅Li₀.₀₇Mn₀.₇₅]O₂ — and cannot be transferred to the Ca/Ti O3 system asked about. The remaining excerpts [E2], [E3], [E5] are titles of other papers (dual-site co-doping, Zn doping, and surface reinforcement via ionic interdiffusion) and provide no relevant mechanistic detail.\n\nTo answer, excerpts from the body of the NNFM-CaTi paper describing the Ca_Na and Ti_TM site occupations and their respective effects would be needed.",
+  "cited_papers": [
+    "P0131",
+    "P0491",
+    "P2063",
+    "P1623",
+    "P1629"
+  ],
+  "elapsed_seconds": 6.5196610420243815,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414647.656469,
+      "messages_sha256": "746db541fb5a9736413e0e566fb95e15dbd695adf25b8e8cdbfb90e11565f7d4",
+      "input_tokens": 814,
+      "output_tokens": 405,
+      "total_tokens": 1219,
+      "monetary_cost": null,
+      "output_text_chars": 1192,
+      "finish_reason": "stop",
+      "reasoning_tokens": 115,
+      "error_chain_types": [],
+      "finished_unix": 1797414653.30234,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 1219,
+    "total_tokens": 1219,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: Not supported by the retrieved corpus\n\n**No specific capacity value for Na₂PtCo(CN)₆ at 0.1C (1.5–4.5 V) can be grounded in the available evidence.** None of the six retrieved passages concern this material, and no numeric capacity for it appears anywhere in the parsed text.\n\n### Material / family requested\n- **Formula:** Na₂PtCo(CN)₆\n- **Family:** Prussian blue analogue (cyanide-bridged hexacyanometallate framework), *not* a layered oxide. Note the Pt(CN)₆ site is atypical for reported PBA cathodes (Fe/Mn/Co hexacyanometallates dominate), so the formula itself should be verified against the primary source before any capacity is attributed.\n- **Key electrochemical properties:** unavailable — no capacity, voltage plateaus, rate data, or cycling data retrieved.\n\n### Evidence trace (what was actually retrieved, and why it does not answer the query)\n\n| Evidence | Material / family | Test conditions | Relevance |\n|---|---|---|---|\n| [1] p.3, Fig. 2f / Fig. S8 [[paper:P1064]] | P2-Na₀.₆₇Ni₀.₁₁Cu₀.₂₂Mn₀.₆₇O₂ (NNCM/NKNCM), layered oxide | 0.1–10C, **1.5–4.5 V**; 157.8 mAh g⁻¹ at 0.1C (NNCM) | Matches the *test protocol only*, different material |\n| [2] p.4, Fig. 3a,b [[paper:P1251]] | NMO / NMO-K / NMO-Ce / NMO-KCe, layered oxide | 0.1C, 1.5–4.0 V; 168.3–189.9 mAh g⁻¹ | Wrong material and window |\n| [3] p.16, Fig. 6a / Fig. S6 [[paper:P1456]] | P2/O3 biphasic NMCF-x | 0.2–5C, 2.0–4.2 V | Wrong material and window |\n| [4] p.6, Fig. 3d [[paper:P0985]] | NFM@P5, O3 layered oxide + Na₃PO₄/P3 coating | 0.1–10C; 131.2 mAh g⁻¹ at 0.1C | Wrong material |\n| [5] p.4, Fig. 3g [[paper:P0420]] | CG-/Bulk-NaNCMO, Bare-NaNMO, P2 | 0.2–10C | Wrong material |\n| [6] p.5, Fig. 3c [[paper:P0786]] | High-entropy NaNFCMTC-x oxide | 0.1–10C; 117.4 mAh g⁻¹ at 0.1C | Wrong material |\n\n### Important caution\nThe 0.1C / 1.5–4.5 V condition in the query coincides exactly with the protocol in [[paper:P1064]] (157.8 mAh g⁻¹ for NNCM). That value **must not** be transferred to Na₂PtCo(CN)₆ — it belongs to a Ni/Cu/Mn layered oxide, a structurally and mechanistically different cathode family.\n\n### Suggested next step\nRe-query the corpus restricted to Prussian blue analogue / hexacyanoferrate–hexacyanocobaltate documents (keywords: \"Prussian blue\", \"hexacyano\", \"Na₂M[Fe(CN)₆]\", \"Pt(CN)₆\"), or supply the source publication for Na₂PtCo(CN)₆ so the 0.1C capacity and the 1.5–4.5 V window can be verified against its own figures/GCD data.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

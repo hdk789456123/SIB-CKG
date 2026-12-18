@@ -1,0 +1,111 @@
+{
+  "question_sha256": "d1c50e2d30a7f51a563005f1416e4f7c2b608d7c7d1668af5db558aa8f7f6ab8",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "d28bc16772d54e0e1532f2871e7eacd40580cc37f9c513767c691fd886cbd94d",
+      "total_tokens": 1861,
+      "status": "returned",
+      "raw_response_not_yet_scored": "**Publication:** *\"Cathode material for sodium-ion batteries based on manganese hexacyanoferrate: the role of the binder component.\"*\n\n**Supporting evidence:**\n- [E1] states that at a discharge current density of 70 mA g⁻¹, the average specific capacity was 108 ± 3 mAh g⁻¹ for S1 electrodes with PVDF binder (versus 130 ± 3 mAh g⁻¹ for S2 electrodes with a conductive binder).\n- [E2] confirms the same publication's Fig. 6 presents galvanostatic charge–discharge curves for S1 (PVDF binder) and S2 (PEDOT:PSS/CMC binder) electrodes at a current density of 70 mA g⁻¹.\n\n**Caveat:** The retrieved excerpts do not state the voltage window (2.8–3.8 V) or the temperature (20 °C) for this measurement, so those specific test conditions cannot be verified from the available evidence."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "d1c50e2d30a7f51a563005f1416e4f7c2b608d7c7d1668af5db558aa8f7f6ab8",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:05eadcf3fbc84ce5272a1147b45a9b1d4e8a8d734812cefc926bf86b82724675",
+          "paper_id": "P093",
+          "page": 5,
+          "text_sha256": "6729dea868898ab6c289194d6af48bf4ca32fdc8b913ef8fbc4c0008259d0c8d",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:a9fdd9a146608bdee7315178af41b6b39cdccdac5a727b9a5771bcf734eff79d",
+          "paper_id": "P093",
+          "page": 5,
+          "text_sha256": "2d8a50c4dedc92532021c1eaa432b4c2e841cfb101cf78ff1e4f11220ce8140f",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:61d88d710f325cfd22c25ec0ce943701775d2ecd2457e3f8382ab2bf1f11916b",
+          "paper_id": "P1082",
+          "page": 15,
+          "text_sha256": "70622250dde520fb0b61aeff7871ccb0f98c8efee57d06c9c431abaf9040e5fb",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:0ef6d570e99c67a783973063f29dea0388b31bf30c9475fd56fdabe2b6b588e3",
+          "paper_id": "P0452",
+          "page": 6,
+          "text_sha256": "cfde8236142b0af9164b4f32ee1a39530773074c40958dfc3925bfb4c38e0f11",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:40609310b431c53286e282b1ee4789ea8805878f30472436ad52de504c5198c5",
+          "paper_id": "P093",
+          "page": 7,
+          "text_sha256": "99e48688cafa378de48120b18473588e62ea6379af6db923f8bdc23dfe00395b",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:212772e6e8f9acb5477e2cffd3dae47266cb555d9c5c1a7d59ae60514e545edd",
+          "paper_id": "P1089",
+          "page": 7,
+          "text_sha256": "fab2f27084a7454e3ebca009a817f5e880a33f2cad918f6b931d36efd623df99",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "a23fe7932bd9ab7d4028618a4ade77b9feb469d15fa23ceaf08d5ef27652acfb",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 1861,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "**Publication:** *\"Cathode material for sodium-ion batteries based on manganese hexacyanoferrate: the role of the binder component.\"*\n\n**Supporting evidence:**\n- [E1] states that at a discharge current density of 70 mA g⁻¹, the average specific capacity was 108 ± 3 mAh g⁻¹ for S1 electrodes with PVDF binder (versus 130 ± 3 mAh g⁻¹ for S2 electrodes with a conductive binder).\n- [E2] confirms the same publication's Fig. 6 presents galvanostatic charge–discharge curves for S1 (PVDF binder) and S2 (PEDOT:PSS/CMC binder) electrodes at a current density of 70 mA g⁻¹.\n\n**Caveat:** The retrieved excerpts do not state the voltage window (2.8–3.8 V) or the temperature (20 °C) for this measurement, so those specific test conditions cannot be verified from the available evidence.",
+  "cited_papers": [
+    "P093"
+  ],
+  "elapsed_seconds": 5.970850458950736,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414877.667188,
+      "messages_sha256": "9d9324cd53621acb6c7215dede58ef6fd7113a7d17fcc4f4f32272c0e824df80",
+      "input_tokens": 1445,
+      "output_tokens": 416,
+      "total_tokens": 1861,
+      "monetary_cost": null,
+      "output_text_chars": 778,
+      "finish_reason": "stop",
+      "reasoning_tokens": 194,
+      "error_chain_types": [],
+      "finished_unix": 1797414882.612482,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 1861,
+    "total_tokens": 1861,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

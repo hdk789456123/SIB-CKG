@@ -1,4 +1,5 @@
-"""Report the three requested measurements; retain every real call and unknown bill."""
+"""Report the fixed-ten diagnostics; retain every real call and unknown bill."""
+import argparse
 import csv
 import hashlib
 import json
@@ -29,6 +30,12 @@ def write_csv(path, rows):
 
 
 def main():
+    global OUT
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--out-dir', type=Path, default=OUT)
+    parser.add_argument('--graph-protocol', type=Path, default=BASE / 'protocols/common.json')
+    args = parser.parse_args()
+    OUT = args.out_dir.resolve()
     run = OUT / 'run'
     manifest = read(run / 'run_manifest.json')
     assert manifest['status'] in {'completed', 'completed_with_operational_errors'}
@@ -36,8 +43,11 @@ def main():
     items = [json.loads(line) for line in (OUT / 'benchmark.jsonl').read_text().splitlines()]
     results = [json.loads(line) for line in next(run.glob('v2_s4_*.jsonl')).read_text().splitlines()]
     assert [x['item_id'] for x in results] == [x['id'] for x in items] and len(items) == 10
-    protocol = read(BASE / 'protocols/common.json')
+    protocol = read(args.graph_protocol)
     attestor = BoundGraphRowAttestor(Path(protocol['graph_nodes']['path']), Path(protocol['graph_edges']['path']))
+    graph_nodes = [json.loads(line) for line in Path(protocol['graph_nodes']['path']).read_text().splitlines()]
+    material_aliases = {n['_key']: [n.get('label'), n.get('formula'), n.get('canonical'), *n.get('mentions', [])]
+                        for n in graph_nodes if n['_label'] == 'Material'}
     prices = read(OUT / 'prices.json')['models']
     calls, questions = [], []
     for position, (item, result) in enumerate(zip(items, results, strict=True), 1):
@@ -71,7 +81,9 @@ def main():
         expected_hit = None
         if expected:
             expected_hit = any(
-                r['material_mention'] == expected['material'] and r['property'] == expected['property']
+                r['property'] == expected['property']
+                and (r['material_mention'] == expected['material'] or r['material'] == expected['material']
+                     or expected['material'] in material_aliases.get(r['material_id'], []))
                 and r['value'] == expected['value'] and r['unit'] == expected['unit']
                 and all(r[k] == v for k, v in expected['conditions'].items()) for r in bound_rows
             )
@@ -90,6 +102,7 @@ def main():
     numeric = [r for r in results if r['category'] == 'numeric']
     total_cost = sum(c['public_list_estimate_CNY'] for c in calls) if all(c['public_list_estimate_CNY'] is not None for c in calls) else None
     rewriters = [c for c in calls if c['component'] == 'query_rewrite']
+    judges = [c for c in calls if c['component'] == 'independent_judge']
     summary = {'schema': 'r5_graph_retest_v1', 'questions': 10, 'usage': usage,
                'bound_graph_rows_by_item': {q['item_id']: q['bound_graph_unique_rows'] for q in questions},
                'four_required_items_with_rows': sum(q['bound_graph_unique_rows'] > 0 for q in questions[:4]),
@@ -103,6 +116,10 @@ def main():
                'known_public_list_cost_CNY': total_cost,
                'per_question_public_list_estimate_CNY': total_cost / 10 if total_cost is not None else None,
                'vendor_invoice_CNY': None, 'historical_vendor_total_CNY': None,
+               'judge_calls': len(judges),
+               'judge_mean_output_tokens': statistics.mean(c['output_tokens'] for c in judges)
+               if judges and all(c['output_tokens'] is not None for c in judges) else None,
+               'mean_total_tokens_per_question': usage.get('total_tokens', 0) / 10,
                'rewrite_calls': len(rewriters),
                'rewrite_mean_output_tokens': statistics.mean(c['output_tokens'] for c in rewriters) if rewriters and all(c['output_tokens'] is not None for c in rewriters) else None,
                'rewrite_length_finishes': sum(c['finish_reason'] == 'length' for c in rewriters),
@@ -121,6 +138,7 @@ def main():
     assert all(hashlib.sha256((ROOT / p).read_bytes()).hexdigest() == h for p, h in original['previous_eval'].items())
     print('graph_unique_bound_rows=' + ', '.join(f"{q['item_id']}:{q['bound_graph_unique_rows']}" for q in questions))
     print(f"quantitative_accuracy={summary['quantitative_correct']}/{summary['quantitative_n']}={summary['quantitative_accuracy']:.4f}; numeric_record_accuracy={summary['numeric_record_correct']}/{summary['numeric_record_n']}")
+    print(f"judge_mean_output_tokens={summary['judge_mean_output_tokens']}; judge_calls={len(judges)}")
     print(f"per_question_public_list_estimate_CNY={summary['per_question_public_list_estimate_CNY']}; total_public_list_estimate_CNY={total_cost}; vendor_invoice=unknown")
     print(f"graph_acceptance={summary['graph_acceptance']}; full_run_authorized=false; unknown_usage={usage['unknown_usage_n']}; degraded_questions={summary['degraded_questions']}")
     print(f"audit_directories={len(original['audit_dirs'])}; audit_files_unchanged={len(actual)}; previous_eval_files_unchanged={len(original['previous_eval'])}; env_unchanged=1")

@@ -1,0 +1,175 @@
+{
+  "n_gold": 102,
+  "n_pred": 11,
+  "n_papers": 5,
+  "strict": {
+    "micro": {
+      "tp": 0,
+      "fp": 11,
+      "fn": 102,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "per_property": {
+      "average_voltage": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "capacity_retention": {
+        "tp": 0,
+        "fp": 11,
+        "fn": 27,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "diffusion_coefficient": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 4,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "energy_density": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "initial_coulombic_efficiency": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 6,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "specific_capacity": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 58,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "conditions": {
+      "matched_pairs": 0
+    },
+    "bootstrap_95ci": {
+      "precision_ci_low": 0.0,
+      "precision_ci_high": 0.0,
+      "recall_ci_low": 0.0,
+      "recall_ci_high": 0.0,
+      "f1_ci_low": 0.0,
+      "f1_ci_high": 0.0
+    }
+  },
+  "relaxed": {
+    "micro": {
+      "tp": 10,
+      "fp": 1,
+      "fn": 92,
+      "precision": 0.9091,
+      "recall": 0.098,
+      "f1": 0.177
+    },
+    "per_property": {
+      "average_voltage": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "capacity_retention": {
+        "tp": 10,
+        "fp": 1,
+        "fn": 17,
+        "precision": 0.9091,
+        "recall": 0.3704,
+        "f1": 0.5263
+      },
+      "diffusion_coefficient": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 4,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "energy_density": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "initial_coulombic_efficiency": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 6,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "specific_capacity": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 58,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "conditions": {
+      "matched_pairs": 10,
+      "all_conditions_correct": 0.3,
+      "current_density_mA_g_accuracy": 1.0,
+      "current_density_mA_g_stated": 0,
+      "current_density_mA_g_accuracy_when_stated": 0.0,
+      "c_rate_accuracy": 0.5,
+      "c_rate_stated": 10,
+      "c_rate_accuracy_when_stated": 0.5,
+      "voltage_low_V_accuracy": 0.5,
+      "voltage_low_V_stated": 5,
+      "voltage_low_V_accuracy_when_stated": 0.0,
+      "voltage_high_V_accuracy": 0.5,
+      "voltage_high_V_stated": 5,
+      "voltage_high_V_accuracy_when_stated": 0.0,
+      "cycle_number_accuracy": 0.8,
+      "cycle_number_stated": 10,
+      "cycle_number_accuracy_when_stated": 0.8,
+      "temperature_C_accuracy": 0.7,
+      "temperature_C_stated": 3,
+      "temperature_C_accuracy_when_stated": 0.0
+    },
+    "bootstrap_95ci": {
+      "precision_ci_low": 0.8,
+      "precision_ci_high": 1.0,
+      "recall_ci_low": 0.0172,
+      "recall_ci_high": 0.2286,
+      "f1_ci_low": 0.0339,
+      "f1_ci_high": 0.3684
+    }
+  },
+  "pred_path": "outputs/eval/regex_baseline/predictions.jsonl",
+  "split": "dev",
+  "papers": [
+    "P0147",
+    "P0204",
+    "P056",
+    "P058",
+    "P089"
+  ]
+}

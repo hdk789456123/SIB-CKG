@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer\n\n**Publication:** *Boosting the interfacial dynamics and thermodynamics in polyanion cathode by carbon dots for ultrafast-charging sodium ion batteries* — paper_id **P069**, DOI **10.1039/d3sc05593k** [[paper:P069]]\n\n### Supporting evidence (verbatim, p. 8)\n> \"The cycling performance of the NVP/NSC electrodes at the rate of 1C is displayed in Fig. S10, and the specific discharge capacities of **106.5, 115.2 and 108.9 mA h g⁻¹ after 100 cycles** are exhibited by NVP/NSC-50, NVP/NSC-75, and **NVP/NSC-100**, respectively.\" [[paper:P069]] (retrieved evidence [1], page 8; underlying data in Fig. S10, ESI)\n\nThe value is explicitly assigned to NVP/NSC-100 (third in the listed series), at **1C after 100 cycles**, with the paper defining **1C = 117 mA g⁻¹** [[paper:P069]].\n\n### Material / cathode family\n- **Family:** NASICON-type polyanion cathode, Na₃V₂(PO₄)₃ (NVP), surface-modified with carbon-dot-derived N,S-doped carbon (NSC); \"-50/-75/-100\" denote the sample variants of the NVP/NSC series [[paper:P069]].\n- **Requested property:** specific discharge capacity = **108.9 mAh g⁻¹**; conditions: c_rate = 1C (117 mA g⁻¹), cycle_number = 100 [[paper:P069]].\n\n### Context from the same paper (do not confuse with the queried value)\n| Material | Condition | Capacity | Retention |\n|---|---|---|---|\n| NVP/NSC-100 | 1C, 100 cycles | **108.9 mAh g⁻¹** | — [[paper:P069]] (p. 8, Fig. S10) |\n| NVP/NSC-100 | 10C, 2000 cycles | 96.5 mAh g⁻¹ | 99.5% [[paper:P069]] (p. 8, Fig. S11) |\n| NVP/NSC-100 | 20C, 10 000 cycles | 81.1 mAh g⁻¹ | 89.1% [[paper:P069]] (p. 8, Fig. 5d) |\n\nThe knowledge-graph record for NVP/NSC-100 (source row 5042; evidence_id `Evidence:P069:273a3f48d97d97bd`) captures the **96.5 mAh g⁻¹ at 10C / 2000 cycles** measurement, i.e., a different condition from the queried 108.9 mAh g⁻¹ point; both trace to the same publication [[paper:P069]].\n\n### Evidence trace\n- paper_id: P069; DOI: 10.1039/d3sc05593k\n- Retrieved text chunk: page 8, section root (hybrid retrieval), evidence [1] and [4]\n- Figure references cited by the authors: Fig. S10† (1C cycling), Fig. S11† (10C), Fig. 5d (20C) — figures themselves not retrieved, so the numeric claim rests on the quoted body text.\n- No other retrieved source (P2159, P1278, P2218, P097, P1157) reports NVP/NSC-100 or the 108.9 mAh g⁻¹ value.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

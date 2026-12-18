@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Identify Na0.7OsO2 in corpus\",\n    \"Extract capacity at 0.1C (1.5-4.5V)\"\n  ],\n  \"retrieval_focus\": [\n    \"specific_capacity\",\n    \"rate_capability\",\n    \"voltage_window\"\n  ],\n  \"expected_output_format\": \"value_with_unit\",\n  \"entities\": [\n    \"Na0.7OsO2\",\n    \"0.1C\",\n    \"1.5-4.5 V\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 143,
+      "prompt_tokens": 310,
+      "total_tokens": 453,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 143
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 310
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-38cd7d78-7c5e-9aa4-a4c4-9dcb295acdff"
+  }
+}

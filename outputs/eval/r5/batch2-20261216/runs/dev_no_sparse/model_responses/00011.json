@@ -1,0 +1,37 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\"score\":0,\"reason\":\"证据已给出该样品容量值，回答却拒绝作答\",\"evidence_ids\":[1],\"failure_type\":\"answer_correctable\"}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 34,
+      "prompt_tokens": 3635,
+      "total_tokens": 3669,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 34
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 1408,
+        "image_tokens": 0,
+        "text_tokens": 3635
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "deepseek-v4.1-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-02da801c-5e8c-9582-8902-8500e5c5d644"
+  }
+}

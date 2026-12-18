@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: No value is available — the queried compound is not documented in the retrieved evidence\n\n**Cathode family:** NASICON-type polyanionic phosphates, Na₃M₂(PO₄)₃.\n**Material queried:** Na₃Ir₂(PO₄)₃ (Ir-based NASICON).\n**Result:** No specific capacity at 0.1 C (or any rate) in the 1.5–4.5 V window can be grounded for this formula. None of the retrieved passages mention an iridium-containing NASICON phase; the corpus tables cover V-, Mn-, Fe-, Cr-, Ti-, Zr-, Mg-, Ni-, K-, and high-entropy substituted systems only.\n\n### Evidence trace (what was actually checked)\n| Evidence | Source / locator | Coverage relevant to query |\n|---|---|---|\n| [1] | Mn-based polyanionic cathodes review, p. 5, performance table [[paper:P068]] | Na₃MnZr(PO₄)₃, Na₃MnTi(PO₄)₃, Na₃Mn₀.₉₅V₀.₀₅Ti(PO₄)₃, etc. — no Ir phase |\n| [2] | NASICON-Na₃V₂(PO₄)₃ advances, p. 13, doping table [[paper:P2305]] | Mg/Ni/K-doped NVP — no Ir phase |\n| [3] | NVP optimization strategies, p. 33, summary table [[paper:P2289]] | Includes the only 1.5–4.5 V / 0.1 C entry retrieved; no Ir phase |\n| [4] | Symmetric SIB review, p. 16, table [[paper:P1782]] | Anode-side/low-voltage NASICON entries — no Ir phase |\n| [5] | Advanced characterizations for NASICON cathodes, p. 17, table [[paper:P052]] | D_Na / EIS entries — no Ir phase |\n| [6–7] | Thermal stability of Na₃V₂(PO₄)₃ / Na₄VMn(PO₄)₃, p. 9 figure labels [[paper:P072]] | Charged-state thermal labels only |\n\n### Closest grounded analogues (context only — not transferable to Na₃Ir₂(PO₄)₃)\n- **Exact window match (1.5–4.5 V, 0.1 C):** Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃ — **178.3 mAh g⁻¹ at 0.1 C**, 69.48% retention after 5000 cycles at 5 C [[paper:P2289]] (p. 33 table).\n- **Near-window match (1.5–4.3 V, 0.1 C):** Na₃MnTi(PO₄)₃ — **170 mAh g⁻¹ at 0.1 C**, D_Na ≈ 2.44×10⁻¹⁰ cm² s⁻¹ (CV) [[paper:P068]] (p. 5 table).\n\n### Caveats / next step\nThese analogue values must not be reported as the answer for Na₃Ir₂(PO₄)₃. Please confirm the intended formula (e.g., Na₃V₂(PO₄)₃, Na₃Fe₂(PO₄)₃, or a specific Ir-substituted composition) or supply the primary Ir-NASICON report; a targeted re-retrieval on \"Ir\"/\"iridium\" NASICON entries would be required before any capacity figure can be asserted.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

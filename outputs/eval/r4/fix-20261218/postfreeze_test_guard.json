@@ -1,0 +1,7 @@
+{
+  "tests/workflows/test_graph_query_provenance.py": {
+    "before_sha256": "d66b160c6a4244cd2c166e570769b3bb4f1f303155be22ce7d57a35862a87c87",
+    "after_sha256": "76343fec9633de962a758e66d76d1660ed95b737e2fb4b8dae56990ad3abae34",
+    "reason": "全量软件测试发现旧断言固定2个few-shot；授权新增数组例后更新为3，继续逐条核验Cypher来源字段；不影响已冻结prompt/组件/runner/scorer"
+  }
+}

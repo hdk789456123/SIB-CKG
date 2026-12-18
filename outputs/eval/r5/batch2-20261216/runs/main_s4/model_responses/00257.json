@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: Not supported by the retrieved corpus\n\n**No specific capacity value for Na₂IrFe(CN)₆ at 0.1 C in a 1.5–4.5 V window can be verified.** No retrieved passage, table row, or figure mentions an iridium-containing Prussian blue analogue (PBA). The query's material formula, rate, and voltage window cannot be jointly matched to any evidence item, so no number should be reported.\n\n### What the corpus actually contains\n\n| Item | Family / formula | Reported electrochemistry | Evidence trace |\n|---|---|---|---|\n| Closest Na₂MFe(CN)₆ analogues | Prussian blue analogue: Na₂NiFe(CN)₆ | 65 mA h g⁻¹ at 65 mA g⁻¹; 61 mA h g⁻¹ at 10 C; 87% @5C after 500 cycles | [[paper:P087]], p. 15, performance summary table (evidence [2]) |\n| Same table, adjacent row | Na₂CuFe(CN)₆ | 59 mA h g⁻¹ at 60 mA g⁻¹; 38 mA h g⁻¹ at higher rate (row truncated) | [[paper:P087]], p. 15, table (evidence [2]) |\n| Only 1.5–4.5 V entry retrieved | **Layered oxide**, not PBA: NaNi₀.₃₃Fe₀.₃₃Mn₀.₃₃O₂ | 1.5–4.5 V, 100 mA g⁻¹, first capacity 123 mAh g⁻¹, 43% retention after 150 cycles | [[paper:P1395]], p. 5, Table 1 (evidence [7]) |\n\n### Why the premise fails on two counts\n1. **Composition:** The PBA tables retrieved cover M = Ni, Cu, Mn, Fe, Co and mixed Ni/Fe/Mn/Co systems [[paper:P087]] [[paper:P1287]]; Ir does not appear. Iridium is not a reported 3d transition-metal node in these Na₂MFe(CN)₆ compilations.\n2. **Voltage window:** The PBA entries are cycled in narrow, low-voltage windows (e.g., 0–1.2 V, 2.0–4.0 V) [[paper:P1287]], p. 22 table; the 1.5–4.5 V window in the retrieved set belongs to a P2/O3-type layered oxide comparison table [[paper:P1395]], p. 5, Table 1 — a different cathode family, and reported at 100 mA g⁻¹ rather than 0.1 C.\n\n### Recommendation\nTreat \"Na₂IrFe(CN)₆\" as an unverified formula (possible transcription error for Na₂NiFe(CN)₆ or Na₂CuFe(CN)₆). If Ni was intended, the grounded value is **65 mA h g⁻¹ at 65 mA g⁻¹** [[paper:P087]] (p. 15 table) — note this is a current-density specification, not 0.1 C, and the voltage window is not stated in the retrieved row. Confirming a 0.1 C / 1.5–4.5 V measurement would require retrieving the primary reference cited as [54] in that table, which is not in the current evidence set.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

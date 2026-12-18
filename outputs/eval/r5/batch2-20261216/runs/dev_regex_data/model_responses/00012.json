@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Locate paper on NFM cathode with cross-linked polymer coating\",\n    \"Extract capacity retention data for NFM sample at 300 cycles\",\n    \"Verify voltage range (2-4 V) and temperature (25 C)\"\n  ],\n  \"retrieval_focus\": [\n    \"capacity retention vs cycle number plot\",\n    \"electrochemical performance table\",\n    \"NFM sample characterization\"\n  ],\n  \"expected_output_format\": \"json_record\",\n  \"entities\": [\n    \"NaNi0.33Fe0.33Mn0.33O2\",\n    \"NFM\",\n    \"cross-linked polymer coating\",\n    \"sodium-ion batteries\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 182,
+      "prompt_tokens": 564,
+      "total_tokens": 746,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 182
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 564
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-299cd817-ffff-9d84-9923-f586f9eed8a4"
+  }
+}

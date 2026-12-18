@@ -1,0 +1,111 @@
+{
+  "question_sha256": "34353b70f82e8fd8364672915c9e8032c95e5ca3a49b98929bff228a41a45e20",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "f66d3e8a3002e14f87a5119ec83b9234ec45b8b063d7b2236359e432f6a9eb54",
+      "total_tokens": 2425,
+      "status": "returned",
+      "raw_response_not_yet_scored": "I cannot answer this question. None of the retrieved excerpts come from the paper “A synergistic Li/Zr co-doping: An effective lattice modulation strategy for stable O3-type sodium-ion battery cathodes,” and none report a specific capacity for an NFML sample at 1 C, 2–4 V, after 300 cycles at 25 °C. The only excerpt mentioning NFML [E4] concerns a different (La-doping) study and reports capacity retention at 2.0–4.2 V/150 mA g⁻¹ after 500 cycles, 87.5% retention at 55 °C after 100 cycles, and full-cell data — not the requested record. Therefore the requested JSON record cannot be established from the available evidence."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "34353b70f82e8fd8364672915c9e8032c95e5ca3a49b98929bff228a41a45e20",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:12bddb66f3bebf1f1ac49fd2eeb9eb05b01a539b39e6a63bfa1cecd8e125b02e",
+          "paper_id": "P0918",
+          "page": 6,
+          "text_sha256": "a5ed1d3ecc58d6453f882df2088d97b6f46070bb58ab7327205ecf9711de849d",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:1894f770e635c9540edf7ce2fa4544985e5e0479b301a48c14f58a7512a43e28",
+          "paper_id": "P0593",
+          "page": 6,
+          "text_sha256": "2ec450d322e1e00b0ad55b7454523c8fbe0d5002e8b8ccbefbcfe725ab4d06d4",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:6314f17e45d8f1e89e9e778625ae03da93403bc77cbd19550718e3a81f33ba47",
+          "paper_id": "P2030",
+          "page": 1,
+          "text_sha256": "3794866cf24b5fb03103155fa85171366760485627e23f186cbc464146d859db",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:4d79f1c371fbf6b53c3ed1076412ba1ebf42e42d565ca78975964a48e239a7a0",
+          "paper_id": "P0388",
+          "page": 11,
+          "text_sha256": "2b29cfc840978fb01b3e63c745d657bcd9c607aabe0cb39fd1c489746282cd96",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:b23106729ba5cae2ce43aef452f9a977b177ff2053544fa499c07fa3def5c2a6",
+          "paper_id": "P0593",
+          "page": 6,
+          "text_sha256": "90480ee8e523a8adc4b0349724bd6e54dd790957859736faf6a8e5a7922f07c3",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:3c47a9e33bfece069ea521a1a24c2426f83da08a9f654a2dac2499d61d30efa2",
+          "paper_id": "P0363",
+          "page": 7,
+          "text_sha256": "ba3af12b6c01ef5afc64b20dd674a1fa5a7e2c46c3d75609443b02264ae9239e",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "8ff63a5b35c43211ea37b932df59d37c9b33a64b39ff292e0d623c9725c7e108",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 2425,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "I cannot answer this question. None of the retrieved excerpts come from the paper “A synergistic Li/Zr co-doping: An effective lattice modulation strategy for stable O3-type sodium-ion battery cathodes,” and none report a specific capacity for an NFML sample at 1 C, 2–4 V, after 300 cycles at 25 °C. The only excerpt mentioning NFML [E4] concerns a different (La-doping) study and reports capacity retention at 2.0–4.2 V/150 mA g⁻¹ after 500 cycles, 87.5% retention at 55 °C after 100 cycles, and full-cell data — not the requested record. Therefore the requested JSON record cannot be established from the available evidence.",
+  "cited_papers": [
+    "P0388"
+  ],
+  "elapsed_seconds": 7.026700207963586,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414429.257468,
+      "messages_sha256": "8f9d5f4f763af25b82129ab7f5e4e5224e9e1c21cee639febee42d707575276e",
+      "input_tokens": 2181,
+      "output_tokens": 244,
+      "total_tokens": 2425,
+      "monetary_cost": null,
+      "output_text_chars": 627,
+      "finish_reason": "stop",
+      "reasoning_tokens": 73,
+      "error_chain_types": [],
+      "finished_unix": 1797414433.3385448,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 2425,
+    "total_tokens": 2425,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

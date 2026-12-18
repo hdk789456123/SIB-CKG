@@ -1,0 +1,111 @@
+{
+  "question_sha256": "e808c4798228f742990fbca02e6c7a07ed72600a9c0dac91b64bb208bfbfa25e",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "d5bb465b1ef021015fcf66df07f9ccea89e9d949759bc6b978504046f8637ebe",
+      "total_tokens": 2092,
+      "status": "returned",
+      "raw_response_not_yet_scored": "**Publication:** *\"Enhancing reversible Na-ion intercalation by introducing K-ions into layered vanadyl phosphate for sodium-ion battery cathodes.\"*\n\n**Supporting evidence:**\n\n- The paper states that the GCD profiles of KVOP and NaVOP \"exhibited a slope discharge plateau between 3.3–3.9 V with a high average voltage of 3.5 V,\" consistent with previous reports [E1].\n- The relevant voltage window is confirmed in the same paper: Na half-cell electrochemical performance was tested with 1 M NaClO₄ in EC:PC (50:50 vol.) \"in the voltage range of 2.0–4.3 V (vs. Na⁺/Na)\" [E4]."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "e808c4798228f742990fbca02e6c7a07ed72600a9c0dac91b64bb208bfbfa25e",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:7c2b6e35723d714a210ebe7f63ebd57e162d65f80c918193666648cf8aa90f2b",
+          "paper_id": "P079",
+          "page": 6,
+          "text_sha256": "e83542388d0ae534453098f348b153513b11b8fd8dd2aaf90487aa14298d49ec",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:df13bbf36e8af849b523799b37d21902004e9fac1a50fae9e51c65e93ee50191",
+          "paper_id": "P079",
+          "page": 6,
+          "text_sha256": "8e0f8378fbf52da3a433f6e5f8eb3a967d62326bcaf4552a1834c6c05ee450ff",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:9c62467a6bb21580006caccafd0b0a1cbc73f5e8e8f6d15db77ae7afe7500191",
+          "paper_id": "P079",
+          "page": 10,
+          "text_sha256": "d9d260b0c536fc5458c5ff02ee8678fd75e76c8b19259922273e97bbdf08d751",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:d4360b19d4cff54c9d19704d2258f63aebad6d0a6494d5fd0b819dc1fdbeb150",
+          "paper_id": "P079",
+          "page": 6,
+          "text_sha256": "9426d320acab589778e605cc06998ce2c35b652a29b1fc367aa47202337239b7",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:0c1c7be25c827a06bc86e43bea2c03f03ddfcadc1d04c10b691f345a5a5e5154",
+          "paper_id": "P079",
+          "page": 6,
+          "text_sha256": "0bc49a8ad2ddfcb7970806705dce5825ce10195e5a883235b253fd6da6b189f0",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:26dfd63f224aab228e5eed4fd22f2aa96fb2edcb8094ac89a968b0b36bf88e3b",
+          "paper_id": "P079",
+          "page": 8,
+          "text_sha256": "cf4326ae7715b56a5cf111cc7b5a6b5c5eece8f74ce69b46c8694bddbe287833",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "53507701304c8e481fb2958dc651fac2b2c7c4c1a54bed0156b6a86aa1664a68",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 2092,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "**Publication:** *\"Enhancing reversible Na-ion intercalation by introducing K-ions into layered vanadyl phosphate for sodium-ion battery cathodes.\"*\n\n**Supporting evidence:**\n\n- The paper states that the GCD profiles of KVOP and NaVOP \"exhibited a slope discharge plateau between 3.3–3.9 V with a high average voltage of 3.5 V,\" consistent with previous reports [E1].\n- The relevant voltage window is confirmed in the same paper: Na half-cell electrochemical performance was tested with 1 M NaClO₄ in EC:PC (50:50 vol.) \"in the voltage range of 2.0–4.3 V (vs. Na⁺/Na)\" [E4].",
+  "cited_papers": [
+    "P079"
+  ],
+  "elapsed_seconds": 4.126348208985291,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414883.609635,
+      "messages_sha256": "3fdf0bada7cc4b2d3637fa4fd13875e528850b4a74a62ede891e4dec176cda76",
+      "input_tokens": 1870,
+      "output_tokens": 222,
+      "total_tokens": 2092,
+      "monetary_cost": null,
+      "output_text_chars": 574,
+      "finish_reason": "stop",
+      "reasoning_tokens": 59,
+      "error_chain_types": [],
+      "finished_unix": 1797414886.770187,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 2092,
+    "total_tokens": 2092,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

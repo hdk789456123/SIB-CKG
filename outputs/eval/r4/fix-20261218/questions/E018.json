@@ -1,0 +1,141 @@
+{
+  "id": "E018",
+  "category": "multihop",
+  "question": "Which publication reports a capacity retention of 90 % for γ=0.75 (between 2.75 and 3.8 V, after 100 cycles)? Give the publication and cite the supporting evidence.",
+  "cypher": "MATCH (m:Material)-[:HAS_MEASUREMENT]->(x:Measurement {property: 'capacity_retention'}) WHERE x.value = 90 AND x.voltage_low_V = 2.75 AND x.voltage_high_V = 3.8 AND x.cycle_number = 100 OPTIONAL MATCH (x)-[support:SUPPORTED_BY]->(e:Evidence) OPTIONAL MATCH (e)-[:FROM]->(p:Publication) RETURN m.label AS material, m.formula AS formula, m.family AS family, m.material_id AS material_id, x.measurement_id AS measurement_id, x.property AS property, x.value AS value, x.unit AS unit, x.value_raw AS value_raw, x.current_density_mA_g AS current_density_mA_g, x.c_rate AS c_rate, x.voltage_low_V AS voltage_low_V, x.voltage_high_V AS voltage_high_V, x.cycle_number AS cycle_number, x.temperature_C AS temperature_C, coalesce(p.pub_id, x.paper_id) AS paper_id, p.pub_id AS publication_id, p.title AS paper_title, p.doi AS doi, p.year AS year, x.grounding_status AS grounding_status, x.confidence AS confidence, x.claim_support AS claim_support, x.data_origin AS data_origin, x.training_eligible AS training_eligible, x.measurement_identity AS measurement_identity, x.material_mention AS material_mention, x.sample_key AS sample_key, x.source_record_json AS source_record_json, x.source_input_sha256 AS source_input_sha256, x.source_line_number AS source_line_number, x.source_record_sha256 AS source_record_sha256, x.extraction_run_id AS extraction_run_id, x.graph_version AS graph_version, x.ontology AS ontology, CASE WHEN trim(coalesce(support.quote, '')) <> '' THEN support.quote WHEN size(e.quotes) = 1 THEN head(e.quotes) ELSE null END AS evidence, e.evidence_id AS evidence_id, e.chunk_id AS chunk_id, e.modality AS evidence_modality, e.page AS page, e.section AS section, e.table_id AS table_id, e.figure_id AS figure_id LIMIT 50",
+  "rows": [
+    {
+      "material": "Mn-rich carbon-coated cathodes",
+      "formula": "Na3+yV2-yMny(PO4)3",
+      "family": "polyanion",
+      "material_id": "P058::bd4a92bde8",
+      "measurement_id": "source:eb6b8ea7892b477a54fa65e38d70c34b6555d3f55d4bc161c906c2e3ab219625",
+      "property": "capacity_retention",
+      "value": 90.0,
+      "unit": "%",
+      "value_raw": "90%",
+      "current_density_mA_g": null,
+      "c_rate": null,
+      "voltage_low_V": 2.75,
+      "voltage_high_V": 3.8,
+      "cycle_number": 100,
+      "temperature_C": null,
+      "paper_id": "P058",
+      "publication_id": "P058",
+      "paper_title": "Structural and Electrochemical Sodium (De)intercalation Properties of Carbon‐Coated NASICON‐Na3+yV2−yMny(PO4)3 Cathodes for Na‐Ion Batteries",
+      "doi": "10.1002/aesr.202200081",
+      "year": 2022,
+      "grounding_status": "pass",
+      "confidence": 1.0,
+      "claim_support": "not_assessed",
+      "data_origin": null,
+      "training_eligible": null,
+      "measurement_identity": "source_row_measurement_v1",
+      "material_mention": "Mn-rich carbon-coated cathodes",
+      "sample_key": "4794096f105c578225fb796a",
+      "source_record_json": "{\"c_rate\":null,\"chunk_id\":\"0c5ab753d177e908\",\"current_density_mA_g\":null,\"cycle_number\":100,\"evidence_quote\":\"The Mn-rich carbon-coated cathodes display enhanced cycling stabilities (90% retention after 100 cycles)\",\"extraction_run_id\":\"20261212-191048_r2_full_corpus_cached_integrity\",\"formula\":null,\"grounding_similarity\":1.0,\"grounding_status\":\"pass\",\"material_mention\":\"Mn-rich carbon-coated cathodes\",\"modality\":\"text\",\"paper_id\":\"P058\",\"plausibility\":\"\",\"property\":\"capacity_retention\",\"source\":\"llm:qwen3.7-plus:extract_v2\",\"temperature_C\":null,\"unit\":\"%\",\"value\":90.0,\"value_raw\":\"90%\",\"voltage_high_V\":3.8,\"voltage_low_V\":2.75}",
+      "source_input_sha256": "0129ad51669e2c7685ef5d6efb2ae5db3e70570e164fe9b4ba92fd367f75cd3b",
+      "source_line_number": 4964,
+      "source_record_sha256": "fe8bba1ad1f1d89f0d90d63894349721e6a20f495941fb3c7f91b18baa398faf",
+      "extraction_run_id": "20261212-191048_r2_full_corpus_cached_integrity",
+      "graph_version": "v2.2-source-measurements-20261213",
+      "ontology": "kg-source-measurements-v2.2",
+      "evidence": "The Mn-rich carbon-coated cathodes display enhanced cycling stabilities (90% retention after 100 cycles)",
+      "evidence_id": "P058:0c5ab753d177e908",
+      "chunk_id": "0c5ab753d177e908",
+      "evidence_modality": "text",
+      "page": null,
+      "section": null,
+      "table_id": null,
+      "figure_id": null
+    },
+    {
+      "material": "Na3.75V1.25Mn0.75(PO4)3",
+      "formula": "Na3.75V1.25Mn0.75(PO4)3",
+      "family": "polyanion",
+      "material_id": "mat:Mn0.75Na3.75O12P3V1.25",
+      "measurement_id": "source:3fd75bd0c545dcc325de4e25159c051f458dea7627cfc54d9fab26c8fdc6e3ad",
+      "property": "capacity_retention",
+      "value": 90.0,
+      "unit": "%",
+      "value_raw": "90%",
+      "current_density_mA_g": null,
+      "c_rate": null,
+      "voltage_low_V": 2.75,
+      "voltage_high_V": 3.8,
+      "cycle_number": 100,
+      "temperature_C": null,
+      "paper_id": "P058",
+      "publication_id": "P058",
+      "paper_title": "Structural and Electrochemical Sodium (De)intercalation Properties of Carbon‐Coated NASICON‐Na3+yV2−yMny(PO4)3 Cathodes for Na‐Ion Batteries",
+      "doi": "10.1002/aesr.202200081",
+      "year": 2022,
+      "grounding_status": "pass",
+      "confidence": 1.0,
+      "claim_support": "not_assessed",
+      "data_origin": null,
+      "training_eligible": null,
+      "measurement_identity": "source_row_measurement_v1",
+      "material_mention": "γ=0.75",
+      "sample_key": "f2b6244f94d05af62d947255",
+      "source_record_json": "{\"c_rate\":null,\"chunk_id\":\"ffd275fb6c3edb88\",\"current_density_mA_g\":null,\"cycle_number\":100,\"evidence_quote\":\"γ=0.75 retained 90% of its initial capacity after 100 cycles\",\"extraction_run_id\":\"20261212-191048_r2_full_corpus_cached_integrity\",\"formula\":\"Na3.75V1.25Mn0.75(PO4)3\",\"grounding_similarity\":1.0,\"grounding_status\":\"pass\",\"material_mention\":\"γ=0.75\",\"modality\":\"text\",\"paper_id\":\"P058\",\"plausibility\":\"\",\"property\":\"capacity_retention\",\"source\":\"llm:qwen3.7-plus:extract_v2\",\"temperature_C\":null,\"unit\":\"%\",\"value\":90.0,\"value_raw\":\"90%\",\"voltage_high_V\":3.8,\"voltage_low_V\":2.75}",
+      "source_input_sha256": "0129ad51669e2c7685ef5d6efb2ae5db3e70570e164fe9b4ba92fd367f75cd3b",
+      "source_line_number": 4976,
+      "source_record_sha256": "42b4619dde54d22de7ee241d360ed139373b6b40baa5449e8954779c9159bb77",
+      "extraction_run_id": "20261212-191048_r2_full_corpus_cached_integrity",
+      "graph_version": "v2.2-source-measurements-20261213",
+      "ontology": "kg-source-measurements-v2.2",
+      "evidence": "γ=0.75 retained 90% of its initial capacity after 100 cycles",
+      "evidence_id": "P058:ffd275fb6c3edb88",
+      "chunk_id": "ffd275fb6c3edb88",
+      "evidence_modality": "text",
+      "page": null,
+      "section": null,
+      "table_id": null,
+      "figure_id": null
+    }
+  ],
+  "status": "ok",
+  "attempts": 1,
+  "errors": [],
+  "row_count": 2,
+  "latency_seconds": 7.550786458072253,
+  "API_calls": [
+    {
+      "item_id": "E018",
+      "logical_attempt": 1,
+      "started_unix": 1797574627.855371,
+      "request_ceiling_CNY": 0.22461,
+      "messages": [
+        {
+          "role": "system",
+          "content": "You translate questions about sodium-ion battery cathode data into ONE read-only\nCypher query for Neo4j. Use only this schema:\n\nNode labels (key property):\n  (:Publication {pub_id})\n  (:Material {material_id})\n  (:Measurement {measurement_id})\n  (:Evidence {evidence_id})\n  (:Element {symbol})\n  (:Family {name})\n  (:Method {method_id})\nMeasurement properties: property (specific_capacity | capacity_retention | average_voltage |\n  initial_coulombic_efficiency | energy_density | diffusion_coefficient), value, unit,\n  current_density_mA_g, c_rate, voltage_low_V, voltage_high_V, cycle_number, temperature_C,\n  grounding_status, confidence, claim_support, data_origin, training_eligible,\n  measurement_identity, source_input_sha256, source_line_number, source_record_sha256\n  material_mention, sample_key, source_record_json (raw source row; not a validated scientific claim)\nMaterial properties: label, formula, canonical, family (layered_oxide | polyanion | pba | ...),\n  structure_type, resolution, mentions (list of strings)\nEvidence properties: quotes (aggregate list for a chunk), modality (text | table | caption), chunk_id\nSUPPORTED_BY relationship property: quote (the original quote for this measurement)\nMaterial matching MUST JOIN (m:Material)-[:HAS_MEASUREMENT]->(x:Measurement).\nMatch m.label / m.formula / m.canonical / m.mentions, never x.material_mention.\nmaterial_mention is legacy source metadata only; absent in v2.0; not a query field.\nPublication properties: title, doi, year\nRelationships:\n  (:Material)-[:HAS_MEASUREMENT]->(:Measurement)\n  (:Measurement)-[:SUPPORTED_BY]->(:Evidence)\n  (:Evidence)-[:FROM]->(:Publication)\n  (:Material)-[:REPORTED_IN]->(:Publication)\n  (:Material)-[:CONTAINS]->(:Element)\n  (:Material)-[:DOPED_WITH]->(:Element)\n  (:Material)-[:BELONGS_TO]->(:Family)\n  (:Material)-[:SYNTHESIZED_BY]->(:Method)\n\nRules:\n- Match material through (m:Material)-[:HAS_MEASUREMENT]->(x:Measurement), using\n  m.label, m.formula, m.canonical or m.mentions. Never filter x.material_mention.\n- m.mentions is a list of strings. For a mention use\n  any(t IN coalesce(m.mentions, []) WHERE toLower(t) CONTAINS '<term>').\n  Never pass m.mentions directly to toLower() or CONTAINS.\n- Read-only: MATCH / OPTIONAL MATCH / WHERE / WITH / RETURN / ORDER BY / LIMIT only.\n- Units are fixed: capacity mAh/g, retention %, voltage V, current density mA/g.\n- For each measurement row, return the aliased material, property, value, unit, all six\n  condition fields, material_id, measurement_id, paper_id, publication_id, doi,\n  evidence_id, chunk_id, grounding_status, confidence, claim_support, data_origin,\n  training_eligible and source-row identity fields, as in the examples. Preserve blank,\n  null, false and unknown provenance values exactly; they are not permission to mark a\n  candidate verified.\n- Use the SUPPORTED_BY relationship's quote as evidence. Evidence.quotes aggregates\n  different measurements; use it only when the list contains exactly one quote.\n- Keep cycle_number and temperature_C as those exact aliases. Missing conditions stay null.\n- Aggregate statistics are routed to a fixed source-bearing template outside this model.\n  Return {\"cypher\": null} for count/mean/min/max aggregation requests.\n- If the question cannot be answered from this schema, return {\"cypher\": null}.\n- Write Cypher only. Do not execute queries or return data rows or arrays.\n  The output must be {\"cypher\": \"...\"} or {\"cypher\": null}.\nOutput a JSON object {\"cypher\": \"...\"} and nothing else.\n\nExamples:\nQ: Which O3 layered oxides deliver more than 150 mAh/g at 1C?\n{\"cypher\": \"MATCH (m:Material {family: 'layered_oxide'})-[:HAS_MEASUREMENT]->(x:Measurement {property: 'specific_capacity'}) WHERE x.value > 150 AND x.c_rate = 1 AND toLower(coalesce(m.structure_type, '')) CONTAINS 'o3' OPTIONAL MATCH (x)-[support:SUPPORTED_BY]->(e:Evidence) OPTIONAL MATCH (e)-[:FROM]->(p:Publication) RETURN m.label AS material, m.formula AS formula, m.family AS family, m.material_id AS material_id, x.measurement_id AS measurement_id, x.property AS property, x.value AS value, x.unit AS unit, x.value_raw AS value_raw, x.current_density_mA_g AS current_density_mA_g, x.c_rate AS c_rate, x.voltage_low_V AS voltage_low_V, x.voltage_high_V AS voltage_high_V, x.cycle_number AS cycle_number, x.temperature_C AS temperature_C, coalesce(p.pub_id, x.paper_id) AS paper_id, p.pub_id AS publication_id, p.title AS paper_title, p.doi AS doi, p.year AS year, x.grounding_status AS grounding_status, x.confidence AS confidence, x.claim_support AS claim_support, x.data_origin AS data_origin, x.training_eligible AS training_eligible, x.measurement_identity AS measurement_identity, x.material_mention AS material_mention, x.sample_key AS sample_key, x.source_record_json AS source_record_json, x.source_input_sha256 AS source_input_sha256, x.source_line_number AS source_line_number, x.source_record_sha256 AS source_record_sha256, x.extraction_run_id AS extraction_run_id, x.graph_version AS graph_version, x.ontology AS ontology, CASE WHEN trim(coalesce(support.quote, '')) <> '' THEN support.quote WHEN size(e.quotes) = 1 THEN head(e.quotes) ELSE null END AS evidence, e.evidence_id AS evidence_id, e.chunk_id AS chunk_id, e.modality AS evidence_modality, e.page AS page, e.section AS section, e.table_id AS table_id, e.figure_id AS figure_id ORDER BY value DESC LIMIT 50\"}\n\nQ: Find specific capacity measurements mentioning NVP at 1C.\n{\"cypher\": \"MATCH (m:Material)-[:HAS_MEASUREMENT]->(x:Measurement {property: 'specific_capacity'}) WHERE x.c_rate = 1 AND any(t IN coalesce(m.mentions, []) WHERE toLower(t) CONTAINS 'nvp') OPTIONAL MATCH (x)-[support:SUPPORTED_BY]->(e:Evidence) OPTIONAL MATCH (e)-[:FROM]->(p:Publication) RETURN m.label AS material, m.formula AS formula, m.family AS family, m.material_id AS material_id, x.measurement_id AS measurement_id, x.property AS property, x.value AS value, x.unit AS unit, x.value_raw AS value_raw, x.current_density_mA_g AS current_density_mA_g, x.c_rate AS c_rate, x.voltage_low_V AS voltage_low_V, x.voltage_high_V AS voltage_high_V, x.cycle_number AS cycle_number, x.temperature_C AS temperature_C, coalesce(p.pub_id, x.paper_id) AS paper_id, p.pub_id AS publication_id, p.title AS paper_title, p.doi AS doi, p.year AS year, x.grounding_status AS grounding_status, x.confidence AS confidence, x.claim_support AS claim_support, x.data_origin AS data_origin, x.training_eligible AS training_eligible, x.measurement_identity AS measurement_identity, x.material_mention AS material_mention, x.sample_key AS sample_key, x.source_record_json AS source_record_json, x.source_input_sha256 AS source_input_sha256, x.source_line_number AS source_line_number, x.source_record_sha256 AS source_record_sha256, x.extraction_run_id AS extraction_run_id, x.graph_version AS graph_version, x.ontology AS ontology, CASE WHEN trim(coalesce(support.quote, '')) <> '' THEN support.quote WHEN size(e.quotes) = 1 THEN head(e.quotes) ELSE null END AS evidence, e.evidence_id AS evidence_id, e.chunk_id AS chunk_id, e.modality AS evidence_modality, e.page AS page, e.section AS section, e.table_id AS table_id, e.figure_id AS figure_id LIMIT 50\"}\n\nQ: What capacity retention after 1000 cycles has been reported for Ti-doped materials?\n{\"cypher\": \"MATCH (m:Material)-[:DOPED_WITH]->(:Element {symbol: 'Ti'}) MATCH (m)-[:HAS_MEASUREMENT]->(x:Measurement {property: 'capacity_retention'}) WHERE x.cycle_number >= 1000 OPTIONAL MATCH (x)-[support:SUPPORTED_BY]->(e:Evidence) OPTIONAL MATCH (e)-[:FROM]->(p:Publication) RETURN m.label AS material, m.formula AS formula, m.family AS family, m.material_id AS material_id, x.measurement_id AS measurement_id, x.property AS property, x.value AS value, x.unit AS unit, x.value_raw AS value_raw, x.current_density_mA_g AS current_density_mA_g, x.c_rate AS c_rate, x.voltage_low_V AS voltage_low_V, x.voltage_high_V AS voltage_high_V, x.cycle_number AS cycle_number, x.temperature_C AS temperature_C, coalesce(p.pub_id, x.paper_id) AS paper_id, p.pub_id AS publication_id, p.title AS paper_title, p.doi AS doi, p.year AS year, x.grounding_status AS grounding_status, x.confidence AS confidence, x.claim_support AS claim_support, x.data_origin AS data_origin, x.training_eligible AS training_eligible, x.measurement_identity AS measurement_identity, x.material_mention AS material_mention, x.sample_key AS sample_key, x.source_record_json AS source_record_json, x.source_input_sha256 AS source_input_sha256, x.source_line_number AS source_line_number, x.source_record_sha256 AS source_record_sha256, x.extraction_run_id AS extraction_run_id, x.graph_version AS graph_version, x.ontology AS ontology, CASE WHEN trim(coalesce(support.quote, '')) <> '' THEN support.quote WHEN size(e.quotes) = 1 THEN head(e.quotes) ELSE null END AS evidence, e.evidence_id AS evidence_id, e.chunk_id AS chunk_id, e.modality AS evidence_modality, e.page AS page, e.section AS section, e.table_id AS table_id, e.figure_id AS figure_id LIMIT 50\"}"
+        },
+        {
+          "role": "user",
+          "content": "Q: Which publication reports a capacity retention of 90 % for γ=0.75 (between 2.75 and 3.8 V, after 100 cycles)? Give the publication and cite the supporting evidence."
+        }
+      ],
+      "response_text": "{\"cypher\": \"MATCH (m:Material)-[:HAS_MEASUREMENT]->(x:Measurement {property: 'capacity_retention'}) WHERE x.value = 90 AND x.voltage_low_V = 2.75 AND x.voltage_high_V = 3.8 AND x.cycle_number = 100 OPTIONAL MATCH (x)-[support:SUPPORTED_BY]->(e:Evidence) OPTIONAL MATCH (e)-[:FROM]->(p:Publication) RETURN m.label AS material, m.formula AS formula, m.family AS family, m.material_id AS material_id, x.measurement_id AS measurement_id, x.property AS property, x.value AS value, x.unit AS unit, x.value_raw AS value_raw, x.current_density_mA_g AS current_density_mA_g, x.c_rate AS c_rate, x.voltage_low_V AS voltage_low_V, x.voltage_high_V AS voltage_high_V, x.cycle_number AS cycle_number, x.temperature_C AS temperature_C, coalesce(p.pub_id, x.paper_id) AS paper_id, p.pub_id AS publication_id, p.title AS paper_title, p.doi AS doi, p.year AS year, x.grounding_status AS grounding_status, x.confidence AS confidence, x.claim_support AS claim_support, x.data_origin AS data_origin, x.training_eligible AS training_eligible, x.measurement_identity AS measurement_identity, x.material_mention AS material_mention, x.sample_key AS sample_key, x.source_record_json AS source_record_json, x.source_input_sha256 AS source_input_sha256, x.source_line_number AS source_line_number, x.source_record_sha256 AS source_record_sha256, x.extraction_run_id AS extraction_run_id, x.graph_version AS graph_version, x.ontology AS ontology, CASE WHEN trim(coalesce(support.quote, '')) <> '' THEN support.quote WHEN size(e.quotes) = 1 THEN head(e.quotes) ELSE null END AS evidence, e.evidence_id AS evidence_id, e.chunk_id AS chunk_id, e.modality AS evidence_modality, e.page AS page, e.section AS section, e.table_id AS table_id, e.figure_id AS figure_id LIMIT 50\"}",
+      "finish_reason": "stop",
+      "latency_seconds": 7.415580290951766
+    }
+  ],
+  "neo4j_reads": [
+    {
+      "cypher": "MATCH (m:Material)-[:HAS_MEASUREMENT]->(x:Measurement {property: 'capacity_retention'}) WHERE x.value = 90 AND x.voltage_low_V = 2.75 AND x.voltage_high_V = 3.8 AND x.cycle_number = 100 OPTIONAL MATCH (x)-[support:SUPPORTED_BY]->(e:Evidence) OPTIONAL MATCH (e)-[:FROM]->(p:Publication) RETURN m.label AS material, m.formula AS formula, m.family AS family, m.material_id AS material_id, x.measurement_id AS measurement_id, x.property AS property, x.value AS value, x.unit AS unit, x.value_raw AS value_raw, x.current_density_mA_g AS current_density_mA_g, x.c_rate AS c_rate, x.voltage_low_V AS voltage_low_V, x.voltage_high_V AS voltage_high_V, x.cycle_number AS cycle_number, x.temperature_C AS temperature_C, coalesce(p.pub_id, x.paper_id) AS paper_id, p.pub_id AS publication_id, p.title AS paper_title, p.doi AS doi, p.year AS year, x.grounding_status AS grounding_status, x.confidence AS confidence, x.claim_support AS claim_support, x.data_origin AS data_origin, x.training_eligible AS training_eligible, x.measurement_identity AS measurement_identity, x.material_mention AS material_mention, x.sample_key AS sample_key, x.source_record_json AS source_record_json, x.source_input_sha256 AS source_input_sha256, x.source_line_number AS source_line_number, x.source_record_sha256 AS source_record_sha256, x.extraction_run_id AS extraction_run_id, x.graph_version AS graph_version, x.ontology AS ontology, CASE WHEN trim(coalesce(support.quote, '')) <> '' THEN support.quote WHEN size(e.quotes) = 1 THEN head(e.quotes) ELSE null END AS evidence, e.evidence_id AS evidence_id, e.chunk_id AS chunk_id, e.modality AS evidence_modality, e.page AS page, e.section AS section, e.table_id AS table_id, e.figure_id AS figure_id LIMIT 50",
+      "parameters": null,
+      "returned_rows": 2,
+      "latency_seconds": 0.13473262498155236
+    }
+  ],
+  "usage_positions": [
+    47
+  ],
+  "review_method": "AI辅助审核",
+  "review_entry": "AI-R4-002",
+  "score": {
+    "correct": false,
+    "reason": "items_or_source_binding_mismatch"
+  }
+}

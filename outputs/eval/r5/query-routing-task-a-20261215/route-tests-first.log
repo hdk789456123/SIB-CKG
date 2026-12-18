@@ -1,0 +1,45 @@
+F..........F.............................                                [100%]
+=================================== FAILURES ===================================
+____ test_comparison_with_temperature_returns_source_rows_not_a_difference _____
+
+    def test_comparison_with_temperature_returns_source_rows_not_a_difference():
+        q = ('In “Carbon coating study”, what is the absolute difference in reported specific capacity '
+             'for Coated-X between the measurement at 0.1C, between 2 and 4 V, at 30 °C '
+             'and the measurement at 20C, between 2 and 4 V, at 30 °C? '
+             'Compare the two reported measurements; do not infer a causal effect.')
+        name, params = source_record_fallback(q)
+        assert params['sample'] == 'coated-x'
+        assert [c['temperature_C'] for c in params['conditions']] == [30., 30.]
+        assert [c['c_rate'] for c in params['conditions']] == [.1, 20.]
+        rows = [{'measurement_id': 'one', 'value': 148.8}, {'measurement_id': 'two', 'value': 90.1}]
+        reader = SimpleNamespace(read=lambda *a, **k: rows)
+        result = GraphQueryTool(None, reader).query(q)
+>       assert result.rows == rows
+E       AssertionError: assert [] == [{'measuremen...value': 90.1}]
+E         
+E         Right contains 2 more items, first extra item: {'measurement_id': 'one', 'value': 148.8}
+E         Use -v to get more diff
+
+tests/infrastructure/tools/test_graph_route_coverage.py:27: AssertionError
+_____ test_precise_lookup_precedes_llm_and_never_relabels_an_empty_result ______
+
+    def test_precise_lookup_precedes_llm_and_never_relabels_an_empty_result():
+        def model_must_not_run(_):
+            raise AssertionError('a supported precise lookup must use its parameterized contract')
+    
+        reader = SimpleNamespace(read=lambda *a, **k: [])
+        model = SimpleNamespace(run=model_must_not_run)
+        result = GraphQueryTool(model, reader).query(
+            'In “Source study”, what capacity is reported for sample S2 at 1C?'
+        )
+>       assert result.status == 'empty' and not result.rows
+E       AssertionError: assert ('unsupported' == 'empty'
+E         
+E         - empty
+E         + unsupported)
+
+tests/infrastructure/tools/test_record_lookup.py:46: AssertionError
+=========================== short test summary info ============================
+FAILED tests/infrastructure/tools/test_graph_route_coverage.py::test_comparison_with_temperature_returns_source_rows_not_a_difference
+FAILED tests/infrastructure/tools/test_record_lookup.py::test_precise_lookup_precedes_llm_and_never_relabels_an_empty_result
+2 failed, 39 passed in 0.21s

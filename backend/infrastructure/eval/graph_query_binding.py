@@ -97,90 +97,94 @@ class BoundGraphRowAttestor:
                 raise GraphQueryBindingError("invalid_bound_graph_edge")
             outgoing[(edge["source"], edge["relation"])].append(edge)
             incoming[(edge["target"], edge["relation"])].append(edge)
-        expected = {}
+        expected, variants = {}, {}
         for node in nodes.values():
             if node.get("_label") != "Measurement":
                 continue
             identity = node["_key"]
             parents = incoming[(node["id"], "HAS_MEASUREMENT")]
             supports = outgoing[(node["id"], "SUPPORTED_BY")]
-            if len(parents) != 1 or len(supports) != 1:
+            if len(parents) != 1 or not supports:
                 raise GraphQueryBindingError("measurement_graph_cardinality_invalid")
             material = nodes[parents[0]["source"]]
-            evidence = nodes[supports[0]["target"]]
-            publications = outgoing[(evidence["id"], "FROM")]
-            if (
-                material.get("_label") != "Material"
-                or evidence.get("_label") != "Evidence"
-                or len(publications) != 1
-            ):
-                raise GraphQueryBindingError("measurement_source_chain_invalid")
-            publication = nodes[publications[0]["target"]]
-            if publication.get("_label") != "Publication":
-                raise GraphQueryBindingError("measurement_publication_invalid")
-            support = supports[0]
-            quote = support.get("quote")
-            if not isinstance(quote, str) or not quote.strip():
-                aggregate = evidence.get("quotes")
-                quote = (
-                    aggregate[0] if isinstance(aggregate, list) and len(aggregate) == 1 else None
-                )
-            row = {
-                "measurement_id": identity,
-                "material_id": material["_key"],
-                "publication_id": publication["_key"],
-                "paper_id": node.get("paper_id") or publication["_key"],
-                "evidence_id": evidence["_key"],
-                "chunk_id": evidence.get("chunk_id"),
-                "material": material.get("label"),
-                "formula": material.get("formula"),
-                "family": material.get("family"),
-                **{
-                    field: node.get(field)
-                    for field in (
-                        "property",
-                        "value",
-                        "unit",
-                        "value_raw",
-                        "current_density_mA_g",
-                        "c_rate",
-                        "voltage_low_V",
-                        "voltage_high_V",
-                        "cycle_number",
-                        "temperature_C",
-                        "grounding_status",
-                        "confidence",
-                        "extraction_run_id",
-                        "graph_version",
-                        "ontology",
-                        "claim_support",
-                        "data_origin",
-                        "training_eligible",
-                        "measurement_identity",
-                        "source_input_sha256",
-                        "source_line_number",
-                        "source_record_sha256",
-                        "material_mention",
-                        "sample_key",
-                        "source_record_json",
+            # A result is bound to one exact measurement/evidence pair.
+            for support in sorted(supports, key=lambda edge: nodes[edge["target"]]["_key"]):
+                evidence = nodes[support["target"]]
+                publications = outgoing[(evidence["id"], "FROM")]
+                if (
+                    material.get("_label") != "Material"
+                    or evidence.get("_label") != "Evidence"
+                    or len(publications) != 1
+                ):
+                    raise GraphQueryBindingError("measurement_source_chain_invalid")
+                publication = nodes[publications[0]["target"]]
+                if publication.get("_label") != "Publication":
+                    raise GraphQueryBindingError("measurement_publication_invalid")
+                quote = support.get("quote")
+                if not isinstance(quote, str) or not quote.strip():
+                    aggregate = evidence.get("quotes")
+                    quote = (
+                        aggregate[0] if isinstance(aggregate, list) and len(aggregate) == 1 else None
                     )
-                },
-                "paper_title": publication.get("title"),
-                "doi": publication.get("doi"),
-                "year": publication.get("year"),
-                "evidence_modality": evidence.get("modality"),
-                "page": evidence.get("page"),
-                "section": evidence.get("section"),
-                "table_id": evidence.get("table_id"),
-                "figure_id": evidence.get("figure_id"),
-                "evidence": quote,
-            }
-            if identity in expected:
-                raise GraphQueryBindingError("duplicate_bound_measurement_id")
-            expected[identity] = row
+                row = {
+                    "measurement_id": identity,
+                    "material_id": material["_key"],
+                    "publication_id": publication["_key"],
+                    "paper_id": node.get("paper_id") or publication["_key"],
+                    "evidence_id": evidence["_key"],
+                    "chunk_id": evidence.get("chunk_id"),
+                    "material": material.get("label"),
+                    "formula": material.get("formula"),
+                    "family": material.get("family"),
+                    **{
+                        field: node.get(field)
+                        for field in (
+                            "property",
+                            "value",
+                            "unit",
+                            "value_raw",
+                            "current_density_mA_g",
+                            "c_rate",
+                            "voltage_low_V",
+                            "voltage_high_V",
+                            "cycle_number",
+                            "temperature_C",
+                            "grounding_status",
+                            "confidence",
+                            "extraction_run_id",
+                            "graph_version",
+                            "ontology",
+                            "claim_support",
+                            "data_origin",
+                            "training_eligible",
+                            "measurement_identity",
+                            "source_input_sha256",
+                            "source_line_number",
+                            "source_record_sha256",
+                            "material_mention",
+                            "sample_key",
+                            "source_record_json",
+                        )
+                    },
+                    "paper_title": publication.get("title"),
+                    "doi": publication.get("doi"),
+                    "year": publication.get("year"),
+                    "evidence_modality": evidence.get("modality"),
+                    "page": evidence.get("page"),
+                    "section": evidence.get("section"),
+                    "table_id": evidence.get("table_id"),
+                    "figure_id": evidence.get("figure_id"),
+                    "evidence": quote,
+                }
+                pair = (identity, row["evidence_id"])
+                if pair in variants:
+                    raise GraphQueryBindingError("duplicate_bound_measurement_evidence_pair")
+                variants[pair] = row
+                expected.setdefault(identity, row)
         if not expected:
             raise GraphQueryBindingError("bound_graph_has_no_measurements")
         self.expected = expected
+        self.variants = variants
 
     def verify(self, rows):
         if not isinstance(rows, list):
@@ -209,7 +213,9 @@ class BoundGraphRowAttestor:
             identity = row.get("measurement_id")
             if not isinstance(identity, str) or identity not in self.expected:
                 raise GraphQueryBindingError("query_measurement_not_in_bound_graph")
-            expected = self.expected[identity]
+            expected = self.variants.get((identity, row.get("evidence_id")))
+            if expected is None:
+                raise GraphQueryBindingError("query_evidence_not_in_bound_measurement")
             missing = [field for field in self._FIELDS if field not in row]
             if missing:
                 raise GraphQueryBindingError("query_row_missing_bound_fields")
@@ -242,6 +248,7 @@ class BoundGraphRowAttestor:
             if not isinstance(identity, str) or identity not in self.expected or identity in seen:
                 raise GraphQueryBindingError("aggregate_member_identity_invalid")
             seen.add(identity)
+            # Aggregates use the stable first evidence witness, once per measurement.
             expected = self.expected[identity]
             if any(
                 row[field] != expected[field]

@@ -1,0 +1,37 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"claims\": [\n    {\n      \"claim\": \"The paper titled “A synergistic Li/Zr co-doping: An effective lattice modulation strategy for stable O3-type sodium-ion battery cathodes” reports a specific capacity for sample NFML at 1C, between 2 and 4 V, after 300 cycles, at 25 °C.\",\n      \"verdict\": \"not_supported\",\n      \"evidence_ids\": [],\n      \"reasoning\": \"None of the provided evidence includes the named paper, the sample label NFML, or the exact requested test conditions. The available evidence concerns other cathode materials/samples, so the requested value cannot be established from the evidence.\"\n    }\n  ],\n  \"overall_confidence\": 0.99\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 1395,
+      "prompt_tokens": 1866,
+      "total_tokens": 3261,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 1236,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 158
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "image_tokens": 0,
+        "text_tokens": 1866
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "deepseek-v4.1-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-647b84d4-42c6-9c84-9741-12987c5db327"
+  }
+}

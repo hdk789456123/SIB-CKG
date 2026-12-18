@@ -1,0 +1,35 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: No such value exists in the corpus\n\n**Na₂IrFe(CN)₆ is not documented in the parsed literature.** No retrieved passage, table, or graph entity reports an iridium-containing Prussian blue analog (PBA), and therefore no 0.1 C capacity in a 1.5–4.5 V window can be attributed to it. The premise appears to be a formula error (Ir vs. Ni/Cu/Fe on the N-coordinated site); Ir is not among the transition metals reported for the Na₂MFe(CN)₆ series in the retrieved PBA reviews.\n\n### Closest grounded evidence (cathode family: Prussian blue analogs, Na₂MFe(CN)₆)\n\n| Material | Reported reversible capacity | Rate condition as given | Evidence trace |\n|---|---|---|---|\n| Na₂NiFe(CN)₆ | 65 mA h g⁻¹ | 65 mA g⁻¹ (not stated as 0.1 C) | \"Prussian Blue Cathode Materials for Sodium-Ion Batteries and Other Ion Batteries\", p. 15, summary table [[paper:P087]] |\n| Na₂CuFe(CN)₆ | 59 mA h g⁻¹ | 60 mA g⁻¹ | same table, p. 15 [[paper:P087]] |\n| Na₀.₆₁Fe[Fe(CN)₆]₀.₉₄·□₀.₀₆·2.79H₂O | 170 mA h g⁻¹ | 25 mA g⁻¹ | same review, p. 7, table [[paper:P087]] |\n| Na₁.₆₃Fe[Fe(CN)₆]₀.₈₉·□₀.₁₁ | 150 mA h g⁻¹ | 25 mA g⁻¹ | same review, p. 7, table [[paper:P087]] |\n\n**Caveats on matching the query conditions:** these table entries specify current density (mA g⁻¹), not a C-rate, and the retrieved table fragments do not carry the voltage-window column, so neither \"0.1 C\" nor \"1.5–4.5 V\" can be verified for any of them.\n\n### Why the 1.5–4.5 V / 0.1 C combination should not be back-filled\nThe only retrieved record explicitly using a 1.5–4.5 V window is a **layered oxide**, not a PBA: NaNi₀.₃₃Fe₀.₃₃Mn₀.₃₃O₂, 123 mAh g⁻¹ first capacity at 100 mA g⁻¹ (P2-type comparison table, p. 5, Table 1) [[paper:P1395]]. Transferring that number to a hexacyanoferrate would conflate two distinct cathode families.\n\n### To resolve the query\nPlease confirm the intended formula (e.g., Na₂NiFe(CN)₆, Na₂CuFe(CN)₆, or Na₂FeFe(CN)₆) and the source paper. With a corrected formula, the specific 0.1 C / 1.5–4.5 V discharge capacity can be re-retrieved from the primary report rather than inferred from review-level tables, which also do not distinguish initial charge vs. reversible discharge capacity for these entries.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 1212,
+      "prompt_tokens": 6404,
+      "total_tokens": 7616,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 433,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 6404
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen4-max",
+    "system_fingerprint": null,
+    "id": "chatcmpl-e05dfc62-a00f-9ecf-8035-7650afe5f5f5"
+  }
+}

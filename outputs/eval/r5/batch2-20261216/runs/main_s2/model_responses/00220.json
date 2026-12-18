@@ -1,0 +1,35 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer\n\n**Publication:** *\"Cathode material for sodium-ion batteries based on manganese hexacyanoferrate: the role of the binder component\"* [[paper:P093]]\n\n### System\n- **Cathode family:** Prussian blue analogue (PBA) — manganese hexacyanoferrate (NaMnHCF).\n- **Material/electrode:** sample **S1**, conventional **PVDF** binder (compared against sample S2 with a conductive binder).\n\n### Key electrochemical value\n| Electrode | Binder | Specific capacity | Current density |\n|---|---|---|---|\n| **S1** | **PVDF** | **108 ± 3 mAh g⁻¹** | **70 mA g⁻¹ (discharge)** |\n| S2 | conductive binder | 130 ± 3 mAh g⁻¹ | 70 mA g⁻¹ |\n\n### Supporting evidence (trace)\n1. **Primary match — [[paper:P093]], p. 5 (results text):** \"For discharge current density of 70 mA g⁻¹, the average specific capacities found for S2 electrodes with a conductive binder were 130 ± 3 mAh g⁻¹ and **108 ± 3 mAh g⁻¹ for S1 electrodes with PVDF binder**.\" This is the exact value + current-density pairing requested.\n2. **Corroborating cycling data — [[paper:P093]], p. 7 (discussion of Fig. 8):** at 120 mA g⁻¹, \"the performance of PVDF-bound electrodes was more stable, the capacity decreased from **108 to 104 mAh g⁻¹**\" over 30 cycles, while the conductive-binder electrode fell from 130 to 96 mAh g⁻¹.\n3. **Abstract context — [[paper:P093]], p. 1:** initial discharge capacity of PVDF-bound electrodes = 109 mAh g⁻¹ vs. 130 mAh g⁻¹ for conductive binder (both at 120 mA g⁻¹, normalized by NaMnHCF mass); conductive binder gives better rate capability but worse cycling.\n\n### Caveats on the stated conditions\n- The **70 mA g⁻¹** condition is explicitly confirmed (p. 5).\n- The **2.8–3.8 V window and 20 °C** test temperature are **not stated in the retrieved passages**; they would need verification in the paper's experimental section. The value/binder/current match is unambiguous, but these two conditions remain unverified from the available evidence.\n\n### Not the source\nThe review *\"Multifunctional binders for sustainable sodium-ion batteries\"* [[paper:P1248]] (p. 11, binder/cathode comparison table) lists a superficially similar **108.9 mAh g⁻¹**, but that entry is **NVP/Super P/SFPDA** at 1180 mA g⁻¹ — a different material, binder, and rate, so it does not support the S1/PVDF claim.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 943,
+      "prompt_tokens": 5412,
+      "total_tokens": 6355,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 242,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 5412
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen4-max",
+    "system_fingerprint": null,
+    "id": "chatcmpl-e341579c-e778-9753-ab89-6d090685cb06"
+  }
+}

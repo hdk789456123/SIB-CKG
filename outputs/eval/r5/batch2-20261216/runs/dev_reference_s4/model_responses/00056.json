@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Identify specific capacity of Na3Au2(PO4)2F3 at 0.1C\",\n    \"Verify voltage window 1.5-4.5 V in source data\"\n  ],\n  \"retrieval_focus\": [\n    \"specific capacity\",\n    \"Na3Au2(PO4)2F3\",\n    \"0.1C rate performance\",\n    \"voltage range 1.5-4.5V\"\n  ],\n  \"expected_output_format\": \"value_with_unit\",\n  \"entities\": [\n    \"Na3Au2(PO4)2F3\",\n    \"specific capacity\",\n    \"0.1C\",\n    \"1.5-4.5 V\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 190,
+      "prompt_tokens": 314,
+      "total_tokens": 504,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 190
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 314
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-48d22b33-bf5c-972f-8e27-0e9424f49f07"
+  }
+}

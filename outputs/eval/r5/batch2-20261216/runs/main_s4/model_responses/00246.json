@@ -1,0 +1,37 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\"score\":0.5,\"reason\":\"引文支持最近邻数据，但未直接证明该化学式不存在\",\"evidence_ids\":[2,5],\"failure_type\":\"evidence_insufficient\"}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 41,
+      "prompt_tokens": 3296,
+      "total_tokens": 3337,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 41
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 384,
+        "image_tokens": 0,
+        "text_tokens": 3296
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "deepseek-v4.1-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-0e091c6f-c995-930f-8893-e8c79b6c1849"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Bottom line\n\n**No retrieved passage reports 98.7 mAh g⁻¹ for NFMPP under the stated protocol (0.1 C, 1.7–4.3 V, 25 °C).** The only publication in the retrieved set that studies **NFMPP** is *\"Robust iron-based cathode for ultralong-lasting Na-ion battery with a wide operation-temperature\"* [[paper:P1546]] — it is the sole plausible candidate, but the specific 98.7 mAh g⁻¹ value at 25 °C is **not verified** by the available evidence.\n\n## Candidate publication and material identity\n\n| Item | Content |\n|---|---|\n| Cathode family | Polyanion, Fe-based mixed phosphate/pyrophosphate (NFPP-type), Mn-doped |\n| Material | **NFMPP** = Mn-doped NFPP; compared against pristine **NFPP** (\"Mn doping is beneficial for improving the rate capability of NFPP\") [[paper:P1546]] |\n| Source | *Robust iron-based cathode for ultralong-lasting Na-ion battery with a wide operation-temperature*, p. 4 [[paper:P1546]] |\n\n## What the source actually reports (evidence trace)\n\n- **0.1 C discharge capacity: 116.1 mAh g⁻¹** for NFMPP vs. 107.6 mAh g⁻¹ for NFPP; 1 C ≡ 129 mAh g⁻¹; energy density 350.6 W h kg⁻¹, average discharge voltage ≈3.02 V — **Fig. 2b**, p. 4 [[paper:P1546]]\n- **0.5 C: 111.6 mAh g⁻¹ after 100 cycles**, ~100 % retention — **Fig. 2c**, p. 4 [[paper:P1546]]\n- **Rate window 0.1–200 C**: 42.7 mAh g⁻¹ at 200 C (NFPP: 9.8); recovery to **116.8 mAh g⁻¹** on returning to 0.1 C — **Fig. 2d / Fig. S9**, p. 4 [[paper:P1546]]\n- **Temperature series −40 to 60 °C**: 104.6 mAh g⁻¹ after 500 cycles at 60 °C — **Fig. 2e**, p. 4 [[paper:P1546]]\n- Voltage signature: long plateau 2.75–3.25 V, slope below 2.5 V (consistent with a ~1.7–4.3 V test window, but the window itself is not quoted in the retrieved text) [[paper:P1546]]\n\n## Near-miss value (different material — do not conflate)\n\n**98.8 mAh g⁻¹ at 0.1 C** is reported for **NFPP-160** (air-exposed NFPP series: NFPP-80 = 102.0, NFPP-240 = 50.4 mAh g⁻¹) in *Materials for energy and sustainability*, DOI 10.1039/D4TA05262E, p. 4, Fig. 1c / Fig. S1b [[paper:P1962]]. This is a **different material and study**, and the number is 98.8, not 98.7.\n\n## Verification needed\n\nTo confirm the queried data point, retrieve from [[paper:P1546]]: (i) the **25 °C baseline point of the temperature-dependent series (Fig. 2e)** and any accompanying temperature/capacity table, and (ii) the **Experimental/electrochemical-measurement section** stating the 1.7–4.3 V window and 25 °C test temperature. Until then, the 98.7 mAh g⁻¹ / 0.1 C / 1.7–4.3 V / 25 °C record should be treated as **unattributed**, with [[paper:P1546]] flagged as the candidate source rather than a confirmed one.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 1561,
+      "prompt_tokens": 4970,
+      "total_tokens": 6531,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 608,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 4970
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen4-max",
+    "system_fingerprint": null,
+    "id": "chatcmpl-e3900f65-b3d5-9e2f-93fb-763670444535"
+  }
+}

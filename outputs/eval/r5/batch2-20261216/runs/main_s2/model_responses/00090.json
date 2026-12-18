@@ -1,0 +1,35 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Scope and evidence caveat\n\n**Cathode family:** O3-type layered transition-metal oxide for sodium-ion batteries.\n**Material:** NNFM-CaTi — an O3 Na–Ni–Fe–Mn oxide with Ca substituted on Na sites and Ti on transition-metal (TM) sites, per the paper title \"Dual-site reinforcement unlocks high-energy O3-type layered cathodes for sodium-ion batteries\" [[paper:P0131]].\n\n**Important limitation:** for this specific paper, only the title was retrieved; no abstract, body text, figures, or electrochemical data are available in the current evidence set. I therefore **cannot quote its stated Ca/Ti mechanisms or any capacity, voltage, or retention values for NNFM-CaTi**. What follows is the site-specific role assignment established by closely related, retrieved dual-site studies, offered as mechanistic analogy — not as claims verified from P0131.\n\n## Site-specific roles (from analogous retrieved dual-site studies)\n\n**Ca²⁺ at Na sites — interlayer \"pillar\" / transport-channel modifier**\n- Large divalent Ca in the alkali-metal layer acts as a pillar that expands/props the interlayer spacing and hinders detrimental slab-gliding phase transitions (shown for K⁺ in the same alkali-metal position) [[paper:P1369]].\n- Ca at Na sites suppresses Na⁺/vacancy ordering, converting sharp, high-strain transitions into mild ones, and widens Na⁺ diffusion pathways [[paper:P0236]]; it is likewise used to modulate Na⁺ transport channels in tri-site high-entropy doping [[paper:P1917]].\n- In an O3 Na(Ni,Fe,Mn)O₂ host, Ca²⁺ on Na sites combined with TM dopants stabilizes the crystal framework, reduces phase-transition amplitude, and lowers the Na⁺ migration barrier and interfacial impedance [[paper:P1641]].\n\n**Ti⁴⁺ at TM sites — intralayer bond/lattice reinforcement**\n- Ti⁴⁺ substitution strengthens the TMO₂ slab through robust Ti–O bonds, alleviating internal strain during (de)sodiation [[paper:P1369]].\n- The locally strengthened Ti–O framework immobilizes Mn³⁺, mitigating Jahn–Teller distortion and stabilizing the TM layer; it also blocks the detrimental O3→OP4/\"O03\"-type transitions [[paper:P1369]].\n- In the O3 NFM system, Ti⁴⁺ (with Cu²⁺) at TM sites plus Ca²⁺ at Na sites suppresses irreversible oxygen loss up to 4.2 V vs Na⁺/Na [[paper:P1641]].\n\n## Dual-site logic (division of labor)\n\n| Site | Dopant | Primary function | Failure mode addressed |\n|---|---|---|---|\n| Na (alkali) layer | Ca²⁺ | Pillaring, interlayer spacing, suppressed Na⁺/vacancy ordering, faster Na⁺ transport | Slab gliding / irreversible phase transitions, sluggish kinetics [[paper:P1369]] [[paper:P0236]] |\n| TM layer | Ti⁴⁺ | Strong Ti–O bonding, strain relief, Mn³⁺ immobilization, oxygen-lattice anchoring | Jahn–Teller distortion, lattice strain, high-voltage O loss [[paper:P1369]] [[paper:P1641]] |\n\nThe two act on **different structural sub-lattices**: Ca stabilizes the *interlayer* (Na⁺ hosting/transport) region, Ti stabilizes the *intralayer* (TM–O framework) region — complementary rather than redundant, which is the \"dual-site reinforcement\" concept the title refers to [[paper:P0131]].\n\n## Evidence trace\n- Target paper, title only: [[paper:P0131]] (no mechanism/performance text retrieved).\n- Ca@Na + Cu/Ti@TM in O3-NFM, composition Na₀.₉₆Ca₀.₀₂(Ni₁/₃Fe₁/₃Mn₁/₃)₀.₉₃Cu₀.₀₅Ti₀.₀₂O₂: [[paper:P1641]] p.1, p.10.\n- K/Ti dual-site pillar + Ti–O reinforcement: [[paper:P1369]] p.1.\n- Ca@Na / F@O site-specific co-substitution: [[paper:P0236]] p.1.\n- Ca@Na in tri-site high-entropy doping: [[paper:P1917]] p.1.\n\n**Recommended next step:** retrieve the abstract/results of P0131 to confirm NNFM-CaTi's exact composition, its stated Ca/Ti roles, and its capacity/energy-density and cycling figures; none of these can be grounded from the present evidence.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 1287,
+      "prompt_tokens": 4716,
+      "total_tokens": 6003,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 218,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 4716
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen4-max",
+    "system_fingerprint": null,
+    "id": "chatcmpl-39622ae6-3169-949a-8d45-08340e113fc0"
+  }
+}

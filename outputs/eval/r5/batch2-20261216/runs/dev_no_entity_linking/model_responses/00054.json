@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: not supported by the retrieved corpus\n\n**No specific capacity value for Na₄RuCr(PO₄)₃ at 0.1 C (1.5–4.5 V) can be grounded in the parsed evidence.** None of the eight retrieved passages contains a Ru-bearing NASICON composition, and no 0.1 C / 1.5–4.5 V entry is bound to that formula. The premise of the question appears to reference a compound not present in this corpus (possibly a mis-transcription of a Na₄BᴵᴵBᴵᴵᴵ(PO₄)₃-type NASICON such as Na₄CrMn(PO₄)₃ or Na₄VMn(PO₄)₃).\n\n**Cathode family:** NASICON / Na-superionic-conductor phosphates, NaₓM₂(PO₄)₃ and Na₄MM′(PO₄)₃ variants — the structural class the queried formula would belong to.\n\n## Closest grounded analogues (context, not the queried material)\n\n| Material | Voltage window | Capacity @ 0.1 C | Evidence |\n|---|---|---|---|\n| Na₃VCr(PO₄)₃ | (table window not shown in snippet) | 81 mAh g⁻¹; 91.13% retention (10 C, 1000th) | [[paper:P0659]] p.17, high-entropy comparison table |\n| Na₃VAl(PO₄)₃ | — | 88 mAh g⁻¹; 96.2% (10 C, 1000th) | [[paper:P0659]] p.17, same table |\n| Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃ | **1.5–4.5 V** | **178.3 mAh g⁻¹**; 69.48% after 5000 cycles at 5 C | [[paper:P2289]] p.33, doped-NVP summary table |\n| Na₄CrᴵᴵᴵMnᴵᴵ(PO₄)₃ | multi-electron, ~2.4/3.2/3.4/4.1 V | 160 mAh g⁻¹ *theoretical* (566 Wh kg⁻¹); only 40 mAh g⁻¹ reported below 1.6 V | [[paper:P2240]] p.2, text |\n\nThe only retrieved entry matching the exact **1.5–4.5 V, 0.1 C** test condition is the high-entropy Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃ (178.3 mAh g⁻¹) [[paper:P2289]] — it is **not** the queried Ru compound and should not be substituted for it.\n\n## Evidence trace / gap\n\n- Searched passages: high-entropy cathode tables [[paper:P0659]], NVP optimization tables [[paper:P2289]], SIB component tables [[paper:P0828]], CEI review [[paper:P0477]], symmetric-cell tables [[paper:P1782]], NaSICON chemical map [[paper:P2240]], Na₄VMn(PO₄)₃ thermal-stability figure label [[paper:P072]], P2-layered doping text [[paper:P1176]].\n- Ru appears in none of them; the Na₄MM′(PO₄)₃ entries retrieved are Mn-, V-, Cr-based only.\n- **Recommended next retrieval:** query the corpus specifically for \"Na4RuCr\", \"Ru-substituted NASICON\", or the Na₄MM′(PO₄)₃ section of the NaSICON chemical map [[paper:P2240]] before asserting any capacity. Until then, report this field as *not reported in corpus* rather than inferring a value from Cr- or Mn-analogues.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

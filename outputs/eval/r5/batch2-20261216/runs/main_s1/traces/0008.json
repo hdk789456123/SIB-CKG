@@ -1,0 +1,112 @@
+{
+  "question_sha256": "0c0493a55045568e18f447acafc52fb02c77c9b0b674bd29e4f5bedc2e1e36ac",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "52fbfde4c9b88cbb24f7fd0e84792cf1f3864e4bd8b6a574c9657a1d88d7ab59",
+      "total_tokens": 2088,
+      "status": "returned",
+      "raw_response_not_yet_scored": "I can't answer this. The only excerpt from “A Rational Biphasic Tailoring Strategy Enabling High‐Performance Layered Cathodes for Sodium‐Ion Batteries” [E3] reports data for the composite Com-NaNMFT (81.5% retention after 100 cycles at 0.2 C), not for O3-NaNFM at 5C. The 47.57% retention after 300 cycles at 5C for NaNFM comes from a different paper [E2], so the requested record cannot be established from the specified source."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "0c0493a55045568e18f447acafc52fb02c77c9b0b674bd29e4f5bedc2e1e36ac",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:9a5bee8a450b00d80523d8b03eb0e238de4d434886872bbcdd9ab8f782d90744",
+          "paper_id": "P1351",
+          "page": 8,
+          "text_sha256": "02014cd1aafd01020dced7aa41fd9d6aca5122aa5d843ee09d852256e303a098",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:1894f770e635c9540edf7ce2fa4544985e5e0479b301a48c14f58a7512a43e28",
+          "paper_id": "P0593",
+          "page": 6,
+          "text_sha256": "2ec450d322e1e00b0ad55b7454523c8fbe0d5002e8b8ccbefbcfe725ab4d06d4",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:3dfd42225df01119dbcb3f236a337e4c165034f4a56b380f4ef21e44882e3af5",
+          "paper_id": "P0162",
+          "page": 7,
+          "text_sha256": "e0036ce4aa13c0e5b628b306ecff4ebb4c386cbcf02de74125ebc433827e322a",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:8ad35ca6a3e74eb63161aa08332c8469f83cdec981ff3e2f82b3d693704893e3",
+          "paper_id": "P1582",
+          "page": 7,
+          "text_sha256": "e72c011695fa7ce968a24fffa345ab9bc0c404743cb7c10527ccdd2356471717",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:12bddb66f3bebf1f1ac49fd2eeb9eb05b01a539b39e6a63bfa1cecd8e125b02e",
+          "paper_id": "P0918",
+          "page": 6,
+          "text_sha256": "a5ed1d3ecc58d6453f882df2088d97b6f46070bb58ab7327205ecf9711de849d",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:6314f17e45d8f1e89e9e778625ae03da93403bc77cbd19550718e3a81f33ba47",
+          "paper_id": "P2030",
+          "page": 1,
+          "text_sha256": "3794866cf24b5fb03103155fa85171366760485627e23f186cbc464146d859db",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "31e8e7786d3aa550f50af471996e2068b1d6e177f71ca5420475bf40c6b923a3",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 2088,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "I can't answer this. The only excerpt from “A Rational Biphasic Tailoring Strategy Enabling High‐Performance Layered Cathodes for Sodium‐Ion Batteries” [E3] reports data for the composite Com-NaNMFT (81.5% retention after 100 cycles at 0.2 C), not for O3-NaNFM at 5C. The 47.57% retention after 300 cycles at 5C for NaNFM comes from a different paper [E2], so the requested record cannot be established from the specified source.",
+  "cited_papers": [
+    "P0162",
+    "P0593"
+  ],
+  "elapsed_seconds": 6.36892495804932,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414352.84445,
+      "messages_sha256": "cf4d0c2f61b519a2525927dcfae6d4a17a5bb51e5f86b6d310d6d6372aca25b6",
+      "input_tokens": 1851,
+      "output_tokens": 237,
+      "total_tokens": 2088,
+      "monetary_cost": null,
+      "output_text_chars": 429,
+      "finish_reason": "stop",
+      "reasoning_tokens": 111,
+      "error_chain_types": [],
+      "finished_unix": 1797414355.9614441,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 2088,
+    "total_tokens": 2088,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

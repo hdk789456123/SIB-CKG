@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Locate paper 'Sodium Rich Vanadium Oxy-Fluorophosphate...'\",\n    \"Find specific capacity at 1C, 2.5-4.5V, cycle 1\",\n    \"Extract value and unit for Na3.2Ni0.2V1.8(PO4)2F2O\"\n  ],\n  \"retrieval_focus\": [\n    \"specific capacity\",\n    \"1C rate performance\",\n    \"voltage window 2.5-4.5 V\",\n    \"first cycle data\"\n  ],\n  \"expected_output_format\": \"json_record\",\n  \"entities\": [\n    \"Na3.2Ni0.2V1.8(PO4)2F2O\",\n    \"sodium ion battery cathode\",\n    \"vanadium oxy-fluorophosphate\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 215,
+      "prompt_tokens": 585,
+      "total_tokens": 800,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 215
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 585
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-7fba392f-f944-9605-b67f-b4b60ada7aa8"
+  }
+}

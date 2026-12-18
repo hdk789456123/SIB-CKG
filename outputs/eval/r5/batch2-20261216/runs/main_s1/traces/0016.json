@@ -1,0 +1,111 @@
+{
+  "question_sha256": "a887a985fed893d95dbb9fff5ab5a0a2e5de148b6d63bcbc03a523eeee2da28f",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "38bec6a218120979b8e3490fb70ee799eb08e37d381d8bfd72e2b9f3940844e0",
+      "total_tokens": 2562,
+      "status": "returned",
+      "raw_response_not_yet_scored": "I cannot answer this. None of the retrieved excerpts establish the requested record: no excerpt is from the paper with the stated title, and no excerpt reports a capacity retention for NFM at 1 C in the 2–4 V window after 300 cycles at 25 °C. The closest excerpt [E4] gives NFM's retention only at 5 C (42.5%) and a relative comparison at 2–4.2 V, while its 80.7% figure at 2–4 V refers to the Li/Zr co-doped sample, not NFM, and no temperature is specified."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "a887a985fed893d95dbb9fff5ab5a0a2e5de148b6d63bcbc03a523eeee2da28f",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:1894f770e635c9540edf7ce2fa4544985e5e0479b301a48c14f58a7512a43e28",
+          "paper_id": "P0593",
+          "page": 6,
+          "text_sha256": "2ec450d322e1e00b0ad55b7454523c8fbe0d5002e8b8ccbefbcfe725ab4d06d4",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:12bddb66f3bebf1f1ac49fd2eeb9eb05b01a539b39e6a63bfa1cecd8e125b02e",
+          "paper_id": "P0918",
+          "page": 6,
+          "text_sha256": "a5ed1d3ecc58d6453f882df2088d97b6f46070bb58ab7327205ecf9711de849d",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:6314f17e45d8f1e89e9e778625ae03da93403bc77cbd19550718e3a81f33ba47",
+          "paper_id": "P2030",
+          "page": 1,
+          "text_sha256": "3794866cf24b5fb03103155fa85171366760485627e23f186cbc464146d859db",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:e3332f3006c88b9bea67a32e671c54c1d59a5d49606150f85dda56b23578e4c4",
+          "paper_id": "P1092",
+          "page": 9,
+          "text_sha256": "2977c31ce14714cc4e1c9e38b76aab9bd95a313cf2668eac70e2a9bf368fee5f",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:5df4e38908b2e1317563d67f36a5d3f222d3bb9c49374001646402343b1416bc",
+          "paper_id": "P1741",
+          "page": 12,
+          "text_sha256": "32b0e9af2e1bed1fe5df66e174258bc9d2579e2463b02f0cfe26622bb7609366",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:79d4b80508470e22cf6a7fa86f072c7eb272f6b61e3da6dea54b770f9ea21a72",
+          "paper_id": "P0870",
+          "page": 4,
+          "text_sha256": "c7b1f5845fbeb8dbd6b1d8f7d3868a7efed63936b6e226d0b1f4a3491b5fc36f",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "db74d84db5e954c140235fc50ab9fa51f784ec30ff6efbcc51d3e7e82f6fa667",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 2562,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "I cannot answer this. None of the retrieved excerpts establish the requested record: no excerpt is from the paper with the stated title, and no excerpt reports a capacity retention for NFM at 1 C in the 2–4 V window after 300 cycles at 25 °C. The closest excerpt [E4] gives NFM's retention only at 5 C (42.5%) and a relative comparison at 2–4.2 V, while its 80.7% figure at 2–4 V refers to the Li/Zr co-doped sample, not NFM, and no temperature is specified.",
+  "cited_papers": [
+    "P1092"
+  ],
+  "elapsed_seconds": 7.79822570795659,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414399.0370371,
+      "messages_sha256": "4dc6c38a38602004a7cefb48a7c2bce1be90fec54b0edbf8788595c94cbfcf58",
+      "input_tokens": 2209,
+      "output_tokens": 353,
+      "total_tokens": 2562,
+      "monetary_cost": null,
+      "output_text_chars": 458,
+      "finish_reason": "stop",
+      "reasoning_tokens": 218,
+      "error_chain_types": [],
+      "finished_unix": 1797414403.7073338,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 2562,
+    "total_tokens": 2562,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

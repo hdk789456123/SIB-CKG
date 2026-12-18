@@ -1,0 +1,890 @@
+{
+  "question_sha256": "d4217b2171157b9e266964318064078a26106d0826e1a36fb192258337c4bb9a",
+  "status": "completed",
+  "provider_calls": [
+    {
+      "operation": "model",
+      "status": "completed",
+      "role": "fast",
+      "purpose": "fast",
+      "actual_messages_sha256": "df8c2478b2c13f7b2243609884ec391d25c8b76c5ca2a252e4ac5f2ca23d4ca5",
+      "total_tokens": 1322,
+      "invoke_attempted": true
+    },
+    {
+      "operation": "dense",
+      "status": "completed",
+      "query_sha256": "d4217b2171157b9e266964318064078a26106d0826e1a36fb192258337c4bb9a",
+      "chunks": [
+        "retrieval:cea19d22e472b0fa45713d711f98356fdcf80844e5ebcb45bb2ae912b00f9916",
+        "retrieval:d5de662c9d48c4ee039b1aa6661f3c8ae88b5bd36e530e481b799ad992f58cba",
+        "retrieval:d8f102794864b2035ce7e330d274a104770959744c410937a6f231766bd2b523",
+        "retrieval:8912ba4eba1a1a0d92c08760855fe9a9a4b1b12fcf2a4a3c496dc8bebb04b546",
+        "retrieval:50c721d28148134a2271be13a6152e66f8260037ba7f0f4801d8c18eaaa0be65",
+        "retrieval:f2541e750601510ca68b3722ec5ce68e0a10375ef7958a9558bebbff4c9192f7",
+        "retrieval:efc7e1ec7659a39bf881ae1bd9f66b359261f076575019294f3893a34072e5a5",
+        "retrieval:94b23857fc235658c835d8cc797112b9dda59997d4d9bc59b6e27688b161c688",
+        "retrieval:7639250b326baedb46dfd670a55f55e1f279ea47e251a5cfd535622b0758a7b2",
+        "retrieval:8a8f3415ce2485bcc5d4479bc11debf8bee046e755966c10d6a9b82a409af4e4",
+        "retrieval:6226fe1b249a833645f8809d5a516a812f7d655695be6156264b70df42b9d52c",
+        "retrieval:72a36dd1920a6349063104b662da85b6ab36f84fc8a6cdc5c83ef99e2e868f32",
+        "retrieval:8e8553de40833a4c74b406251b8cf1f530ee1e946c395bef3a6ddce71876525f",
+        "retrieval:5cb79976ce2e68af66d7fbf00916030a4d89b8e01407462c37a62da98d98c8fb",
+        "retrieval:4d5923ef67a21c22bde2f2b9a8222c779fa5b71b5ea0fa99236429b347e7d38f",
+        "retrieval:69cd27a41b1419b3a3b023229c764bb166f75ff751dd3145cb17ce18df1793d3",
+        "retrieval:8da0dd055f0a97043629f72b970ae23f26a6ac36ff142d682cb69563cbb85921",
+        "retrieval:4b1f81e7fcd804efa1193a49c3ac520444e8f627f0e69c9431e64c823f2dbf54",
+        "retrieval:23e126bb4d3713431b6ee6c7428fbe2469a6ed55d2c85d88065fdecbeb4aa9f5",
+        "retrieval:934a63e76381afeb1693d44240ef2f0f0577a7205ae50f0b66396d0817491768",
+        "retrieval:f845b3d72d6a1fca2ccdcdf978f27dfd07f077dc043792eb76248d632412e288",
+        "retrieval:bb32735d2e0425bfc48d04e94cf32e7ae4f5325dd63c809ab5c872fed36131dd",
+        "retrieval:f36400f61bd66d42686e443c9b156b4041f321b83d9f4a4e3c1b8acc8a65d8c7",
+        "retrieval:3cd4182d186daafad7914fca2c061ad1427b14293153463a9dbc129a6e6af95e"
+      ]
+    },
+    {
+      "operation": "dense",
+      "status": "completed",
+      "query_sha256": "d4217b2171157b9e266964318064078a26106d0826e1a36fb192258337c4bb9a",
+      "chunks": [
+        "retrieval:cea19d22e472b0fa45713d711f98356fdcf80844e5ebcb45bb2ae912b00f9916",
+        "retrieval:d5de662c9d48c4ee039b1aa6661f3c8ae88b5bd36e530e481b799ad992f58cba",
+        "retrieval:d8f102794864b2035ce7e330d274a104770959744c410937a6f231766bd2b523",
+        "retrieval:8912ba4eba1a1a0d92c08760855fe9a9a4b1b12fcf2a4a3c496dc8bebb04b546",
+        "retrieval:50c721d28148134a2271be13a6152e66f8260037ba7f0f4801d8c18eaaa0be65",
+        "retrieval:f2541e750601510ca68b3722ec5ce68e0a10375ef7958a9558bebbff4c9192f7",
+        "retrieval:efc7e1ec7659a39bf881ae1bd9f66b359261f076575019294f3893a34072e5a5",
+        "retrieval:94b23857fc235658c835d8cc797112b9dda59997d4d9bc59b6e27688b161c688",
+        "retrieval:7639250b326baedb46dfd670a55f55e1f279ea47e251a5cfd535622b0758a7b2",
+        "retrieval:8a8f3415ce2485bcc5d4479bc11debf8bee046e755966c10d6a9b82a409af4e4",
+        "retrieval:6226fe1b249a833645f8809d5a516a812f7d655695be6156264b70df42b9d52c",
+        "retrieval:72a36dd1920a6349063104b662da85b6ab36f84fc8a6cdc5c83ef99e2e868f32",
+        "retrieval:8e8553de40833a4c74b406251b8cf1f530ee1e946c395bef3a6ddce71876525f",
+        "retrieval:5cb79976ce2e68af66d7fbf00916030a4d89b8e01407462c37a62da98d98c8fb",
+        "retrieval:4d5923ef67a21c22bde2f2b9a8222c779fa5b71b5ea0fa99236429b347e7d38f",
+        "retrieval:69cd27a41b1419b3a3b023229c764bb166f75ff751dd3145cb17ce18df1793d3",
+        "retrieval:8da0dd055f0a97043629f72b970ae23f26a6ac36ff142d682cb69563cbb85921",
+        "retrieval:4b1f81e7fcd804efa1193a49c3ac520444e8f627f0e69c9431e64c823f2dbf54",
+        "retrieval:23e126bb4d3713431b6ee6c7428fbe2469a6ed55d2c85d88065fdecbeb4aa9f5",
+        "retrieval:934a63e76381afeb1693d44240ef2f0f0577a7205ae50f0b66396d0817491768"
+      ]
+    },
+    {
+      "operation": "dense",
+      "status": "completed",
+      "query_sha256": "d4217b2171157b9e266964318064078a26106d0826e1a36fb192258337c4bb9a",
+      "chunks": [
+        "retrieval:cea19d22e472b0fa45713d711f98356fdcf80844e5ebcb45bb2ae912b00f9916",
+        "retrieval:d5de662c9d48c4ee039b1aa6661f3c8ae88b5bd36e530e481b799ad992f58cba",
+        "retrieval:d8f102794864b2035ce7e330d274a104770959744c410937a6f231766bd2b523",
+        "retrieval:8912ba4eba1a1a0d92c08760855fe9a9a4b1b12fcf2a4a3c496dc8bebb04b546",
+        "retrieval:50c721d28148134a2271be13a6152e66f8260037ba7f0f4801d8c18eaaa0be65",
+        "retrieval:f2541e750601510ca68b3722ec5ce68e0a10375ef7958a9558bebbff4c9192f7",
+        "retrieval:efc7e1ec7659a39bf881ae1bd9f66b359261f076575019294f3893a34072e5a5",
+        "retrieval:94b23857fc235658c835d8cc797112b9dda59997d4d9bc59b6e27688b161c688",
+        "retrieval:7639250b326baedb46dfd670a55f55e1f279ea47e251a5cfd535622b0758a7b2",
+        "retrieval:8a8f3415ce2485bcc5d4479bc11debf8bee046e755966c10d6a9b82a409af4e4",
+        "retrieval:6226fe1b249a833645f8809d5a516a812f7d655695be6156264b70df42b9d52c",
+        "retrieval:72a36dd1920a6349063104b662da85b6ab36f84fc8a6cdc5c83ef99e2e868f32",
+        "retrieval:8e8553de40833a4c74b406251b8cf1f530ee1e946c395bef3a6ddce71876525f",
+        "retrieval:5cb79976ce2e68af66d7fbf00916030a4d89b8e01407462c37a62da98d98c8fb",
+        "retrieval:4d5923ef67a21c22bde2f2b9a8222c779fa5b71b5ea0fa99236429b347e7d38f",
+        "retrieval:69cd27a41b1419b3a3b023229c764bb166f75ff751dd3145cb17ce18df1793d3"
+      ]
+    },
+    {
+      "operation": "dense",
+      "status": "completed",
+      "query_sha256": "d4217b2171157b9e266964318064078a26106d0826e1a36fb192258337c4bb9a",
+      "chunks": [
+        "retrieval:cea19d22e472b0fa45713d711f98356fdcf80844e5ebcb45bb2ae912b00f9916",
+        "retrieval:d5de662c9d48c4ee039b1aa6661f3c8ae88b5bd36e530e481b799ad992f58cba",
+        "retrieval:d8f102794864b2035ce7e330d274a104770959744c410937a6f231766bd2b523",
+        "retrieval:8912ba4eba1a1a0d92c08760855fe9a9a4b1b12fcf2a4a3c496dc8bebb04b546",
+        "retrieval:50c721d28148134a2271be13a6152e66f8260037ba7f0f4801d8c18eaaa0be65",
+        "retrieval:f2541e750601510ca68b3722ec5ce68e0a10375ef7958a9558bebbff4c9192f7",
+        "retrieval:efc7e1ec7659a39bf881ae1bd9f66b359261f076575019294f3893a34072e5a5",
+        "retrieval:94b23857fc235658c835d8cc797112b9dda59997d4d9bc59b6e27688b161c688",
+        "retrieval:7639250b326baedb46dfd670a55f55e1f279ea47e251a5cfd535622b0758a7b2",
+        "retrieval:8a8f3415ce2485bcc5d4479bc11debf8bee046e755966c10d6a9b82a409af4e4",
+        "retrieval:6226fe1b249a833645f8809d5a516a812f7d655695be6156264b70df42b9d52c",
+        "retrieval:72a36dd1920a6349063104b662da85b6ab36f84fc8a6cdc5c83ef99e2e868f32",
+        "retrieval:8e8553de40833a4c74b406251b8cf1f530ee1e946c395bef3a6ddce71876525f",
+        "retrieval:5cb79976ce2e68af66d7fbf00916030a4d89b8e01407462c37a62da98d98c8fb",
+        "retrieval:4d5923ef67a21c22bde2f2b9a8222c779fa5b71b5ea0fa99236429b347e7d38f",
+        "retrieval:69cd27a41b1419b3a3b023229c764bb166f75ff751dd3145cb17ce18df1793d3"
+      ]
+    },
+    {
+      "operation": "rerank",
+      "status": "completed",
+      "pairs": 7
+    },
+    {
+      "operation": "model",
+      "status": "completed",
+      "role": "primary",
+      "purpose": "primary",
+      "actual_messages_sha256": "cda1f5aeff5920f4bebbe2459ec94839024727ddee2111194a90e9a041a23a54",
+      "total_tokens": 7445,
+      "invoke_attempted": true
+    },
+    {
+      "operation": "dense",
+      "status": "completed",
+      "query_sha256": "d4217b2171157b9e266964318064078a26106d0826e1a36fb192258337c4bb9a",
+      "chunks": [
+        "retrieval:cea19d22e472b0fa45713d711f98356fdcf80844e5ebcb45bb2ae912b00f9916",
+        "retrieval:d5de662c9d48c4ee039b1aa6661f3c8ae88b5bd36e530e481b799ad992f58cba",
+        "retrieval:d8f102794864b2035ce7e330d274a104770959744c410937a6f231766bd2b523",
+        "retrieval:8912ba4eba1a1a0d92c08760855fe9a9a4b1b12fcf2a4a3c496dc8bebb04b546",
+        "retrieval:50c721d28148134a2271be13a6152e66f8260037ba7f0f4801d8c18eaaa0be65",
+        "retrieval:f2541e750601510ca68b3722ec5ce68e0a10375ef7958a9558bebbff4c9192f7",
+        "retrieval:efc7e1ec7659a39bf881ae1bd9f66b359261f076575019294f3893a34072e5a5",
+        "retrieval:94b23857fc235658c835d8cc797112b9dda59997d4d9bc59b6e27688b161c688",
+        "retrieval:7639250b326baedb46dfd670a55f55e1f279ea47e251a5cfd535622b0758a7b2",
+        "retrieval:8a8f3415ce2485bcc5d4479bc11debf8bee046e755966c10d6a9b82a409af4e4",
+        "retrieval:6226fe1b249a833645f8809d5a516a812f7d655695be6156264b70df42b9d52c",
+        "retrieval:72a36dd1920a6349063104b662da85b6ab36f84fc8a6cdc5c83ef99e2e868f32",
+        "retrieval:8e8553de40833a4c74b406251b8cf1f530ee1e946c395bef3a6ddce71876525f",
+        "retrieval:5cb79976ce2e68af66d7fbf00916030a4d89b8e01407462c37a62da98d98c8fb",
+        "retrieval:4d5923ef67a21c22bde2f2b9a8222c779fa5b71b5ea0fa99236429b347e7d38f",
+        "retrieval:69cd27a41b1419b3a3b023229c764bb166f75ff751dd3145cb17ce18df1793d3",
+        "retrieval:8da0dd055f0a97043629f72b970ae23f26a6ac36ff142d682cb69563cbb85921",
+        "retrieval:4b1f81e7fcd804efa1193a49c3ac520444e8f627f0e69c9431e64c823f2dbf54",
+        "retrieval:23e126bb4d3713431b6ee6c7428fbe2469a6ed55d2c85d88065fdecbeb4aa9f5",
+        "retrieval:934a63e76381afeb1693d44240ef2f0f0577a7205ae50f0b66396d0817491768",
+        "retrieval:f845b3d72d6a1fca2ccdcdf978f27dfd07f077dc043792eb76248d632412e288",
+        "retrieval:bb32735d2e0425bfc48d04e94cf32e7ae4f5325dd63c809ab5c872fed36131dd",
+        "retrieval:f36400f61bd66d42686e443c9b156b4041f321b83d9f4a4e3c1b8acc8a65d8c7",
+        "retrieval:3cd4182d186daafad7914fca2c061ad1427b14293153463a9dbc129a6e6af95e"
+      ]
+    },
+    {
+      "operation": "dense",
+      "status": "completed",
+      "query_sha256": "d4217b2171157b9e266964318064078a26106d0826e1a36fb192258337c4bb9a",
+      "chunks": [
+        "retrieval:cea19d22e472b0fa45713d711f98356fdcf80844e5ebcb45bb2ae912b00f9916",
+        "retrieval:d5de662c9d48c4ee039b1aa6661f3c8ae88b5bd36e530e481b799ad992f58cba",
+        "retrieval:d8f102794864b2035ce7e330d274a104770959744c410937a6f231766bd2b523",
+        "retrieval:8912ba4eba1a1a0d92c08760855fe9a9a4b1b12fcf2a4a3c496dc8bebb04b546",
+        "retrieval:50c721d28148134a2271be13a6152e66f8260037ba7f0f4801d8c18eaaa0be65",
+        "retrieval:f2541e750601510ca68b3722ec5ce68e0a10375ef7958a9558bebbff4c9192f7",
+        "retrieval:efc7e1ec7659a39bf881ae1bd9f66b359261f076575019294f3893a34072e5a5",
+        "retrieval:94b23857fc235658c835d8cc797112b9dda59997d4d9bc59b6e27688b161c688",
+        "retrieval:7639250b326baedb46dfd670a55f55e1f279ea47e251a5cfd535622b0758a7b2",
+        "retrieval:8a8f3415ce2485bcc5d4479bc11debf8bee046e755966c10d6a9b82a409af4e4",
+        "retrieval:6226fe1b249a833645f8809d5a516a812f7d655695be6156264b70df42b9d52c",
+        "retrieval:72a36dd1920a6349063104b662da85b6ab36f84fc8a6cdc5c83ef99e2e868f32",
+        "retrieval:8e8553de40833a4c74b406251b8cf1f530ee1e946c395bef3a6ddce71876525f",
+        "retrieval:5cb79976ce2e68af66d7fbf00916030a4d89b8e01407462c37a62da98d98c8fb",
+        "retrieval:4d5923ef67a21c22bde2f2b9a8222c779fa5b71b5ea0fa99236429b347e7d38f",
+        "retrieval:69cd27a41b1419b3a3b023229c764bb166f75ff751dd3145cb17ce18df1793d3",
+        "retrieval:8da0dd055f0a97043629f72b970ae23f26a6ac36ff142d682cb69563cbb85921",
+        "retrieval:4b1f81e7fcd804efa1193a49c3ac520444e8f627f0e69c9431e64c823f2dbf54",
+        "retrieval:23e126bb4d3713431b6ee6c7428fbe2469a6ed55d2c85d88065fdecbeb4aa9f5",
+        "retrieval:934a63e76381afeb1693d44240ef2f0f0577a7205ae50f0b66396d0817491768"
+      ]
+    },
+    {
+      "operation": "dense",
+      "status": "completed",
+      "query_sha256": "d4217b2171157b9e266964318064078a26106d0826e1a36fb192258337c4bb9a",
+      "chunks": [
+        "retrieval:cea19d22e472b0fa45713d711f98356fdcf80844e5ebcb45bb2ae912b00f9916",
+        "retrieval:d5de662c9d48c4ee039b1aa6661f3c8ae88b5bd36e530e481b799ad992f58cba",
+        "retrieval:d8f102794864b2035ce7e330d274a104770959744c410937a6f231766bd2b523",
+        "retrieval:8912ba4eba1a1a0d92c08760855fe9a9a4b1b12fcf2a4a3c496dc8bebb04b546",
+        "retrieval:50c721d28148134a2271be13a6152e66f8260037ba7f0f4801d8c18eaaa0be65",
+        "retrieval:f2541e750601510ca68b3722ec5ce68e0a10375ef7958a9558bebbff4c9192f7",
+        "retrieval:efc7e1ec7659a39bf881ae1bd9f66b359261f076575019294f3893a34072e5a5",
+        "retrieval:94b23857fc235658c835d8cc797112b9dda59997d4d9bc59b6e27688b161c688",
+        "retrieval:7639250b326baedb46dfd670a55f55e1f279ea47e251a5cfd535622b0758a7b2",
+        "retrieval:8a8f3415ce2485bcc5d4479bc11debf8bee046e755966c10d6a9b82a409af4e4",
+        "retrieval:6226fe1b249a833645f8809d5a516a812f7d655695be6156264b70df42b9d52c",
+        "retrieval:72a36dd1920a6349063104b662da85b6ab36f84fc8a6cdc5c83ef99e2e868f32",
+        "retrieval:8e8553de40833a4c74b406251b8cf1f530ee1e946c395bef3a6ddce71876525f",
+        "retrieval:5cb79976ce2e68af66d7fbf00916030a4d89b8e01407462c37a62da98d98c8fb",
+        "retrieval:4d5923ef67a21c22bde2f2b9a8222c779fa5b71b5ea0fa99236429b347e7d38f",
+        "retrieval:69cd27a41b1419b3a3b023229c764bb166f75ff751dd3145cb17ce18df1793d3"
+      ]
+    },
+    {
+      "operation": "dense",
+      "status": "completed",
+      "query_sha256": "d4217b2171157b9e266964318064078a26106d0826e1a36fb192258337c4bb9a",
+      "chunks": [
+        "retrieval:cea19d22e472b0fa45713d711f98356fdcf80844e5ebcb45bb2ae912b00f9916",
+        "retrieval:d5de662c9d48c4ee039b1aa6661f3c8ae88b5bd36e530e481b799ad992f58cba",
+        "retrieval:d8f102794864b2035ce7e330d274a104770959744c410937a6f231766bd2b523",
+        "retrieval:8912ba4eba1a1a0d92c08760855fe9a9a4b1b12fcf2a4a3c496dc8bebb04b546",
+        "retrieval:50c721d28148134a2271be13a6152e66f8260037ba7f0f4801d8c18eaaa0be65",
+        "retrieval:f2541e750601510ca68b3722ec5ce68e0a10375ef7958a9558bebbff4c9192f7",
+        "retrieval:efc7e1ec7659a39bf881ae1bd9f66b359261f076575019294f3893a34072e5a5",
+        "retrieval:94b23857fc235658c835d8cc797112b9dda59997d4d9bc59b6e27688b161c688",
+        "retrieval:7639250b326baedb46dfd670a55f55e1f279ea47e251a5cfd535622b0758a7b2",
+        "retrieval:8a8f3415ce2485bcc5d4479bc11debf8bee046e755966c10d6a9b82a409af4e4",
+        "retrieval:6226fe1b249a833645f8809d5a516a812f7d655695be6156264b70df42b9d52c",
+        "retrieval:72a36dd1920a6349063104b662da85b6ab36f84fc8a6cdc5c83ef99e2e868f32",
+        "retrieval:8e8553de40833a4c74b406251b8cf1f530ee1e946c395bef3a6ddce71876525f",
+        "retrieval:5cb79976ce2e68af66d7fbf00916030a4d89b8e01407462c37a62da98d98c8fb",
+        "retrieval:4d5923ef67a21c22bde2f2b9a8222c779fa5b71b5ea0fa99236429b347e7d38f",
+        "retrieval:69cd27a41b1419b3a3b023229c764bb166f75ff751dd3145cb17ce18df1793d3"
+      ]
+    },
+    {
+      "operation": "rerank",
+      "status": "completed",
+      "pairs": 7
+    },
+    {
+      "operation": "model",
+      "status": "completed",
+      "role": "judge",
+      "purpose": "judge",
+      "actual_messages_sha256": "3550ae0fb5be88b82e39a08e67860f3102162c4f7f445bc5a6f4760ab202c7ad",
+      "total_tokens": 5688,
+      "invoke_attempted": true
+    },
+    {
+      "operation": "model",
+      "status": "completed",
+      "role": "judge",
+      "purpose": "reflection",
+      "actual_messages_sha256": "ec25f2e1ce20bc7afc965dbe978351a01b12fb76a3816711928662ddb06d579b",
+      "total_tokens": 7755,
+      "invoke_attempted": true
+    }
+  ],
+  "diagnostics": [],
+  "worker": {
+    "type": "answer",
+    "ok": true,
+    "text": "The requested absolute difference cannot be determined from the supplied evidence. For NFPP-E, the retrieved passage from [[paper:P073]] reports −20 °C capacities of 95.0 mAh g−1 at 0.1 C and 84.7 mAh g−1 at 0.2 C, and says there is almost no difference between room temperature and 50 °C; it does not report NFPP-E capacities at 0.05 C or 20 C in the 1.9–4.1 V window. Other retrieved 20 C values, such as 57.9 mAh g−1 for NP [[paper:P0621]] and 86.0 mAh g−1 for pristine NFPP [[paper:P1962]], are for different materials and cannot be substituted. Therefore |C(0.05 C) − C(20 C)| for NFPP-E in 1.9–4.1 V cannot be computed from the retrieved evidence.",
+    "allowed_papers": [
+      "P0101",
+      "P0621",
+      "P073",
+      "P1546",
+      "P1806",
+      "P1903",
+      "P1962",
+      "P2186"
+    ],
+    "diagnostics": [],
+    "origins": {
+      "backend": {
+        "relative_path": "backend/__init__.py",
+        "sha256": "b83449b4183c77489e93254de2d4e28a27c7859f0d5fbabdb945f3cbba6ab8d6"
+      },
+      "backend.application": {
+        "relative_path": "backend/application/__init__.py",
+        "sha256": "db87403d63c8b12d8af3c3726e31213fa361e5e0e0226ffb6473005da0e52345"
+      },
+      "backend.application.research_chat": {
+        "relative_path": "backend/application/research_chat/__init__.py",
+        "sha256": "09d193a7d7f35818e1a0bf4b33b59f55c754649e5c2f5cc8b704a0f49a948cfd"
+      },
+      "backend.domain": {
+        "relative_path": "backend/domain/__init__.py",
+        "sha256": "0fc2863926a6263701966965cc7ecdbe2cb737828cb166e0edf108496a131cbe"
+      },
+      "backend.domain.citation": {
+        "relative_path": "backend/domain/citation.py",
+        "sha256": "4a96543dd3d72910dde688073ba31d7810614b0c3694b0bd10c185ece4795c22"
+      },
+      "backend.domain.trust": {
+        "relative_path": "backend/domain/trust.py",
+        "sha256": "161eb6f8411287b701937acec77ba2c1dfb1d3431a6a91f92bfcb58a013700cf"
+      },
+      "backend.domain.chat": {
+        "relative_path": "backend/domain/chat.py",
+        "sha256": "1c97b9b6e873d7da81359c1aa3fd28ec199944ac67b0574a682c8fdbce5b92a6"
+      },
+      "backend.application.research_chat.dto": {
+        "relative_path": "backend/application/research_chat/dto.py",
+        "sha256": "e52d5cdd451ef767b3362475ec0e57488d402dd818fbab8221d11cdb72a9112b"
+      },
+      "backend.config": {
+        "relative_path": "backend/config/__init__.py",
+        "sha256": "08f60b292c391b186a69b407c6bc2f9cbe083fe96a476f85e7fb262e61e26c56"
+      },
+      "backend.config.settings": {
+        "relative_path": "backend/config/settings.py",
+        "sha256": "f3bd8ba24f6cb4523f388c4d9837339901c5819c1580363e7248af4ad232feb2"
+      },
+      "backend.infrastructure": {
+        "relative_path": "backend/infrastructure/__init__.py",
+        "sha256": "322187cde8ae4243ece3d5392111c516be424fae9498d3be5ab2adc762635459"
+      },
+      "backend.infrastructure.graph.loader": {
+        "relative_path": "backend/infrastructure/graph/loader.py",
+        "sha256": "f3333756efd188fe6bca2d96995a214df2757e1ed6f8565197be3d64452230d3"
+      },
+      "backend.infrastructure.graph.legacy_gateway": {
+        "relative_path": "backend/infrastructure/graph/legacy_gateway.py",
+        "sha256": "f49d7c040747b26bb0db2921b54f905297a75748e0fc30c8b870d961daa347b4"
+      },
+      "backend.infrastructure.graph": {
+        "relative_path": "backend/infrastructure/graph/__init__.py",
+        "sha256": "ec79d1a16b24a82ab09d9e21c350c64591f8785b4d98a6ed96f05ef6e8e36b03"
+      },
+      "backend.domain.cathode_taxonomy": {
+        "relative_path": "backend/domain/cathode_taxonomy.py",
+        "sha256": "da5f5da6ffe41fd1c8f72e8aa18c48d518ca16665235f7824e68808aba8e186d"
+      },
+      "backend.infrastructure.graph.builder": {
+        "relative_path": "backend/infrastructure/graph/builder.py",
+        "sha256": "c64c66b7523043034cd4f19a946c158b823339abd07b2b3cb2c7c310e4118237"
+      },
+      "backend.infrastructure.graph.retrieval": {
+        "relative_path": "backend/infrastructure/graph/retrieval.py",
+        "sha256": "3a85207f8b106f3258f70f557b32a03522a3e65b49df4b1817f13694ae3d072d"
+      },
+      "backend.infrastructure.ai": {
+        "relative_path": "backend/infrastructure/ai/__init__.py",
+        "sha256": "9f9e8b110c7b663fe8fe119828cab40f8d4ce7de37da2876d4386a4d04703216"
+      },
+      "backend.infrastructure.ai.chat_models": {
+        "relative_path": "backend/infrastructure/ai/chat_models.py",
+        "sha256": "cc575a133381d4ae84704515880bdc39be5ce463ea9d5500da0525bf8052769f"
+      },
+      "backend.infrastructure.ai.prompts": {
+        "relative_path": "backend/infrastructure/ai/prompts.py",
+        "sha256": "a298063cd42a63b47a9184067817847c2691d84fad68f477d3cb17c400577765"
+      },
+      "backend.infrastructure.research.planning": {
+        "relative_path": "backend/infrastructure/research/planning.py",
+        "sha256": "f2c0206a7e39921c11881e2fba69d398cbd4f213e1f4d9696c9cbfd8c60ebca3"
+      },
+      "backend.infrastructure.research": {
+        "relative_path": "backend/infrastructure/research/__init__.py",
+        "sha256": "d39681bb69c1b6a7df361e0292a43549181d464a86fcbbbe47e9a64f9c5cde85"
+      },
+      "backend.infrastructure.ai.embeddings": {
+        "relative_path": "backend/infrastructure/ai/embeddings.py",
+        "sha256": "22a2040c73946417573b8aa6b87c10cee0a3d2b1caaca61a6670b6b2febb4c54"
+      },
+      "backend.infrastructure.retrieval.runtime": {
+        "relative_path": "backend/infrastructure/retrieval/runtime.py",
+        "sha256": "605338639f91e50f13980b41e228b31f3b6aeda20dd481adddf0fc6db21ad1d1"
+      },
+      "backend.infrastructure.retrieval": {
+        "relative_path": "backend/infrastructure/retrieval/__init__.py",
+        "sha256": "734bc557a1e182fc3e07b04391c3215dadfc268e5846c29e5d8dc62bc6494bef"
+      },
+      "backend.infrastructure.retrieval.figures": {
+        "relative_path": "backend/infrastructure/retrieval/figures.py",
+        "sha256": "b6cff866384ffdb1a55374512c34c20a0dcc13cbd35c669028cdb3791a36dec8"
+      },
+      "backend.workflows": {
+        "relative_path": "backend/workflows/__init__.py",
+        "sha256": "c7fe27e39631bc36837cdd56594fab17b3c78f1bb553c720121634cd2a5bffab"
+      },
+      "backend.workflows.research": {
+        "relative_path": "backend/workflows/research/__init__.py",
+        "sha256": "2a6fc3ee7fa16377cb0ae2601144aaca04de1d2fc82deb19a2de7ce981504c99"
+      },
+      "backend.workflows.research.contracts": {
+        "relative_path": "backend/workflows/research/contracts.py",
+        "sha256": "09bc806ad8cb487a5c2b4fd4e16b4abeb20bcf6b579abd7d0aa50febc4b66906"
+      },
+      "backend.workflows.research.policies.retry": {
+        "relative_path": "backend/workflows/research/policies/retry.py",
+        "sha256": "adb42e21f99a0e2813b62886e3b6feb6a9f2af37399335c34a6a0bf5c4a1a90e"
+      },
+      "backend.workflows.research.policies.routing": {
+        "relative_path": "backend/workflows/research/policies/routing.py",
+        "sha256": "771575529edd49f7518e14fbec9a631c8320d2927d7926a1ea59c2d8509a97a3"
+      },
+      "backend.workflows.research.policies": {
+        "relative_path": "backend/workflows/research/policies/__init__.py",
+        "sha256": "6f0b66f3e45d4e0521941c9200cff3da9ab4b5d29fe05febf08841d16c8743e7"
+      },
+      "backend.workflows.research.policies.evidence": {
+        "relative_path": "backend/workflows/research/policies/evidence.py",
+        "sha256": "fefe942a46f04f070247cbd6855d0cf0f2d5c7a149e548cf21908ec58861748c"
+      },
+      "backend.infrastructure.research.answering": {
+        "relative_path": "backend/infrastructure/research/answering.py",
+        "sha256": "460f903421955de4f5d08089cf8a865d628520c8771da43df7f805c47c6dcf00"
+      },
+      "backend.infrastructure.retrieval.citations": {
+        "relative_path": "backend/infrastructure/retrieval/citations.py",
+        "sha256": "55b841a4e45154fd473356503a9877f5218dbd3b2a4e69266b1dc6bf83ea9bdd"
+      },
+      "backend.infrastructure.retrieval.metadata_extraction": {
+        "relative_path": "backend/infrastructure/retrieval/metadata_extraction.py",
+        "sha256": "3ae7e960fce2af3f0e95089f3e6e108b96dd366994ee724402962b2d10572fba"
+      },
+      "backend.infrastructure.retrieval.extract": {
+        "relative_path": "backend/infrastructure/retrieval/extract.py",
+        "sha256": "19479e9a07da350db98c51314f3ef3563170f8468c9099d9b00dc8a57037877c"
+      },
+      "backend.infrastructure.retrieval.filters": {
+        "relative_path": "backend/infrastructure/retrieval/filters.py",
+        "sha256": "028da2705218a5306d01a59723ac7408359ad9cb59d3810cac9446badfa6628a"
+      },
+      "backend.infrastructure.retrieval.graph_retrieval": {
+        "relative_path": "backend/infrastructure/retrieval/graph_retrieval.py",
+        "sha256": "7bb61d7f6dc574b339ce2e071d3251e590fc0bb46ddc24ba5e2065f8780cbb4f"
+      },
+      "backend.infrastructure.retrieval.multimodal": {
+        "relative_path": "backend/infrastructure/retrieval/multimodal.py",
+        "sha256": "941c4b3b95a2f3afe0e1d3e0839cab9ec3d83f0a0de034a523c2fe0bfec86b21"
+      },
+      "backend.infrastructure.retrieval.rerank": {
+        "relative_path": "backend/infrastructure/retrieval/rerank.py",
+        "sha256": "6de9eab1d364464e67375163946ba9ddf3300307bc7c367c28aead5937020aad"
+      },
+      "backend.infrastructure.retrieval.loader": {
+        "relative_path": "backend/infrastructure/retrieval/loader.py",
+        "sha256": "dae69109bb7a7f738cd4206d40a14a201a9613cc2f0e4ea36d5a09d0cab69b71"
+      },
+      "backend.infrastructure.retrieval.text_index": {
+        "relative_path": "backend/infrastructure/retrieval/text_index.py",
+        "sha256": "c2b1bfe6d5dfebbecd401c0f8444d06c41767fd73f5eee578865fa8620981923"
+      },
+      "backend.infrastructure.retrieval.bm25": {
+        "relative_path": "backend/infrastructure/retrieval/bm25.py",
+        "sha256": "57a96369d332d1381913d58d634482cf1259642007b2e9d9b90085bb01a3b49e"
+      },
+      "backend.infrastructure.retrieval.vectorstores": {
+        "relative_path": "backend/infrastructure/retrieval/vectorstores.py",
+        "sha256": "7e1e7b88dee1e8826bbfde8ec5a86f7142dfdd2cc7118b72d64e52872b93f04e"
+      },
+      "backend.infrastructure.retrieval.dense": {
+        "relative_path": "backend/infrastructure/retrieval/dense.py",
+        "sha256": "945d9070afa01f001bb7ecb05937c589ac85fcffbb1499aa3fed0b0b5485c263"
+      },
+      "backend.infrastructure.retrieval.hybrid": {
+        "relative_path": "backend/infrastructure/retrieval/hybrid.py",
+        "sha256": "5000ed0896636f631f6252e5456239e77613a89ea52fbad681113474a16e6e28"
+      },
+      "backend.infrastructure.retrieval.hyde": {
+        "relative_path": "backend/infrastructure/retrieval/hyde.py",
+        "sha256": "3cd3c7a5b2530ebbb9c9e188277f3f5717fcff7ef59734259bc890118c875ead"
+      },
+      "backend.infrastructure.retrieval.image_index": {
+        "relative_path": "backend/infrastructure/retrieval/image_index.py",
+        "sha256": "194876bcf13d0619819d9d1748311398f461fd809ebef9007e7532ed34b0fc44"
+      },
+      "backend.infrastructure.retrieval.search": {
+        "relative_path": "backend/infrastructure/retrieval/search.py",
+        "sha256": "1a38bd392fb24c9be4aad54c159c14d880574632a8dc4719890ac718e2257ed8"
+      },
+      "backend.infrastructure.research.retrieval": {
+        "relative_path": "backend/infrastructure/research/retrieval.py",
+        "sha256": "e309e2ae17437386728ebcf8b41bdde7bd77ca5e994ccec11cd59e6e792130eb"
+      },
+      "backend.infrastructure.verification.support": {
+        "relative_path": "backend/infrastructure/verification/support.py",
+        "sha256": "c9b3f84bcc6537e05d7ab85211035b0264fcca1ca1cc01cac4d658a9fa72faf5"
+      },
+      "backend.infrastructure.verification": {
+        "relative_path": "backend/infrastructure/verification/__init__.py",
+        "sha256": "7d701c6560aa2953911fb7b0eac2c30784987f6cf1e41991a50d310075bed7c4"
+      },
+      "backend.infrastructure.verification.crag": {
+        "relative_path": "backend/infrastructure/verification/crag.py",
+        "sha256": "040a6a0d4224fa6832ae1622a3e3eda22a7e1327b2ff996908b1e72a09dc3851"
+      },
+      "backend.infrastructure.verification.judge": {
+        "relative_path": "backend/infrastructure/verification/judge.py",
+        "sha256": "e253d3bc55c8d5f55de42c79188b65de17369f7b6fa08d0e4d41b7f3942983aa"
+      },
+      "backend.infrastructure.verification.runtime": {
+        "relative_path": "backend/infrastructure/verification/runtime.py",
+        "sha256": "5ac648a05510d62ae053794fe12f1b7557e982caf61bdd22a50ea002c0b0d881"
+      },
+      "backend.infrastructure.verification.self_reflection": {
+        "relative_path": "backend/infrastructure/verification/self_reflection.py",
+        "sha256": "940b3a72cc214286ad9d9e462f1b465894c1c85a446035fc4f4578e818004ac6"
+      },
+      "backend.infrastructure.research.verification": {
+        "relative_path": "backend/infrastructure/research/verification.py",
+        "sha256": "06cd5592000fe48bcee1bf543a8650d8991b9b24ed44e5e3b303d16d48370fb8"
+      },
+      "backend.infrastructure.ai.messages": {
+        "relative_path": "backend/infrastructure/ai/messages.py",
+        "sha256": "90db50f2c0ce47b9c823afa56c23fcdc01d1daba1fd039faa2ee1e1bef35f564"
+      },
+      "backend.workflows.research.nodes": {
+        "relative_path": "backend/workflows/research/nodes/__init__.py",
+        "sha256": "501a202d491a132148434174b2a001ff0f32f57d7ef9b59cb1db9f8dfe1d84f1"
+      },
+      "backend.workflows.research.state": {
+        "relative_path": "backend/workflows/research/state.py",
+        "sha256": "aa3f43a8145509fb184467f3c73bc8a3c7c40241fbc287944305e587b8b8df72"
+      },
+      "backend.workflows.research.nodes.answer": {
+        "relative_path": "backend/workflows/research/nodes/answer.py",
+        "sha256": "773ca25e10ac124b1959bdefa38806f933235eb858ba52e279f6d3294dcc1c88"
+      },
+      "backend.workflows.research.nodes.evidence_gate": {
+        "relative_path": "backend/workflows/research/nodes/evidence_gate.py",
+        "sha256": "ccf597099ef46cedeb1224dc5ce098d07e24219c248c4236502e6f602c64fabe"
+      },
+      "backend.workflows.research.nodes.finalize": {
+        "relative_path": "backend/workflows/research/nodes/finalize.py",
+        "sha256": "4ceedb613ffdc4cbd5c67f0c417de8b9921d5f06390b90a79ef09beea9f72d28"
+      },
+      "backend.workflows.research.nodes.mcp": {
+        "relative_path": "backend/workflows/research/nodes/mcp.py",
+        "sha256": "887006543e1a6ba8335ab77efb19e69651584e57a021ffdf0f794ee55190b071"
+      },
+      "backend.workflows.research.nodes.memory": {
+        "relative_path": "backend/workflows/research/nodes/memory.py",
+        "sha256": "aa317300319a6287a350283a446090837f62a40f9eef1d88aa21cd00a668fc5f"
+      },
+      "backend.workflows.research.nodes.planner": {
+        "relative_path": "backend/workflows/research/nodes/planner.py",
+        "sha256": "538b480544a70624de40add65b39d2e36cd5ebcd34b648d08e3928669891a2f9"
+      },
+      "backend.workflows.research.nodes.retrieve": {
+        "relative_path": "backend/workflows/research/nodes/retrieve.py",
+        "sha256": "fc75a426d31e463b898cc6b931b4e3f1608f39fa50bda27973d0e90a59d6f504"
+      },
+      "backend.workflows.research.nodes.verify": {
+        "relative_path": "backend/workflows/research/nodes/verify.py",
+        "sha256": "cad860982bf7f04b03e58a0d433c51515db0e55be861870925aecd1e03fcffd9"
+      },
+      "backend.workflows.research.graph": {
+        "relative_path": "backend/workflows/research/graph.py",
+        "sha256": "168eb9c54b829e510d76f11c5d469c49d04f4a04cf5367c1de0263ba1d6aa02a"
+      }
+    },
+    "retrievals": [
+      {
+        "query_sha256": "d4217b2171157b9e266964318064078a26106d0826e1a36fb192258337c4bb9a",
+        "papers": [
+          "P073",
+          "P1806",
+          "P1546",
+          "P0621",
+          "P1962",
+          "P1903",
+          "P2186"
+        ],
+        "chunks": [
+          "retrieval:cea19d22e472b0fa45713d711f98356fdcf80844e5ebcb45bb2ae912b00f9916",
+          "retrieval:efc7e1ec7659a39bf881ae1bd9f66b359261f076575019294f3893a34072e5a5",
+          "retrieval:d5de662c9d48c4ee039b1aa6661f3c8ae88b5bd36e530e481b799ad992f58cba",
+          "retrieval:50c721d28148134a2271be13a6152e66f8260037ba7f0f4801d8c18eaaa0be65",
+          "retrieval:f2541e750601510ca68b3722ec5ce68e0a10375ef7958a9558bebbff4c9192f7",
+          "retrieval:d8f102794864b2035ce7e330d274a104770959744c410937a6f231766bd2b523",
+          "retrieval:8912ba4eba1a1a0d92c08760855fe9a9a4b1b12fcf2a4a3c496dc8bebb04b546"
+        ],
+        "graph_context_sha256": "74dc822a074dc83764a9543c643d296c2ecf0e73215573658c1fc79aed99af7b"
+      },
+      {
+        "query_sha256": "d4217b2171157b9e266964318064078a26106d0826e1a36fb192258337c4bb9a",
+        "papers": [
+          "P073",
+          "P1806",
+          "P1546",
+          "P0621",
+          "P1962",
+          "P1903",
+          "P2186"
+        ],
+        "chunks": [
+          "retrieval:cea19d22e472b0fa45713d711f98356fdcf80844e5ebcb45bb2ae912b00f9916",
+          "retrieval:efc7e1ec7659a39bf881ae1bd9f66b359261f076575019294f3893a34072e5a5",
+          "retrieval:d5de662c9d48c4ee039b1aa6661f3c8ae88b5bd36e530e481b799ad992f58cba",
+          "retrieval:50c721d28148134a2271be13a6152e66f8260037ba7f0f4801d8c18eaaa0be65",
+          "retrieval:f2541e750601510ca68b3722ec5ce68e0a10375ef7958a9558bebbff4c9192f7",
+          "retrieval:d8f102794864b2035ce7e330d274a104770959744c410937a6f231766bd2b523",
+          "retrieval:8912ba4eba1a1a0d92c08760855fe9a9a4b1b12fcf2a4a3c496dc8bebb04b546"
+        ],
+        "graph_context_sha256": "74dc822a074dc83764a9543c643d296c2ecf0e73215573658c1fc79aed99af7b"
+      }
+    ],
+    "prompts": [
+      {
+        "purpose": "fast",
+        "actual_messages_sha256": "df8c2478b2c13f7b2243609884ec391d25c8b76c5ca2a252e4ac5f2ca23d4ca5",
+        "allowed_papers": []
+      },
+      {
+        "purpose": "primary",
+        "actual_messages_sha256": "cda1f5aeff5920f4bebbe2459ec94839024727ddee2111194a90e9a041a23a54",
+        "allowed_papers": [
+          "P0101",
+          "P0621",
+          "P073",
+          "P1546",
+          "P1806",
+          "P1903",
+          "P1962",
+          "P2186"
+        ]
+      },
+      {
+        "purpose": "judge",
+        "actual_messages_sha256": "3550ae0fb5be88b82e39a08e67860f3102162c4f7f445bc5a6f4760ab202c7ad",
+        "allowed_papers": []
+      },
+      {
+        "purpose": "reflection",
+        "actual_messages_sha256": "ec25f2e1ce20bc7afc965dbe978351a01b12fb76a3816711928662ddb06d579b",
+        "allowed_papers": [
+          "P0101",
+          "P0621",
+          "P073",
+          "P1546",
+          "P1806",
+          "P1903",
+          "P1962",
+          "P2186"
+        ]
+      }
+    ],
+    "native_traces": [
+      {
+        "name": "planner",
+        "detail": "task_type=comparison, focus=Article title: NASICON-type air-stable and all-climate cathode for sodium-ion batteries with low cost and high-power density,Material: NFPP-E,Metric: specific capacity,Measurement condition: 0.05C,Measurement condition: 20C,Voltage window: 1.9–4.1 V,Figures, tables, or supporting information containing rate capacity data,Source page, figure, or table for traceability",
+        "status": "completed"
+      },
+      {
+        "name": "retrieve",
+        "detail": "mode=default, documents=7",
+        "status": "completed"
+      },
+      {
+        "name": "evidence_gate",
+        "detail": "mode=local_grounded, local=sufficient, external=skipped, run_mcp=False",
+        "status": "completed"
+      },
+      {
+        "name": "mcp",
+        "detail": "skipped=policy, focus=Article title: NASICON-type air-stable and all-climate cathode for sodium-ion batteries with low cost and high-power density,Material: NFPP-E,Metric: specific capacity,Measurement condition: 0.05C,Measurement condition: 20C,Voltage window: 1.9–4.1 V,Figures, tables, or supporting information containing rate capacity data,Source page, figure, or table for traceability, evidence_policy_run=False",
+        "status": "completed"
+      },
+      {
+        "name": "answer",
+        "detail": "result_keys=comparison_points,evidence_policy,materials,summary",
+        "status": "completed"
+      },
+      {
+        "name": "verify",
+        "detail": "judge_mode=llm_judge, confidence=0.87",
+        "status": "completed"
+      }
+    ],
+    "native_trust_report": {
+      "answer_supported": true,
+      "evidence_overlap": 0.1733,
+      "unique_sources": 7,
+      "recommendation": "Answer appears grounded in retrieved evidence.",
+      "confidence": 0.87,
+      "judge_mode": "llm_judge",
+      "claim_verdicts": [
+        {
+          "claim": "NFPP-E is a NASICON-type iron-based phosphate/pyrophosphate polyanion cathode in the Na4Fe3(PO4)2P2O7 family reported in the named article.",
+          "verdict": "partially_supported",
+          "evidence_ids": [
+            1,
+            2
+          ],
+          "reasoning": "Evidence [1] is from a NASICON-type article and explicitly mentions NFPP-E; evidence [2] identifies NFPP as Na4Fe3(PO4)2(P2O7). However, the evidence does not directly state that NFPP-E itself has that exact formula in the named article."
+        },
+        {
+          "claim": "The requested comparison is within one material and one voltage window: NFPP-E, 1.9–4.1 V, 0.05 C versus 20 C.",
+          "verdict": "not_supported",
+          "evidence_ids": [],
+          "reasoning": "None of the supplied evidence mentions a 1.9–4.1 V voltage window, a 0.05 C measurement, or a 0.05 C versus 20 C comparison for NFPP-E."
+        },
+        {
+          "claim": "The only retrieved passage from the target paper covers the all-climate test, not the room-temperature rate series in the 1.9–4.1 V window.",
+          "verdict": "partially_supported",
+          "evidence_ids": [
+            1
+          ],
+          "reasoning": "Evidence [1] does cover all-climate testing at -20 °C and 50 °C. The specific page number and the absence of a room-temperature 1.9–4.1 V rate series are not verifiable from the supplied snippet alone."
+        },
+        {
+          "claim": "NFPP-E delivers 95.0 mAh g⁻¹ at -20 °C and 0.1 C.",
+          "verdict": "supported",
+          "evidence_ids": [
+            1
+          ],
+          "reasoning": "Evidence [1] explicitly states that at -20 °C the specific capacity of NFPP-E could reach 95.0 mAh g⁻¹ at 0.1 C."
+        },
+        {
+          "claim": "NFPP-E delivers 84.7 mAh g⁻¹ at -20 °C and 0.2 C.",
+          "verdict": "supported",
+          "evidence_ids": [
+            1
+          ],
+          "reasoning": "Evidence [1] explicitly states 84.7 mAh g⁻¹ at 0.2 C at -20 °C."
+        },
+        {
+          "claim": "At 50 °C versus room temperature there was almost no difference, and no numerical values are given in the supplied passage.",
+          "verdict": "supported",
+          "evidence_ids": [
+            1
+          ],
+          "reasoning": "Evidence [1] says there was almost no difference between room temperature and 50 °C, without providing numerical capacity values for that comparison."
+        },
+        {
+          "claim": "Neither the 0.05 C, 1.9–4.1 V value nor the 20 C, 1.9–4.1 V value appears in the supplied text, so the absolute difference is not determinable from the retrieved evidence.",
+          "verdict": "supported",
+          "evidence_ids": [
+            1,
+            4,
+            5
+          ],
+          "reasoning": "The supplied evidence contains no 0.05 C value and no NFPP-E 20 C value explicitly tied to a 1.9–4.1 V window. Although 20 C values appear for other materials or unspecified conditions, the exact requested two values are absent."
+        },
+        {
+          "claim": "The knowledge-graph community for NFPP-E (#79) lists capacities of 113.0 and 95.0 mAh g⁻¹ and retentions of 85.0% and 69.1%, but these entries carry no C-rate or voltage-window metadata.",
+          "verdict": "not_supported",
+          "evidence_ids": [],
+          "reasoning": "None of the supplied evidence snippets mentions a knowledge-graph community #79, capacities 113.0 or 95.0, or retentions 85.0% or 69.1%."
+        },
+        {
+          "claim": "NP shows 57.9 mAh g⁻¹ at 20 C in a 1.7–4.3 V-type half-cell study.",
+          "verdict": "partially_supported",
+          "evidence_ids": [
+            4,
+            3
+          ],
+          "reasoning": "Evidence [4] supports the 57.9 mAh g⁻¹ value for NP at 20 C. Evidence [3] mentions half-cells in the 1.7–4.3 V range, but that snippet is from a different study and does not explicitly tie the NP 57.9 mAh g⁻¹ value to that voltage window."
+        },
+        {
+          "claim": "Pristine NFPP shows 86.0 mAh g⁻¹ at 20 C.",
+          "verdict": "partially_supported",
+          "evidence_ids": [
+            5
+          ],
+          "reasoning": "Evidence [5] states that NFPP retains 86.0 mAh g⁻¹ at 20 C, but it does not explicitly use the term 'pristine NFPP' in the supplied snippet."
+        },
+        {
+          "claim": "The 20 C figures in the other retrieved sources belong to different materials/electrodes and are not NFPP-E in the 1.9–4.1 V window.",
+          "verdict": "supported",
+          "evidence_ids": [
+            4,
+            5
+          ],
+          "reasoning": "Evidence [4] reports 20 C data for NP, and evidence [5] reports 20 C data for NFPP, not NFPP-E. Neither snippet ties those values to NFPP-E in a 1.9–4.1 V window."
+        }
+      ]
+    },
+    "native_self_rag": [
+      {
+        "claim": "The target passage is from p. 6 of [[paper:P073]].",
+        "is_supported": false,
+        "reasoning": "The supplied evidence identifies the section as root and does not provide a page number.",
+        "action": "revise"
+      },
+      {
+        "claim": "NFPP-E is specifically a Na4Fe3(PO4)2P2O7-family iron-based phosphate/pyrophosphate polyanion cathode.",
+        "is_supported": false,
+        "reasoning": "The target-paper passage supports that the article concerns NFPP-E and is NASICON-type, but it does not state the specific formula or polyanion family; that formula appears only in a different retrieved source.",
+        "action": "revise"
+      }
+    ]
+  },
+  "cited_papers": [
+    "P0621",
+    "P073",
+    "P1962"
+  ],
+  "total_tokens": 22210,
+  "elapsed_seconds": 111.10242204100359,
+  "monetary_cost": null,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "historical_fast",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797420055.688234,
+      "messages_sha256": "1f76fc14b7aaaf4bd51af59fe291f5a9a611824cd5d37a55571cf6efa941fdfb",
+      "input_tokens": 477,
+      "output_tokens": 845,
+      "total_tokens": 1322,
+      "monetary_cost": null,
+      "output_text_chars": 1458,
+      "finish_reason": "stop",
+      "reasoning_tokens": 441,
+      "error_chain_types": [],
+      "finished_unix": 1797420063.186234,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "historical_primary",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797420077.8846169,
+      "messages_sha256": "c61c25eb4ead9141d59c0528c91bd540666f93db36a43a5c5ead12b00ca49036",
+      "input_tokens": 5501,
+      "output_tokens": 1944,
+      "total_tokens": 7445,
+      "monetary_cost": null,
+      "output_text_chars": 2103,
+      "finish_reason": "stop",
+      "reasoning_tokens": 1234,
+      "error_chain_types": [],
+      "finished_unix": 1797420100.63664,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "historical_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797420111.92849,
+      "messages_sha256": "8e95d09221d8a979377c958ed5a200e547021a0512ab41119991e9228ef1a6ef",
+      "input_tokens": 1886,
+      "output_tokens": 3802,
+      "total_tokens": 5688,
+      "monetary_cost": null,
+      "output_text_chars": 4338,
+      "finish_reason": "stop",
+      "reasoning_tokens": 2507,
+      "error_chain_types": [],
+      "finished_unix": 1797420133.8757231,
+      "error_type": null
+    },
+    {
+      "position": 4,
+      "component": "historical_reflection",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797420133.890244,
+      "messages_sha256": "cca5b23b74bb9968a311296f9faf69d430b9adda9fdb0bf59b352b788de52aeb",
+      "input_tokens": 2605,
+      "output_tokens": 5150,
+      "total_tokens": 7755,
+      "monetary_cost": null,
+      "output_text_chars": 1927,
+      "finish_reason": "stop",
+      "reasoning_tokens": 4580,
+      "error_chain_types": [],
+      "finished_unix": 1797420166.738034,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 4,
+    "blocked_before_invoke": 0,
+    "returned": 4,
+    "failed_or_pending": 0,
+    "known_usage_n": 4,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 22210,
+    "total_tokens": 22210,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

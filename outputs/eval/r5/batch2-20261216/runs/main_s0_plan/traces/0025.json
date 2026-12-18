@@ -1,0 +1,53 @@
+{
+  "question_sha256": "5ba41dd022976ee6ca84d15a10c80a19736b54f7e0986015addf16e7596ed687",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "2d845c1f636c4a575b1d4df6a8735952631077854f9852538f5933d6fb6ad775",
+      "total_tokens": 424,
+      "status": "returned",
+      "raw_response_not_yet_scored": "{\"record\": {\"material\": \"Na3.2Ni0.2V1.8(PO4)2F2O||HC\", \"property\": \"specific_capacity\", \"value\": 95.0, \"unit\": \"mAh/g\", \"conditions\": {\"c_rate\": 1.0, \"voltage_low_V\": 2.8, \"voltage_high_V\": 4.2, \"cycle_number\": 500}}}"
+    }
+  ],
+  "retrievals": [],
+  "total_tokens": 424,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "{\"record\": {\"material\": \"Na3.2Ni0.2V1.8(PO4)2F2O||HC\", \"property\": \"specific_capacity\", \"value\": 95.0, \"unit\": \"mAh/g\", \"conditions\": {\"c_rate\": 1.0, \"voltage_low_V\": 2.8, \"voltage_high_V\": 4.2, \"cycle_number\": 500}}}",
+  "cited_papers": [],
+  "elapsed_seconds": 2.395318250055425,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "direct_answer",
+      "model": "qwen-plus",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797413646.323616,
+      "messages_sha256": "4b84d837beb1332b3f8b5350544620f91077caf65000bc02e1845683c955efee",
+      "input_tokens": 328,
+      "output_tokens": 96,
+      "total_tokens": 424,
+      "monetary_cost": null,
+      "output_text_chars": 217,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797413648.708349,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 424,
+    "total_tokens": 424,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

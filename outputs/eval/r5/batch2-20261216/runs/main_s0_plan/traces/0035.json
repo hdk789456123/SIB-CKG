@@ -1,0 +1,53 @@
+{
+  "question_sha256": "b9be3ec6fcc907abc00b9ac1fc0255356951560e27e2dcea271b7a250502f722",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "32bb0fb40a2679e63c0934f4669e59292727b5bbe502e8d0ce794f1782da43c2",
+      "total_tokens": 331,
+      "status": "returned",
+      "raw_response_not_yet_scored": "{\"record\": {\"material\": \"LCT-397\", \"property\": \"initial_coulombic_efficiency\", \"value\": 87.5, \"unit\": \"%\", \"conditions\": {\"cycle_number\": 1}}}"
+    }
+  ],
+  "retrievals": [],
+  "total_tokens": 331,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "{\"record\": {\"material\": \"LCT-397\", \"property\": \"initial_coulombic_efficiency\", \"value\": 87.5, \"unit\": \"%\", \"conditions\": {\"cycle_number\": 1}}}",
+  "cited_papers": [],
+  "elapsed_seconds": 1.6926781249931082,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "direct_answer",
+      "model": "qwen-plus",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797413665.206083,
+      "messages_sha256": "91c7dd45c5b45ffaa80ce6beba8ccc76fee1bfcb7f4896e03eb099db7fc261b4",
+      "input_tokens": 281,
+      "output_tokens": 50,
+      "total_tokens": 331,
+      "monetary_cost": null,
+      "output_text_chars": 142,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797413666.8892741,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 331,
+    "total_tokens": 331,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

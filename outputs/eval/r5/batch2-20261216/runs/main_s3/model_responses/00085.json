@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Locate paper 'Sodium Rich Vanadium Oxy-Fluorophosphate...'\",\n    \"Find Na3.2Ni0.2V1.8(PO4)2F2O||HC full cell data\",\n    \"Extract capacity at 1C, 2.8-4.2V, after 500 cycles\"\n  ],\n  \"retrieval_focus\": [\n    \"full cell electrochemical performance\",\n    \"capacity retention or specific capacity vs cycle number\",\n    \"Figure showing long-term cycling stability\"\n  ],\n  \"expected_output_format\": \"JSON record\",\n  \"entities\": [\n    \"Na3.2Ni0.2V1.8(PO4)2F2O\",\n    \"HC\",\n    \"specific_capacity\",\n    \"1C\",\n    \"500 cycles\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 215,
+      "prompt_tokens": 591,
+      "total_tokens": 806,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 215
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 591
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-e3d6ab53-1e30-97ae-a18b-073201b19f7e"
+  }
+}

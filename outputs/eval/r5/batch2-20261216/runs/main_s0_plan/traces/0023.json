@@ -1,0 +1,53 @@
+{
+  "question_sha256": "2759d34c53711b8ea25620dc78d57fa8e427dbf535b401d5fecdf49998e44aa4",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "3acd70b51f596303b26618454b09018f9ea452de7979b3b590701f2f47b7bb19",
+      "total_tokens": 361,
+      "status": "returned",
+      "raw_response_not_yet_scored": "{\"record\": {\"material\": \"NFMPP\", \"property\": \"specific_capacity\", \"value\": 125.0, \"unit\": \"mAh/g\", \"conditions\": {\"c_rate\": 1, \"voltage_low_V\": 1.7, \"voltage_high_V\": 4.3, \"temperature_C\": 25}}}"
+    }
+  ],
+  "retrievals": [],
+  "total_tokens": 361,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "{\"record\": {\"material\": \"NFMPP\", \"property\": \"specific_capacity\", \"value\": 125.0, \"unit\": \"mAh/g\", \"conditions\": {\"c_rate\": 1, \"voltage_low_V\": 1.7, \"voltage_high_V\": 4.3, \"temperature_C\": 25}}}",
+  "cited_papers": [],
+  "elapsed_seconds": 1.9511180840199813,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "direct_answer",
+      "model": "qwen-plus",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797413643.099892,
+      "messages_sha256": "7e90087df543ed81c3b6858c979be0bc9db3ce3258dded0be98df99af8dc39a5",
+      "input_tokens": 286,
+      "output_tokens": 75,
+      "total_tokens": 361,
+      "monetary_cost": null,
+      "output_text_chars": 194,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797413645.041413,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 361,
+    "total_tokens": 361,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

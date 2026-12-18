@@ -1,0 +1,109 @@
+{
+  "question_sha256": "54b35fb4ce100983c784c591f2a2934626d3a5efe3f63936ce14c3b79c419237",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "a413fbc51cca6324fc3d71730f0bf2061a13af2143d058e91a44d6e791b30262",
+      "total_tokens": 2313,
+      "status": "returned",
+      "raw_response_not_yet_scored": "I cannot answer this question from the provided excerpts. None of the retrieved sources correspond to the paper “Accessing the O Vacancy with Anionic Redox Chemistry Toward Superior Electrochemical Performance in O3 type Na‐Ion Oxide Cathode,” and no excerpt reports data for a sample labeled NLCR-Air||HC. Establishing the requested record would require inventing unsupported values."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "54b35fb4ce100983c784c591f2a2934626d3a5efe3f63936ce14c3b79c419237",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:d9a09635818ac6b8f39ee5fd220f902b2bb0ec57b2e08b4bc191d4e98a5c4e0f",
+          "paper_id": "P0487",
+          "page": 3,
+          "text_sha256": "85f7b7650e1ffe52e8e3a715e752721c65f06270272bc2cc42b809e493bad3c3",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:8ae7f88edf1f2266598f37c9322cd946deb738b4044cb2e8a78deca13fd1d61e",
+          "paper_id": "P1982",
+          "page": 8,
+          "text_sha256": "ee6df927452dc5946350a0f11ed0c61602ba1f7d1a9633a4be6880fc1995dc05",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:1894f770e635c9540edf7ce2fa4544985e5e0479b301a48c14f58a7512a43e28",
+          "paper_id": "P0593",
+          "page": 6,
+          "text_sha256": "2ec450d322e1e00b0ad55b7454523c8fbe0d5002e8b8ccbefbcfe725ab4d06d4",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:2b3de0cf2a7217d90f618fa6776be4577dd52529ffc2cfeb6486ba36e1334df8",
+          "paper_id": "P1735",
+          "page": 8,
+          "text_sha256": "f01a293d458681f306a94665a6e9526c5569e9120d02225648fba897c6523990",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:b5677e559c264939a775c4a32ca6897bbf57773d6cbc98037665ae0677d2e4cd",
+          "paper_id": "P0381",
+          "page": 7,
+          "text_sha256": "44e9c12349d98f3e6b9b7c691267f1b3c4b7aa6ebe9f2f2892641be36939782a",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:ae7e916f54847f0fb9d9f422c7ff70c537b4477ba02674877e4322758d46294c",
+          "paper_id": "P0162",
+          "page": 4,
+          "text_sha256": "1b87bb9fbab73e8b3fb75e2686a168aff0dba3df6de9a4d016fa8f3a5777e40b",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "3435ff9e960253e2505fc1e5f901f4c2fefa8eb8e3c667d4ffe7157096fe96f3",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 2313,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "I cannot answer this question from the provided excerpts. None of the retrieved sources correspond to the paper “Accessing the O Vacancy with Anionic Redox Chemistry Toward Superior Electrochemical Performance in O3 type Na‐Ion Oxide Cathode,” and no excerpt reports data for a sample labeled NLCR-Air||HC. Establishing the requested record would require inventing unsupported values.",
+  "cited_papers": [],
+  "elapsed_seconds": 4.894340584054589,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414412.360157,
+      "messages_sha256": "e825b31739402acb7e08fd4f295c47ac76cb101b6439b6d8f8ee883ce5faaa04",
+      "input_tokens": 2211,
+      "output_tokens": 102,
+      "total_tokens": 2313,
+      "monetary_cost": null,
+      "output_text_chars": 384,
+      "finish_reason": "stop",
+      "reasoning_tokens": 21,
+      "error_chain_types": [],
+      "finished_unix": 1797414414.444324,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 2313,
+    "total_tokens": 2313,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

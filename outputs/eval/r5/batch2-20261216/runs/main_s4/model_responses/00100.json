@@ -1,0 +1,37 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\"score\":0,\"reason\":\"回答拒绝作答，但证据1已给出该样品在指定条件下的比容量\",\"evidence_ids\":[1],\"failure_type\":\"answer_correctable\"}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 38,
+      "prompt_tokens": 3362,
+      "total_tokens": 3400,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 38
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 640,
+        "image_tokens": 0,
+        "text_tokens": 3362
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "deepseek-v4.1-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-e31770a9-5423-9f2e-a4ce-dce2ffa45879"
+  }
+}

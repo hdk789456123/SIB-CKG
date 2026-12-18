@@ -1,0 +1,280 @@
+{
+  "question_sha256": "9fc2cf96829b5478ae3a72af1302838fb245b41291181671122de02a8c5a49c7",
+  "status": "completed",
+  "raw_answer_not_yet_scored": "## Answer\n\n**Publication:** *Multivalent Cation Incorporated into Manganese–Iron Based NASICON Cathodes for High Voltage Sodium‑Ion Batteries* — paper_id **P054**, DOI **10.1002/adfm.202410992** [[paper:P054]].\n\n## Material and cathode family\n- **Family:** Mn–Fe‑based NASICON‑type polyanionic (phosphate/pyrophosphate) cathode for high‑voltage sodium‑ion batteries.\n- **Sample:** **NMFPPNb‑3**, an Nb‑doped variant of the pristine **NMFPP** baseline (series NMFPPNb‑1 / ‑2 / ‑3).\n\n## Key electrochemical data (long‑term cycling, 5 C, 1000 cycles)\n\n| Sample | Capacity retention after 1000 cycles at 5 C |\n|---|---|\n| NMFPP (pristine) | 57.5 % (with visible capacity **and voltage** decay) |\n| NMFPPNb‑1 | 75.9 % |\n| NMFPPNb‑2 | 82.3 % |\n| **NMFPPNb‑3** | **77.1 %** |\n\nRelated lower‑rate datum from the same paper: NMFPPNb‑2 retains 81.7 mA h g⁻¹ with 90.3 % retention after 300 cycles at 1 C [[paper:P054]].\n\n## Supporting evidence\n- **Text, p. 7 (Figure 4f discussion):** \"all the samples were further investigated for long-term cyclability at a higher rate of 5 C. As illustrated in **Figure 4f** … merely 57.5% of the initial capacity was retained … up to 1000 cycles … the capacity retention of Nb-doped cathodes has been effectively improved, which of NMFPPNb‑1, NMFPPNb‑2, and NMFPPNb‑3 are **75.9%, 82.3%, and 77.1% after 1000 cycles**, respectively.\" [[paper:P054]]\n- **Graph evidence trace:** material `NMFPPNb-3`; measurement `capacity_retention = 77.1 %`; conditions `c_rate = 5.0`, `cycle_number = 1000`; source_line 4949; chunk `f2698bfbf0dfb76a`; evidence_id `Evidence:P054:f2698bfbf0dfb76a`; measurement_id `Measurement:source:333e7932…53f`; grounding_status = pass [[paper:P054]].\n\n## Caveats on the stated test conditions\n- The **5 C rate and 1000‑cycle count are explicitly confirmed** in the retrieved text; the supporting panel is **Figure 4f**.\n- The **1.7–4.3 V window and 25 °C** are part of the query's condition set but are **not verbatim in the retrieved excerpt**; they would need confirmation from the paper's experimental section / Figure 4 caption. No other retrieved source reports 77.1 % for NMFPPNb‑3 (the other hits concern NVPF@C@CNTs, Ni/Mn layered oxides, and Mg‑doped P2 phases) [[paper:P2170]] [[paper:P1221]] [[paper:P1157]].",
+  "answer_sha256": "837ba0af61abd82adabaaf58b06be84cdaa51be17b676cc2df932bfa3b0eb9af",
+  "cited_papers": [
+    "P054",
+    "P1157",
+    "P1221",
+    "P2170"
+  ],
+  "available_papers": [
+    "P054",
+    "P1157",
+    "P1164",
+    "P1221",
+    "P1278",
+    "P2074",
+    "P2170"
+  ],
+  "cited_graph_aggregates": [],
+  "available_graph_aggregates": [],
+  "workflow_traces": [
+    {
+      "name": "planner",
+      "detail": "task_type=fact_qa, focus=NMFPPNb-3 capacity retention,5C rate performance 1000 cycles,source traceability figures tables",
+      "status": "completed"
+    },
+    {
+      "name": "retrieve",
+      "detail": "mode=default, documents=8",
+      "status": "completed"
+    },
+    {
+      "name": "evidence_gate",
+      "detail": "mode=local_grounded, local=sufficient, external=skipped, run_mcp=False",
+      "status": "completed"
+    },
+    {
+      "name": "mcp",
+      "detail": "skipped=policy, focus=NMFPPNb-3 capacity retention,5C rate performance 1000 cycles,source traceability figures tables, evidence_policy_run=False",
+      "status": "completed"
+    },
+    {
+      "name": "answer",
+      "detail": "result_keys=answer,evidence_policy",
+      "status": "completed"
+    },
+    {
+      "name": "verify",
+      "detail": "phase=initial, judge_mode=llm_judge, confidence=0.5",
+      "status": "completed"
+    }
+  ],
+  "elapsed_seconds": 28.14500629203394,
+  "degradations": [],
+  "retrievals": [
+    {
+      "query_sha256": "9fc2cf96829b5478ae3a72af1302838fb245b41291181671122de02a8c5a49c7",
+      "documents": [
+        {
+          "chunk_id": "retrieval:d09943b7f66cac8b733620870c85effa9330d139c28fcb322db2a68e1ced5eb5",
+          "paper_id": "P2170",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.5122
+        },
+        {
+          "chunk_id": "retrieval:1e79c928faaa69939aaf827480b0513fbff61f84feaac9eeef59b78be95b5da9",
+          "paper_id": "P054",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.5063
+        },
+        {
+          "chunk_id": "retrieval:92a7aa5322b2709faeca72d123567623c565f2f809357874cb2cdf7f7ca892d5",
+          "paper_id": "P1278",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.3142
+        },
+        {
+          "chunk_id": "retrieval:6d5561a04a005616b64457de713146ace70f89b492b97454036c8da45bfde405",
+          "paper_id": "P1221",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.2132
+        },
+        {
+          "chunk_id": "retrieval:f0d568b8f66b4764550662127238c01f67480b68aca935e36ecf334ab6284cbf",
+          "paper_id": "P1164",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.0649
+        },
+        {
+          "chunk_id": "figure-description-37d6f5a986d4c486dd44a245",
+          "paper_id": "P1157",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0595
+        },
+        {
+          "chunk_id": "figure-description-c8e684c5506ea1b970b69d99",
+          "paper_id": "P1157",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0581
+        },
+        {
+          "chunk_id": "figure-description-3fc543377634e302c88ac512",
+          "paper_id": "P2074",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0197
+        }
+      ],
+      "graph_evidence": [
+        "Evidence:P054:f2698bfbf0dfb76a"
+      ]
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "35b65dedcbaca24a7345411c5283eebb19db0b8f2b30ec4badd98258916b2d08",
+      "allowed_papers": [
+        "P054",
+        "P1157",
+        "P1164",
+        "P1221",
+        "P1278",
+        "P2074",
+        "P2170"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P2170]]",
+          "source_name": "Robust Cross‐Linked Na3V2(PO4)2F3 Full Sodium‐Ion Batteries",
+          "content_sha256": "24a07f1b6756f0b76f3358c000cda7ed4ba75c9155e04fd68c86d2ffd03d9db2"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P054]]",
+          "source_name": "Multivalent Cation Incorporated into Manganese‐Iron Based NASICON Cathodes for High Voltage Sodium‐Ion Batteries",
+          "content_sha256": "cea6f5d9ee779a70a3be20b1f47da01683133e1a355552dbc912324c80078096"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P1278]]",
+          "source_name": "Nanostructured coating strategies of cathode for improved sodium ion battery performance",
+          "content_sha256": "2787643fc03ff8b21c87ed671d728b25521575ee3b76840a05782675052ac80e"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P1221]]",
+          "source_name": "Moisture stable and ultrahigh-rate Ni/Mn-based sodium-ion",
+          "content_sha256": "678316cf77dffc1e9ee885dea13ced9f76f26d0dc2e5e169cf4d3d2a824953b4"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P1164]]",
+          "source_name": "Melting plus reactive wetting of solid acid enabling stable high-voltage cycling of layered oxide cathodes for sodium-ion batteries",
+          "content_sha256": "8f2312caf3393a21ee915170d81e2abe9d789df10165b986f8a452f100336e2d"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P1157]]",
+          "source_name": "Mg doping enhances the structural stability and Na⁺ transport kinetics of P2-type transition-metal oxide cathode materials",
+          "content_sha256": "90eeecee79b6d0b841cf861a11b5bd4870a1a9e6d8c4fdc289ac577a7468024c"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P1157]]",
+          "source_name": "Mg doping enhances the structural stability and Na⁺ transport kinetics of P2-type transition-metal oxide cathode materials",
+          "content_sha256": "f02e4cc34ead09f9d3d40c62864ee8eb3850c3988a04bea2a291196170d3fd0c"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 8,
+          "publication_marker": "[[paper:P2074]]",
+          "source_name": "Enhanced cycling stability and rate capability of Na0.75Ni0.33Mn0.67O2 cathode material by Zn/F co-doping for sodium-ion batteries",
+          "content_sha256": "7f68afad1aa4bac5903c7a6b9286608637f29eee3d62eeab73bc6bef9633d9b6"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P054]]",
+          "source_name": "Multivalent Cation Incorporated into Manganese‐Iron Based NASICON Cathodes for High Voltage Sodium‐Ion Batteries",
+          "content_sha256": "167fdae61d8fb41d7f8d1b80ee99630aac0f59e4d9a58fce283684c8e7bbef9a"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797429918.420186,
+      "messages_sha256": "64a3d553f4c02f2d79718273a23df039e894e20d1afbb558263f09d4ac69e046",
+      "input_tokens": 333,
+      "output_tokens": 169,
+      "total_tokens": 502,
+      "monetary_cost": null,
+      "output_text_chars": 479,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797429920.636731,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797429932.831284,
+      "messages_sha256": "cbe497bce818823869bd5dea610964a86595ee983ec15fbf713aa5692858c5a7",
+      "input_tokens": 8466,
+      "output_tokens": 1084,
+      "total_tokens": 9550,
+      "monetary_cost": null,
+      "output_text_chars": 2267,
+      "finish_reason": "stop",
+      "reasoning_tokens": 299,
+      "error_chain_types": [],
+      "finished_unix": 1797429945.779627,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797429945.7928698,
+      "messages_sha256": "a64fa3c14523ed3d52e6593d3396bd8b000e373251f470c3b9f6ff90bdb95c50",
+      "input_tokens": 3300,
+      "output_tokens": 44,
+      "total_tokens": 3344,
+      "monetary_cost": null,
+      "output_text_chars": 110,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797429946.912045,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 3,
+    "blocked_before_invoke": 0,
+    "returned": 3,
+    "failed_or_pending": 0,
+    "known_usage_n": 3,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 13396,
+    "total_tokens": 13396,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": 13396,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

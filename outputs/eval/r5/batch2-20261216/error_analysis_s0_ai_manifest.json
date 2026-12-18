@@ -1,0 +1,21 @@
+{
+  "review_method": "AI辅助审核",
+  "review_entry": "AI-R5-008",
+  "cases": 30,
+  "sample_method": "first completed group, stratified numeric12/aggregate6/unanswerable6/multihop6; Random(42)",
+  "group_scope": "S0 only; does not represent S4 or the full experiment",
+  "failure_class_counts": {
+    "numeric_value": 10,
+    "numeric_value_and_sample_label": 2,
+    "aggregate_source_values": 2,
+    "closed_book_evidence_absence": 1,
+    "unsupported_global_negation": 5,
+    "ranking_empty": 1,
+    "refusal_detector_and_scope": 1,
+    "unsupported_answer_and_citation": 5,
+    "publication_binding": 3
+  },
+  "frozen_scores_changed": 0,
+  "model_calls": 0,
+  "human_review_completed": false
+}

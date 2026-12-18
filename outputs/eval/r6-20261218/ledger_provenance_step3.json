@@ -1,0 +1,59 @@
+{
+  "review_entry": "AI-R6-003",
+  "before_sha256": "112094b0721e1cd15cbed67f04f82339962786577c04aec437d4cf128d34a688",
+  "before_bytes": 1806284,
+  "before_rows": 4888,
+  "added_rows": 7,
+  "after_sha256": "574ef641c4acd6e0818f6ac2a314a78a0c6321136dc5251bd661b39c83227fc1",
+  "rows": [
+    {
+      "metric": "r6_step3_install_rc",
+      "value": 0,
+      "source_file": "outputs/eval/r6-20261218/clean_env_status_step3.json",
+      "source_sha256": "8a489a0816e954fe5ab51e7e0258d468e0978a5088e5d0e08bb10cf3b742aa13",
+      "source_pointer": "/checks/install/returncode"
+    },
+    {
+      "metric": "r6_step3_lint_rc",
+      "value": 0,
+      "source_file": "outputs/eval/r6-20261218/clean_env_status_step3.json",
+      "source_sha256": "8a489a0816e954fe5ab51e7e0258d468e0978a5088e5d0e08bb10cf3b742aa13",
+      "source_pointer": "/checks/lint/returncode"
+    },
+    {
+      "metric": "r6_step3_pytest_rc",
+      "value": 0,
+      "source_file": "outputs/eval/r6-20261218/clean_env_status_step3.json",
+      "source_sha256": "8a489a0816e954fe5ab51e7e0258d468e0978a5088e5d0e08bb10cf3b742aa13",
+      "source_pointer": "/checks/test/returncode"
+    },
+    {
+      "metric": "r6_step3_install_seconds",
+      "value": 12.121,
+      "source_file": "outputs/eval/r6-20261218/clean_env_status_step3.json",
+      "source_sha256": "8a489a0816e954fe5ab51e7e0258d468e0978a5088e5d0e08bb10cf3b742aa13",
+      "source_pointer": "/checks/install/elapsed_seconds"
+    },
+    {
+      "metric": "r6_step3_model_api_calls",
+      "value": 0,
+      "source_file": "outputs/eval/r6-20261218/clean_env_status_step3.json",
+      "source_sha256": "8a489a0816e954fe5ab51e7e0258d468e0978a5088e5d0e08bb10cf3b742aa13",
+      "source_pointer": "/API_calls"
+    },
+    {
+      "metric": "r6_step3_GPU",
+      "value": 0,
+      "source_file": "outputs/eval/r6-20261218/clean_env_status_step3.json",
+      "source_sha256": "8a489a0816e954fe5ab51e7e0258d468e0978a5088e5d0e08bb10cf3b742aa13",
+      "source_pointer": "/GPU"
+    },
+    {
+      "metric": "r6_step3_model_cost_CNY",
+      "value": 0,
+      "source_file": "outputs/eval/r6-20261218/clean_env_status_step3.json",
+      "source_sha256": "8a489a0816e954fe5ab51e7e0258d468e0978a5088e5d0e08bb10cf3b742aa13",
+      "source_pointer": "/cost_CNY"
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "schema": "controlled_qa_run_v1",
+  "status": "resources_verified_generation_not_started",
+  "recipe": {
+    "recipe": "no_entity_linking",
+    "stage": "controlled_configuration_not_ready",
+    "protocol_sha256": "b32fa472d9a08039ddb584747bef36c39b73cec3a66c5292dfd76b1ab1c120a9",
+    "settings": {
+      "app_name": "SIB-CKG Backend",
+      "app_version": "0.5.0",
+      "cors_origins": [
+        "http://localhost:3000",
+        "http://127.0.0.1:3000"
+      ],
+      "deployment_environment": "development",
+      "api_auth_enabled": false,
+      "api_auth_token": {
+        "configured": false
+      },
+      "expose_error_details": false,
+      "project_root": "/Users/houdengke/Downloads/develop/sib_ckg",
+      "default_chat_profile": "balanced",
+      "temperature": 0.1,
+      "chat_sdk_max_retries": 0,
+      "chat_primary_provider": "openai",
+      "chat_primary_model": "qwen4-max",
+      "chat_fast_provider": "openai",
+      "chat_fast_model": "qwen3.8-flash",
+      "chat_judge_provider": "openai",
+      "chat_judge_model": "deepseek-v4.1-flash",
+      "chat_judge_base_url": {
+        "sha256": "78a25cdb774d9b07d1fa4598272362a42a6399cc075e9c9159e9b5bda51b777c"
+      },
+      "chat_judge_api_key": {
+        "configured": true
+      },
+      "openai_api_key": {
+        "configured": true
+      },
+      "openai_base_url": {
+        "sha256": "78a25cdb774d9b07d1fa4598272362a42a6399cc075e9c9159e9b5bda51b777c"
+      },
+      "data_dir": "data/raw",
+      "processed_dir": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/audit/20261214-retrieval-corpus/snapshot_v1",
+      "mineru_enabled": false,
+      "mineru_api_base_url": {
+        "sha256": "c4e8e497276f8008fe045309b9aa4422290686c5d97410cb20e9f91e3f9f829d"
+      },
+      "mineru_api_token": {
+        "configured": false
+      },
+      "mineru_model_version": "vlm",
+      "mineru_output_dir": "data/processed/mineru",
+      "mineru_batch_size": 100,
+      "mineru_poll_interval_seconds": 10,
+      "mineru_concurrency": 4,
+      "mineru_timeout_seconds": 1800,
+      "mineru_max_zip_download_bytes": 2147483648,
+      "mineru_force_reconvert": false,
+      "mineru_strict": false,
+      "mineru_enable_formula": true,
+      "mineru_enable_table": true,
+      "mineru_language": "ch",
+      "mineru_is_ocr": false,
+      "vector_backend": "chroma",
+      "collection_name": "registry_bge_m3",
+      "chroma_dir": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/indices/20261214-registry-bge-m3-v1/index/chroma",
+      "milvus_uri": {
+        "sha256": "1966a52dd91f0c876715079d34cb65eccc379de315351b0226776e070f23072c"
+      },
+      "embedding_text_provider": "huggingface",
+      "embedding_text_model": "/Users/houdengke/.cache/huggingface/hub/models--BAAI--bge-m3/snapshots/5617a9f61b028005a4858fdac845db406aefb181",
+      "embedding_image_provider": "huggingface",
+      "embedding_image_model": "",
+      "embedding_model": "BAAI/bge-m3",
+      "embedding_device": "cpu",
+      "embedding_max_seq_length": 1024,
+      "chunk_size": 900,
+      "chunk_overlap": 150,
+      "top_k": 8,
+      "retrieval_mode": "hybrid",
+      "hybrid_alpha": 0.7,
+      "bm25_k1": 1.5,
+      "bm25_b": 0.75,
+      "multimodal_enabled": false,
+      "image_index_path": "data/processed/image_index.jsonl",
+      "image_embedding_model": "OFA-Sys/chinese-clip-vit-base-patch16",
+      "image_top_k": 0,
+      "image_score_weight": 0.35,
+      "image_upload_max_bytes": 10485760,
+      "image_upload_allowed_types": "image/png,image/jpeg,image/webp,image/gif",
+      "reranker_enabled": true,
+      "bge_sparse_enabled": true,
+      "bge_sparse_model": "/Users/houdengke/.cache/huggingface/hub/models--BAAI--bge-m3/snapshots/5617a9f61b028005a4858fdac845db406aefb181",
+      "bound_hybrid_index_dir": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/indices/20261214-registry-bge-m3-v1/index",
+      "reranker_provider": "huggingface",
+      "reranker_model": "/Users/houdengke/.cache/huggingface/hub/models--BAAI--bge-reranker-v2-m3/snapshots/953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+      "reranker_device": "cpu",
+      "vision_primary_provider": "",
+      "vision_primary_model": "",
+      "vlm_enabled": false,
+      "vlm_base_url": {
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "vlm_max_tokens": 400,
+      "hyde_enabled": false,
+      "hyde_provider": "openai",
+      "hyde_model": "qwen3.8-flash",
+      "graph_retrieval_enabled": true,
+      "graph_community_algorithm": "louvain",
+      "graph_retrieval_top_k": 5,
+      "graph_v2_dir": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/audit/20261214-r5-entity-ablation/graph_unlinked_final",
+      "graph_entity_linking_enabled": false,
+      "graph_entity_resolution_enabled": false,
+      "graph_entity_model_path": "/Users/houdengke/.cache/huggingface/hub/models--BAAI--bge-m3/snapshots/5617a9f61b028005a4858fdac845db406aefb181",
+      "figure_evidence_path": null,
+      "figure_index_dir": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/audit/20261214-r2b-figure-index/index_dense_v6_final",
+      "contextual_chunking_enabled": true,
+      "self_rag_enabled": true,
+      "self_rag_max_reflections": 2,
+      "crag_enabled": true,
+      "crag_confidence_high": 0.7,
+      "crag_confidence_low": 0.3,
+      "llm_judge_enabled": true,
+      "langsmith_tracing": false,
+      "langsmith_api_key": {
+        "configured": false
+      },
+      "langsmith_project": "sib-ckg",
+      "langsmith_endpoint": "https://api.smith.langchain.com",
+      "mcp_enabled": false,
+      "mcp_config_path": "mcp_servers.json",
+      "mcp_fs_root": "data",
+      "zhipu_api_key": {
+        "configured": false
+      },
+      "brave_api_key": {
+        "configured": false
+      },
+      "no_evidence_policy": "refuse",
+      "allow_ungrounded_answer": false,
+      "mcp_pre_answer_enabled": false,
+      "min_local_evidence_docs": 1,
+      "min_external_evidence_items": 1,
+      "mysql_host": "127.0.0.1",
+      "mysql_port": 3306,
+      "mysql_user": "root",
+      "mysql_pass": {
+        "configured": false
+      },
+      "mysql_db": "sib_ckg_experiments",
+      "memory_enabled": false,
+      "memory_max_long_term": 50
+    },
+    "v2_features": {
+      "corrective_retrieval_enabled": true,
+      "answer_retry_enabled": true,
+      "max_rewrites": 2,
+      "graph_query_enabled": true,
+      "graph_query_text2cypher": true,
+      "neo4j_uri": {
+        "sha256": "943f22e36c6db290f495f8ce4639b610b3c30f2387339273807a88f5ba56ea47"
+      },
+      "neo4j_user": "neo4j",
+      "neo4j_password": {
+        "configured": true
+      }
+    },
+    "model_families_declared": {
+      "primary": "qwen",
+      "fast": "qwen",
+      "judge": "deepseek"
+    },
+    "quality_certified": false,
+    "runtime_verified": false,
+    "scope": "text_and_graph; optional figure-description subset; no legacy image consumer",
+    "entity_linking_ablation_scope": "source-row material nodes without merges plus literal query matching; requires a separate unlinked graph",
+    "structured_data_ablation_scope": null,
+    "recipe_sha256": "b5d27839bea6468d40330a1561b0825fc68f2f658e4ab3c5875262c78ede1082"
+  },
+  "protocol_file_sha256": "cdec538abce49525c240b95a01f265b45dace124abee211898db6353e09da770",
+  "run_with_model_calls": false,
+  "review": null,
+  "split": "dev",
+  "limit": 0,
+  "quality_certified": false,
+  "human_judge_calibrated": false,
+  "started_unix": 1797413167.553803,
+  "implementation_sha256": {
+    "scripts/run_controlled_qa.py": "67609c0b846c28da184f6c79f376c54e62733c935a017810d997b8424ec4664b",
+    "backend/infrastructure/eval/controlled_resources.py": "41a8c14fd101ea8b288b4fcc64896ef587635ec747e62a1b1d6ad4f9f33808ce",
+    "backend/infrastructure/eval/ai_review.py": "dbc31e691f11a0e02bb4b169bd0046aadd9ea6076da20f60b7ebd9e0388eea25",
+    "backend/infrastructure/eval/controlled_workflow.py": "26aa8c22758d3bbf6e1f7990402b4d39adc1999a7b330c1538f7cc0a21cd1c48",
+    "backend/infrastructure/diagnostics.py": "f966f42ec95d0be72fefe79ff7e5b1272844afb8b5be464f3a66801992814c57",
+    "backend/infrastructure/eval/workflow_protocol.py": "03f3577551e88529c5e2b193375f2303c5d84ad1f0ea43e4064937068cde58e8",
+    "backend/infrastructure/eval/qa_runner.py": "7a65167b90bf4b59e153eaf74fed43d8a2bf0f5468069f4fd46a1ce767f6a42e",
+    "backend/infrastructure/research/answering.py": "d3c862684f31874865507eb254ffb5e44bb49bfd621d2ac93114c2bf9e7ba226",
+    "backend/infrastructure/research/retrieval.py": "ee55798404159fc3ced8033095a868ed036d533c961a00c66e48da2139371bde",
+    "backend/infrastructure/research/planning.py": "bd16cf88f3a065f88354d3fd4e90fee5f983832aed110ac6b5114617ca47be0b",
+    "backend/infrastructure/research/verification.py": "15072ea24b6db58695d8d4955687cf170414ec2f5c8dae7601092c7d7191368c",
+    "backend/workflows/research/graph.py": "e72c4aacc13d681c43aa439465d35653120e6207a210196957149e8c5abf3b60",
+    "backend/infrastructure/tools/graph_tool.py": "d59363e0145cac91f86f74b0824f719dda4f3e60cbe82ca42098dac171b3238f"
+  },
+  "resource_checks": {
+    "operational_resources_verified": true,
+    "index_manifest_sha256": "a75cbeeff354842b81bef38e2f012621ed94b328d4f29ed850a1c397c66be4db",
+    "index_chunks": 256944,
+    "model_checks": {
+      "reranker": {
+        "path": "/Users/houdengke/.cache/huggingface/hub/models--BAAI--bge-reranker-v2-m3/snapshots/953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+        "files_sha256": {
+          ".gitattributes": "34448b82c17d60fec9b65b1f093c115ddbaadc04beb1b0140b6bfed2e012a930",
+          "README.md": "c887aa6dd2598f908bf0582ca7068cc816585c7a1b6a07df305b631ede0cb174",
+          "assets/BEIR-bge-en-v1.5.png": "c1e57bfc0bb87408ac0d5084acce36a26914a2ea19f2f9f3560e71be9d4daef6",
+          "assets/BEIR-e5-mistral.png": "5119f2d1b364f79eaa2954bd5efb4a7e56364ee8748571964d800f85683280c4",
+          "assets/CMTEB-retrieval-bge-zh-v1.5.png": "ce02a58c566da5f733b6928cc968865e4d472c8a276546bfce5d0f4452050ed4",
+          "assets/llama-index.png": "62c4fbdeeb44296da80bdd2f0a7a6b5e44f3492072af84fdf3ed99d01a53e596",
+          "assets/miracl-bge-m3.png": "98f40bf0ba104f3efa52ef76da1434fb776834cdc732e6b29d2550672ea2df1b",
+          "config.json": "13dcd6c31d9fec9d1d8e158702072f62d7fa7d312a64b9fe057bec9a08cfe41a",
+          "model.safetensors": "d9e3e081faff1eefb84019509b2f5558fd74c1a05a2c7db22f74174fcedb5286",
+          "sentencepiece.bpe.model": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+          "special_tokens_map.json": "8c785abebea9ae3257b61681b4e6fd8365ceafde980c21970d001e834cf10835",
+          "tokenizer.json": "69564b696052886ed0ac63fa393e928384e0f8caada38c1f4864a9bfbf379c15",
+          "tokenizer_config.json": "7e4c1cc848840aeccdd763458c18dd525eb0f795c992e00ebe9c28554e7db2d4"
+        },
+        "content_sha256": "f849ff6a6ef7134062300d50068129945ad9c49750122e3d0a20ff6034454761"
+      }
+    },
+    "database": {
+      "nodes": 79737,
+      "edges": 112745,
+      "content_sha256": "1dda06082b8696bb8f0a9e74346ed2939d2759962b30b39f759754ee23277dd5",
+      "dedicated_database_matches_bound_graph": true,
+      "scientific_quality_certified": false
+    },
+    "model_api_calls": 0,
+    "local_cpu_inference_performed": true,
+    "quality_certified": false,
+    "entity_ablation_graph": {
+      "material_nodes": 34942,
+      "source_measurements": 34942,
+      "no_material_identity_merges": true
+    },
+    "regex_data_ablation": null
+  },
+  "model_api_calls": 0,
+  "finished_unix": 1797413242.078919,
+  "artifacts_sha256": {}
+}

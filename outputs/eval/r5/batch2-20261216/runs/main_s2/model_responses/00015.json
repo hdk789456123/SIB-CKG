@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Identify the paper titled “Low‐Cost Zinc Substitution of Iron‐Based Prussian Blue Analogs as Long Lifespan Cathode Materials for Fast Charging Sodium‐Ion Batteries”\",\n    \"Locate the reported specific capacity for sample ZnFeHCF-2 under the conditions 15 mA/g, 2–4.2 V, after 1 cycle\",\n    \"Extract the exact value, unit, and condition metadata\"\n  ],\n  \"retrieval_focus\": [\n    \"ZnFeHCF-2\",\n    \"specific capacity\",\n    \"15 mA/g\",\n    \"2 to 4.2 V\",\n    \"after 1 cycle\",\n    \"Prussian blue analog cathode\"\n  ],\n  \"expected_output_format\": \"json\",\n  \"entities\": [\n    \"ZnFeHCF-2\",\n    \"Prussian blue analog\",\n    \"sodium-ion battery cathode\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 7977,
+      "prompt_tokens": 669,
+      "total_tokens": 8646,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 7742,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 234
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 669
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-6f99ed7b-7187-9ed4-9fcb-2c1e88ede6fb"
+  }
+}

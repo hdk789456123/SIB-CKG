@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer\n\n**Absolute difference ≈ 31.6 mA h g⁻¹** (94.4 − 62.8), based on cathode mass.\n\n| Reported measurement (NMFPPNb‑2||HC full cell) | Discharge specific capacity |\n|---|---|\n| 0.1 C | 94.4 mA h g⁻¹ |\n| 5 C | 62.8 mA h g⁻¹ |\n| **Absolute difference** | **31.6 mA h g⁻¹** |\n\nThe 5 C value corresponds to ~66.5% of the 0.1 C value (a ~33.5% lower reported capacity). This is a comparison of two reported rate points only; no causal attribution is made.\n\n## Material and context\n\n- **Cathode family:** NASICON‑type mixed phosphate–pyrophosphate (Mn–Fe based, multivalent‑cation incorporated).\n- **Material/formula:** NMFPPNb‑2 = Na₄(Mn₀.₅Fe₀.₅)₂.₉₄Nb₀.₀₆(PO₄)₂P₂O₇ [[paper:P054]].\n- **Full‑cell rate series (as reported):** 94.4, 91.2, 86.5, 81.7, 75.6, 62.8 mA h g⁻¹ at 0.1, 0.2, 0.5, 1, 2, 5 C; capacity normalized to cathode weight [[paper:P054]].\n- **Related half‑cell rate data (different configuration, not used in the calculation):** NMFPPNb‑2 delivers 101.1 mA h g⁻¹ at 0.1 C and 78.8 mA h g⁻¹ at 5 C [[paper:P054]].\n- Hard carbon (HC) anode is background only.\n\n## Evidence trace and caveats\n\n- Source: “Multivalent Cation Incorporated into Manganese‑Iron Based NASICON Cathodes for High Voltage Sodium‑Ion Batteries,” p. 10, discussion of **Figure 7d,e** (rate performance of NMFPPNb‑2//HC); DOI 10.1002/adfm.202410992 [[paper:P054]].\n- Graph trace (half‑cell rows, for cross‑check only): paper_id=P054, chunk_id=e1c5342a7e7ca79a, source lines 4934–4938 [[paper:P054]].\n- **Condition caveat:** the retrieved passage states the C‑rates and capacities but does not restate the 1.7–4.3 V window or 25 °C for these two points; the match to your specified conditions is assumed from the query, not independently verified in the retrieved text.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

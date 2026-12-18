@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: not computable from the current evidence\n\nThe requested paper — **“A water-stable high-voltage P3-type cathode for sodium-ion batteries”** — is **not present in the retrieved evidence set**, and no retrieved passage or figure reports an NCMT//hard-carbon **full-cell rate series** (0.1C → 2C → return to 0.1C) from that work. Therefore neither the 0.1C return-point capacity nor the 2C capacity can be grounded, and the absolute difference cannot be calculated.\n\n### What the retrieved evidence actually contains (different publications — do not substitute)\n\n| Item | Reported value | Source | Why it does not answer the query |\n|---|---|---|---|\n| NCMT//HC full cell, **initial** discharge at 0.1C (1.9–4.4 V, anode:cathode = 1:1.2) | 85.2 mAh g⁻¹ (vs. 152.1 mAh g⁻¹ for P2-NLCMT//HC) | [[paper:P1783]] p.9, Fig. 5c–d | P2-type NLCMT study; value is the *initial* 0.1C point, not the post-rate return point; no 2C value given |\n| NCMT half-cell at 5C; NCMTZSn₀.₀₂ returns to 149.2 mAh g⁻¹ at 0.1C | NCMT < 55 mAh g⁻¹ at 5C | [[paper:P0301]] p.20 | O3-type lattice-modulation study; half-cell, 5C not 2C, and the 149.2 mAh g⁻¹ return value belongs to the Sn-doped sample, not NCMT |\n| NNMC-2%Ti//HC vs NNMC//HC at 0.1C (1.0–4.2 V) | 114.34 vs 93.75 mAh g⁻¹ | [[paper:P0545]] p.4, Fig. S3 | Different cathode composition; no rate series |\n\n### Material context (for orientation only)\n- **Cathode family:** layered NaₓTMO₂; the target work is **P3-type**, whereas the retrieved NCMT full-cell data are from **P2-type** [[paper:P1783]] and **O3-type** [[paper:P0301]] systems — polymorph and voltage-window differences make cross-paper substitution invalid.\n- **Anode (background only):** hard carbon, used to build the full cell; not the subject of the query.\n\n### What is needed to complete the calculation\nRetrieve from the target P3 paper the **full-cell rate-performance panel** (NCMT//hard carbon), specifically:\n1. the discharge specific capacity at the **2C** step, and\n2. the discharge specific capacity at the **0.1C step after the rate sequence** (recovery point),\n\nthen compute |C₀.₁C,return − C₂C| in mAh g⁻¹. Please supply that figure/text (with its figure ID and page) and I will return the difference with a full evidence trace.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

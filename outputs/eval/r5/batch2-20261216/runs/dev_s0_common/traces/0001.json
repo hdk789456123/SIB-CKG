@@ -1,0 +1,53 @@
+{
+  "question_sha256": "114d14aa46e146594dd706ee4f4e7a57fd8ee91ce7dba161c6cd9ae520d6c24e",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "adfcb480bf4397fd663613ca11c178fd4152f5109cde826aa6d47b7cd65c7aa9",
+      "total_tokens": 1245,
+      "status": "returned",
+      "raw_response_not_yet_scored": "I can't establish this record. I don't have reliable access to the specific capacity value reported for the y = 1 sample (1C, 2.75–4.2 V, after 50 cycles) in that paper, and providing a number would mean fabricating data rather than reporting evidence-supported results. If you can share the relevant figure, table, or text from the article, I can extract the record in the requested JSON format."
+    }
+  ],
+  "retrievals": [],
+  "total_tokens": 1245,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "I can't establish this record. I don't have reliable access to the specific capacity value reported for the y = 1 sample (1C, 2.75–4.2 V, after 50 cycles) in that paper, and providing a number would mean fabricating data rather than reporting evidence-supported results. If you can share the relevant figure, table, or text from the article, I can extract the record in the requested JSON format.",
+  "cited_papers": [],
+  "elapsed_seconds": 13.395958625013009,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "direct_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797510706.5141,
+      "messages_sha256": "484a326f6069e5fcd35e88084ee9b085d48d379b6714eddcff57e55c264224ea",
+      "input_tokens": 320,
+      "output_tokens": 925,
+      "total_tokens": 1245,
+      "monetary_cost": null,
+      "output_text_chars": 396,
+      "finish_reason": "stop",
+      "reasoning_tokens": 829,
+      "error_chain_types": [],
+      "finished_unix": 1797510719.5989609,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 1245,
+    "total_tokens": 1245,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

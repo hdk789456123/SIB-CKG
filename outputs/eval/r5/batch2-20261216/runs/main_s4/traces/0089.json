@@ -1,0 +1,252 @@
+{
+  "question_sha256": "65ca1a32145f9a61f1d380db1b4f09d532c0df998f86a940587344f1ff102a7b",
+  "status": "operational_error",
+  "error_type": "APIConnectionError",
+  "failure_code": "uncaught_workflow_error",
+  "elapsed_seconds": 29.37684654199984,
+  "degradations": [
+    {
+      "component": "planner",
+      "code": "structured_planning_failed",
+      "error_type": "ValidationError"
+    },
+    {
+      "component": "answerer",
+      "code": "stream_failed",
+      "error_type": "APIConnectionError"
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "65ca1a32145f9a61f1d380db1b4f09d532c0df998f86a940587344f1ff102a7b",
+      "documents": [
+        {
+          "chunk_id": "retrieval:f9efcac2db6778ff74057ad926a4d1514a4885f446401b46c61f806c9b69cdb5",
+          "paper_id": "P069",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.9566
+        },
+        {
+          "chunk_id": "retrieval:4dfe048c57c6d053cc4d4df0aeab18caa689031079f4fd0b6072d4febdb0de6c",
+          "paper_id": "P1278",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.8102
+        },
+        {
+          "chunk_id": "figure-description-3fc543377634e302c88ac512",
+          "paper_id": "P2074",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.7515
+        },
+        {
+          "chunk_id": "retrieval:0a48281c0128f51defa9c7e52524cf71e57e6a6678ff819f82ca621842fa478a",
+          "paper_id": "P1278",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.7085
+        },
+        {
+          "chunk_id": "retrieval:7252568fb58cc50faf2ea3d5eb9d280a7e4915f3229fa625c39c84d657c847d0",
+          "paper_id": "P069",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.5412
+        },
+        {
+          "chunk_id": "figure-description-8ba914a291d620bc4952de2e",
+          "paper_id": "P097",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.1731
+        },
+        {
+          "chunk_id": "figure-description-37d6f5a986d4c486dd44a245",
+          "paper_id": "P1157",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0459
+        },
+        {
+          "chunk_id": "figure-description-c8e684c5506ea1b970b69d99",
+          "paper_id": "P1157",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0457
+        }
+      ],
+      "graph_evidence": [
+        "Evidence:P069:273a3f48d97d97bd"
+      ]
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "9b59c180124f1fc66249d309b1fae76f6be02e7d16068c9e3e37925218893e76",
+      "allowed_papers": [
+        "P069",
+        "P097",
+        "P1157",
+        "P1278",
+        "P2074"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P069]]",
+          "source_name": "Boosting the interfacial dynamics and thermodynamics in polyanion cathode by carbon dots for ultrafast-charging sodium ion batteries",
+          "content_sha256": "d78ef88c085d7341678af957fcb5c4d4a5ba7ff6e2faac2f8a67cb6e22a6a6a9"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P1278]]",
+          "source_name": "Nanostructured coating strategies of cathode for improved sodium ion battery performance",
+          "content_sha256": "0c57ffb83f60edf52698d69f573afa8844b31abe03aacf15e892cd0e504d1deb"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P2074]]",
+          "source_name": "Enhanced cycling stability and rate capability of Na0.75Ni0.33Mn0.67O2 cathode material by Zn/F co-doping for sodium-ion batteries",
+          "content_sha256": "7f68afad1aa4bac5903c7a6b9286608637f29eee3d62eeab73bc6bef9633d9b6"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P1278]]",
+          "source_name": "Nanostructured coating strategies of cathode for improved sodium ion battery performance",
+          "content_sha256": "37a2cfce242a5a00385bcd98eed73cf1488de30f06f341a5887c6d08a29732e2"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P069]]",
+          "source_name": "Boosting the interfacial dynamics and thermodynamics in polyanion cathode by carbon dots for ultrafast-charging sodium ion batteries",
+          "content_sha256": "6f0f8326a151b933c27aa518a8632cfecc2433b2a4ed19a80b14e287f25ed8e6"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P097]]",
+          "source_name": "In operando Synchrotron XRD/XAS Investigation of Sodium Insertion into the Prussian Blue Analogue Cathode Material Na1.32Mn[Fe(CN)6]0.83Â·z H2O",
+          "content_sha256": "5a34ace553d503f5d31ca36c59863e33c86e6f86e38fece623af5004e82a7958"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P1157]]",
+          "source_name": "Mg doping enhances the structural stability and Na⁺ transport kinetics of P2-type transition-metal oxide cathode materials",
+          "content_sha256": "90eeecee79b6d0b841cf861a11b5bd4870a1a9e6d8c4fdc289ac577a7468024c"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 8,
+          "publication_marker": "[[paper:P1157]]",
+          "source_name": "Mg doping enhances the structural stability and Na⁺ transport kinetics of P2-type transition-metal oxide cathode materials",
+          "content_sha256": "f02e4cc34ead09f9d3d40c62864ee8eb3850c3988a04bea2a291196170d3fd0c"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P069]]",
+          "source_name": "Boosting the interfacial dynamics and thermodynamics in polyanion cathode by carbon dots for ultrafast-charging sodium ion batteries",
+          "content_sha256": "07e7c1f1bbae47a48ccbdf43f14eb65cfe1b51f4db59706c2025798e853b250d"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "failed",
+      "started_unix": 1797486423.3478642,
+      "messages_sha256": "e8dc70d3830d6d40d1f55b318bd251ec93f229259068de25aa8aa4a28388c508",
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "monetary_cost": null,
+      "output_text_chars": null,
+      "finish_reason": null,
+      "reasoning_tokens": null,
+      "error_chain_types": [
+        "ValidationError"
+      ],
+      "finished_unix": 1797486429.1295638,
+      "error_type": "ValidationError"
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "failed",
+      "started_unix": 1797486453.170145,
+      "messages_sha256": "a3b72026110710f412cd79311dd2661dcf069d3acdab45804bd6247ae2d61573",
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "monetary_cost": null,
+      "output_text_chars": null,
+      "finish_reason": null,
+      "reasoning_tokens": null,
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "finished_unix": 1797486453.181667,
+      "error_type": "APIConnectionError"
+    },
+    {
+      "position": 3,
+      "component": "answer_generation",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "failed",
+      "started_unix": 1797486453.18448,
+      "messages_sha256": "a3b72026110710f412cd79311dd2661dcf069d3acdab45804bd6247ae2d61573",
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "monetary_cost": null,
+      "output_text_chars": null,
+      "finish_reason": null,
+      "reasoning_tokens": null,
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "finished_unix": 1797486453.186624,
+      "error_type": "APIConnectionError"
+    }
+  ],
+  "usage_summary": {
+    "invocations": 3,
+    "blocked_before_invoke": 0,
+    "returned": 0,
+    "failed_or_pending": 3,
+    "known_usage_n": 0,
+    "unknown_usage_n": 3,
+    "known_total_tokens": 0,
+    "total_tokens": null,
+    "all_returned_usage_observed": false,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": null,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

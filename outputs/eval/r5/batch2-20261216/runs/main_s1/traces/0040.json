@@ -1,0 +1,111 @@
+{
+  "question_sha256": "5c9a46f04eb78cb7fafd3351da995b6a35a24f7435e1464fe2603664a429a7bc",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "d9ce3047d5f6ecee5cb8307c5f564a4db688e35f0a514c2457d73875ba16d64d",
+      "total_tokens": 2323,
+      "status": "returned",
+      "raw_response_not_yet_scored": "I cannot answer this question from the provided excerpts. The only excerpt from “A High‐Energy NASICON‐Type Cathode Material for Na‐Ion Batteries” [E4] is a figure caption describing rate performance of NMCP between 1.5 and 4.5 V (with 1C = 110 mAh/g), but it does not state any numerical specific capacity value at 2C. No other excerpt reports NMCP data, so the requested record cannot be established."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "5c9a46f04eb78cb7fafd3351da995b6a35a24f7435e1464fe2603664a429a7bc",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:12bddb66f3bebf1f1ac49fd2eeb9eb05b01a539b39e6a63bfa1cecd8e125b02e",
+          "paper_id": "P0918",
+          "page": 6,
+          "text_sha256": "a5ed1d3ecc58d6453f882df2088d97b6f46070bb58ab7327205ecf9711de849d",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:6314f17e45d8f1e89e9e778625ae03da93403bc77cbd19550718e3a81f33ba47",
+          "paper_id": "P2030",
+          "page": 1,
+          "text_sha256": "3794866cf24b5fb03103155fa85171366760485627e23f186cbc464146d859db",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:1894f770e635c9540edf7ce2fa4544985e5e0479b301a48c14f58a7512a43e28",
+          "paper_id": "P0593",
+          "page": 6,
+          "text_sha256": "2ec450d322e1e00b0ad55b7454523c8fbe0d5002e8b8ccbefbcfe725ab4d06d4",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:153154281eff7060a92c8f824c6907e08db235b1c05ef3e850e0787ccda95d84",
+          "paper_id": "P061",
+          "page": 4,
+          "text_sha256": "6ae87249832ee6d3d2aba4707bcd0dddacfd8d6af9c114b8e1de8376afb2eaa9",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:b531503da50cac2759973051214e0351c48ff8a42990ef3342f35c2ddc6a1ed3",
+          "paper_id": "P0940",
+          "page": 6,
+          "text_sha256": "1151a728cf6508c792d9658280172d9b28ab1c675ffcbacfa8fbd512f61b8176",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:9d7d6e7278b59165e4a4952cf9256e40fd8383b6e425028c6402912e56e709ee",
+          "paper_id": "P0297",
+          "page": 5,
+          "text_sha256": "2e89e25c130746e805c4983b04e93bbcdd5bb817718fcff54896866516823f8d",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "480a4fe17cf641b2e063ef435c6fb9a714392ab0da1f39bf68b6eee563c45747",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 2323,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "I cannot answer this question from the provided excerpts. The only excerpt from “A High‐Energy NASICON‐Type Cathode Material for Na‐Ion Batteries” [E4] is a figure caption describing rate performance of NMCP between 1.5 and 4.5 V (with 1C = 110 mAh/g), but it does not state any numerical specific capacity value at 2C. No other excerpt reports NMCP data, so the requested record cannot be established.",
+  "cited_papers": [
+    "P061"
+  ],
+  "elapsed_seconds": 7.028335000039078,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414551.093726,
+      "messages_sha256": "df493cafdeffd006278f0d2fcfa8846ff4219c67a7e8d007b131b80d21e92863",
+      "input_tokens": 2184,
+      "output_tokens": 139,
+      "total_tokens": 2323,
+      "monetary_cost": null,
+      "output_text_chars": 402,
+      "finish_reason": "stop",
+      "reasoning_tokens": 35,
+      "error_chain_types": [],
+      "finished_unix": 1797414553.662024,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 2323,
+    "total_tokens": 2323,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "schema": "r2b-ai-retrieval-v1",
+  "review_method": "AI辅助审核",
+  "review_entry": "AI-R2B-002",
+  "quality_certified": false,
+  "plan_acceptance_claimed": false,
+  "candidate_corpus_sha256": "342a76b9b9c37d6f2695006c5ca48ba0fcc9e1ba9e92174617a4f2977512a8dd",
+  "language": "English; same query text passed to both encoders, no query rewrite",
+  "qrels_policy": "对固定100图按可见原图和既有视觉记录判相关；图注仅提供上下文，不按模型排名补正例。不是人工qrels或独立盲审。",
+  "queries": [
+    {
+      "query_id": "Q001",
+      "query": "Find a Nyquist electrochemical impedance plot showing real and imaginary impedance.",
+      "relevant_ids": [
+        "F037",
+        "F039",
+        "F061",
+        "F077",
+        "F087",
+        "F091"
+      ],
+      "relevance_rule": "可见阻抗实虚部坐标、半圆或斜线；独立等效电路F062不算。",
+      "review_method": "AI辅助审核",
+      "review_entry": "AI-R2B-002"
+    },
+    {
+      "query_id": "Q002",
+      "query": "Find a cyclic voltammogram plotting current against electrode potential or voltage.",
+      "relevant_ids": [
+        "F006",
+        "F009",
+        "F012",
+        "F054",
+        "F055",
+        "F099"
+      ],
+      "relevance_rule": "仅闭合电流-电位伏安曲线；dQ/dV与峰电流拟合不算。",
+      "review_method": "AI辅助审核",
+      "review_entry": "AI-R2B-002"
+    },
+    {
+      "query_id": "Q003",
+      "query": "Find cycling stability data showing capacity or retention versus cycle number, not changing-rate steps.",
+      "relevant_ids": [
+        "F010",
+        "F021",
+        "F036",
+        "F051",
+        "F057",
+        "F063",
+        "F066",
+        "F076",
+        "F098"
+      ],
+      "relevance_rule": "容量/保持率随圈数；倍率阶梯F022/F083/F090不算。",
+      "review_method": "AI辅助审核",
+      "review_entry": "AI-R2B-002"
+    },
+    {
+      "query_id": "Q004",
+      "query": "Find a voltage or potential versus capacity galvanostatic charge discharge profile.",
+      "relevant_ids": [
+        "F002",
+        "F027",
+        "F028",
+        "F032",
+        "F033",
+        "F047",
+        "F049",
+        "F053",
+        "F058",
+        "F064",
+        "F075",
+        "F081",
+        "F085",
+        "F097"
+      ],
+      "relevance_rule": "电压容量曲线含归一化容量/钠含量；仅时间轴的F059不在此题。",
+      "review_method": "AI辅助审核",
+      "review_entry": "AI-R2B-002"
+    },
+    {
+      "query_id": "Q005",
+      "query": "Find a thermogravimetric mass or weight loss curve as temperature increases.",
+      "relevant_ids": [
+        "F046",
+        "F080",
+        "F095",
+        "F100"
+      ],
+      "relevance_rule": "质量或重量随加热温度变化，可含导数曲线。",
+      "review_method": "AI辅助审核",
+      "review_entry": "AI-R2B-002"
+    },
+    {
+      "query_id": "Q006",
+      "query": "Find X-ray photoelectron binding energy spectra with fitted component peaks.",
+      "relevant_ids": [
+        "F008",
+        "F088",
+        "F089"
+      ],
+      "relevance_rule": "横轴结合能并有分峰拟合；吸收边/红外不算。",
+      "review_method": "AI辅助审核",
+      "review_entry": "AI-R2B-002"
+    },
+    {
+      "query_id": "Q007",
+      "query": "Find a rate capability plot with capacity steps at changing C rates over cycles.",
+      "relevant_ids": [
+        "F022",
+        "F083",
+        "F090"
+      ],
+      "relevance_rule": "多段倍率切换阶梯，非电压容量曲线。",
+      "review_method": "AI辅助审核",
+      "review_entry": "AI-R2B-002"
+    },
+    {
+      "query_id": "Q008",
+      "query": "Find a scanning electron micrograph of particles or electrode surface morphology.",
+      "relevant_ids": [
+        "F015",
+        "F017",
+        "F018",
+        "F040",
+        "F045",
+        "F048",
+        "F065",
+        "F072",
+        "F074"
+      ],
+      "relevance_rule": "可见SEM形貌或SEM为主要部分；纯元素图F086与TEM主导F029不算。",
+      "review_method": "AI辅助审核",
+      "review_entry": "AI-R2B-002"
+    },
+    {
+      "query_id": "Q009",
+      "query": "Find a line X-ray diffraction pattern plotting intensity against two theta with diffraction peaks.",
+      "relevant_ids": [
+        "F005",
+        "F020",
+        "F026",
+        "F031",
+        "F038",
+        "F041",
+        "F043",
+        "F060",
+        "F078",
+        "F092"
+      ],
+      "relevance_rule": "明确强度-2theta谱线；纯峰位热图F016/F069不算。",
+      "review_method": "AI辅助审核",
+      "review_entry": "AI-R2B-002"
+    },
+    {
+      "query_id": "Q010",
+      "query": "Find an atomistic crystal structure schematic with coloured atoms or coordination polyhedra.",
+      "relevant_ids": [
+        "F024",
+        "F050",
+        "F052",
+        "F079",
+        "F093"
+      ],
+      "relevance_rule": "原子晶体/配位多面体结构；合成箭头、器件、能带示意不算。",
+      "review_method": "AI辅助审核",
+      "review_entry": "AI-R2B-002"
+    }
+  ]
+}

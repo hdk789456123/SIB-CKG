@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer\n\n**Publication:** *Sodium Rich Vanadium Oxy‑Fluorophosphate – Na₃.₂Ni₀.₂V₁.₈(PO₄)₂F₂O – as Advanced Cathode for Sodium Ion Batteries* (Advanced Science; DOI: 10.1002/advs.202301091) [[paper:P064]].\n\n### Cathode family & material\n- **Family:** Na‑rich vanadium oxy‑fluorophosphate (NASICON‑type / multi‑electron vanadium phosphate cathode), Ni‑ and F‑modified, sol–gel derived.\n- **Formula:** Na₃.₂Ni₀.₂V₁.₈(PO₄)₂F₂O; redox centers V (with PO₄/F/O polyanion framework).\n\n### Key electrochemical properties (matching the query)\n| Property | Value | Conditions |\n|---|---|---|\n| Initial (1st‑cycle) reversible specific capacity | **117 mAh/g** | 1C, 2.5–4.5 V, room temperature (25 °C) |\n| Long‑term capacity | 107 mAh/g after 900 cycles (~85 % retention) | 1C |\n| Rate series (for context) | 117 / 117 / 116 / 113 / 110 / 105 mAh/g | C/10, C/5, C/3, 1C, 2C, 5C; 2.5–4.5 V |\n\nNote the distinction: the queried 117 mAh/g is the **initial 1C capacity**, not the 1C point of the rate‑capability sweep (113 mAh/g).\n\n### Supporting evidence\n1. **Primary source (direct quote):** “Na₃.₂Ni₀.₂V₁.₈(PO₄)₂F₂O delivers an initial reversible capacity of 117 mAh/g between 2.5 and 4.5 V under the 1C rate at room temperature.” — traceable graph evidence [1], `paper_id=P064`, `evidence_id=Evidence:P064:ecd9425200ee97b5`, `chunk_id=ecd9425200ee97b5`, source line 5005; measurement record `c_rate=1.0, voltage 2.5–4.5 V, cycle_number=1, temperature=25 °C` [[paper:P064]].\n2. **Cycling corroboration:** “a stable discharge capacity of 107 mAh/g after 900 cycles” — graph evidence [4], `Evidence:P064:d35d6cd4fef65df1`, source line 5012 [[paper:P064]].\n3. **Independent secondary tabulation:** review table, p. 48, entry for Na₃.₂Ni₀.₂V₁.₈(PO₄)₂F₂O (sol–gel; Ni, F doping; 2.5–4.5 V): “117 mAh/g @ 1C, 107 mAh/g after 900 cycles @ 1C; 85 % after 900 cycles @ 1C,” citing ref. [310] of that review — retrieved evidence [1], *Progress in multi-electron sodium vanadium phosphate cathode for emerging sodium-ion batteries* [[paper:P2308]].\n\n**Conclusion:** the 117 mAh/g (1C, 2.5–4.5 V, cycle 1) value originates from the Na₃.₂Ni₀.₂V₁.₈(PO₄)₂F₂O paper [[paper:P064]] and is reproduced in the multi‑electron vanadium phosphate review table [[paper:P2308]].",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: No supporting value exists in the retrieved corpus\n\n**Cathode family:** NASICON-type polyanionic phosphates, Na₃M₂(PO₄)₃ / Na₃MM′(PO₄)₃.\n\n**Material queried:** Na₃Th₂(PO₄)₃ — **not present in any retrieved evidence.** None of the seven retrieved passages (tables from the Mn-based polyanionic review, the two Na₃V₂(PO₄)₃ reviews, the symmetric-cell review, or the thermal-stability paper) contain a thorium-bearing phosphate, so **no specific capacity at 0.1 C in 1.5–4.5 V can be reported for this formula.**\n\n**Additional flag — stoichiometry:** the formula is not charge-balanced for a NASICON. Na₃M₂(PO₄)₃ requires trivalent M (V³⁺, Fe³⁺, Cr³⁺); Th is tetravalent, giving +11 against −9 from 3 PO₄³⁻. Th⁴⁺ phosphates instead adopt NaTh₂(PO₄)₃-type (cheralite) frameworks. The queried formula is likely a transcription error or a non-existent entry; please confirm the intended composition.\n\n## Closest grounded analogues (for reference, not substitutes)\n\n| Material | Voltage window | Capacity @ rate | Source |\n|---|---|---|---|\n| Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃ (high-entropy) | **1.5–4.5 V** | **178.3 mAh g⁻¹ @ 0.1 C** | [[paper:P2289]] p. 33, table (ref [126]) |\n| Na₃MnTi(PO₄)₃ (Mn⁴⁺/³⁺/²⁺ + Ti⁴⁺/³⁺) | 1.5–4.3 V | 170 mAh g⁻¹ @ 0.1 C | [[paper:P068]] p. 5, table (ref [42]) |\n| Na₃Mn₀.₉₅V₀.₀₅Ti(PO₄)₃ | 1.5–4.3 V | 133.6 mAh g⁻¹ @ 0.1 C | [[paper:P068]] p. 5, table (ref [43]) |\n| Na₃MnZr(PO₄)₃ | 2.5–4.3 V | 105 mAh g⁻¹ @ 0.1 C | [[paper:P068]] p. 5, table (ref [40]) |\n\nThe first row is the only retrieved entry matching **both** the 1.5–4.5 V window and the 0.1 C rate; it is a V/Fe/Cr/Ti high-entropy NASICON, **not** a Th compound.\n\n## Evidence trace\n- Searched corpus passages: [[paper:P068]] p. 5 (Mn-polyanion summary table), [[paper:P2289]] p. 33 (doping/optimization tables), [[paper:P2305]] p. 13 (Na₃V₂(PO₄)₃ doping table), [[paper:P1782]] p. 16 (symmetric-cell table), [[paper:P072]] p. 9 (figure labels Na₄VMn(PO₄)₃-4.5V, Na₃V₂(PO₄)₃-3.8V).\n- Th / thorium: zero hits across all retrieved tables and figure captions.\n\n**Recommendation for SIB-CKG:** do not populate a capacity field for Na₃Th₂(PO₄)₃. Either mark the record \"unverified formula / no electrochemical data in corpus,\" or re-query with the corrected composition (e.g., NaTh₂(PO₄)₃, or the intended Na₃M₂(PO₄)₃ with M = V, Fe, Cr, Mn/Ti).",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

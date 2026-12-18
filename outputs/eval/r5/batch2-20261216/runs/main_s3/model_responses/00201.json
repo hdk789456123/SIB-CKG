@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: the requested value is not present in the retrieved corpus\n\n**Cathode family / formula queried:** Prussian blue analogue (hexacyanometallate), Na₂OsMn(CN)₆.\n\n**Finding:** No retrieved passage or table row reports Na₂OsMn(CN)₆, or any Os‑containing Prussian blue analogue, and none reports a 0.1C capacity for such a composition in a 1.5–4.5 V window. A specific capacity therefore **cannot be grounded** for this material from the available evidence. The formula should be re‑checked (an Os‑based hexacyanometallate is not represented in this corpus; a Mn/Fe‑based Na₂M[M′(CN)₆] analogue may be intended).\n\n### Closest grounded evidence (not a substitute for the queried value)\n\n| Material | Family | Reported conditions | Capacity | Trace |\n|---|---|---|---|---|\n| Na₁.₉₆Mn[Mn(CN)₆]₀.₉₉·2H₂O | PBA (Mn–Mn) | 40 mA g⁻¹; plateaus 2.8/3.6 V | 209 mAh g⁻¹; 156 mAh g⁻¹ at 5C; 75% after 100 cycles at 2C | [[paper:P087]], p. 7 comparison table |\n| R‑Na₁.₈₉Mn[Fe(CN)₆]₀.₉₇ | PBA (Mn–Fe) | 15 mA g⁻¹; 3.5 V | 150 mAh g⁻¹; 121 mAh g⁻¹ at 20C; 75% after 500 cycles at 105 mA g⁻¹ | [[paper:P087]], p. 7 table |\n| Na₁.₇₂Mn[Fe(CN)₆]₀.₉₉·2.0H₂O | PBA (Mn–Fe) | 6 mA g⁻¹; 3.27/3.57 V | 134 mAh g⁻¹; 90% after 30 cycles | [[paper:P087]], p. 7 table |\n\nNote that these PBA entries are indexed by current density (mA g⁻¹) or C‑rate with ~2.8–3.6 V plateaus, **not** by a 0.1C / 1.5–4.5 V protocol.\n\n### Where the queried test protocol does appear (different family)\n- **O3‑NaFe₀.₅Mn₀.₅O₂** (layered oxide): 160.4 mAh g⁻¹ at 0.1C, 1.5–4.5 V; 46.7% retention after 50 cycles at 1C — [[paper:P1014]], p. 27 summary table.\n- **P2‑Na₀.₆₇Ni₀.₁₁Cu₀.₂₂Mn₀.₆₇O₂ (NNCM)**: 157.8 mAh g⁻¹ at 0.1C in 1.5–4.5 V (rate series 0.1→10C) — [[paper:P1064]], p. 3, Fig. 2f / Fig. S8.\n\n**Evidence trace / limitation:** the only PBA-family source retrieved is the Prussian blue review table [[paper:P087]]; the 1.5–4.5 V, 0.1C condition is documented exclusively for layered oxides [[paper:P1014]] [[paper:P1064]]. No figure/panel summary or graph aggregate was supplied to bridge this gap. To answer the original question, a source explicitly reporting an Os‑containing (or corrected‑formula) hexacyanometallate cycled at 0.1C between 1.5 and 4.5 V would need to be retrieved.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

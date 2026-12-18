@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Identify publication with 114.2 mAh/g at 0.1C for freestanding composite cathode\",\n    \"Locate supporting figure or table evidence\"\n  ],\n  \"retrieval_focus\": [\n    \"specific capacity values\",\n    \"freestanding composite cathode\",\n    \"rate performance data\",\n    \"source traceability\"\n  ],\n  \"expected_output_format\": \"citation_with_evidence\",\n  \"entities\": [\n    \"freestanding composite cathode\",\n    \"114.2 mAh/g\",\n    \"0.1C\",\n    \"sodium-ion battery\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 166,
+      "prompt_tokens": 310,
+      "total_tokens": 476,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 166
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 310
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-3013bb15-0956-9437-8301-e0244cf209a5"
+  }
+}

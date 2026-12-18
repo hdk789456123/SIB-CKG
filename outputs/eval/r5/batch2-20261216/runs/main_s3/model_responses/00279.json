@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Identify publication with S1/PVDF capacity 108 mAh/g\",\n    \"Verify conditions: 70 mA/g, 2.8-3.8 V, 20 C\",\n    \"Locate supporting figure or table evidence\"\n  ],\n  \"retrieval_focus\": [\n    \"S1 cathode material\",\n    \"PVDF binder performance\",\n    \"Specific capacity 108 mAh/g\",\n    \"Electrochemical testing conditions\"\n  ],\n  \"expected_output_format\": \"citation_with_evidence\",\n  \"entities\": [\n    \"S1\",\n    \"PVDF\",\n    \"108 mAh/g\",\n    \"70 mA/g\",\n    \"2.8-3.8 V\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 195,
+      "prompt_tokens": 328,
+      "total_tokens": 523,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 195
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 328
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-aba62236-b1ca-9449-88c7-e362671feaa2"
+  }
+}

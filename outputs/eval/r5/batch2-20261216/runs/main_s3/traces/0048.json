@@ -1,0 +1,321 @@
+{
+  "question_sha256": "b15b06fdc659f625544fc1f718e186aa0bf147e761c5474b0522ef1b11f37db0",
+  "status": "completed",
+  "raw_answer_not_yet_scored": "## Answer\n\n**Absolute difference ≈ 13.36 mAh g⁻¹** (120.99 − 107.63).\n\n### Material and family\n- **Cathode family:** O3-type layered transition-metal oxide (Na‑Ni‑Fe‑Mn‑based, \"NNFM\") with dual-site Ca/Ti reinforcement.\n- **Material:** **NNFM-CaTi**, reported in *Dual-site reinforcement unlocks high-energy O3-type layered cathodes for sodium-ion batteries* (DOI: 10.1016/j.ensm.2026.105393) [[paper:P0131]].\n\n### The two compared measurements (same material, same 2.0–4.2 V window)\n\n| Condition | Reported discharge specific capacity | Evidence trace |\n|---|---|---|\n| 5 C, 2.0–4.2 V | **120.99 mAh g⁻¹** | p. 6 text: \"the discharge capacity of NNFM-CaTi is up to 120.99 mAh g⁻¹ at 5 C\"; graph record source_line 409, chunk `6df84ae4b911ee2a` [[paper:P0131]] |\n| 10 C, 2.0–4.2 V | **107.63 mAh g⁻¹** | \"NNFM-CaTi maintains a high discharge capacity of 107.63 mAh g⁻¹ upon increasing the rate to 10 C\"; graph record source_line 404, chunk `b393647ff279b611`, conditions c_rate=10.0, 2.0–4.2 V [[paper:P0131]] |\n\n**Computation:** |120.99 − 107.63| = **13.36 mAh g⁻¹** (≈11.0 % of the 5 C value).\n\n### Comparison notes and caveats\n- This is a **descriptive comparison of two reported data points**, not an estimated causal effect of C-rate; the two values come from different test segments (a 5 C long-cycling test vs. a stepwise rate-capability test), so they are not a controlled single-variable contrast.\n- **Condition-metadata caveat:** the 10 C record explicitly encodes 2.0–4.2 V; the 5 C record (120.99 mAh g⁻¹) encodes only c_rate = 5.0, with the 2.0–4.2 V window inferred from its surrounding text on p. 6 (which discusses 2.0–4.2 V cycling and high-rate capability, Fig. 3h / Fig. S15) [[paper:P0131]]. If a strictly window-verified 5 C value is required, the source figure (Fig. 3h / Fig. S15) should be checked.\n- **Do not substitute** the 108.73 mAh g⁻¹ value at 10 C — that record is for **2.0–4.0 V** (source_line 396), a different voltage window [[paper:P0131]].\n- Supporting context for the 2.0–4.2 V window: initial discharge capacity rises from 141.55 to 162.48 mAh g⁻¹ when the cut-off is raised from 4.0 to 4.2 V (p. 5), and 120.70 mAh g⁻¹ is retained after 200 cycles at 1 C in 2.0–4.2 V [[paper:P0131]].",
+  "answer_sha256": "358f14564a5c5e316c4eb05d73b52870c17047e1c62ab67edf20d3b7eede2747",
+  "cited_papers": [
+    "P0131"
+  ],
+  "available_papers": [
+    "P0131",
+    "P1157",
+    "P1170",
+    "P1232",
+    "P1821",
+    "P2134"
+  ],
+  "cited_graph_aggregates": [],
+  "available_graph_aggregates": [],
+  "workflow_traces": [
+    {
+      "name": "planner",
+      "detail": "task_type=quantitative_query, focus=specific capacity vs rate curves,NNFM-CaTi electrochemical data tables,voltage window 2-4.2 V measurements",
+      "status": "completed"
+    },
+    {
+      "name": "retrieve",
+      "detail": "mode=default, documents=10",
+      "status": "completed"
+    },
+    {
+      "name": "evidence_gate",
+      "detail": "mode=local_grounded, local=sufficient, external=skipped, run_mcp=False",
+      "status": "completed"
+    },
+    {
+      "name": "mcp",
+      "detail": "skipped=policy, focus=specific capacity vs rate curves,NNFM-CaTi electrochemical data tables,voltage window 2-4.2 V measurements, evidence_policy_run=False",
+      "status": "completed"
+    },
+    {
+      "name": "answer",
+      "detail": "result_keys=answer,evidence_policy",
+      "status": "completed"
+    },
+    {
+      "name": "verify",
+      "detail": "phase=initial, judge_mode=llm_judge, confidence=0.5",
+      "status": "completed"
+    }
+  ],
+  "elapsed_seconds": 38.63903912506066,
+  "degradations": [],
+  "retrievals": [
+    {
+      "query_sha256": "b15b06fdc659f625544fc1f718e186aa0bf147e761c5474b0522ef1b11f37db0",
+      "documents": [
+        {
+          "chunk_id": "retrieval:4360da41c0d50bb62a933275ea7380debd04165192d65716a2e8d506a0dc6682",
+          "paper_id": "P0131",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.923
+        },
+        {
+          "chunk_id": "retrieval:dbddbc683e9f393fbdde27c1e80c0f2696a11b7a2812aaa4af6d08f0fa5859d5",
+          "paper_id": "P1821",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.8771
+        },
+        {
+          "chunk_id": "retrieval:0c3162739311b56fb3a36fec17008134205910c768cfaff588625fac5766de4a",
+          "paper_id": "P0131",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.859
+        },
+        {
+          "chunk_id": "retrieval:c00b701f28ded2db3d5245f5f9c2403a0594cb1f1123a520af60608f14c9fae9",
+          "paper_id": "P1170",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.6664
+        },
+        {
+          "chunk_id": "retrieval:42dac9f9f6259e36a78f74aa3e98e8a475f62b2a51f2b45d9531a3f8cf5f53a9",
+          "paper_id": "P1232",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.629
+        },
+        {
+          "chunk_id": "retrieval:284ab4fe444c451d1d24783caab693c8948cc6c6aa709caf39196779576eb543",
+          "paper_id": "P0131",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.4486
+        },
+        {
+          "chunk_id": "figure-description-37d6f5a986d4c486dd44a245",
+          "paper_id": "P1157",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.1266
+        },
+        {
+          "chunk_id": "figure-description-49a5d4a72addb55c1c73bfa9",
+          "paper_id": "P2134",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0368
+        },
+        {
+          "chunk_id": "figure-description-6523f3e8d38def6046fc08c5",
+          "paper_id": "P2234",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0333
+        },
+        {
+          "chunk_id": "figure-description-be478eed9d7079498eee5bbc",
+          "paper_id": "P0631",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0327
+        }
+      ],
+      "graph_evidence": [
+        "Evidence:P0131:99e444ff86b35ef6",
+        "Evidence:P0131:b393647ff279b611",
+        "Evidence:P0131:b393647ff279b611",
+        "Evidence:P0131:b393647ff279b611",
+        "Evidence:P0131:6df84ae4b911ee2a"
+      ]
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "6d27e964d885c6325fcbcd4cca2983aac3e478de5e3d62a65c3c60efd01c5cc9",
+      "allowed_papers": [
+        "P0131",
+        "P1157",
+        "P1170",
+        "P1232",
+        "P1821",
+        "P2134"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P0131]]",
+          "source_name": "Dual-site reinforcement unlocks high-energy O3-type layered cathodes for sodium-ion batteries",
+          "content_sha256": "b0ba3f559105785acc61bc573b3f6f55f5e8f6b7c0844919fb625be339cdacbb"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P1821]]",
+          "source_name": "Synergistic inducting P2/O3 mixed phase by thermal diffusion regulation and high-entropy strategy for high performance layered cathode",
+          "content_sha256": "23c44242fc19586c7ac95c48692c127fd472183e12602af36ef7e52f052a7e2d"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P0131]]",
+          "source_name": "Dual-site reinforcement unlocks high-energy O3-type layered cathodes for sodium-ion batteries",
+          "content_sha256": "7aba284c76b519cda6ce6aadb4f6b1dcd2d19ebd2fe021f6c9740f6fe62e0751"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P1170]]",
+          "source_name": "Mg-Doped O3-Na[Ni0.6Fe0.25Mn0.15]O2 Cathode for Long-Cycle-Life Na-Ion Batteries",
+          "content_sha256": "0907a6aed149fd9118dcee31f9110e8839e390b709bf34c261ec46bb59aaa7b9"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P1232]]",
+          "source_name": "Multi-dimensional regulation of high-entropy layered oxide cathodes with enhanced cycling stability for sodium-ion batteries",
+          "content_sha256": "4a12282c734aaea46289079205834c8de51467c7392120a5553ec1500509bc21"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P0131]]",
+          "source_name": "Dual-site reinforcement unlocks high-energy O3-type layered cathodes for sodium-ion batteries",
+          "content_sha256": "089de078286d979361ab30bd1dc32e989a9884e7c5c715201af3ba694cf470ba"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P1157]]",
+          "source_name": "Mg doping enhances the structural stability and Na⁺ transport kinetics of P2-type transition-metal oxide cathode materials",
+          "content_sha256": "90eeecee79b6d0b841cf861a11b5bd4870a1a9e6d8c4fdc289ac577a7468024c"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 8,
+          "publication_marker": "[[paper:P2134]]",
+          "source_name": "Realizing a High‐Performance Na‐Storage Cathode by Tailoring Ultrasmall Na2FePO4F Nanoparticles with Facilitated Reaction Kinetics",
+          "content_sha256": "f7b29cd325274d00808761516d4bd6363f5c1f87211bccc2366df1db921c6f0d"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P0131]]",
+          "source_name": "Dual-site reinforcement unlocks high-energy O3-type layered cathodes for sodium-ion batteries",
+          "content_sha256": "19b467468a138c1e7802909d88b92ceedad9261bee95f46bdd7ce145813dc7f9"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P0131]]",
+          "source_name": "Dual-site reinforcement unlocks high-energy O3-type layered cathodes for sodium-ion batteries",
+          "content_sha256": "21288efc82d833f940f353f36c303b53a9ca2bc1ab7ae0d0b4a7319c1258bdde"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P0131]]",
+          "source_name": "Dual-site reinforcement unlocks high-energy O3-type layered cathodes for sodium-ion batteries",
+          "content_sha256": "b5068ee12bfb2ebad4c214a8f2e01684232e46565722b21df6fefd19b288ad58"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P0131]]",
+          "source_name": "Dual-site reinforcement unlocks high-energy O3-type layered cathodes for sodium-ion batteries",
+          "content_sha256": "78cd12124a8ad5422cf3a3043188fc4544340836e5268a91b358157865726a12"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P0131]]",
+          "source_name": "Dual-site reinforcement unlocks high-energy O3-type layered cathodes for sodium-ion batteries",
+          "content_sha256": "e6ab72b9c5487bfdc0bb81b07d151fd442007e9d132bca86a56a31bbbacb1249"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797428803.864417,
+      "messages_sha256": "f925a0339057bd4eb4e19f180ff993c554a4ee9fce43b6e8b5b59db17f63fb54",
+      "input_tokens": 354,
+      "output_tokens": 188,
+      "total_tokens": 542,
+      "monetary_cost": null,
+      "output_text_chars": 567,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797428806.050791,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797428823.839482,
+      "messages_sha256": "3dff7e43cc22dac2054e646b04269475ce3c5c43a1533c7d4061166e30a3698a",
+      "input_tokens": 10651,
+      "output_tokens": 1396,
+      "total_tokens": 12047,
+      "monetary_cost": null,
+      "output_text_chars": 2225,
+      "finish_reason": "stop",
+      "reasoning_tokens": 553,
+      "error_chain_types": [],
+      "finished_unix": 1797428841.846715,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797428841.8625898,
+      "messages_sha256": "ede8d5fbee7a0f06b0d98454730ead554237dc6b526a055caaa5f1ed9f4c9374",
+      "input_tokens": 2916,
+      "output_tokens": 44,
+      "total_tokens": 2960,
+      "monetary_cost": null,
+      "output_text_chars": 108,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797428842.7634711,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 3,
+    "blocked_before_invoke": 0,
+    "returned": 3,
+    "failed_or_pending": 0,
+    "known_usage_n": 3,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 15549,
+    "total_tokens": 15549,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": 15549,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

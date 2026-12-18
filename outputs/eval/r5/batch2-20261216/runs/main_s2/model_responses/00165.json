@@ -1,0 +1,35 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer\n\n**No gold (Au)-containing NASICON phase appears in the retrieved corpus.** The formula in the query is almost certainly an OCR/typo variant of **Na₃VAl(PO₄)₃** (Al → \"Au\"), the only matching Na₃V*M*(PO₄)₃ entry with a 0.1 C capacity reported in the retrieved tables.\n\n### Material and family\n- **Family:** NASICON-type vanadium-based polyanion phosphate cathode (Na₃V₂(PO₄)₃ derivative, Al-substituted on the V site).\n- **Formula:** Na₃VAl(PO₄)₃.\n\n### Reported electrochemistry\n| Property | Value | Trace |\n|---|---|---|\n| Specific capacity @ 0.1 C | **88 mAh g⁻¹** | Comparison table, p. 17, row \"Na₃VAl(PO₄)₃\" [[paper:P0659]] |\n| Second capacity column (rate/secondary metric, header not captured) | 71 | same row [[paper:P0659]] |\n| Long-term cycling | 96.2 % retention at 10 C, 1000th cycle | same row [[paper:P0659]] |\n\nFor context, the sibling entry Na₃VCr(PO₄)₃ gives 81 mAh g⁻¹ at 0.1 C with 91.13 % retention (10 C, 1000th) in the same table [[paper:P0659]].\n\n### Caveat on the 1.5–4.5 V window\nThe retrieved table fragment **does not expose the voltage-window cell for the Na₃VAl(PO₄)₃ row** (it is covered by a preceding `rowspan`). The only 4.5 V upper cutoff visible in that fragment, **2.0–4.5 V**, belongs to the Na₃V₁.₉(Ca,Mg,Al,Cr,Mn)₀.₁(PO₄)₂F₃ / Na₃V₂(PO₄)₂F₃ pair (118.5 and 107.4 mAh g⁻¹ at 0.1 C, respectively) [[paper:P0659]] — not to Na₃VAl(PO₄)₃. Therefore:\n\n- **88 mAh g⁻¹ at 0.1 C is directly grounded**;\n- **the specific 1.5–4.5 V window is not verified** by the retrieved evidence and should be confirmed against the full table header/row on p. 17 of [[paper:P0659]] (or the primary reference cited in that row) before being asserted.\n\nOther retrieved Na₃V₂(PO₄)₃-optimization tables list Al-doped variants only in narrow windows (e.g., Na₃V₁.₉₈Al₀.₀₂(PO₄)₃/C, 2.3–3.8 V), and none reports a 1.5–4.5 V test for an Al-substituted composition [[paper:P2289]].",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 1396,
+      "prompt_tokens": 6457,
+      "total_tokens": 7853,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 673,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 6457
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen4-max",
+    "system_fingerprint": null,
+    "id": "chatcmpl-0b319260-74f9-9911-a17c-a7557045ecf5"
+  }
+}

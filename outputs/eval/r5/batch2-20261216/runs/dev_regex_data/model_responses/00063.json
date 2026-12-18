@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Bottom line\n\n**No retrieved passage reports the exact claim** (90 % retention, γ = 0.75, 2.75–3.8 V, 100 cycles). None of the supplied text, figure, or graph evidence contains both the γ = 0.75 composition label and the 2.75–3.8 V window, so I cannot attribute this figure to a specific publication on the current evidence.\n\n## What the evidence actually contains (near-matches, all layered-oxide cathodes)\n\n| Publication | Reported retention | Conditions stated | Why it does not match |\n|---|---|---|---|\n| *Unraveling the influence of Mn–O coordination environment on the dissolution behavior of the oxide cathodes* [[paper:P2004]] | T-NMO **88.01 %**; **90.8 %** in the 2.0–3.8 V window; comparison sample 34.35 % after 100 cycles vs. 55.6 % (2.0–3.8 V) | p. 3 text; 100 cycles; **2.0–3.8 V** | Voltage window is 2.0–3.8 V, not 2.75–3.8 V; no γ = 0.75 label; values are 88.01/90.8 %, not 90 % |\n| *P2-type NaₓTmO₂ oxides as cathodes … Structural evolution and commercial prospects* [[paper:P1360]] | **89.7 %** at 100 mA g⁻¹ | p. 21; upper cut-off discussed near 4.5 V | Closest to \"≈90 %\", and this review is the one source that surveys P2 Naₓ(γ)TmO₂ compositions — but the snippet gives neither γ = 0.75 nor 2.75–3.8 V / 100 cycles |\n| *Trace Ti/Mg co-doped O3-type layered oxide cathodes* [[paper:P1922]] | **88.4 %** after 100 cycles at 1C | p. 2; **2.0–4.0 V** | O3 family, different window and value |\n| *0.71 % Lattice-Mismatched Intergrowth Achieves 2000-Cycle* [[paper:P0102]] | 100 % after 100 cycles at 0.5C; ~98.5 % after 100 cycles at 0.5C (2–4.2 V) | graph evidence rows 5–6 (paper_id P0102, DOI 10.1002/aenm.71237) | Values and window differ |\n\nOther retrieved items are off-target: Mg-doped P2 NLNMMO cycling figures (Fig. 3#3/#8) give only figure-read capacities over 200 cycles with no 90 %/100-cycle/2.75–3.8 V statement [[paper:P1157]]; the remaining sources are Prussian-blue/aqueous systems [[paper:P097]], [[paper:P2234]] or NASICON phosphates [[paper:P0103]].\n\n## Assessment\n\n- The γ notation (Na content in P2-Na_γTmO₂) plus a narrow **2.75–3.8 V** window is characteristic of P2-type NaₓTmO₂ cycling studies, so the review [[paper:P1360]] is the most plausible locus in this corpus — but this is an inference, **not** a verified attribution.\n- To confirm, the full text of [[paper:P1360]] (composition/cycling summary tables around pp. 20–22) or the primary P2 Na₀.₇₅ study it cites would need to be retrieved and checked for the literal string \"2.75–3.8 V\" together with \"100 cycles\" and \"90 %\".\n\n**Answer status: unverified — no publication in the retrieved evidence can be cited as reporting this specific data point.**",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

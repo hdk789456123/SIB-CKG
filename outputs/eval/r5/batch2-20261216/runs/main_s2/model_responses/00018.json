@@ -1,0 +1,37 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\"claims\":[{\"claim\":\"The provided evidence is insufficient to establish the requested capacity retention for sample LCT-667 at 5C, between 2 and 4.5 V, after 500 cycles, at 25 °C.\",\"verdict\":\"supported\",\"evidence_ids\":[1,2,3,4,5,6],\"reasoning\":\"None of the provided evidence mentions the paper title, sample label LCT-667, or the exact combination of 5C, 500 cycles, 2–4.5 V, and 25 °C. Other cited high-entropy/P2-type results concern different materials or different conditions, so the requested record cannot be established from the evidence.\"}],\"overall_confidence\":0.98}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 1905,
+      "prompt_tokens": 1859,
+      "total_tokens": 3764,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 1748,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 156
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "image_tokens": 0,
+        "text_tokens": 1859
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "deepseek-v4.1-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-4bb0bcb2-8c9b-9f10-8c08-bc9885299fb7"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Identify sample PNHEOF in the specified paper.\",\n    \"Extract specific capacity at 0.2C, 2-4.5V, 25°C.\"\n  ],\n  \"retrieval_focus\": [\n    \"Figure showing charge/discharge profiles or capacity vs voltage for PNHEOF\",\n    \"Experimental section detailing testing conditions (0.2C, 25°C)\",\n    \"Table summarizing electrochemical performance metrics\"\n  ],\n  \"expected_output_format\": \"JSON object with key 'record'\",\n  \"entities\": [\n    \"PNHEOF\",\n    \"High-Entropy Oxide Cathodes\",\n    \"Sodium-Ion Batteries\",\n    \"Specific Capacity\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 182,
+      "prompt_tokens": 555,
+      "total_tokens": 737,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 182
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 555
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-7e487c26-86eb-9e9c-80a8-3c7c1784c430"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema": "r5_user_dev_budget_amendment_20261217",
+  "user_confirmation": "批准本批总上限 ¥300，继续剩余 171 题次",
+  "authorized_budget_cap_CNY": 300,
+  "previous_authorized_cap_CNY": 180,
+  "original_budget_cap_CNY": 139,
+  "global_budget_cap_CNY": 800,
+  "prior_completed_question_executions": 475,
+  "remaining_question_executions": 171,
+  "remaining_tasks": [
+    "dev_reference_s4",
+    "dev_s0_common",
+    "dev_no_judge",
+    "dev_no_rerank",
+    "dev_no_entity_linking",
+    "dev_regex_data",
+    "dev_hyde_on",
+    "dev_no_sparse",
+    "dev_no_rewrite"
+  ],
+  "unknown_usage_is_zero": false,
+  "test_reruns": 0,
+  "gpu_training": false,
+  "frozen_scoring_changed": false,
+  "execution_protocol_sha256": "86a1b12a6368b02bc45000c177a873ff95e8c2755af313a1d64d851306440d7d",
+  "budget_policy": "Keep the original estimator and unknown reserves; check before each group and stop after a completed group if projected total exceeds300."
+}

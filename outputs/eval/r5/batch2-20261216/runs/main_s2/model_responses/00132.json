@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Search the parsed literature corpus for mentions of Na0.67Tl0.5MnO2 or closely related sodium manganese oxide compositions containing Tl.\",\n    \"Identify electrochemical measurements conducted at 0.1C within the voltage window of 1.5 to 4.5 V.\",\n    \"Extract the reported specific capacity value, including units such as mAh/g.\",\n    \"Verify whether the capacity corresponds to the first cycle, average cycle, or a specified cycle number.\",\n    \"Capture traceability metadata such as source document, page, figure, table, or caption if the value is reported visually or in a table.\"\n  ],\n  \"retrieval_focus\": [\n    \"Na0.67Tl0.5MnO2\",\n    \"specific capacity\",\n    \"0.1C\",\n    \"1.5 to 4.5 V\",\n    \"1.5-4.5 V\",\n    \"charge-discharge profile\",\n    \"galvanostatic cycling\",\n    \"mAh/g\",\n    \"first cycle capacity\",\n    \"voltage window\",\n    \"layered oxide cathode\",\n    \"figure caption\",\n    \"electrochemical performance table\"\n  ],\n  \"expected_output_format\": \"answer with source/page/figure/table traceability when available\",\n  \"entities\": [\n    \"Na0.67Tl0.5MnO2\",\n    \"sodium-ion battery cathode\",\n    \"specific capacity\",\n    \"0.1C\",\n    \"1.5 V\",\n    \"4.5 V\",\n    \"mAh/g\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 881,
+      "prompt_tokens": 428,
+      "total_tokens": 1309,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 495,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 385
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 428
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-5175e907-1a25-930f-9eba-6ce673c7e8ec"
+  }
+}

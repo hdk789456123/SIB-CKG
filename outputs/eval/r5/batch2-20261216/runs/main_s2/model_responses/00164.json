@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Locate mentions of Na3AuV(PO4)3 in the parsed literature corpus.\",\n    \"Identify electrochemical testing conditions involving 0.1C and a voltage window of 1.5-4.5 V.\",\n    \"Extract the reported specific capacity value for Na3AuV(PO4)3 under those conditions.\",\n    \"Retrieve supporting evidence from tables, figures, or text, prioritizing capacity-voltage curves or rate-capability plots.\",\n    \"Record traceability metadata such as source, page, figure, or table for the extracted value.\"\n  ],\n  \"retrieval_focus\": [\n    \"Na3AuV(PO4)3\",\n    \"sodium-ion cathode material\",\n    \"specific capacity\",\n    \"0.1C\",\n    \"1.5-4.5 V\",\n    \"charge-discharge curve\",\n    \"capacity-voltage profile\",\n    \"rate capability\",\n    \"NASICON-type phosphate\",\n    \"source page\",\n    \"table\",\n    \"figure\"\n  ],\n  \"expected_output_format\": \"answer with traceable citation to source, page, table, or figure\",\n  \"entities\": [\n    \"Na3AuV(PO4)3\",\n    \"sodium-ion battery cathode\",\n    \"0.1C\",\n    \"1.5-4.5 V\",\n    \"specific capacity\",\n    \"charge-discharge profile\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 794,
+      "prompt_tokens": 423,
+      "total_tokens": 1217,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 448,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 345
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 423
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-17d2c5f4-bc33-988e-aa4a-020f5f340dd6"
+  }
+}

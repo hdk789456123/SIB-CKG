@@ -1,0 +1,109 @@
+{
+  "question_sha256": "6b1f4fba572cefb31e6afbf2b44cb4a5d4134563ea7f0e4c468f613820b2952e",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "37e8fdf233f39100b27858bd7feba4d915eaa6a5e842764e37f69d94e3aef619",
+      "total_tokens": 2240,
+      "status": "returned",
+      "raw_response_not_yet_scored": "I cannot answer this question. None of the retrieved excerpts contain data for the sample \"LCT-667\" or the paper “A High-Entropy Approach to Activate the Oxygen Redox Activity and Suppress the Phase Transition of P2-Type Layered Cathode for Sodium-Ion Batteries,” so no specific capacity value for that sample between 2 and 4.5 V at 25 °C can be established from the provided evidence."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "6b1f4fba572cefb31e6afbf2b44cb4a5d4134563ea7f0e4c468f613820b2952e",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:12bddb66f3bebf1f1ac49fd2eeb9eb05b01a539b39e6a63bfa1cecd8e125b02e",
+          "paper_id": "P0918",
+          "page": 6,
+          "text_sha256": "a5ed1d3ecc58d6453f882df2088d97b6f46070bb58ab7327205ecf9711de849d",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:6314f17e45d8f1e89e9e778625ae03da93403bc77cbd19550718e3a81f33ba47",
+          "paper_id": "P2030",
+          "page": 1,
+          "text_sha256": "3794866cf24b5fb03103155fa85171366760485627e23f186cbc464146d859db",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:1894f770e635c9540edf7ce2fa4544985e5e0479b301a48c14f58a7512a43e28",
+          "paper_id": "P0593",
+          "page": 6,
+          "text_sha256": "2ec450d322e1e00b0ad55b7454523c8fbe0d5002e8b8ccbefbcfe725ab4d06d4",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:d3cbb3ca621a59885650abe1466c8bcaefac9c9b71feaa13227fe32616de1874",
+          "paper_id": "P0866",
+          "page": 4,
+          "text_sha256": "4ed4aa0fddeb51742749a9db04a0f4252d678228bb72a1a063a2f293af9503c2",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:b23106729ba5cae2ce43aef452f9a977b177ff2053544fa499c07fa3def5c2a6",
+          "paper_id": "P0593",
+          "page": 6,
+          "text_sha256": "90480ee8e523a8adc4b0349724bd6e54dd790957859736faf6a8e5a7922f07c3",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:34fa41da25aeeadba34f358e5e75e9da1b94e1f5e715476bb8e97a55cd41cf6b",
+          "paper_id": "P0899",
+          "page": 6,
+          "text_sha256": "b80e00f8f21fd8fd344142933c87449241ea943fddfe9619f7e269bce826a7a6",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "bc9f13a70c3a6d07f3d96b811f385844ec9da1331f414bccf46c76dced131bca",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 2240,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "I cannot answer this question. None of the retrieved excerpts contain data for the sample \"LCT-667\" or the paper “A High-Entropy Approach to Activate the Oxygen Redox Activity and Suppress the Phase Transition of P2-Type Layered Cathode for Sodium-Ion Batteries,” so no specific capacity value for that sample between 2 and 4.5 V at 25 °C can be established from the provided evidence.",
+  "cited_papers": [],
+  "elapsed_seconds": 6.708686374942772,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414316.362803,
+      "messages_sha256": "39de72556b4e65edd025728039cbf514d019c6bd70f948ee507f451a0abd4840",
+      "input_tokens": 2130,
+      "output_tokens": 110,
+      "total_tokens": 2240,
+      "monetary_cost": null,
+      "output_text_chars": 385,
+      "finish_reason": "stop",
+      "reasoning_tokens": 17,
+      "error_chain_types": [],
+      "finished_unix": 1797414318.967405,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 2240,
+    "total_tokens": 2240,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

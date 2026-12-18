@@ -1,0 +1,278 @@
+{
+  "question_sha256": "af1fde75ba91551b68ebc813ffa657c2b3f1a4556d04876702c99a9551a98323",
+  "status": "completed",
+  "raw_answer_not_yet_scored": "## Answer\n\n**Publication:** *Low‐Cost Zinc Substitution of Iron‐Based Prussian Blue Analogs as Long Lifespan Cathode Materials for Fast Charging Sodium‐Ion Batteries* — paper_id **P082**, DOI **10.1002/adfm.202210725** [[paper:P082]]\n\n## Material and cathode family\n\n| Item | Value |\n|---|---|\n| Cathode family | Prussian blue analogue (Fe-based hexacyanoferrate, Zn-substituted series) |\n| Sample | ZnFeHCF-0 (Zn-free baseline of the ZnFeHCF-0/1/2 series) |\n| Formula (as recorded) | Na₁.₇₆Fe[Fe(CN)₆] |\n\n## Key electrochemical properties\n\n- **Specific capacity: 132.4 mAh g⁻¹** at **15 mA g⁻¹**, voltage window **2.0–4.2 V**, first cycle; initial Coulombic efficiency **98.5%** [[paper:P082]]\n- Series comparison at the same current: ZnFeHCF-1 = 114.3 mAh g⁻¹ (ICE 90.1%), ZnFeHCF-2 = 95.4 mAh g⁻¹ (ICE 95.8%) — i.e., ZnFeHCF-0 has the highest capacity but the poorest stability [[paper:P082]]\n- Cycling protocol confirms the low-rate condition: long-term cycling at 150 mA g⁻¹ with the **initial five cycles at 15 mA g⁻¹** (Figure 2c); ZnFeHCF-0 retains only ≈44.2% after 500 cycles vs. 76.5% for ZnFeHCF-2 (p. 5) [[paper:P082]]\n- Rate limitation: at 6000 mA g⁻¹ ZnFeHCF-0 retains only 41.3% of its 15 mA g⁻¹ capacity (vs. 55.9% / 57.3 mAh g⁻¹ for ZnFeHCF-2) (p. 5) [[paper:P082]]\n\n## Supporting evidence\n\n1. **Verbatim source sentence (traceable graph evidence, P082):** \"the ZnFeHCF-0/1/2 samples could deliver the reversible specific capacity of **132.4**, 114.3, and 95.4 mAh/g, with initial Coulombic efficiency of 98.5%, 90.1%, and 95.8% at the current density of **15 mA/g**, respectively.\" [[paper:P082]]\n2. **Measurement record:** specific_capacity = 132.4 mAh/g; current_density = 15.0 mA/g; voltage_low = 2.0 V; voltage_high = 4.2 V; source_line_number 5106; chunk_id `7eac2cd1bea96cb5`; evidence_id `Evidence:P082:7eac2cd1bea96cb5`; measurement_id `Measurement:source:adac488a…eefd`; grounding_status = pass [[paper:P082]]\n3. **Context corroboration (p. 5, Figure 2c–f / Figures S9–S11):** confirms the 15 mA g⁻¹ formation-cycle protocol and that ZnFeHCF-0 is the high-capacity/low-stability member of the series [[paper:P082]]\n\n## Caveats\n\n- The **2.0–4.2 V window** and the **\"after 1 cycle\"** attribute come from the structured measurement conditions and the \"initial Coulombic efficiency\" wording; the retrieved text snippets themselves state only the capacity and 15 mA g⁻¹ current. The exact figure/table panel (likely Figure 2c–d or Figures S9–S11) was not directly retrieved, so panel-level localization is unconfirmed.\n- Distractor check: the 131.87 mAh g⁻¹ value for \"ZF-0\" belongs to a **different** material system (Zn/F co-doped Na₀.₇₅Ni₀.₃₃Mn₀.₆₇O₂ layered oxide, Fig. 6e) and is **not** the source of this record [[paper:P2074]].",
+  "answer_sha256": "fed608e421f0e35b7716036b6de1d648be54028b1c27d0b1509dbb8d25747fc3",
+  "cited_papers": [
+    "P082",
+    "P2074"
+  ],
+  "available_papers": [
+    "P082",
+    "P097",
+    "P1157",
+    "P2011",
+    "P2074",
+    "P2261",
+    "P2286"
+  ],
+  "cited_graph_aggregates": [],
+  "available_graph_aggregates": [],
+  "workflow_traces": [
+    {
+      "name": "planner",
+      "detail": "task_type=fact_qa, focus=ZnFeHCF-0 material characterization,Specific capacity 132.4 mAh/g at 15 mA/g,Voltage range 2-4.2 V first cycle data,Source traceability (page/figure/table)",
+      "status": "completed"
+    },
+    {
+      "name": "retrieve",
+      "detail": "mode=default, documents=8",
+      "status": "completed"
+    },
+    {
+      "name": "evidence_gate",
+      "detail": "mode=local_grounded, local=sufficient, external=skipped, run_mcp=False",
+      "status": "completed"
+    },
+    {
+      "name": "mcp",
+      "detail": "skipped=policy, focus=ZnFeHCF-0 material characterization,Specific capacity 132.4 mAh/g at 15 mA/g,Voltage range 2-4.2 V first cycle data,Source traceability (page/figure/table), evidence_policy_run=False",
+      "status": "completed"
+    },
+    {
+      "name": "answer",
+      "detail": "result_keys=answer,evidence_policy",
+      "status": "completed"
+    },
+    {
+      "name": "verify",
+      "detail": "phase=initial, judge_mode=llm_judge, confidence=0.5",
+      "status": "completed"
+    }
+  ],
+  "elapsed_seconds": 39.62460245809052,
+  "degradations": [],
+  "retrievals": [
+    {
+      "query_sha256": "af1fde75ba91551b68ebc813ffa657c2b3f1a4556d04876702c99a9551a98323",
+      "documents": [
+        {
+          "chunk_id": "figure-description-3fc543377634e302c88ac512",
+          "paper_id": "P2074",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.6572
+        },
+        {
+          "chunk_id": "retrieval:7c45748c7eaf0a39ab40dbb8d8feef34a4e04cf1a570b439ff0a638c6d38a8fa",
+          "paper_id": "P082",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.6218
+        },
+        {
+          "chunk_id": "retrieval:8cdba5b3547f6e35f9642dcccfccacb15c56fa5c1d3c52569010cd3efae3b89f",
+          "paper_id": "P082",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.4198
+        },
+        {
+          "chunk_id": "retrieval:8f0a1341e9c475d424ba574023a2d97d2b30f7d8525c4cacd2fe187114a71d6a",
+          "paper_id": "P2261",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.0915
+        },
+        {
+          "chunk_id": "retrieval:b0cdcf185fcd39b1db86cc0ba5f8508aab1e1150a7cd208656a24d9e083d524a",
+          "paper_id": "P2011",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.0704
+        },
+        {
+          "chunk_id": "figure-description-8ba914a291d620bc4952de2e",
+          "paper_id": "P097",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0575
+        },
+        {
+          "chunk_id": "figure-description-e39d65c9eff38373d2cb4e74",
+          "paper_id": "P2286",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0272
+        },
+        {
+          "chunk_id": "figure-description-37d6f5a986d4c486dd44a245",
+          "paper_id": "P1157",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0186
+        }
+      ],
+      "graph_evidence": [
+        "Evidence:P082:7eac2cd1bea96cb5"
+      ]
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "9684017822152044575a12d946c33eee60575da8a4fda977aaa62432ef3c8459",
+      "allowed_papers": [
+        "P082",
+        "P097",
+        "P1157",
+        "P2011",
+        "P2074",
+        "P2261",
+        "P2286"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P2074]]",
+          "source_name": "Enhanced cycling stability and rate capability of Na0.75Ni0.33Mn0.67O2 cathode material by Zn/F co-doping for sodium-ion batteries",
+          "content_sha256": "7f68afad1aa4bac5903c7a6b9286608637f29eee3d62eeab73bc6bef9633d9b6"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P082]]",
+          "source_name": "Low‐Cost Zinc Substitution of Iron‐Based Prussian Blue Analogs as Long Lifespan Cathode Materials for Fast Charging Sodium‐Ion Batteries",
+          "content_sha256": "9da4f3a7e90f1e125330568d4dfa80f89ad0f3fb1c8de2c603e2f178c7177608"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P082]]",
+          "source_name": "Low‐Cost Zinc Substitution of Iron‐Based Prussian Blue Analogs as Long Lifespan Cathode Materials for Fast Charging Sodium‐Ion Batteries",
+          "content_sha256": "a55117c7782dd18cf80a08528563ac51ec4bc2cc2610dc34aed5f1d039c2bd51"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P2261]]",
+          "source_name": "Prussian Blue and Its Analogues for Commercializing Fast-Charging Sodium/Potassium-Ion Batteries",
+          "content_sha256": "d863ba1fcdb67f068b3a7a90b8c7f22712e9d21510fa2977461cbe5e88b2cdd6"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P2011]]",
+          "source_name": "Unveiling Zn-Induced Reinforced Transition Metal-Oxygen Coupling in Layered Oxide Cathodes for Highly Stable Sodium-Ion Batteries",
+          "content_sha256": "a2c70d1bacf6fa9111de41004d81eca2fa8dfa48e67e90beec95fc2fdf7b1002"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P097]]",
+          "source_name": "In operando Synchrotron XRD/XAS Investigation of Sodium Insertion into the Prussian Blue Analogue Cathode Material Na1.32Mn[Fe(CN)6]0.83Â·z H2O",
+          "content_sha256": "5a34ace553d503f5d31ca36c59863e33c86e6f86e38fece623af5004e82a7958"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P2286]]",
+          "source_name": "K2Fe(C2O4)2: An Oxalate Cathode for Li/Na-Ion Batteries Exhibiting a Combination of Multielectron Cation and Anion Redox",
+          "content_sha256": "5d31dfcd09f9b7715ba15f727b46200b937ed5803e92dd21ed0268b4155db87d"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 8,
+          "publication_marker": "[[paper:P1157]]",
+          "source_name": "Mg doping enhances the structural stability and Na⁺ transport kinetics of P2-type transition-metal oxide cathode materials",
+          "content_sha256": "90eeecee79b6d0b841cf861a11b5bd4870a1a9e6d8c4fdc289ac577a7468024c"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P082]]",
+          "source_name": "Low‐Cost Zinc Substitution of Iron‐Based Prussian Blue Analogs as Long Lifespan Cathode Materials for Fast Charging Sodium‐Ion Batteries",
+          "content_sha256": "94cfb53f7c8b4fc3a8d15ef761c3587d02b0b483ae1313dbaf03d79edc09f058"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797486601.420565,
+      "messages_sha256": "3fdad0b82e866f35e2eba94e981ff1016671fd2828a06db09a652f6cc4178080",
+      "input_tokens": 325,
+      "output_tokens": 208,
+      "total_tokens": 533,
+      "monetary_cost": null,
+      "output_text_chars": 625,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797486608.6968,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797486628.608216,
+      "messages_sha256": "d702b6d19332d11f208d7982ea62960fffd9e8477f5639e7878990e24e503f91",
+      "input_tokens": 8655,
+      "output_tokens": 1173,
+      "total_tokens": 9828,
+      "monetary_cost": null,
+      "output_text_chars": 2759,
+      "finish_reason": "stop",
+      "reasoning_tokens": 170,
+      "error_chain_types": [],
+      "finished_unix": 1797486640.1289878,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797486640.14933,
+      "messages_sha256": "bcacc5da2039f407001741ba436e5053403e0d26e05f144792aaa987402bd5e0",
+      "input_tokens": 4053,
+      "output_tokens": 49,
+      "total_tokens": 4102,
+      "monetary_cost": null,
+      "output_text_chars": 117,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797486641.330666,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 3,
+    "blocked_before_invoke": 0,
+    "returned": 3,
+    "failed_or_pending": 0,
+    "known_usage_n": 3,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 14463,
+    "total_tokens": 14463,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": 14463,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

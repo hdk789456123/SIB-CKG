@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: not retrievable from the current corpus\n\n**No specific capacity value at 0.1C (1.5–4.5 V) for \"Na4FeOs(PO4)2P2O7\" is present in the retrieved evidence.** None of the eight retrieved passages mention this composition, and none report a 1.5–4.5 V window for a mixed phosphate–pyrophosphate cathode. I cannot supply a number without fabricating it.\n\n### Formula caveat\n\"Na4FeOs(PO4)2P2O7\" is not a charge-balanced formula as written. It most likely corresponds to the mixed-polyanion family **Na₄Fe₃(PO₄)₂P₂O₇** (phosphate/pyrophosphate intergrowth, Fe²⁺/Fe³⁺ redox), where \"Os\" appears to be an OCR/parsing artifact. Confirming the intended stoichiometry is a prerequisite for a reliable lookup.\n\n### What the corpus does contain (nearest neighbours, not the queried material)\n\n| Family | Material | Voltage (V) | Reported capacity | Evidence trace |\n|---|---|---|---|---|\n| Orthophosphate (olivine) | NaFePO₄ | 1.5–4.2 | 142 mAh g⁻¹ (0.05C); 95% / 200 cycles | Review table, p. 17 [[paper:P0255]] |\n| Orthophosphate (olivine) | NaFePO₄ | — (2.8 V avg.) | 154 theor. / 142 (0.1C); 92% (0.1C, 200) | Table, p. 19 [[paper:P059]] |\n| NASICON | Na₃Fe₂(PO₄)₃ | — (2.5 V avg.) | 115 theor. / 61 (1C) | Table, p. 19 [[paper:P059]] |\n| NASICON | Na₃V₂(PO₄)₃ | 2.5–3.8 | 98.2 mAh g⁻¹ (0.1C) | Review table, p. 17 [[paper:P0255]] |\n| Pyrophosphate (background) | Na₂MP₂O₇ (M = Fe, Co, Mn) | high-voltage | capacity \"restricted by the one-electron reaction process\" (no numeric value) | Intro text, p. 1 [[paper:P063]] |\n\nThe only pyrophosphate-related statement retrieved is qualitative — Na₂MP₂O₇ is described as high-voltage but one-electron-limited [[paper:P063]] — which is context for, not evidence about, Na₄Fe₃(PO₄)₂P₂O₇.\n\n### Evidence trace / gap\n- Searched channels: dense + hybrid retrieval over polyanion cathode reviews and Fe-based polyanion papers; hits returned orthophosphates, NASICONs, sulfates (NaFe₂PO₄(SO₄)₂) [[paper:P2113]] [[paper:P047]], and P2 layered oxides [[paper:P1395]] [[paper:P0367]] — no phosphate–pyrophosphate mixed-polyanion entry.\n- No figure/panel or graph aggregate evidence was supplied for this composition.\n\n### Recommended next step\nRe-query the corpus with the corrected formula variants `Na4Fe3(PO4)2P2O7`, `Na₄Fe₃(PO₄)₂(P₂O₇)`, and \"mixed polyanion / phosphate–pyrophosphate Fe-based cathode\", targeting rate-performance figures with a 1.5–4.5 V window. Until such a passage is retrieved, the 0.1C capacity should be recorded as **unknown** in SIB-CKG rather than inferred from NaFePO₄ or Na₂FeP₂O₇ analogues.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

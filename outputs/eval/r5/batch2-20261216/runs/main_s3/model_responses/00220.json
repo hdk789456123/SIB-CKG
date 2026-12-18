@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: no exact match in the retrieved corpus\n\nThe parsed evidence contains **no entry for \"Na₀.₄₄TlO₂\"** (thallium-containing tunnel oxide), and no record measured at **0.1 C over 1.5–4.5 V** for any Na₀.₄₄T*O₂ composition. The formula in the query is most plausibly a transcription variant of a **Ti-substituted tunnel-type Na₀.₄₄MnO₂**, for which the corpus does have a 0.1 C value — but in a narrower voltage window.\n\n### Closest grounded record\n\n| Item | Value |\n|---|---|\n| Cathode family | Tunnel-type (Na₀.₄₄MnO₂-type) layered/tunnel manganese oxide, Ti-substituted |\n| Formula | Na₀.₄₄[Mn₀.₄₄Ti₀.₅₆]O₂ |\n| Specific capacity | **110 mAh g⁻¹ at 0.1 C** |\n| Voltage window | **1.5–3.8 V** (not 1.5–4.5 V) |\n| Average potential | ~2.6 V vs Na⁺/Na |\n| Energy density | 286 Wh kg⁻¹ |\n\nEvidence trace: comparison table, p. 7, \"LiMPO₄ and derived NaMPO₄ (M = Mn, Fe, Mg)…\" [[paper:P2105]] (row citing ref. [41] therein).\n\n### Why the 1.5–4.5 V condition cannot be confirmed\n- The only 1.5–4.5 V row in that same table is **NaFePO₄: 135 mAh g⁻¹ at 0.2 C, 2.4 V, 324 Wh kg⁻¹** — a different family (polyanionic olivine) and a different rate [[paper:P2105]].\n- Other retrieved tables list 2.0–4.5 V layered oxides (e.g., Na₀.₇₈Ni₀.₂₃Mn₀.₆₉O₂, 138 mAh g⁻¹ at 0.1 C) and Na₀.₄₄MnO₂-based aqueous full cells, none of which correspond to Na₀.₄₄TlO₂ or to a 1.5–4.5 V tunnel-oxide test [[paper:P1729]] [[paper:P1867]].\n\n### Recommendation\nIf the intended material is Na₀.₄₄[Mn₀.₄₄Ti₀.₅₆]O₂, the corpus-supported figure is **110 mAh g⁻¹ at 0.1 C (1.5–3.8 V)** [[paper:P2105]]; the 1.5–4.5 V specification should be verified against the primary source before being recorded in SIB-CKG. If a genuine Tl-containing phase is intended, no supporting measurement exists in the current retrieved set, and the value should be left as \"not reported\" rather than inferred.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

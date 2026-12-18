@@ -1,0 +1,35 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Bottom line\n\n**No supplied evidence reports 114.2 mAh g⁻¹ at 0.1 C for a freestanding composite cathode.** The value cannot be attributed to any publication in the current retrieval set, so I cannot give a verified citation for it.\n\n## Closest domain match (candidate, unconfirmed)\n\n**[[paper:P1916]] — \"Towards Scalable Production of Sodium‑Ion Batteries: Solvent‑Free Layered‑Oxide Cathodes and Aqueous‑Processed Hard Carbon Anodes for Cost‑Effective Full‑Cell Manufacturing\"**\n\n- Family/formula: layered‑oxide Na‑ion cathode (Ni/Mn redox couples indicated), processed as solvent‑free **freestanding DRYtraec® electrode films** — the only retrieved source in the freestanding/dry‑processed composite‑cathode domain.\n- Supporting text actually supplied (p. 3, Fig. 2a–d): \"a comparable cathode **charging capacity of 119 mAh g⁻¹** during the first formation cycle between 2.0–4.1 V\"; dQ/dV contributions assigned to Mn³⁺/Mn⁴⁺ (2.1/2.0 V) and Ni²⁺/Ni³⁺ (3.7/3.6 V).\n- **Gap:** the excerpt gives 119 mAh g⁻¹ (first formation charge), not 114.2 mAh g⁻¹ at 0.1 C. The 0.1 C discharge value would sit in the half‑cell rate‑capability section/figure not returned here.\n\n## Values that are supported (none equals 114.2 mAh g⁻¹)\n\n| Publication | Material / family | Reported capacity | Trace |\n|---|---|---|---|\n| [[paper:P0635]] | Single‑crystalline NaNi₁/₃Fe₁/₃Mn₁/₃O₂, chlorination‑engineered layered oxide | **107.5 mAh g⁻¹ at 0.1 C** (vs 62.1 pristine) | p. 9, abstract/conclusion text — closest *0.1 C* metric, but not freestanding |\n| [[paper:P1916]] | Solvent‑free freestanding layered‑oxide film | 119 mAh g⁻¹ (1st formation charge, 2.0–4.1 V) | p. 3, Fig. 2a |\n| [[paper:P2071]] | O3‑NaMn₁₋ₓNiₓO₂ / O3‑NaNi₀.₅Mn₀.₅O₂ (literature comparison) | 141; 127.0 (0.5 C); 186.1 mAh g⁻¹ | p. 12, Table 4 |\n| [[paper:P1589]] | Biphasic NaₓMnO₂ (Na₀.₆MnO₂ composite) | 198.2 mAh g⁻¹ at 0.2 C; 81 mAh g⁻¹ at 1 A g⁻¹ | p. 1 |\n| [[paper:P1185]] | P′2 Mn‑based layered oxide, K⁺/Zn²⁺ dual‑pillared | 180 mAh g⁻¹ at 10 mA g⁻¹ | p. 1, abstract |\n| [[paper:P1570]] | O3‑Na‑Mn‑Ni‑Mg‑O | 179 mAh g⁻¹ discharge | p. 1, highlight |\n\nGraph context for NaNMF442 (layered oxide, [[paper:P0101]]) likewise yields 140.5 mAh g⁻¹ (24 mA g⁻¹), 118.8 mAh g⁻¹ (240 mA g⁻¹) and 118.78 mAh g⁻¹ (1 C) — no 114.2 mAh g⁻¹ node.\n\n## Recommended next step\n\nRetrieve the half‑cell rate‑capability section/figure of **[[paper:P1916]]** (0.1 C discharge, freestanding DRYtraec® vs. slurry‑cast film) to confirm or reject 114.2 mAh g⁻¹; if absent, widen the search to other dry‑processed/freestanding cathode papers, since the current corpus contains no matching value.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 1695,
+      "prompt_tokens": 4483,
+      "total_tokens": 6178,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 676,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 4483
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen4-max",
+    "system_fingerprint": null,
+    "id": "chatcmpl-d50cd316-0e7a-9978-b5c1-bc2522c192db"
+  }
+}

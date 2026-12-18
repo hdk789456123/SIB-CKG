@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Verdict: no retrieved record reports 135.9 mAh/g\n\nNone of the supplied evidence contains a specific capacity of **135.9 mAh/g** for NFML (or any material) under the stated conditions (0.1C, 2–4 V, cycle 1, 25 °C). The value cannot be attributed to a publication on the current evidence.\n\n## Closest matching record (same conditions, different value)\n\n**Publication:** *Charge Tuning and Anchor Effect Achieving Stable High‐Voltage Layered Metal Oxides for Sodium‐Ion Battery* — DOI 10.1002/anie.202500715 [[paper:P0388]]\n\n- **Cathode family / material:** O3-type layered Na–Ni–Fe–Mn oxide (NFM, NaNi₁/₃Fe₁/₃Mn₁/₃O₂ basis) with La substitution → **NFML**.\n- **Matching measurement:** specific capacity **142.6 mAh/g**, at 15 mA/g (0.1C), **2.0–4.0 V, cycle 1** — i.e., identical rate/window/cycle number to the query, but a different magnitude.\n  - Quote: \"NFML demonstrates a slightly higher discharge capacity of 142.6 mAh/g\"\n  - Trace: paper_id=P0388; source_line_number=4603; measurement_id=`Measurement:source:8afd6258…839e`; evidence_id=`Evidence:P0388:81e96879a56cd5fe`; grounding_status=pass [[paper:P0388]]\n- Other NFML values in the same paper (for context, **not** 2–4 V/cycle 1): 173.4 mAh/g at 0.1C, 2.0–4.2 V (row 4614); 128.01 mAh/g at 3C (row 4615); 111.9 mAh/g after 500 cycles at 1C, 2.0–4.2 V (row 4613); 23.67 mAh/g in 3.87–4.2 V (row 4612) [[paper:P0388]]. Text confirmation of the 173.4 / 128.01 / 111.9 mAh/g figures appears on p. 6 [[paper:P0388]].\n\n## Other publication that uses the label \"NFML\"\n\n*A synergistic Li/Zr co-doping: An effective lattice modulation strategy for stable O3-type sodium-ion battery cathodes* [[paper:P0209]] — here NFML denotes the **Li-doped** O3 NFM variant (alongside NFMZ, NFMLZ). The retrieved passage (p. 19) reports only high-rate data (e.g., NFML 91.7 mAh/g at 10C; NFMLZ 100.4 mAh/g at 10C) and gives **no 0.1C, 2–4 V, first-cycle value**, so 135.9 mAh/g cannot be confirmed here either [[paper:P0209]].\n\n## Recommendation\n\nTreat 135.9 mAh/g as **unverified**. To resolve it, check the first-cycle charge/discharge curves and rate tables of the two NFML-bearing papers — Fig. 2/Fig. 3 and Tables S7–S8 of [[paper:P0388]], and Fig. 3e plus its supporting tables in [[paper:P0209]] — since \"NFML\" is an ambiguous label across two different doping chemistries (La vs. Li). Note also that the 25 °C condition is not explicitly stated in the retrieved P0388 snippets (which contrast room-temperature tests with 55 °C tests, p. 5) [[paper:P0388]].",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

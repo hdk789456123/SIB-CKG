@@ -1,0 +1,111 @@
+{
+  "question_sha256": "a814147f102b9e35c12fd31e168137b82b808fb8e15d234a20c54fafea6d2573",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "4528de30701964857194c29665259b365ab8a26bb33b85383f3b8798c8acde46",
+      "total_tokens": 2458,
+      "status": "returned",
+      "raw_response_not_yet_scored": "I cannot answer this question from the provided excerpts. None of them come from the paper “A synergistic Li/Zr co-doping: An effective lattice modulation strategy for stable O3-type sodium-ion battery cathodes,” and no excerpt reports a specific capacity for NFML at 10 C in the 2–4 V range at 25 °C. The only NFML data available [E5] is from a different study (La doping, “Charge Tuning and Anchor Effect…”) and covers other conditions (2.0–4.2 V cycling at 150 mA/g, 55 °C retention, and full-cell data), which cannot be used to establish the requested record."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "a814147f102b9e35c12fd31e168137b82b808fb8e15d234a20c54fafea6d2573",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:12bddb66f3bebf1f1ac49fd2eeb9eb05b01a539b39e6a63bfa1cecd8e125b02e",
+          "paper_id": "P0918",
+          "page": 6,
+          "text_sha256": "a5ed1d3ecc58d6453f882df2088d97b6f46070bb58ab7327205ecf9711de849d",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:6314f17e45d8f1e89e9e778625ae03da93403bc77cbd19550718e3a81f33ba47",
+          "paper_id": "P2030",
+          "page": 1,
+          "text_sha256": "3794866cf24b5fb03103155fa85171366760485627e23f186cbc464146d859db",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:1894f770e635c9540edf7ce2fa4544985e5e0479b301a48c14f58a7512a43e28",
+          "paper_id": "P0593",
+          "page": 6,
+          "text_sha256": "2ec450d322e1e00b0ad55b7454523c8fbe0d5002e8b8ccbefbcfe725ab4d06d4",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:b23106729ba5cae2ce43aef452f9a977b177ff2053544fa499c07fa3def5c2a6",
+          "paper_id": "P0593",
+          "page": 6,
+          "text_sha256": "90480ee8e523a8adc4b0349724bd6e54dd790957859736faf6a8e5a7922f07c3",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:4d79f1c371fbf6b53c3ed1076412ba1ebf42e42d565ca78975964a48e239a7a0",
+          "paper_id": "P0388",
+          "page": 11,
+          "text_sha256": "2b29cfc840978fb01b3e63c745d657bcd9c607aabe0cb39fd1c489746282cd96",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:d3cbb3ca621a59885650abe1466c8bcaefac9c9b71feaa13227fe32616de1874",
+          "paper_id": "P0866",
+          "page": 4,
+          "text_sha256": "4ed4aa0fddeb51742749a9db04a0f4252d678228bb72a1a063a2f293af9503c2",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "9cfc3d7280390e59e6a06669cfa68fd0263662bc09c568d208eddaa605936a03",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 2458,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "I cannot answer this question from the provided excerpts. None of them come from the paper “A synergistic Li/Zr co-doping: An effective lattice modulation strategy for stable O3-type sodium-ion battery cathodes,” and no excerpt reports a specific capacity for NFML at 10 C in the 2–4 V range at 25 °C. The only NFML data available [E5] is from a different study (La doping, “Charge Tuning and Anchor Effect…”) and covers other conditions (2.0–4.2 V cycling at 150 mA/g, 55 °C retention, and full-cell data), which cannot be used to establish the requested record.",
+  "cited_papers": [
+    "P0388"
+  ],
+  "elapsed_seconds": 7.945120709016919,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414462.908994,
+      "messages_sha256": "d77141cc761f4f9b65a9b3034a0781c9c971cf38fbdd4e2eaa5fb495869f315c",
+      "input_tokens": 2206,
+      "output_tokens": 252,
+      "total_tokens": 2458,
+      "monetary_cost": null,
+      "output_text_chars": 563,
+      "finish_reason": "stop",
+      "reasoning_tokens": 104,
+      "error_chain_types": [],
+      "finished_unix": 1797414466.7004852,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 2458,
+    "total_tokens": 2458,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

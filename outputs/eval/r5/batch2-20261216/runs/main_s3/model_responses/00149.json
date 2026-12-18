@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer\n\n**Absolute difference ≈ 16.7 mAh g⁻¹** (126.9 − 110.2 mAh g⁻¹), using the paper's first‑cycle 0.1 C discharge capacity and its 10 C rate‑capability capacity.\n\n### Material context\n- **Cathode family:** Prussian‑blue analogue (iron hexacyanoferrate, FeHCF) for sodium‑ion batteries.\n- **Material:** C‑FeHCF — FeHCF with high Fe^LS(C) electrochemical activity, made by a citric‑acid‑assisted solvothermal route; two discharge plateaus at ~3.31 V (Fe^LS(C)) and ~2.83 V (Fe^HS(N)) [[paper:P099]].\n\n### Compared measurements (as reported, no causal interpretation)\n\n| Condition | Reported specific capacity | Source |\n|---|---|---|\n| 0.1 C, 2–4 V, initial (1st) discharge cycle | **126.9 mAh g⁻¹** | p. 5: \"the initial discharge capacity of C‐FeHCF was 126.9 mAh g⁻¹ at 0.1 C\" [[paper:P099]] |\n| 10 C (rate‑capability series, first cycle at that rate) | **110.2 mAh g⁻¹** | p. 6, Fig. 4A: \"122.6, 121, 121.6, 119.8, 115.7, 110.2, 102.2, and 77.8 mAh g⁻¹ at 0.1, 0.5, 1, 2, 5, 10, 20, and 50 C\" [[paper:P099]] |\n\n**Calculation:** |126.9 − 110.2| = **16.7 mAh g⁻¹** (≈13.2% of the 0.1 C value).\n\n### Caveats on record matching\n- The paper reports **two different 0.1 C values**: 126.9 mAh g⁻¹ in the cycling/first‑cycle discussion (p. 5) and 122.6 mAh g⁻¹ as the 0.1 C step of the rate test (p. 6; also graph record row 5266, c_rate = 0.1, 2–4 V) [[paper:P099]]. If the rate‑test 0.1 C point is used as the baseline, the difference is **12.4 mAh g⁻¹** (122.6 − 110.2).\n- The 10 C value (110.2 mAh g⁻¹) is given in the rate series without an explicit cycle index in the retrieved text; it is the capacity at the 10 C step, not a separately labeled \"cycle 1\" record. The two numbers also come from different test protocols (constant‑rate cycling vs. stepped rate test), so the difference is a descriptive comparison only.\n\n### Evidence trace\n- Publication: *High Fe^LS(C) electrochemical activity of an iron hexacyanoferrate cathode boosts superior sodium ion storage*, paper_id = P099, DOI 10.1002/cey2.314 [[paper:P099]].\n- Text: retrieved evidence [2] (p. 5, 0.1 C initial capacity) and [4] (p. 6, Fig. 4A rate series) [[paper:P099]].\n- Graph records (kg-source-measurements-v2.2): row 5266 (122.6 mAh g⁻¹, 0.1 C, 2–4 V; Evidence:P099:7ed2f45752ced0ed); related rows 5263 (106.5 mAh g⁻¹, 5 C, cycle 1), 5265 (122.6 mAh g⁻¹, 1 C, cycle 1), 5271 (121.9 mAh g⁻¹, 2 C, cycle 1) [[paper:P099]]. No aggregate marker was supplied; the 16.7 mAh g⁻¹ figure is arithmetic on the two cited reported values.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

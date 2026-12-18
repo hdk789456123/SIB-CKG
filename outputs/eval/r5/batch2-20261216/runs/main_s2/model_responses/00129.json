@@ -1,0 +1,35 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: not retrievable from the current evidence set\n\n**No value can be reported.** None of the retrieved passages or tables contain Na₄FeOs(PO₄)₂P₂O₇ — almost certainly an OCR variant of **Na₄Fe₃(PO₄)₂P₂O₇**, the Fe-based **mixed-polyanion (phosphate–pyrophosphate) cathode family** — and no entry pairs that formula with a 0.1C rate and a 1.5–4.5 V window. Reporting a number here would be unsupported.\n\n### What the retrieved evidence actually covers (adjacent, not equivalent)\n\n| Family | Material | Window | Capacity / rate | Trace |\n|---|---|---|---|---|\n| Olivine/phosphate | NaFePO₄ | 1.5–4.5 V | 135 mAh g⁻¹ @0.2C (2.4 V avg, 324 Wh kg⁻¹) | comparison table, p. 7 [[paper:P2105]] |\n| Olivine/phosphate | NaFePO₄ | 1.5–4.2 V | 142 mAh g⁻¹ @0.05C, 95% over 200 cycles | polyanion rows, Table p. 17 [[paper:P0255]] |\n| Phosphate (t-/m-NaFePO₄) | t-NaFePO₄ | 2.8 V plateau; 1C = 154 mA g⁻¹ theoretical | 142 mAh g⁻¹ @0.1C, 92% retention | Fig. 3a–d discussion, p. 2 [[paper:P059]] |\n| Phosphate–sulfate | NaFe₂₋ₓVₓ(PO₄)(SO₄)₂ (x = 0.2–0.6) | — | >72 mAh g⁻¹, 96% after 50 cycles; rate sweep 0.1–10C | Fig. 6a,b text, p. 5 [[paper:P047]] |\n\nThe only 1.5–4.5 V entry retrieved is NaFePO₄ at **0.2C**, not 0.1C, and it is a different compound (orthophosphate, not the phosphate–pyrophosphate mixed polyanion) [[paper:P2105]]. The GraphRAG context returned is likewise unrelated (layered P2/O3 Na–Ni–Mn–Fe oxides, e.g. NaNMF442 at 140.5 mAh g⁻¹ / 3.17 V / 24 mA g⁻¹ [[paper:P0101]]).\n\n### Recommended next retrieval step\nRe-query with the corrected stoichiometry and OCR-tolerant variants — `Na4Fe3(PO4)2P2O7`, `Na₄Fe₃(PO₄)₂P₂O₇`, \"iron pyrophosphate–phosphate\", \"mixed polyanion Na4Fe3\" — and target rate-performance figures/tables where 0.1C is defined by a stated mA g⁻¹ (theoretical capacity ≈ 129 mAh g⁻¹ for this family), so the 1.5–4.5 V discharge capacity can be extracted with a page/figure identifier.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 1055,
+      "prompt_tokens": 6854,
+      "total_tokens": 7909,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 286,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 6854
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen4-max",
+    "system_fingerprint": null,
+    "id": "chatcmpl-3b3bd46f-b9a6-98fe-88b6-498fd0ef5305"
+  }
+}

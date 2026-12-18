@@ -1,0 +1,266 @@
+{
+  "question_sha256": "5b1c6c742b6b49fa80919d0efbbe97bfb8d0c5dee7ea9f893cbdcff3f52618f8",
+  "status": "completed",
+  "raw_answer_not_yet_scored": "## Answer\n\n**Publication:** *Sodium Rich Vanadium Oxy‑Fluorophosphate – Na₃.₂Ni₀.₂V₁.₈(PO₄)₂F₂O – as Advanced Cathode for Sodium Ion Batteries* (Advanced Science; DOI: 10.1002/advs.202301091) [[paper:P064]]\n\n## Material and cathode family\n- **Formula:** Na₃.₂Ni₀.₂V₁.₈(PO₄)₂F₂O — a Na‑rich, Ni/F co‑substituted **vanadium oxy‑fluorophosphate (NASICON‑type polyanionic phosphate)** cathode, prepared by a sol–gel route (as tabulated in the review) [[paper:P2308]].\n- **Redox centers:** V (with Ni, F substitution); multi‑electron V‑based polyanion chemistry.\n\n## Key electrochemical properties matching the query\n| Property | Value | Conditions |\n|---|---|---|\n| Initial (1st‑cycle) reversible specific capacity | **117 mAh/g** | 1C, 2.5–4.5 V, room temperature (~25 °C) |\n| Long‑term capacity | 107 mAh/g | after 900 cycles @ 1C (~85 % retention) |\n\n## Supporting evidence\n1. **Primary report (exact condition match):** \"Na3.2Ni0.2V1.8(PO4)2F2O delivers an initial reversible capacity of 117 mAh/g between 2.5 and 4.5 V under the 1C rate at room temperature\" — traceable graph evidence [1], source line 5005; `evidence_id=Evidence:P064:ecd9425200ee97b5`, `chunk_id=ecd9425200ee97b5`; recorded conditions `c_rate=1.0; voltage_low_V=2.5; voltage_high_V=4.5; cycle_number=1; temperature_C=25.0` [[paper:P064]].\n2. **Cycling corroboration:** \"a stable discharge capacity of 107 mAh/g after 900 cycles\" — graph evidence [4], source line 5012 [[paper:P064]].\n3. **Independent secondary confirmation:** review table entry (p. 48) lists Na₃.₂Ni₀.₂V₁.₈(PO₄)₂F₂O, sol–gel, Ni/F doping, window **2.5–4.5 V**, \"**117 mAh/g @ 1C**, 107 mAh/g after 900 cycles @ 1C; 85 % after 900 cycles @ 1C,\" citing its ref. [310] [[paper:P2308]].\n\n## Caveat on internal consistency\nThe same paper's rate‑capability sentence assigns 117 mAh/g to C/10 and C/5 and 113 mAh/g to 1C (\"117, 117, 116, 113, 110, and 105 mAh/g at … C/10, C/5, C/3, 1C, 2C, 5C\") [[paper:P064]] (graph evidence [2], [3], [5]). The **1C / 2.5–4.5 V / cycle 1 = 117 mAh/g** record specifically traces to the initial‑reversible‑capacity statement in evidence [1], not to the rate series.",
+  "answer_sha256": "c1ec1d4132b2bc43cdfd245b067361fd213f19ca06a00f84d06a2e83d0d79b86",
+  "cited_papers": [
+    "P064",
+    "P2308"
+  ],
+  "available_papers": [
+    "P0278",
+    "P064",
+    "P1287",
+    "P1492",
+    "P2271",
+    "P2308"
+  ],
+  "cited_graph_aggregates": [],
+  "available_graph_aggregates": [],
+  "workflow_traces": [
+    {
+      "name": "planner",
+      "detail": "task_type=fact_qa, focus=specific capacity values,material composition matching,electrochemical testing conditions,source traceability (page/figure)",
+      "status": "completed"
+    },
+    {
+      "name": "retrieve",
+      "detail": "mode=default, documents=5",
+      "status": "completed"
+    },
+    {
+      "name": "evidence_gate",
+      "detail": "mode=local_grounded, local=sufficient, external=skipped, run_mcp=False",
+      "status": "completed"
+    },
+    {
+      "name": "mcp",
+      "detail": "skipped=policy, focus=specific capacity values,material composition matching,electrochemical testing conditions,source traceability (page/figure), evidence_policy_run=False",
+      "status": "completed"
+    },
+    {
+      "name": "answer",
+      "detail": "result_keys=answer,evidence_policy",
+      "status": "completed"
+    },
+    {
+      "name": "verify",
+      "detail": "phase=initial, judge_mode=llm_judge, confidence=1.0",
+      "status": "completed"
+    }
+  ],
+  "elapsed_seconds": 41.902237416943535,
+  "degradations": [],
+  "retrievals": [
+    {
+      "query_sha256": "5b1c6c742b6b49fa80919d0efbbe97bfb8d0c5dee7ea9f893cbdcff3f52618f8",
+      "documents": [
+        {
+          "chunk_id": "retrieval:eb1325415cf5fe2a93a7d4317072b5ba020e24a7cb6d38d20f42dab60ba165c0",
+          "paper_id": "P2308",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.9591
+        },
+        {
+          "chunk_id": "retrieval:b8ec73b8dcb5cd97332de3c4fda88945dbbedb92ad8841710419f6c59907c71e",
+          "paper_id": "P2271",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.4843
+        },
+        {
+          "chunk_id": "retrieval:71c7f1643d2884fcfb5f4c772741605428e94bb948ba3412fd32fba3f6db661a",
+          "paper_id": "P1492",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.2511
+        },
+        {
+          "chunk_id": "retrieval:a533ec75ef773f762741fa5156e4ded522fc7d96fe2a99fcd904c2fc5a4ce897",
+          "paper_id": "P1287",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.2165
+        },
+        {
+          "chunk_id": "retrieval:f04af8dd84a85268423c585d633ccc99da806d1fbbc04b582052bd9c19cd80dd",
+          "paper_id": "P0278",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.2122
+        }
+      ],
+      "graph_evidence": [
+        "Evidence:P064:ecd9425200ee97b5",
+        "Evidence:P064:d35d6cd4fef65df1",
+        "Evidence:P064:d35d6cd4fef65df1",
+        "Evidence:P064:d35d6cd4fef65df1",
+        "Evidence:P064:d35d6cd4fef65df1"
+      ]
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "3c0dccd74da3ac18960fe4d7ab76074e7dbb2b72af2cecec7928ac0026e921bc",
+      "allowed_papers": [
+        "P0278",
+        "P064",
+        "P1287",
+        "P1492",
+        "P2271",
+        "P2308"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P2308]]",
+          "source_name": "Progress in multi-electron sodium vanadium phosphate cathode for emerging sodium-ion batteries",
+          "content_sha256": "79fc10eaaa4f133be1da02a965c803125db6a8c9e3f3317db186640692a3b936"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P2271]]",
+          "source_name": "Preparation of Nb5+ Doped Na3V2(PO4)3 Cathode Material for Sodium Ion Batteries",
+          "content_sha256": "0d03f6f168a0c93d216744fbf5bd5d4afea28a0898b840523fdcd805d7ff9d17"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P1492]]",
+          "source_name": "Recent Progress and Prospects of NASICON Framework Electrodes for Na-ion Batteries",
+          "content_sha256": "fbae46c35eedd11c5a06926b374e151371ce3887c099f41cdbbb94979e284e3d"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P1287]]",
+          "source_name": "Ni-Fe-Mn ternary sodium-ion battery cathode materials: Research status, key challenges and industrialization prospects",
+          "content_sha256": "ca082ed9203218c9202866b94011ad813c754ae29eee6bc244b409636d0bd8cb"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P0278]]",
+          "source_name": "An overview of the modification strategies for P2-Na2/3Ni1/3Mn2/3O2 cathode for sodium ion batteries",
+          "content_sha256": "cfd37114b9fda174770bf242df4929d2317d09a8ff602c532bef09cfbdb4f717"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P064]]",
+          "source_name": "Sodium Rich Vanadium Oxy‐Fluorophosphate – Na3.2Ni0.2V1.8(PO4)2F2O – as Advanced Cathode for Sodium Ion Batteries",
+          "content_sha256": "02e84463c62bedd08985e36458493bfc0f965a86abaad3ec99cf029f67d97d41"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P064]]",
+          "source_name": "Sodium Rich Vanadium Oxy‐Fluorophosphate – Na3.2Ni0.2V1.8(PO4)2F2O – as Advanced Cathode for Sodium Ion Batteries",
+          "content_sha256": "8e481dad0e3dcfe0fe735113c1ddca2612b2c8807f663513cda7e2f5ed4d048d"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P064]]",
+          "source_name": "Sodium Rich Vanadium Oxy‐Fluorophosphate – Na3.2Ni0.2V1.8(PO4)2F2O – as Advanced Cathode for Sodium Ion Batteries",
+          "content_sha256": "68468f78d75892887247cd3952e76dbb309d5913058cf1597072cfcec9d9d366"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P064]]",
+          "source_name": "Sodium Rich Vanadium Oxy‐Fluorophosphate – Na3.2Ni0.2V1.8(PO4)2F2O – as Advanced Cathode for Sodium Ion Batteries",
+          "content_sha256": "b476d610452f6ad3153df0eb6c544be12a93736f52ec0a952b2989d04da7e2b2"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P064]]",
+          "source_name": "Sodium Rich Vanadium Oxy‐Fluorophosphate – Na3.2Ni0.2V1.8(PO4)2F2O – as Advanced Cathode for Sodium Ion Batteries",
+          "content_sha256": "a86d9ed3272ad063a011a053fc52ae33da77b357ecda45f181e1916244f705e1"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797430142.102981,
+      "messages_sha256": "d44ff7a4043a8c4c971e853f5b710df5a0de4272c9316a18d1005a54a0a0cc5f",
+      "input_tokens": 337,
+      "output_tokens": 213,
+      "total_tokens": 550,
+      "monetary_cost": null,
+      "output_text_chars": 565,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797430144.162994,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797430164.3338811,
+      "messages_sha256": "ac843caa56baeeb1995f3c93bc22606c08baf4603a914c34e1ad3da499c26651",
+      "input_tokens": 9894,
+      "output_tokens": 1044,
+      "total_tokens": 10938,
+      "monetary_cost": null,
+      "output_text_chars": 2130,
+      "finish_reason": "stop",
+      "reasoning_tokens": 219,
+      "error_chain_types": [],
+      "finished_unix": 1797430183.5273652,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797430183.5389209,
+      "messages_sha256": "3251b5fe2560aab7a4f7449ae3422d00082a82a6b837f20f501fe7dae741449b",
+      "input_tokens": 4363,
+      "output_tokens": 44,
+      "total_tokens": 4407,
+      "monetary_cost": null,
+      "output_text_chars": 96,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797430184.641021,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 3,
+    "blocked_before_invoke": 0,
+    "returned": 3,
+    "failed_or_pending": 0,
+    "known_usage_n": 3,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 15895,
+    "total_tokens": 15895,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": 15895,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

@@ -1,0 +1,116 @@
+{
+  "question_sha256": "c456b77dfa80f125106ce57fc6fccf3cd27e3ebd19a7938c3d98e2f5a7fd4abb",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "96b7e2663d2831168722d1d9ac89a9bbe615758c8ffbe66e2a98a173e34fc83d",
+      "total_tokens": 1671,
+      "status": "returned",
+      "raw_response_not_yet_scored": "I cannot answer this question from the retrieved excerpts.\n\nNone of the provided excerpts concern Na₄Feₓ(PO₄)₂P₂O₇ (a mixed polyanion phosphate/pyrophosphate cathode). The excerpts instead describe layered oxide cathodes — Mn-based doped layered materials [E1], P2-type Na layered oxides [E2], [E3], Li-doped P2-layered cathodes [E4], Zr-substituted sodium cathodes [E5], and an O3-type cathode [E6]. Although several of these report testing at 0.1C and/or in a 1.5–4.5 V window [E1], [E4], none gives a specific capacity value for the phosphate/pyrophosphate compound in question, and the one numerical capacity cited (202 mAh g⁻¹ at 17.3 mA g⁻¹) belongs to a different, P2-structured material [E3].\n\nTo answer, a source excerpt explicitly reporting the measured specific capacity of Na₄Feₓ(PO₄)₂P₂O₇ at 0.1C between 1.5 and 4.5 V would be required."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "c456b77dfa80f125106ce57fc6fccf3cd27e3ebd19a7938c3d98e2f5a7fd4abb",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:b345827bf54831b0843728508e612e078f6b7a568f22a6dcc180d4c22b5ce516",
+          "paper_id": "P1597",
+          "page": 5,
+          "text_sha256": "b07f68046b3d8c42798e1f1a86b2b7ccb6fe8fea3b5501af5963c692c331d086",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:3ff9b05382337cf905cefd0532c6cb85eca1bbcf34b07f5652dd20416de0dab5",
+          "paper_id": "P1873",
+          "page": 10,
+          "text_sha256": "22881e395a76532bd6b0da43f118d59c464e3966c0a26a7513a78b1c68b13c04",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:61d88d710f325cfd22c25ec0ce943701775d2ecd2457e3f8382ab2bf1f11916b",
+          "paper_id": "P1082",
+          "page": 15,
+          "text_sha256": "70622250dde520fb0b61aeff7871ccb0f98c8efee57d06c9c431abaf9040e5fb",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:e7dd87e3df1ae83383167f1b95b3c0aa214b2d201741b6cc08be6f362b645203",
+          "paper_id": "P0323",
+          "page": 4,
+          "text_sha256": "e8829010d54e0fbd7dd439c627860580d1bad80f9771e7c3df726f3dbd8b82bf",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:efef20db592438ff3d1f23c77293b930531743884c3fd9981f55190777e8b9a4",
+          "paper_id": "P0693",
+          "page": 5,
+          "text_sha256": "305670bcc853e9afcf194620b08ee858b7ae7fcb0a6e1afd9c9c6e1773f3b6ba",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:2c7b0de2ef41e28066da4fbbd88e097cbfbb3e01b0684a6410af1b53184f1b0c",
+          "paper_id": "P0788",
+          "page": 3,
+          "text_sha256": "c69094ff9d27f8bec0a42813dab78d419be27363eb1d528c066f1f4c5ef74e66",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "2f77dfdf92332111858b60712cb8a0d46871ccda858c819dd874b5785f42836b",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 1671,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "I cannot answer this question from the retrieved excerpts.\n\nNone of the provided excerpts concern Na₄Feₓ(PO₄)₂P₂O₇ (a mixed polyanion phosphate/pyrophosphate cathode). The excerpts instead describe layered oxide cathodes — Mn-based doped layered materials [E1], P2-type Na layered oxides [E2], [E3], Li-doped P2-layered cathodes [E4], Zr-substituted sodium cathodes [E5], and an O3-type cathode [E6]. Although several of these report testing at 0.1C and/or in a 1.5–4.5 V window [E1], [E4], none gives a specific capacity value for the phosphate/pyrophosphate compound in question, and the one numerical capacity cited (202 mAh g⁻¹ at 17.3 mA g⁻¹) belongs to a different, P2-structured material [E3].\n\nTo answer, a source excerpt explicitly reporting the measured specific capacity of Na₄Feₓ(PO₄)₂P₂O₇ at 0.1C between 1.5 and 4.5 V would be required.",
+  "cited_papers": [
+    "P1597",
+    "P1873",
+    "P1082",
+    "P0323",
+    "P0693",
+    "P0788"
+  ],
+  "elapsed_seconds": 5.399785457993858,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414719.315839,
+      "messages_sha256": "1ae32f1b28998b5720cad09f02212f1f6bf3096fa06b55d953bd43f581a9010d",
+      "input_tokens": 1339,
+      "output_tokens": 332,
+      "total_tokens": 1671,
+      "monetary_cost": null,
+      "output_text_chars": 850,
+      "finish_reason": "stop",
+      "reasoning_tokens": 70,
+      "error_chain_types": [],
+      "finished_unix": 1797414723.9395132,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 1671,
+    "total_tokens": 1671,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

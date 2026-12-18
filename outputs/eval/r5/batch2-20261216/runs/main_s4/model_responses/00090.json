@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Identify CoHCF sample in the specified paper\",\n    \"Extract specific capacity at 25 °C\"\n  ],\n  \"retrieval_focus\": [\n    \"CoHCF electrochemical performance data\",\n    \"Specific capacity values at room temperature\"\n  ],\n  \"expected_output_format\": \"json_record\",\n  \"entities\": [\n    \"CoHCF\",\n    \"Prussian blue analogue\",\n    \"sodium-ion battery cathode\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 129,
+      "prompt_tokens": 537,
+      "total_tokens": 666,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 129
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 537
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-52d02af1-f144-9eb5-93a5-d726badfa282"
+  }
+}

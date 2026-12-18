@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Identify NVP (gamma=0) sample in the specified paper.\",\n    \"Extract specific capacity at 1C after 50 cycles within 2.75-4.2V.\"\n  ],\n  \"retrieval_focus\": [\n    \"Figure showing cycling performance or charge/discharge curves for NVP\",\n    \"Text describing capacity retention or values at cycle 50\"\n  ],\n  \"expected_output_format\": \"json_record\",\n  \"entities\": [\n    \"NVP\",\n    \"Na3V2(PO4)3\",\n    \"specific_capacity\",\n    \"1C\",\n    \"50_cycles\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 170,
+      "prompt_tokens": 573,
+      "total_tokens": 743,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 170
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 573
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-1a0b79f1-1bbf-9e2b-be7e-3f7e7fa2e59f"
+  }
+}

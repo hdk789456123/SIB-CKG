@@ -1,7 +1,36 @@
-# Data card: sodium-ion cathode performance database (draft)
+# Data card: sodium-ion cathode performance database
 
-Filled in as the corpus is frozen; numbers come from `data/processed/corpus_summary.json`
-and `data/kg/<version>/kg_stats.json`, never typed by hand.
+Current snapshot checked on 2026-12-18 (AI-R6-001). Sources are the frozen files below;
+the dated 2026-12-13/14 engineering entries describe their historical state, not current gates.
+
+- Corpus: **2,253 primary papers**, 2,268 registry entries including 15 duplicate copies;
+  source: `data/processed/corpus_summary.json`. The 1,934 research-paper extraction pool
+  and 2,136-paper retrieval snapshot are different denominators.
+- Gold: **30 papers (dev 5 / test 25), 616 measurements (dev 116 / test 500)**,
+  frozen at `data/gold/versions/r0-final-20261215-v1/`. The 107 scientific ambiguity IDs
+  represent 92 retained rows and 15 already excluded records: report **616 / 524**
+  sensitivity scopes together. This AI-assisted freeze is not scientific certification.
+- R5: **124 verified questions (dev 29 / test 95)** in `data/benchmark/v2/`.
+  Formal batch 2 retained all 646 executions across 14 groups; main quality denominators
+  are 92 / 75 after excluding 3 mechanism cases from test 95 / 78 scopes. Mechanism is
+  qualitative only. Source: `outputs/eval/r5/batch2-20261216/summary.json` and tables.
+- Structured graph: **v2.4-material-hygiene, 51,091 nodes / 106,626 edges /
+  34,942 measurements**, from its `nodes.jsonl`, `edges.jsonl` and `manifest.json`.
+  S3/S4 bind v2.4; frozen S2 still binds v2.2, a system/graph-version confound
+  disclosed in OQ-R5-012. Graph provenance is not measurement correctness.
+- R4 component dev diagnostic: fixed C1, **5 rounds**, ok counts **15,13,13,14,14 / 29**;
+  correct counts **6,10,6,7,7 / 26** (3 mechanism questions excluded).
+  Report count mean ± sample SD: **13.8 ± 0.8366600265** and **7.2 ± 1.6431676725**;
+  ranges 13–15 and 6–10. Source: `outputs/eval/r4/repeat-20261218/repeat_summary.json`.
+  These are n=5 descriptive statistics on development questions, without causal or
+  generalization claims; no best-round selection. OQ-R4-002 remains open.
+- Review disclosure: triple precision **148/200**, Wilson 95% **[0.6751, 0.7959]**
+  (`outputs/kg_quality/v2.0/score.json`, AI-R5-005); figure type agreement **88/100**
+  (`outputs/eval/r2b/figure_type_ai_review.json`, AI-R2B-001). Both are AI-assisted
+  reviews, not human annotations; quality certification remains false.
+- Full text index: complete **256,944 chunks**, Chroma + sparse arrays + SQLite at
+  `outputs/indices/20261214-registry-bge-m3-v1/index/manifest.json`; completion alone
+  does not establish retrieval quality or a change to the default application settings.
 
 - **Graph-query row binding (2026-12-14)**: controlled returned rows are compared with
   the bound graph's actual measurement/material/evidence/publication chain, scalar fields,
@@ -149,14 +178,15 @@ and `data/kg/<version>/kg_stats.json`, never typed by hand.
 - **Known limits**: values only from text, tables and captions (figure-only values are out of
   scope in v1); abbreviations unresolved by the paper stay paper-scoped; extraction F1 and graph
   precision are reported with confidence intervals in the thesis, not asserted here.
-- **Gold standard**: `data/gold/` (30 papers, 572 measurements; dev 102 / test 470).
-  Existing signed corrections were applied on 2026-12-12. Conditions still differ on 51 of
-  113 reannotated matched records; the gold dataset is not frozen. Reported F1=1.000 is
-  reconciled value/material agreement and does not measure condition agreement or original blind IAA.
+- **Gold standard**: `data/gold/versions/r0-final-20261215-v1/` (30 papers,
+  616 measurements; dev 116 / test 500; paper split dev 5 / test 25). Frozen with
+  disclosed scientific ambiguities, using AI-assisted review (AI-R0-008/009).
+  Historical 572-row results and reconciled F1=1.000 are not scores on this freeze;
+  neither establishes condition agreement or original blind IAA. Use both 616/524 scopes.
 - **Processing version**: `r2_integrity_v1` records batch failures explicitly, checks the
   value in the source block, and preserves small-magnitude values during deduplication.
   Grounding does not establish that a value belongs to the correct material and conditions;
-  graph precision still requires a human triple audit. Historical outputs remain preserved.
+  the existing AI-assisted 200-triple review does not substitute for independent human certification. Historical outputs remain preserved.
 
 - **Numeric-grounding diagnostic (2026-12-13)**: four frozen rows were linked to
   exact source hashes and three PDF pages. Visible numbers include two range endpoints;

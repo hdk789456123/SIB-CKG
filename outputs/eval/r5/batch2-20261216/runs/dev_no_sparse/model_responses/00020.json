@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Locate paper 'Manganese hexacyanoferrate reinforced by PEDOT coating...'\",\n    \"Find initial Coulombic efficiency for MnHCF@PEDOT-20\",\n    \"Verify conditions: 2-4V, 1 cycle, 30C\"\n  ],\n  \"retrieval_focus\": [\n    \"Figure showing first charge/discharge curves or ICE table\",\n    \"Experimental section specifying temperature and voltage window\",\n    \"Sample label MnHCF@PEDOT-20 performance metrics\"\n  ],\n  \"expected_output_format\": \"json_record\",\n  \"entities\": [\n    \"MnHCF@PEDOT-20\",\n    \"initial_coulombic_efficiency\",\n    \"sodium-ion battery cathode\",\n    \"PEDOT coating\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 203,
+      "prompt_tokens": 555,
+      "total_tokens": 758,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 203
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 555
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-11336664-3251-9263-b590-b5f8756f0f1d"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "status": "stopped_budget_projection",
+  "groups": [
+    {
+      "group": "main_s0_plan",
+      "exit_code": 0,
+      "status": "completed"
+    },
+    {
+      "group": "main_s1",
+      "exit_code": 0,
+      "status": "completed"
+    },
+    {
+      "group": "main_s2",
+      "exit_code": 0,
+      "status": "completed_with_operational_errors"
+    },
+    {
+      "group": "main_s3",
+      "exit_code": 0,
+      "status": "completed_with_operational_errors"
+    },
+    {
+      "group": "main_s4",
+      "exit_code": 0,
+      "status": "completed_with_operational_errors"
+    }
+  ],
+  "planned_questions": 646,
+  "model_bill_CNY": null,
+  "current_group": "main_s4",
+  "worker_pid": 9248,
+  "budget": {
+    "model_calls": 1115,
+    "completed_questions": 475,
+    "remaining_questions": 171,
+    "known_public_rate_subtotal_CNY": 25.063468300000043,
+    "public_rate_cost_CNY": null,
+    "unknown_usage_calls": 69,
+    "unknown_call_ceiling_reserve_CNY": 218.6951935999998,
+    "projection_per_remaining_question_CNY": 0.1455,
+    "projected_total_CNY": 268.63916189999986,
+    "budget_cap_CNY": 180,
+    "vendor_invoice_CNY": null,
+    "projection_is_planning_scenario_not_invoice": true,
+    "original_budget_cap_CNY": 139,
+    "budget_authorization_sha256": "168feca4d52ae42d635e5fa9839985e39321facbbf73aee28ed40e512c9d421f"
+  },
+  "continuation_authorization": "resume_authorization_20261217.json",
+  "stop_group": "main_s4",
+  "finished_unix": 1797486786.684213
+}

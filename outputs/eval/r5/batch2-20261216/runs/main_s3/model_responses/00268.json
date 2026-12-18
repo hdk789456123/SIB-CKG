@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Identify publication for NNFM-CaZr with 137.54 mAh/g at 0.1C\",\n    \"Locate specific figure or table supporting the capacity value\"\n  ],\n  \"retrieval_focus\": [\n    \"NNFM-CaZr sodium-ion cathode\",\n    \"specific capacity 137.54 mAh/g\",\n    \"0.1C rate performance\",\n    \"voltage window 2-4 V\"\n  ],\n  \"expected_output_format\": \"citation_with_evidence\",\n  \"entities\": [\n    \"NNFM-CaZr\",\n    \"137.54 mAh/g\",\n    \"0.1C\",\n    \"sodium-ion battery\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 191,
+      "prompt_tokens": 324,
+      "total_tokens": 515,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 191
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 324
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-feb331b7-c7ab-9577-95d6-824996b68fa7"
+  }
+}

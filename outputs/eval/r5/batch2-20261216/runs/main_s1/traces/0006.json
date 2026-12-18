@@ -1,0 +1,111 @@
+{
+  "question_sha256": "fb5f1d1d82a51a9e428827c0878437c7f62f89ca746339cc0c7d062e335a4e13",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "01b772bd531b9beee027d852da3a0397dcc4e547ec5cc6dece0ba5b4cdbb4614",
+      "total_tokens": 2359,
+      "status": "returned",
+      "raw_response_not_yet_scored": "I cannot answer this question from the provided excerpts. The only excerpt from the cited paper [E1] reports 81.5% capacity retention after 100 cycles at 0.2 C, an energy density of 514 Wh/kg, and an average voltage of 3.57 V; it contains no data for a Com-NaNMFT||HC full cell cycled between 1 and 4.15 V for 200 cycles. The other excerpts concern different materials and papers, so the requested record cannot be established."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "fb5f1d1d82a51a9e428827c0878437c7f62f89ca746339cc0c7d062e335a4e13",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:3dfd42225df01119dbcb3f236a337e4c165034f4a56b380f4ef21e44882e3af5",
+          "paper_id": "P0162",
+          "page": 7,
+          "text_sha256": "e0036ce4aa13c0e5b628b306ecff4ebb4c386cbcf02de74125ebc433827e322a",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:1894f770e635c9540edf7ce2fa4544985e5e0479b301a48c14f58a7512a43e28",
+          "paper_id": "P0593",
+          "page": 6,
+          "text_sha256": "2ec450d322e1e00b0ad55b7454523c8fbe0d5002e8b8ccbefbcfe725ab4d06d4",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:d9a09635818ac6b8f39ee5fd220f902b2bb0ec57b2e08b4bc191d4e98a5c4e0f",
+          "paper_id": "P0487",
+          "page": 3,
+          "text_sha256": "85f7b7650e1ffe52e8e3a715e752721c65f06270272bc2cc42b809e493bad3c3",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:3906407c511b5adcbd1dc02c6db3da81597079ef33f13a15f20f108b9498d37b",
+          "paper_id": "P1143",
+          "page": 6,
+          "text_sha256": "59eee83d2f50ec6f5acb7b4ce84e5d1545e52d277241b4de05c4289bbaad4450",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:9f2138144106b03605f1603e6f88c31b746a6b097d49dedfea8a2b4d588d7ad2",
+          "paper_id": "P0166",
+          "page": 5,
+          "text_sha256": "0c527bdb106d0664296a1ad817440db63cccff0b54911b4ca959e327a0b1eaf2",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:9a5bee8a450b00d80523d8b03eb0e238de4d434886872bbcdd9ab8f782d90744",
+          "paper_id": "P1351",
+          "page": 8,
+          "text_sha256": "02014cd1aafd01020dced7aa41fd9d6aca5122aa5d843ee09d852256e303a098",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "e09fb61933633906703dce9bf432480385b65c6f57f30fb23d23b62a507ec8cd",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 2359,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "I cannot answer this question from the provided excerpts. The only excerpt from the cited paper [E1] reports 81.5% capacity retention after 100 cycles at 0.2 C, an energy density of 514 Wh/kg, and an average voltage of 3.57 V; it contains no data for a Com-NaNMFT||HC full cell cycled between 1 and 4.15 V for 200 cycles. The other excerpts concern different materials and papers, so the requested record cannot be established.",
+  "cited_papers": [
+    "P0162"
+  ],
+  "elapsed_seconds": 6.890691917040385,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414340.4409568,
+      "messages_sha256": "e8c7d2cd9f57de382e951f0e5aef20a1f0a0d3bea00addf5136c4d2477f0dabe",
+      "input_tokens": 2115,
+      "output_tokens": 244,
+      "total_tokens": 2359,
+      "monetary_cost": null,
+      "output_text_chars": 427,
+      "finish_reason": "stop",
+      "reasoning_tokens": 125,
+      "error_chain_types": [],
+      "finished_unix": 1797414344.0316758,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 2359,
+    "total_tokens": 2359,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer\n\n**Absolute difference ≈ 13.36 mAh g⁻¹** (120.99 − 107.63).\n\n### Material and family\n- **Cathode family:** O3-type layered transition-metal oxide (Na‑Ni‑Fe‑Mn‑based, \"NNFM\") with dual-site Ca/Ti reinforcement.\n- **Material:** **NNFM-CaTi**, reported in *Dual-site reinforcement unlocks high-energy O3-type layered cathodes for sodium-ion batteries* (DOI: 10.1016/j.ensm.2026.105393) [[paper:P0131]].\n\n### The two compared measurements (same material, same 2.0–4.2 V window)\n\n| Condition | Reported discharge specific capacity | Evidence trace |\n|---|---|---|\n| 5 C, 2.0–4.2 V | **120.99 mAh g⁻¹** | p. 6 text: \"the discharge capacity of NNFM-CaTi is up to 120.99 mAh g⁻¹ at 5 C\"; graph record source_line 409, chunk `6df84ae4b911ee2a` [[paper:P0131]] |\n| 10 C, 2.0–4.2 V | **107.63 mAh g⁻¹** | \"NNFM-CaTi maintains a high discharge capacity of 107.63 mAh g⁻¹ upon increasing the rate to 10 C\"; graph record source_line 404, chunk `b393647ff279b611`, conditions c_rate=10.0, 2.0–4.2 V [[paper:P0131]] |\n\n**Computation:** |120.99 − 107.63| = **13.36 mAh g⁻¹** (≈11.0 % of the 5 C value).\n\n### Comparison notes and caveats\n- This is a **descriptive comparison of two reported data points**, not an estimated causal effect of C-rate; the two values come from different test segments (a 5 C long-cycling test vs. a stepwise rate-capability test), so they are not a controlled single-variable contrast.\n- **Condition-metadata caveat:** the 10 C record explicitly encodes 2.0–4.2 V; the 5 C record (120.99 mAh g⁻¹) encodes only c_rate = 5.0, with the 2.0–4.2 V window inferred from its surrounding text on p. 6 (which discusses 2.0–4.2 V cycling and high-rate capability, Fig. 3h / Fig. S15) [[paper:P0131]]. If a strictly window-verified 5 C value is required, the source figure (Fig. 3h / Fig. S15) should be checked.\n- **Do not substitute** the 108.73 mAh g⁻¹ value at 10 C — that record is for **2.0–4.0 V** (source_line 396), a different voltage window [[paper:P0131]].\n- Supporting context for the 2.0–4.2 V window: initial discharge capacity rises from 141.55 to 162.48 mAh g⁻¹ when the cut-off is raised from 4.0 to 4.2 V (p. 5), and 120.70 mAh g⁻¹ is retained after 200 cycles at 1 C in 2.0–4.2 V [[paper:P0131]].",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

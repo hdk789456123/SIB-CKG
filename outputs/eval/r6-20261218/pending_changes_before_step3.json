@@ -1,0 +1,1730 @@
+{
+  "review_entry": "AI-R6-003",
+  "files": [
+    {
+      "status": " M",
+      "path": "README.md",
+      "bytes": 49802
+    },
+    {
+      "status": " M",
+      "path": "backend/infrastructure/eval/graph_query_binding.py",
+      "bytes": 12223
+    },
+    {
+      "status": " M",
+      "path": "backend/infrastructure/graph/ontology.py",
+      "bytes": 3460
+    },
+    {
+      "status": " M",
+      "path": "backend/infrastructure/ingestion/llm_extraction/client.py",
+      "bytes": 13124
+    },
+    {
+      "status": " M",
+      "path": "backend/infrastructure/tools/graph_tool.py",
+      "bytes": 20090
+    },
+    {
+      "status": " M",
+      "path": "backend/infrastructure/tools/query_templates.py",
+      "bytes": 14781
+    },
+    {
+      "status": " M",
+      "path": "backend/infrastructure/tools/text2cypher.py",
+      "bytes": 6990
+    },
+    {
+      "status": " M",
+      "path": "data/gold/figure_types.csv",
+      "bytes": 115253
+    },
+    {
+      "status": " M",
+      "path": "docs/DATA_CARD.md",
+      "bytes": 26453
+    },
+    {
+      "status": " M",
+      "path": "docs/HANDOFF_CODEX.md",
+      "bytes": 89309
+    },
+    {
+      "status": " M",
+      "path": "docs/PROMPT_CARD.md",
+      "bytes": 7980
+    },
+    {
+      "status": " M",
+      "path": "docs/thesis_planning/2026-11-07-system-reinforcement-plan-v2.md",
+      "bytes": 185604
+    },
+    {
+      "status": " M",
+      "path": "docs/thesis_planning/2026-12-14-plan-status-audit.md",
+      "bytes": 37905
+    },
+    {
+      "status": " M",
+      "path": "docs/thesis_planning/2026-12-15-ai-assisted-review-register.md",
+      "bytes": 88097
+    },
+    {
+      "status": " M",
+      "path": "docs/thesis_planning/OPEN_QUESTIONS.md",
+      "bytes": 135975
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r2/error_review.csv",
+      "bytes": 33449
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r2/error_review_summary.csv",
+      "bytes": 983
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r2b/batch5-20261218/REPORT.md",
+      "bytes": 6566
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r2b/batch5-20261218/batch5_guard.json",
+      "bytes": 3840299
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r2b/batch5-20261218/caption_review.log",
+      "bytes": 119
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r2b/batch5-20261218/clip_top5.json",
+      "bytes": 5155
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r2b/batch5-20261218/ledger.log",
+      "bytes": 111
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r2b/batch5-20261218/ledger_append_provenance.json",
+      "bytes": 158201
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r2b/batch5-20261218/make_test.log",
+      "bytes": 5901
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r2b/batch5-20261218/project_ruff.log",
+      "bytes": 10722
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r2b/batch5-20261218/retrieval.log",
+      "bytes": 530
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r2b/batch5-20261218/retrieval_candidates.json",
+      "bytes": 18800
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r2b/batch5-20261218/retrieval_comparison.json",
+      "bytes": 8131
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r2b/batch5-20261218/retrieval_comparison.md",
+      "bytes": 1265
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r2b/batch5-20261218/retrieval_freeze.json",
+      "bytes": 671
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r2b/batch5-20261218/retrieval_qrels.json",
+      "bytes": 5138
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r2b/batch5-20261218/ruff.log",
+      "bytes": 19
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r2b/batch5-20261218/verification.json",
+      "bytes": 757
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r2b/batch5-20261218/verification.log",
+      "bytes": 345
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r2b/batch5-20261218/visual_caption_decisions.json",
+      "bytes": 9155
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r2b/batch5-20261218/vlm_description_top5.json",
+      "bytes": 6290
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r2b/caption_pairing_ai_review.csv",
+      "bytes": 123576
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r2b/caption_pairing_ai_review.json",
+      "bytes": 15744
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r2b/caption_pairing_ai_review.md",
+      "bytes": 1440
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r2b/figure_type_ai_review.json",
+      "bytes": 30942
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r2b/figure_type_ai_review.md",
+      "bytes": 1382
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r2b/figure_types_freeze.json",
+      "bytes": 1154
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r2b/figure_types_original.csv",
+      "bytes": 105874
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r2b/figure_types_original_sha256.json",
+      "bytes": 37183
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r2b/make_test.log",
+      "bytes": 5821
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r2b/ruff.log",
+      "bytes": 19
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r2b/visual_labels_before_scoring.json",
+      "bytes": 10182
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r3b/README.md",
+      "bytes": 1881
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r3b/batch4_compute.log",
+      "bytes": 586
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r3b/batch4_guard.json",
+      "bytes": 2215134
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r3b/batch4_inputs_manifest.json",
+      "bytes": 1107
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r3b/batch4_protocol.json",
+      "bytes": 5951
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r3b/holdout_coverage.csv",
+      "bytes": 164199
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r3b/holdout_per_paper.csv",
+      "bytes": 17068
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r3b/make_test.log",
+      "bytes": 5821
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r3b/regex_vs_llm_holdout.json",
+      "bytes": 8567
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r3b/regex_vs_llm_holdout.md",
+      "bytes": 2304
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r3b/ruff.log",
+      "bytes": 19
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r3b/shap_mechanism_checks.json",
+      "bytes": 69250
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r3b/shap_mechanism_review.csv",
+      "bytes": 17422
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r3b/shap_mechanism_review.md",
+      "bytes": 16286
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r3b/shap_review.log",
+      "bytes": 188
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r3b/training_exclusions.csv",
+      "bytes": 916
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r3b/verification.log",
+      "bytes": 482
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/budget_live.json",
+      "bytes": 463
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/component_neo4j_preflight.json",
+      "bytes": 114
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/executed_runner_snapshot.py",
+      "bytes": 23065
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/execution.log",
+      "bytes": 2064
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/explicit_null_summary.json",
+      "bytes": 331537
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/SYSTEM_PROMPT.txt",
+      "bytes": 8981
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/append_ledger.py",
+      "bytes": 6027
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/budget_live.json",
+      "bytes": 568
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/comparison_with_AI-R4-001.csv",
+      "bytes": 5312
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/delivery_manifest.json",
+      "bytes": 6019
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/execution.log",
+      "bytes": 2317
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/fix_guard.json",
+      "bytes": 4701218
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/ledger.log",
+      "bytes": 79
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/ledger_provenance.json",
+      "bytes": 67686
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/make_test.log",
+      "bytes": 5901
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/make_test_initial_failure.log",
+      "bytes": 6885
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/neo4j_preflight.json",
+      "bytes": 108
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/old_result_rescore.json",
+      "bytes": 10628
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/old_result_rescore.log",
+      "bytes": 115
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/postfreeze_test_guard.json",
+      "bytes": 431
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/project_ruff.log",
+      "bytes": 5937
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/questions/A007.json",
+      "bytes": 24242
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/questions/A013.json",
+      "bytes": 26386
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/questions/A015.json",
+      "bytes": 22026
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/questions/A017.json",
+      "bytes": 16677
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/questions/A023.json",
+      "bytes": 18913
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/questions/A025.json",
+      "bytes": 70594
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/questions/A037.json",
+      "bytes": 19762
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/questions/A045.json",
+      "bytes": 22605
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/questions/A056.json",
+      "bytes": 22670
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/questions/A057.json",
+      "bytes": 23019
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/questions/B004.json",
+      "bytes": 10729
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/questions/B013.json",
+      "bytes": 31560
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/questions/B014.json",
+      "bytes": 10541
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/questions/C001.json",
+      "bytes": 10459
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/questions/C002.json",
+      "bytes": 10471
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/questions/C003.json",
+      "bytes": 10493
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/questions/D001.json",
+      "bytes": 21624
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/questions/D002.json",
+      "bytes": 21455
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/questions/D003.json",
+      "bytes": 21604
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/questions/D004.json",
+      "bytes": 20913
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/questions/D005.json",
+      "bytes": 22184
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/questions/D006.json",
+      "bytes": 23638
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/questions/D007.json",
+      "bytes": 20507
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/questions/D008.json",
+      "bytes": 22629
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/questions/D009.json",
+      "bytes": 22830
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/questions/D010.json",
+      "bytes": 15643
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/questions/E012.json",
+      "bytes": 15666
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/questions/E013.json",
+      "bytes": 22581
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/questions/E018.json",
+      "bytes": 20806
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/ruff.log",
+      "bytes": 19
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/targeted_tests.log",
+      "bytes": 661
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/text2cypher_dev_execution.json",
+      "bytes": 638424
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/text2cypher_dev_execution.md",
+      "bytes": 5190
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/text2cypher_execution_freeze.json",
+      "bytes": 5452
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0001.json",
+      "bytes": 775
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0002.json",
+      "bytes": 773
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0003.json",
+      "bytes": 772
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0004.json",
+      "bytes": 775
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0005.json",
+      "bytes": 772
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0006.json",
+      "bytes": 774
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0007.json",
+      "bytes": 771
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0008.json",
+      "bytes": 772
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0009.json",
+      "bytes": 773
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0010.json",
+      "bytes": 786
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0011.json",
+      "bytes": 773
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0012.json",
+      "bytes": 776
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0013.json",
+      "bytes": 773
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0014.json",
+      "bytes": 774
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0015.json",
+      "bytes": 788
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0016.json",
+      "bytes": 772
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0017.json",
+      "bytes": 773
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0018.json",
+      "bytes": 783
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0019.json",
+      "bytes": 777
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0020.json",
+      "bytes": 776
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0021.json",
+      "bytes": 782
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0022.json",
+      "bytes": 772
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0023.json",
+      "bytes": 782
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0024.json",
+      "bytes": 784
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0025.json",
+      "bytes": 787
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0026.json",
+      "bytes": 774
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0027.json",
+      "bytes": 774
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0028.json",
+      "bytes": 773
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0029.json",
+      "bytes": 774
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0030.json",
+      "bytes": 775
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0031.json",
+      "bytes": 776
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0032.json",
+      "bytes": 774
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0033.json",
+      "bytes": 772
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0034.json",
+      "bytes": 775
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0035.json",
+      "bytes": 787
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0036.json",
+      "bytes": 774
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0037.json",
+      "bytes": 771
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0038.json",
+      "bytes": 772
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0039.json",
+      "bytes": 783
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0040.json",
+      "bytes": 785
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0041.json",
+      "bytes": 773
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0042.json",
+      "bytes": 774
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0043.json",
+      "bytes": 776
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0044.json",
+      "bytes": 785
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0045.json",
+      "bytes": 771
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0046.json",
+      "bytes": 773
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage/call-0047.json",
+      "bytes": 774
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/usage_totals.json",
+      "bytes": 6099
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/verification.json",
+      "bytes": 775
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/verification.log",
+      "bytes": 370
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/fix-20261218/verify_fix.py",
+      "bytes": 13312
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/make_test.log",
+      "bytes": 5901
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/native_component_summary.json",
+      "bytes": 327691
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/neo4j_preflight.json",
+      "bytes": 167
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/neo4j_preflight_py311.json",
+      "bytes": 193
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/project_ruff.log",
+      "bytes": 10722
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/questions/A007.json",
+      "bytes": 4489
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/questions/A013.json",
+      "bytes": 14811
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/questions/A015.json",
+      "bytes": 16808
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/questions/A017.json",
+      "bytes": 9694
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/questions/A023.json",
+      "bytes": 9668
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/questions/A025.json",
+      "bytes": 6899
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/questions/A037.json",
+      "bytes": 10055
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/questions/A045.json",
+      "bytes": 7692
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/questions/A056.json",
+      "bytes": 3280
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/questions/A057.json",
+      "bytes": 3841
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/questions/B004.json",
+      "bytes": 1048
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/questions/B013.json",
+      "bytes": 1065
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/questions/B014.json",
+      "bytes": 957
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/questions/C001.json",
+      "bytes": 933
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/questions/C002.json",
+      "bytes": 920
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/questions/C003.json",
+      "bytes": 932
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/questions/D001.json",
+      "bytes": 6063
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/questions/D002.json",
+      "bytes": 11491
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/questions/D003.json",
+      "bytes": 8512
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/questions/D004.json",
+      "bytes": 7279
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/questions/D005.json",
+      "bytes": 6304
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/questions/D006.json",
+      "bytes": 7950
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/questions/D007.json",
+      "bytes": 6886
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/questions/D008.json",
+      "bytes": 12434
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/questions/D009.json",
+      "bytes": 8002
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/questions/D010.json",
+      "bytes": 3342
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/questions/E012.json",
+      "bytes": 6173
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/questions/E013.json",
+      "bytes": 121754
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/questions/E018.json",
+      "bytes": 11330
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/ruff.log",
+      "bytes": 19
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/scoring.log",
+      "bytes": 197
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/scoring_correction.json",
+      "bytes": 4052
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/scoring_correction_explicit_null.json",
+      "bytes": 3524
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/scoring_explicit_null.log",
+      "bytes": 169
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/text2cypher_dev_execution.json",
+      "bytes": 331587
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/text2cypher_dev_execution.md",
+      "bytes": 4244
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/text2cypher_execution_freeze.json",
+      "bytes": 2730
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0001.json",
+      "bytes": 698
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0002.json",
+      "bytes": 698
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0003.json",
+      "bytes": 699
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0004.json",
+      "bytes": 700
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0005.json",
+      "bytes": 698
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0006.json",
+      "bytes": 700
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0007.json",
+      "bytes": 700
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0008.json",
+      "bytes": 700
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0009.json",
+      "bytes": 700
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0010.json",
+      "bytes": 701
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0011.json",
+      "bytes": 701
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0012.json",
+      "bytes": 701
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0013.json",
+      "bytes": 701
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0014.json",
+      "bytes": 701
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0015.json",
+      "bytes": 699
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0016.json",
+      "bytes": 700
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0017.json",
+      "bytes": 699
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0018.json",
+      "bytes": 697
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0019.json",
+      "bytes": 700
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0020.json",
+      "bytes": 700
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0021.json",
+      "bytes": 696
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0022.json",
+      "bytes": 696
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0023.json",
+      "bytes": 695
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0024.json",
+      "bytes": 696
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0025.json",
+      "bytes": 696
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0026.json",
+      "bytes": 697
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0027.json",
+      "bytes": 701
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0028.json",
+      "bytes": 697
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0029.json",
+      "bytes": 700
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0030.json",
+      "bytes": 699
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0031.json",
+      "bytes": 700
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0032.json",
+      "bytes": 700
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0033.json",
+      "bytes": 700
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0034.json",
+      "bytes": 698
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0035.json",
+      "bytes": 702
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0036.json",
+      "bytes": 700
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0037.json",
+      "bytes": 701
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0038.json",
+      "bytes": 701
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0039.json",
+      "bytes": 699
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0040.json",
+      "bytes": 700
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0041.json",
+      "bytes": 700
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0042.json",
+      "bytes": 700
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0043.json",
+      "bytes": 700
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0044.json",
+      "bytes": 698
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0045.json",
+      "bytes": 699
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0046.json",
+      "bytes": 698
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0047.json",
+      "bytes": 702
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0048.json",
+      "bytes": 701
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/usage/call-0049.json",
+      "bytes": 701
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4/verification.log",
+      "bytes": 345
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4b/case_studies.json",
+      "bytes": 12385
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4b/case_studies.md",
+      "bytes": 5996
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r4b/holdout_hit_at_k.json",
+      "bytes": 30550
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r5/ledger_patch_20261217/README.md",
+      "bytes": 1648
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r5/ledger_patch_20261217/before.json",
+      "bytes": 2943149
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r5/ledger_patch_20261217/counts.json",
+      "bytes": 168
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r5/ledger_patch_20261217/ledger_provenance.json",
+      "bytes": 1686397
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r5/ledger_patch_20261217/migrate_metrics.json",
+      "bytes": 1650
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r5/ledger_patch_20261217/snapshot_manifest.json",
+      "bytes": 1334
+    },
+    {
+      "status": "A ",
+      "path": "outputs/eval/r5/ledger_patch_20261217/verification.log",
+      "bytes": 1175
+    },
+    {
+      "status": " M",
+      "path": "outputs/thesis/numbers.csv",
+      "bytes": 36867
+    },
+    {
+      "status": " M",
+      "path": "outputs/thesis/numbers_detail.csv",
+      "bytes": 1806284
+    },
+    {
+      "status": "A ",
+      "path": "scripts/append_batch5_ledger.py",
+      "bytes": 10470
+    },
+    {
+      "status": " M",
+      "path": "scripts/check_r5_graph_lookup.py",
+      "bytes": 15981
+    },
+    {
+      "status": "A ",
+      "path": "scripts/eval_batch4_offline.py",
+      "bytes": 31222
+    },
+    {
+      "status": "A ",
+      "path": "scripts/eval_r2b_retrieval.py",
+      "bytes": 12076
+    },
+    {
+      "status": "A ",
+      "path": "scripts/eval_text2cypher_dev.py",
+      "bytes": 23065
+    },
+    {
+      "status": "A ",
+      "path": "scripts/eval_text2cypher_dev_fix.py",
+      "bytes": 20083
+    },
+    {
+      "status": " M",
+      "path": "scripts/kg_quality_sample.py",
+      "bytes": 13542
+    },
+    {
+      "status": "A ",
+      "path": "scripts/review_shap_mechanism.py",
+      "bytes": 14932
+    },
+    {
+      "status": " M",
+      "path": "scripts/run_r5_graph_retest.py",
+      "bytes": 6089
+    },
+    {
+      "status": "A ",
+      "path": "scripts/score_caption_pairing.py",
+      "bytes": 5540
+    },
+    {
+      "status": "A ",
+      "path": "scripts/score_figure_types.py",
+      "bytes": 9923
+    },
+    {
+      "status": "A ",
+      "path": "scripts/score_text2cypher_execution.py",
+      "bytes": 8415
+    },
+    {
+      "status": "A ",
+      "path": "scripts/score_text2cypher_execution_fix.py",
+      "bytes": 9345
+    },
+    {
+      "status": " M",
+      "path": "scripts/summarize_r5_graph_retest.py",
+      "bytes": 10141
+    },
+    {
+      "status": "A ",
+      "path": "scripts/verify_batch4_offline.py",
+      "bytes": 5345
+    },
+    {
+      "status": "A ",
+      "path": "scripts/verify_batch5.py",
+      "bytes": 10212
+    },
+    {
+      "status": "A ",
+      "path": "scripts/verify_r5_ledger_patch.py",
+      "bytes": 11080
+    },
+    {
+      "status": "A ",
+      "path": "tests/infrastructure/eval/test_batch4_offline.py",
+      "bytes": 2690
+    },
+    {
+      "status": "A ",
+      "path": "tests/infrastructure/eval/test_batch5_metrics.py",
+      "bytes": 6082
+    },
+    {
+      "status": "A ",
+      "path": "tests/infrastructure/eval/test_figure_type_ai_score.py",
+      "bytes": 2160
+    },
+    {
+      "status": " M",
+      "path": "tests/infrastructure/eval/test_graph_query_binding.py",
+      "bytes": 12241
+    },
+    {
+      "status": "A ",
+      "path": "tests/infrastructure/eval/test_text2cypher_fix_eval.py",
+      "bytes": 4039
+    },
+    {
+      "status": " M",
+      "path": "tests/infrastructure/graph/test_kg_quality_sample.py",
+      "bytes": 8268
+    },
+    {
+      "status": " M",
+      "path": "tests/infrastructure/tools/test_r4_tools.py",
+      "bytes": 13939
+    },
+    {
+      "status": " M",
+      "path": "tests/infrastructure/tools/test_record_lookup.py",
+      "bytes": 3362
+    },
+    {
+      "status": " M",
+      "path": "tests/workflows/test_graph_query_provenance.py",
+      "bytes": 8166
+    },
+    {
+      "status": "??",
+      "path": "backend/infrastructure/graph/condition_backfill.py",
+      "bytes": 5488
+    },
+    {
+      "status": "??",
+      "path": "backend/infrastructure/graph/material_backfill.py",
+      "bytes": 8591
+    },
+    {
+      "status": "??",
+      "path": "backend/infrastructure/tools/record_lookup.py",
+      "bytes": 15549
+    },
+    {
+      "status": "??",
+      "path": "data/kg/v2.1-condition-backfill/README.md",
+      "bytes": 2187
+    },
+    {
+      "status": "??",
+      "path": "data/kg/v2.1-condition-backfill/backfill_decisions.jsonl",
+      "bytes": 2594440
+    },
+    {
+      "status": "??",
+      "path": "data/kg/v2.1-condition-backfill/conflicts.jsonl",
+      "bytes": 156929
+    },
+    {
+      "status": "??",
+      "path": "data/kg/v2.1-condition-backfill/coverage.csv",
+      "bytes": 1287
+    },
+    {
+      "status": "??",
+      "path": "data/kg/v2.1-condition-backfill/edges.jsonl",
+      "bytes": 16815210
+    },
+    {
+      "status": "??",
+      "path": "data/kg/v2.1-condition-backfill/graph.graphml",
+      "bytes": 51498293
+    },
+    {
+      "status": "??",
+      "path": "data/kg/v2.1-condition-backfill/kg_stats.json",
+      "bytes": 857
+    },
+    {
+      "status": "??",
+      "path": "data/kg/v2.1-condition-backfill/manifest.json",
+      "bytes": 4720
+    },
+    {
+      "status": "??",
+      "path": "data/kg/v2.1-condition-backfill/nodes.jsonl",
+      "bytes": 23822236
+    },
+    {
+      "status": "??",
+      "path": "data/kg/v2.1-condition-backfill/sample_20_review.jsonl",
+      "bytes": 51223
+    },
+    {
+      "status": "??",
+      "path": "data/kg/v2.1-condition-backfill/sample_50.jsonl",
+      "bytes": 163706
+    },
+    {
+      "status": "??",
+      "path": "data/kg/v2.3-voltage-backfill-final/backfill_report.json",
+      "bytes": 1273
+    },
+    {
+      "status": "??",
+      "path": "data/kg/v2.3-voltage-backfill-final/conflicts.jsonl",
+      "bytes": 10509
+    },
+    {
+      "status": "??",
+      "path": "data/kg/v2.3-voltage-backfill-final/decisions.jsonl",
+      "bytes": 1523874
+    },
+    {
+      "status": "??",
+      "path": "data/kg/v2.3-voltage-backfill-final/edges.jsonl",
+      "bytes": 26252779
+    },
+    {
+      "status": "??",
+      "path": "data/kg/v2.3-voltage-backfill-final/nodes.jsonl",
+      "bytes": 68568377
+    },
+    {
+      "status": "??",
+      "path": "data/kg/v2.4-material-hygiene/decisions.jsonl",
+      "bytes": 14027
+    },
+    {
+      "status": "??",
+      "path": "data/kg/v2.4-material-hygiene/edges.jsonl",
+      "bytes": 26249291
+    },
+    {
+      "status": "??",
+      "path": "data/kg/v2.4-material-hygiene/manifest.json",
+      "bytes": 1401
+    },
+    {
+      "status": "??",
+      "path": "data/kg/v2.4-material-hygiene/nodes.jsonl",
+      "bytes": 68561066
+    },
+    {
+      "status": "??",
+      "path": "docs/kg-query-contract.md",
+      "bytes": 2461
+    },
+    {
+      "status": "??",
+      "path": "scripts/audit_kg_gold_fidelity.py",
+      "bytes": 12135
+    },
+    {
+      "status": "??",
+      "path": "scripts/backfill_formula_materials.py",
+      "bytes": 3341
+    },
+    {
+      "status": "??",
+      "path": "scripts/backfill_kg_conditions.py",
+      "bytes": 9324
+    },
+    {
+      "status": "??",
+      "path": "scripts/backfill_voltage_windows.py",
+      "bytes": 8744
+    },
+    {
+      "status": "??",
+      "path": "scripts/check_r5_formal_resources.py",
+      "bytes": 7034
+    },
+    {
+      "status": "??",
+      "path": "scripts/eval_text2cypher_dev_fix2.py",
+      "bytes": 23533
+    },
+    {
+      "status": "??",
+      "path": "scripts/eval_text2cypher_dev_repeat.py",
+      "bytes": 36396
+    },
+    {
+      "status": "??",
+      "path": "scripts/reconcile_r5_usage.py",
+      "bytes": 14162
+    },
+    {
+      "status": "??",
+      "path": "scripts/report_r5_formal.py",
+      "bytes": 17971
+    },
+    {
+      "status": "??",
+      "path": "scripts/resume_r5_dev.py",
+      "bytes": 11871
+    },
+    {
+      "status": "??",
+      "path": "scripts/resume_r5_formal.py",
+      "bytes": 14693
+    },
+    {
+      "status": "??",
+      "path": "scripts/review_kg_v20_sample.py",
+      "bytes": 11502
+    },
+    {
+      "status": "??",
+      "path": "scripts/run_r5_formal.py",
+      "bytes": 18352
+    },
+    {
+      "status": "??",
+      "path": "scripts/verify_r5_formal_results.py",
+      "bytes": 8609
+    },
+    {
+      "status": "??",
+      "path": "tests/infrastructure/eval/test_r5_dev_resume.py",
+      "bytes": 3546
+    },
+    {
+      "status": "??",
+      "path": "tests/infrastructure/eval/test_r5_formal_budget.py",
+      "bytes": 3483
+    },
+    {
+      "status": "??",
+      "path": "tests/infrastructure/eval/test_r5_formal_reporting.py",
+      "bytes": 3953
+    },
+    {
+      "status": "??",
+      "path": "tests/infrastructure/eval/test_r5_formal_resume.py",
+      "bytes": 3742
+    },
+    {
+      "status": "??",
+      "path": "tests/infrastructure/graph/test_condition_backfill.py",
+      "bytes": 4257
+    },
+    {
+      "status": "??",
+      "path": "tests/infrastructure/graph/test_material_backfill.py",
+      "bytes": 5324
+    },
+    {
+      "status": "??",
+      "path": "tests/infrastructure/tools/test_graph_route_coverage.py",
+      "bytes": 13675
+    }
+  ]
+}

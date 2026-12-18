@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"quantitative_query\",\n  \"sub_tasks\": [\n    \"Extract specific capacity at 0.1C (2.5-3.8V)\",\n    \"Extract specific capacity at 5C (2.5-3.8V)\",\n    \"Calculate absolute difference between values\"\n  ],\n  \"retrieval_focus\": [\n    \"specific capacity values\",\n    \"rate performance data\",\n    \"voltage window 2.5-3.8 V\",\n    \"source traceability\"\n  ],\n  \"expected_output_format\": \"numeric_difference_with_sources\",\n  \"entities\": [\n    \"Na4MnV(PO4)3/C\",\n    \"NASICON-type cathode\",\n    \"sodium-ion battery\",\n    \"specific capacity\",\n    \"rate capability\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 190,
+      "prompt_tokens": 374,
+      "total_tokens": 564,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 190
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 374
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-263965e4-0b88-9854-aede-90ca143babc8"
+  }
+}

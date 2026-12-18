@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: the requested difference cannot be computed from the available evidence\n\n**Target paper not retrieved.** None of the eight retrieved sources is “Reaction mechanisms of NASICON-type Na₄MnV(PO₄)₃/C as a cathode for sodium-ion batteries,” and none reports a specific capacity for Na₄MnV(PO₄)₃/C at **0.1 C, 2.5–3.8 V** or at **5 C, 2.5–3.8 V**. With both operands missing, no absolute difference (mAh g⁻¹) can be reported without fabricating values.\n\n### Material / family context (background only, not the requested measurements)\n\n| Item | Value | Evidence |\n|---|---|---|\n| Cathode family | NASICON-type polyanion phosphate | [[paper:P2199]] |\n| Material | Na₄MnV(PO₄)₃ (bare, not the /C composite of the target paper) | [[paper:P2199]] |\n| Initial capacity | ~100 mAh g⁻¹; stable over 1000 cycles | [[paper:P2199]], p. 2 |\n| Voltage plateaus | ~3.6 V and ~3.3 V; good capacity retention at 10 C | [[paper:P2199]], p. 2 |\n| Extended-window variant | 156 mAh g⁻¹ when upper cutoff raised to 4.3 V (V⁴⁺/V⁵⁺ at ~3.9 V), with irreversible structural change | [[paper:P2168]], p. 1 |\n\nThese figures come from **different studies, different voltage windows (unspecified / up to 4.3 V), and unspecified or different C-rates**, so they are not substitutes for the two 2.5–3.8 V measurements asked about, and subtracting them would be invalid.\n\n### What is needed to complete the calculation\n1. Discharge specific capacity (mAh g⁻¹) of Na₄MnV(PO₄)₃/C at **0.1 C, 2.5–3.8 V** from the target paper (typically its rate-performance figure or galvanostatic charge–discharge panel).\n2. Discharge specific capacity at **5 C, 2.5–3.8 V** from the same figure/table, same cycle basis (e.g., first cycle of each rate step).\n3. Then |C₀.₁C − C₅C| in mAh g⁻¹.\n\n### Comparison framing\nOnce both values are available, the result is a **descriptive contrast between two reported operating conditions** (rate and identical voltage window). It should not be read as a causal estimate of the effect of C-rate: the two points may differ in cycle number, cell, electrode loading, and prior cycling history, none of which are controlled in a rate-capability comparison.\n\n**Evidence trace:** retrieved set [1]–[8]; only [2] [[paper:P2199]] and [6] [[paper:P2168]] concern Na₄MnV(PO₄)₃, and neither supplies the 0.1 C or 5 C values in the 2.5–3.8 V window. No external evidence was available.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: no supporting record found\n\n**The corpus contains no entry for Na₄NiTh(PO₄)₃**, so no specific capacity at 0.1 C in 1.5–4.5 V can be reported for it. The premise appears to be unsupported: none of the retrieved NASICON/polyanionic phosphate tables list a Ni–Th (nickel–thorium) composition, and thorium-bearing Na-superionic-conductor cathodes do not appear anywhere in the retrieved evidence. I therefore cannot give a number without fabricating it.\n\n**Family context:** the queried formula belongs to the NASICON-type Na₄MM′(PO₄)₃ polyanionic phosphate family (the \"Na₄\" / mixed-transition-metal variant of Na₃V₂(PO₄)₃). The corpus does cover this family, but only with Mn-, V-, Cr-, Al-, Fe-, Ti-, Mg-, Cu-based compositions.\n\n### Evidence trace (what was actually checked)\n| Evidence | Content searched | Result |\n|---|---|---|\n| Mn-based polyanionic cathodes review, p. 5, summary table [[paper:P068]] | Na₄MM′(PO₄)₃ rows with voltage window, capacity, C-rate, D_Na, method | Na₄MnV(PO₄)₃, Na₄MnCr(PO₄)₃, Na₄MnAl(PO₄)₃, Na₄Mn₀.₉Mg₀.₁Cr(PO₄)₃, Na₄Mn₀.₉Cu₀.₁V(PO₄)₃ — **no Ni/Th phase** |\n| Na₃V₂(PO₄)₃ optimization review, p. 33, doping summary tables [[paper:P2289]] | substituted NVP entries incl. 1.5–4.5 V / 0.1 C rows | only V/Mn/Fe/Cr/Ti/Al/In/Ga substitutions — **no Ni/Th phase** |\n| Multi-electron vanadium phosphate review, p. 57, NVP vs LFP table [[paper:P2308]]; symmetric-cell review, p. 16, table [[paper:P1782]]; thermal-stability study, p. 9 figure labels (Na₄VMn(PO₄)₃-4.5 V; Na₃V₂(PO₄)₃-3.8 V) [[paper:P072]] | any Na₄NiTh(PO₄)₃ mention | none |\n\n### Nearest documented analogues (for orientation only — **not** the queried compound)\n- Na₄MnCr(PO₄)₃: **108.4 mAh g⁻¹ at 0.1 C, 1.5–4.3 V** (Mn⁴⁺/³⁺/²⁺), D_Na ≈ 10⁻⁸–10⁻¹³ cm² s⁻¹ (GITT) [[paper:P068]]\n- Na₄MnAl(PO₄)₃: **90 mAh g⁻¹ at 0.1 C, 1.5–4.3 V** [[paper:P068]]\n- Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃: **178.3 mAh g⁻¹ at 0.1 C over exactly 1.5–4.5 V** — the closest match to the stated test protocol, but a different composition [[paper:P2289]]\n\n**Recommendation:** verify the formula. If the intended material is a Na₄NiM(PO₄)₃-type NASICON (e.g., Na₄NiV(PO₄)₃ or Na₄MnV(PO₄)₃), or if \"Th\" is a transcription error for Ti, re-query with the corrected formula; the corpus can then be searched for the corresponding 0.1 C / 1.5–4.5 V entry.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

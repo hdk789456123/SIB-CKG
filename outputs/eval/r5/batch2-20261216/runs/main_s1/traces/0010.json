@@ -1,0 +1,111 @@
+{
+  "question_sha256": "19e66460a98e542bfcf04bad8aebe054623219d65b6dc7172c9ca63a478fffd8",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "ec64bfffbc7a9d9bfccd658105569ec57cbcf61c6e50dac1b55fae6cd5350680",
+      "total_tokens": 2327,
+      "status": "returned",
+      "raw_response_not_yet_scored": "I can't answer this. None of the retrieved excerpts come from the paper “P2-type Na0.6Mg0.2Cu0.1Mn0.7O2 cathode materials with enhanced cyclic stability for high-energy Na-ion batteries,” and no excerpt reports a specific capacity for NMMO at 0.2C between 1.5 and 4.4 V after 50 cycles. The only NMMO mention [E6] gives a capacity retention of 42% after 50 cycles at 0.1 C, with no specific capacity value or matching voltage window, so the requested record cannot be established."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "19e66460a98e542bfcf04bad8aebe054623219d65b6dc7172c9ca63a478fffd8",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:12bddb66f3bebf1f1ac49fd2eeb9eb05b01a539b39e6a63bfa1cecd8e125b02e",
+          "paper_id": "P0918",
+          "page": 6,
+          "text_sha256": "a5ed1d3ecc58d6453f882df2088d97b6f46070bb58ab7327205ecf9711de849d",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:1894f770e635c9540edf7ce2fa4544985e5e0479b301a48c14f58a7512a43e28",
+          "paper_id": "P0593",
+          "page": 6,
+          "text_sha256": "2ec450d322e1e00b0ad55b7454523c8fbe0d5002e8b8ccbefbcfe725ab4d06d4",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:8ad35ca6a3e74eb63161aa08332c8469f83cdec981ff3e2f82b3d693704893e3",
+          "paper_id": "P1582",
+          "page": 7,
+          "text_sha256": "e72c011695fa7ce968a24fffa345ab9bc0c404743cb7c10527ccdd2356471717",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:6314f17e45d8f1e89e9e778625ae03da93403bc77cbd19550718e3a81f33ba47",
+          "paper_id": "P2030",
+          "page": 1,
+          "text_sha256": "3794866cf24b5fb03103155fa85171366760485627e23f186cbc464146d859db",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:627379a666a616b257db323010620b25539b27cc2ddc3e707f3c4cb4ec9a5ffc",
+          "paper_id": "P1995",
+          "page": 2,
+          "text_sha256": "79eb567061d9e2b3c68055ab4f38a890794683ffd4918308f9939fd6a7b89083",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:259091e178ed180c66f7653dfeb8606d80ed0321352fd45577c5fc339428d960",
+          "paper_id": "P0736",
+          "page": 3,
+          "text_sha256": "c6ecd6e774d8b59175ae21c3b6a31f2d31bcc6d808646895bb6df52508af03b5",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "63e141debc0b50a9a2f5225b827a6b31548b79e2008d369d123df6e12f76348e",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 2327,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "I can't answer this. None of the retrieved excerpts come from the paper “P2-type Na0.6Mg0.2Cu0.1Mn0.7O2 cathode materials with enhanced cyclic stability for high-energy Na-ion batteries,” and no excerpt reports a specific capacity for NMMO at 0.2C between 1.5 and 4.4 V after 50 cycles. The only NMMO mention [E6] gives a capacity retention of 42% after 50 cycles at 0.1 C, with no specific capacity value or matching voltage window, so the requested record cannot be established.",
+  "cited_papers": [
+    "P0736"
+  ],
+  "elapsed_seconds": 7.118306791991927,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414364.3230562,
+      "messages_sha256": "66a4b470f9a891e688a66dc501e1dc763eae23e57dae812341bd21ca8c258eab",
+      "input_tokens": 2048,
+      "output_tokens": 279,
+      "total_tokens": 2327,
+      "monetary_cost": null,
+      "output_text_chars": 480,
+      "finish_reason": "stop",
+      "reasoning_tokens": 141,
+      "error_chain_types": [],
+      "finished_unix": 1797414367.943417,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 2327,
+    "total_tokens": 2327,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

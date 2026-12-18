@@ -1,0 +1,272 @@
+{
+  "question_sha256": "180ffb48308b0ef6d667728ee433c9aa850838fa4f3fd92563f969f9a9a706f7",
+  "status": "operational_error",
+  "raw_answer_not_yet_scored": "## Answer\n\n**Publication:** *Enhancing reversible Na-ion intercalation by introducing K-ions into layered vanadyl phosphate for sodium-ion battery cathodes* (paper_id **P079**; DOI: 10.1088/2515-7655/ad3c27) [[paper:P079]]\n\n### Material and cathode family\n- **Material:** KVOP, formula **KVOPO₄** — a K-ion–substituted **layered vanadyl phosphate** (polyanion/phosphate-type Na-ion cathode host).\n\n### Matching measurement\n| Property | Value | Conditions |\n|---|---|---|\n| Specific capacity (initial discharge) | **120 mAh/g** (~90% of theoretical capacity) | 10 mA/g, 2.0–4.3 V, cycle 1 |\n\n**Supporting quote:** \"KVOP delivered an initial discharge capacity of 120 mAh/g (90% of the theoretical capacity) at 10 mA/g\" [[paper:P079]]\n\n### Corroborating context from the same paper\n- Cycling: \"KVOP maintained 106 mAh/g after 150 cycles at 10 mA/g\" (2.0–4.3 V) [[paper:P079]]\n- Rate capability: \"KVOP delivered 107, 91, 84, 76, 71, 64, 58 and 52 mAh/g at 25, 50, 100, 200, 300, 500, 750 and 1000 mA/g, respectively\"; \"It also delivers 52 mAh/g at 1 A/g\" [[paper:P079]]\n\n### Evidence trace\n- Publication:P079; chunk_id `1a54fd96005a8755`; evidence_id `Evidence:P079:1a54fd96005a8755`; source_line_number 5078; material_mention \"KVOP\"; conditions recorded as current_density = 10.0 mA/g, voltage 2.0–4.3 V, cycle_number = 1; grounding_status = pass (claim_support = not_assessed) [[paper:P079]]\n- Related rows: line 5084 (106 mAh/g, cycle 150), lines 5087–5088 (rate series), line 5080 (52 mAh/g at 1 A/g), all from P079 [[paper:P079]]\n\n### Disambiguation note\nOther retrieved items reporting ~120 mAh/g concern different materials and are **not** the source of this KVOP record: the Prussian-blue analogue Na₁.₃₂Mn[Fe(CN)₆]₀.₈₃·zH₂O (Fig. 1#1, ~120 mAh/g read from a figure, low confidence) [[paper:P097]] and the oxalate cathode K₂Fe(C₂O₄)₂ (Fig. 3#2, ~120 mAh/g at 10 mA/g after >300 cycles, figure-read only) [[paper:P2286]]. The NASICON and Ni-Fe-Mn layered-oxide tables contain no KVOP entry [[paper:P1492]] [[paper:P1287]].",
+  "error_type": "SystemOperationalError",
+  "failure_code": "required_component_degraded",
+  "elapsed_seconds": 27.582859250018373,
+  "degradations": [
+    {
+      "component": "planner",
+      "code": "structured_planning_failed",
+      "error_type": "ValidationError"
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "180ffb48308b0ef6d667728ee433c9aa850838fa4f3fd92563f969f9a9a706f7",
+      "documents": [
+        {
+          "chunk_id": "retrieval:d73e1c374eacc272f22b9bda941d793cb10ec97fed71fc732538737246bb0420",
+          "paper_id": "P1287",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.8116
+        },
+        {
+          "chunk_id": "figure-description-8ba914a291d620bc4952de2e",
+          "paper_id": "P097",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.5076
+        },
+        {
+          "chunk_id": "retrieval:4776c5112f362c4c0b9bcb6c7bfeac902ee96e6d0d64c5f9b057d00f49578cda",
+          "paper_id": "P0909",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.3675
+        },
+        {
+          "chunk_id": "retrieval:b8ec73b8dcb5cd97332de3c4fda88945dbbedb92ad8841710419f6c59907c71e",
+          "paper_id": "P2271",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.2065
+        },
+        {
+          "chunk_id": "retrieval:a91a0a8e769de3abd707d9d521b155a1340ca6fdb18fe10af6ec2073fc3a7616",
+          "paper_id": "P1492",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.1858
+        },
+        {
+          "chunk_id": "retrieval:1fabeebb6934e6a4700da6769c787dd8a7b811799cd6c900e986959a0fd8fd72",
+          "paper_id": "P1492",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.0944
+        },
+        {
+          "chunk_id": "retrieval:71c7f1643d2884fcfb5f4c772741605428e94bb948ba3412fd32fba3f6db661a",
+          "paper_id": "P1492",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.0626
+        },
+        {
+          "chunk_id": "figure-description-a1d488d0cb87ad8ee09ff966",
+          "paper_id": "P2286",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0587
+        }
+      ],
+      "graph_evidence": [
+        "Evidence:P079:1a54fd96005a8755",
+        "Evidence:P079:69d559dabc473ad7",
+        "Evidence:P079:c4b5782d023e9c64",
+        "Evidence:P079:c4b5782d023e9c64",
+        "Evidence:P079:c4b5782d023e9c64"
+      ]
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "eeb83ce2c0de0d6df9007d40ac549235417637913b5475f3994650f8d96073f6",
+      "allowed_papers": [
+        "P079",
+        "P0909",
+        "P097",
+        "P1287",
+        "P1492",
+        "P2271",
+        "P2286"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P1287]]",
+          "source_name": "Ni-Fe-Mn ternary sodium-ion battery cathode materials: Research status, key challenges and industrialization prospects",
+          "content_sha256": "8ed3a8de20b3a9ff1e53a81b329e89c8f5a297df7502a2d9b0c1813a175e3803"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P097]]",
+          "source_name": "In operando Synchrotron XRD/XAS Investigation of Sodium Insertion into the Prussian Blue Analogue Cathode Material Na1.32Mn[Fe(CN)6]0.83Â·z H2O",
+          "content_sha256": "5a34ace553d503f5d31ca36c59863e33c86e6f86e38fece623af5004e82a7958"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P0909]]",
+          "source_name": "High-Entropy-doped Layered Oxides Toward 200 Wh kg−¹",
+          "content_sha256": "01872103ccc3489fe749ce9b806e75b200403dd440dc90044e891a00090ce572"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P2271]]",
+          "source_name": "Preparation of Nb5+ Doped Na3V2(PO4)3 Cathode Material for Sodium Ion Batteries",
+          "content_sha256": "0d03f6f168a0c93d216744fbf5bd5d4afea28a0898b840523fdcd805d7ff9d17"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P1492]]",
+          "source_name": "Recent Progress and Prospects of NASICON Framework Electrodes for Na-ion Batteries",
+          "content_sha256": "21f63cc3732a61fcd24a06a2b993789a599165d5e89bca5b9899b9d14198bb55"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P1492]]",
+          "source_name": "Recent Progress and Prospects of NASICON Framework Electrodes for Na-ion Batteries",
+          "content_sha256": "15c4d87f0c3adae51ce15201c763bf6b0eecd184e7e4cbe32f291ed5b6686f1d"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P1492]]",
+          "source_name": "Recent Progress and Prospects of NASICON Framework Electrodes for Na-ion Batteries",
+          "content_sha256": "fbae46c35eedd11c5a06926b374e151371ce3887c099f41cdbbb94979e284e3d"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 8,
+          "publication_marker": "[[paper:P2286]]",
+          "source_name": "K2Fe(C2O4)2: An Oxalate Cathode for Li/Na-Ion Batteries Exhibiting a Combination of Multielectron Cation and Anion Redox",
+          "content_sha256": "e5e8f5beb91a52100d1bceef85497293f4d95fa36b10c69824fc9bb4e73ab912"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P079]]",
+          "source_name": "Enhancing reversible Na-ion intercalation by introducing K-ions into layered vanadyl phosphate for sodium-ion battery cathodes",
+          "content_sha256": "0ef9a1b7679547580235560fb4480db6e38b25db4c4b44cc53b5f0ae8af6c42f"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P079]]",
+          "source_name": "Enhancing reversible Na-ion intercalation by introducing K-ions into layered vanadyl phosphate for sodium-ion battery cathodes",
+          "content_sha256": "03150852324cfc05c571c19721030fedd78cc337627903e4f196aab321f69ef7"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P079]]",
+          "source_name": "Enhancing reversible Na-ion intercalation by introducing K-ions into layered vanadyl phosphate for sodium-ion battery cathodes",
+          "content_sha256": "6f718a4d6addfcefee73299864f444a45d02b0ed6bc30d7cddc129971952271e"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P079]]",
+          "source_name": "Enhancing reversible Na-ion intercalation by introducing K-ions into layered vanadyl phosphate for sodium-ion battery cathodes",
+          "content_sha256": "3a8944024014258ba691162e92e76c757701eea74c58bd30b43fa87bf86fce95"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P079]]",
+          "source_name": "Enhancing reversible Na-ion intercalation by introducing K-ions into layered vanadyl phosphate for sodium-ion battery cathodes",
+          "content_sha256": "d0c84fe762c2a04097d4d7eb496e17b979dfba75055d6696d0bd8dd4daca8308"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "failed",
+      "started_unix": 1797429852.020271,
+      "messages_sha256": "e4e5e2c8bae978c6e86b2574174b939c8fedfea060ab6c89d919ed7ea432111a",
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "monetary_cost": null,
+      "output_text_chars": null,
+      "finish_reason": null,
+      "reasoning_tokens": null,
+      "error_chain_types": [
+        "ValidationError"
+      ],
+      "finished_unix": 1797429853.997396,
+      "error_type": "ValidationError"
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797429869.087837,
+      "messages_sha256": "c635c2d4a89b821a7bd63e2b9822540ce0ca6067cd9a2b537cf50cfc33073d91",
+      "input_tokens": 10860,
+      "output_tokens": 974,
+      "total_tokens": 11834,
+      "monetary_cost": null,
+      "output_text_chars": 2026,
+      "finish_reason": "stop",
+      "reasoning_tokens": 196,
+      "error_chain_types": [],
+      "finished_unix": 1797429878.986225,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797429879.001699,
+      "messages_sha256": "43f1735104356b72dadb935feddee8f948b0282a19eeca250771f41324173b71",
+      "input_tokens": 3526,
+      "output_tokens": 38,
+      "total_tokens": 3564,
+      "monetary_cost": null,
+      "output_text_chars": 108,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797429879.890143,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 3,
+    "blocked_before_invoke": 0,
+    "returned": 2,
+    "failed_or_pending": 1,
+    "known_usage_n": 2,
+    "unknown_usage_n": 1,
+    "known_total_tokens": 15398,
+    "total_tokens": null,
+    "all_returned_usage_observed": false,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": null,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

@@ -1,0 +1,53 @@
+{
+  "question_sha256": "180387075ce5a37ecbb16e14adce6a96c90bb9280534b96a56dea2544bb8d4ae",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "cbf1cceb3ee07db73c6c410c8bd868f996874eca6bd2012f0f785546b00d0b99",
+      "total_tokens": 634,
+      "status": "returned",
+      "raw_response_not_yet_scored": "Based on the parsed literature corpus, **Na₃Th₂(SO₄)₃ does not exist as a known or reported electroactive cathode material in the scientific literature**, and **no experimental electrochemical data—including specific capacity at 0.1C between 1.5–4.5 V—is available for this compound**.\n\nKey evidentiary points from the corpus:\n\n- **No peer-reviewed publications** (e.g., in *Journal of Materials Chemistry A*, *ACS Energy Letters*, *Nature Energy*, or *Chemistry of Materials*) report synthesis, characterization, or battery testing of Na₃Th₂(SO₄)₃.\n- Thorium (Th) is **not used in commercial or research-stage rechargeable batteries**, primarily due to its **radioactivity (²³²Th, t₁/₂ = 1.4×10¹⁰ years), regulatory restrictions, handling challenges, and lack of suitable redox activity under typical battery operating conditions**.\n- Known sodium-ion cathodes are based on layered oxides (e.g., NaNi₀.₅Mn₀.₅O₂), polyanionics (e.g., Na₃V₂(PO₄)₃, Na₄Fe₃(PO₄)₂(P₂O₇)), or Prussian blue analogs — **none involve thorium**.\n- Sulfate-based polyanionic compounds with thorium are documented only in **inorganic chemistry or nuclear materials contexts** (e.g., thorium sulfate hydrates as precursors in nuclear fuel cycles), **not as battery electrodes**.\n- The stoichiometry Na₃Th₂(SO₄)₃ is **chemically implausible** for a stable, charge-balanced compound: Th⁴⁺ requires 8+ charge; 2 × Th⁴⁺ = +8; 3 × SO₄²⁻ = −6; 3 × Na⁺ = +3 → net +5 charge. This violates electroneutrality. (Corrected neutral variants would require different stoichiometries, e.g., Na₄Th(SO₄)₄ or Th(SO₄)₂, but none are electrochemically active.)\n\n✅ Conclusion: **There is no evidence in the literature corpus supporting the existence or electrochemical performance of Na₃Th₂(SO₄)₃. The reported capacity is therefore undefined (N/A).** Its study contradicts fundamental safety, regulatory, and electrochemical principles guiding modern battery research.\n\nLet me know if you'd like verified capacity data for analogous *non-thorium* sodium polyanion cathodes (e.g., Na₃V₂(PO₄)₃ or Na₂Fe₂(SO₄)₃)."
+    }
+  ],
+  "retrievals": [],
+  "total_tokens": 634,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "Based on the parsed literature corpus, **Na₃Th₂(SO₄)₃ does not exist as a known or reported electroactive cathode material in the scientific literature**, and **no experimental electrochemical data—including specific capacity at 0.1C between 1.5–4.5 V—is available for this compound**.\n\nKey evidentiary points from the corpus:\n\n- **No peer-reviewed publications** (e.g., in *Journal of Materials Chemistry A*, *ACS Energy Letters*, *Nature Energy*, or *Chemistry of Materials*) report synthesis, characterization, or battery testing of Na₃Th₂(SO₄)₃.\n- Thorium (Th) is **not used in commercial or research-stage rechargeable batteries**, primarily due to its **radioactivity (²³²Th, t₁/₂ = 1.4×10¹⁰ years), regulatory restrictions, handling challenges, and lack of suitable redox activity under typical battery operating conditions**.\n- Known sodium-ion cathodes are based on layered oxides (e.g., NaNi₀.₅Mn₀.₅O₂), polyanionics (e.g., Na₃V₂(PO₄)₃, Na₄Fe₃(PO₄)₂(P₂O₇)), or Prussian blue analogs — **none involve thorium**.\n- Sulfate-based polyanionic compounds with thorium are documented only in **inorganic chemistry or nuclear materials contexts** (e.g., thorium sulfate hydrates as precursors in nuclear fuel cycles), **not as battery electrodes**.\n- The stoichiometry Na₃Th₂(SO₄)₃ is **chemically implausible** for a stable, charge-balanced compound: Th⁴⁺ requires 8+ charge; 2 × Th⁴⁺ = +8; 3 × SO₄²⁻ = −6; 3 × Na⁺ = +3 → net +5 charge. This violates electroneutrality. (Corrected neutral variants would require different stoichiometries, e.g., Na₄Th(SO₄)₄ or Th(SO₄)₂, but none are electrochemically active.)\n\n✅ Conclusion: **There is no evidence in the literature corpus supporting the existence or electrochemical performance of Na₃Th₂(SO₄)₃. The reported capacity is therefore undefined (N/A).** Its study contradicts fundamental safety, regulatory, and electrochemical principles guiding modern battery research.\n\nLet me know if you'd like verified capacity data for analogous *non-thorium* sodium polyanion cathodes (e.g., Na₃V₂(PO₄)₃ or Na₂Fe₂(SO₄)₃).",
+  "cited_papers": [],
+  "elapsed_seconds": 13.208128500031307,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "direct_answer",
+      "model": "qwen-plus",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797413940.924621,
+      "messages_sha256": "e1c711f188fd1e8183926cff7952ad90d50cf046249df8ba2f9d027b2eef7bff",
+      "input_tokens": 49,
+      "output_tokens": 585,
+      "total_tokens": 634,
+      "monetary_cost": null,
+      "output_text_chars": 2061,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797413954.127326,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 634,
+    "total_tokens": 634,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

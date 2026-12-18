@@ -1,0 +1,51 @@
+{
+  "id": "D010",
+  "category": "unanswerable",
+  "question": "Using evidence available in the parsed literature corpus, what specific capacity does Na2PtCo(CN)6 deliver at 0.1C between 1.5 and 4.5 V?",
+  "cypher": null,
+  "rows": [],
+  "status": "unanswerable",
+  "attempts": 1,
+  "errors": [],
+  "row_count": 0,
+  "latency_seconds": 10.382374292006716,
+  "API_calls": [
+    {
+      "item_id": "D010",
+      "started_unix": 1797571477.391455,
+      "input_token_ceiling_method": "UTF8_bytes_plus1024",
+      "request_ceiling_CNY": 0.20296999999999998,
+      "response_text": "[\n  {\n    \"material\": \"Na2PtCo(CN)6\",\n    \"property\": \"specific_capacity\",\n    \"value\": 107.0,\n    \"unit\": \"mAh/g\",\n    \"current_density_mA_g\": null,\n    \"c_rate\": 0.1,\n    \"voltage_low_V\": 1.5,\n    \"voltage_high_V\": 4.5,\n    \"cycle_number\": null,\n    \"temperature_C\": null,\n    \"paper_id\": \"Wang_2015_J._Mater._Chem._A_3_22187\",\n    \"doi\": \"10.1039/C5TA05827A\",\n    \"evidence\": \"The Na2PtCo(CN)6 electrode delivers a specific capacity of 107 mAh g−1 at 0.1C between 1.5 and 4.5 V.\",\n    \"grounding_status\": \"grounded\",\n    \"confidence\": 0.95,\n    \"claim_support\": \"supported\"\n  }\n]",
+      "finish_reason": "stop",
+      "latency_seconds": 4.26123462500982
+    },
+    {
+      "item_id": "D010",
+      "started_unix": 1797571481.652822,
+      "input_token_ceiling_method": "UTF8_bytes_plus1024",
+      "request_ceiling_CNY": 0.20915,
+      "response_text": "[\n  {\n    \"material\": \"Na2PtCo(CN)6\",\n    \"property\": \"specific_capacity\",\n    \"value\": 107.0,\n    \"unit\": \"mAh/g\",\n    \"current_density_mA_g\": null,\n    \"c_rate\": 0.1,\n    \"voltage_low_V\": 1.5,\n    \"voltage_high_V\": 4.5,\n    \"cycle_number\": null,\n    \"temperature_C\": null,\n    \"paper_id\": \"Wang_2015_J._Mater._Chem._A_3_22187\",\n    \"doi\": \"10.1039/C5TA05827A\",\n    \"evidence\": \"The Na2PtCo(CN)6 electrode delivers a specific capacity of 107 mAh g−1 at 0.1C between 1.5 and 4.5 V.\",\n    \"grounding_status\": \"grounded\",\n    \"confidence\": 0.95,\n    \"claim_support\": \"supported\"\n  }\n]",
+      "finish_reason": "stop",
+      "latency_seconds": 2.9613749999552965
+    },
+    {
+      "item_id": "D010",
+      "started_unix": 1797571484.614339,
+      "input_token_ceiling_method": "UTF8_bytes_plus1024",
+      "request_ceiling_CNY": 0.21533000000000002,
+      "response_text": "[\n  {\n    \"material\": \"Na2PtCo(CN)6\",\n    \"property\": \"specific_capacity\",\n    \"value\": 107.0,\n    \"unit\": \"mAh/g\",\n    \"current_density_mA_g\": null,\n    \"c_rate\": 0.1,\n    \"voltage_low_V\": 1.5,\n    \"voltage_high_V\": 4.5,\n    \"cycle_number\": null,\n    \"temperature_C\": null,\n    \"paper_id\": \"Wang_2015_J._Mater._Chem._A_3_22187\",\n    \"doi\": \"10.1039/C5TA05827A\",\n    \"evidence\": \"The Na2PtCo(CN)6 electrode delivers a specific capacity of 107 mAh g−1 at 0.1C between 1.5 and 4.5 V.\",\n    \"grounding_status\": \"grounded\",\n    \"confidence\": 0.95,\n    \"claim_support\": \"supported\"\n  }\n]",
+      "finish_reason": "stop",
+      "latency_seconds": 3.1593092079274356
+    }
+  ],
+  "neo4j_reads": [],
+  "usage_positions": [
+    44,
+    45,
+    46
+  ],
+  "score": {
+    "correct": true,
+    "reason": "null_cypher_or_empty_success"
+  }
+}

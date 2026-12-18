@@ -1,0 +1,207 @@
+{
+  "question_sha256": "8b4056a0428d92ebb24baab31c451fa87471bd5af8f4f527c9080f984cb86783",
+  "status": "operational_error",
+  "error_type": "APIConnectionError",
+  "failure_code": "uncaught_workflow_error",
+  "elapsed_seconds": 14.767019291990437,
+  "degradations": [
+    {
+      "component": "answerer",
+      "code": "stream_failed",
+      "error_type": "APIConnectionError"
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "8b4056a0428d92ebb24baab31c451fa87471bd5af8f4f527c9080f984cb86783",
+      "documents": [
+        {
+          "chunk_id": "retrieval:310168c9d4e4d3b1323aed6cb0df512a32ba4f63eb1cf7b36c19f4d75a058c61",
+          "paper_id": "P073",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.8255
+        },
+        {
+          "chunk_id": "retrieval:a201a4f084f20a81bc81fc35b8780080b03df21bf545900276fa5ac77a7a2320",
+          "paper_id": "P073",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.6191
+        },
+        {
+          "chunk_id": "retrieval:ebd76641670d204c561293d192dee2159b5e2e551fb17d343933c3f309df7c76",
+          "paper_id": "P2115",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.3917
+        },
+        {
+          "chunk_id": "retrieval:1e896712e970981769cafa1154128f638cb3c782c0a971e8b0f5e2d4f72de9e3",
+          "paper_id": "P073",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.3613
+        },
+        {
+          "chunk_id": "retrieval:73d33e5a84effb9be9d4709662a141a6f600c4f505edd46c4b15e25cf3344993",
+          "paper_id": "P2126",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.3208
+        },
+        {
+          "chunk_id": "retrieval:0bf8df3aa95cbe8c992ffa4bec1e7acffb78f0933e49d044232dd155dbeacd71",
+          "paper_id": "P063",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.2621
+        }
+      ],
+      "graph_evidence": []
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "8b5afa20873cffdb135684431b5542dc3947abdc3ba4dba09171bf3198331b73",
+      "allowed_papers": [
+        "P063",
+        "P073",
+        "P2115",
+        "P2126"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P073]]",
+          "source_name": "NASICON-type air-stable and all-climate cathode for sodium-ion batteries with low cost and high-power density",
+          "content_sha256": "d208fee91cd0dad92fd4579a0c254ecc13f261c1b0a5e863b62d53ea5de6db46"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P073]]",
+          "source_name": "NASICON-type air-stable and all-climate cathode for sodium-ion batteries with low cost and high-power density",
+          "content_sha256": "3bd2862ae3e23340c22ca8ae29681e66697f58e7cf0d0e41bb4e6698ad8aa18d"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P2115]]",
+          "source_name": "Revealing the atomistic origin of the disorder-enhanced Na-storage performance in NaFePO4 battery cathode",
+          "content_sha256": "741754f68eabdb518edd3c017025dc18432348dacd195480c04213982bfb2429"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P073]]",
+          "source_name": "NASICON-type air-stable and all-climate cathode for sodium-ion batteries with low cost and high-power density",
+          "content_sha256": "51580ecfd3ba648d44db48068dce366db7b3fb5847847e9f32062e38afea137b"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P2126]]",
+          "source_name": "Understanding the superior sodium-ion storage in a novel Na3.5Mn0.5V1.5(PO4)3 cathode",
+          "content_sha256": "dfe763ed2a5574510217b1dafcb9c506fdbfb6530616564740e1115b43598322"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P063]]",
+          "source_name": "A Novel NASICON‐Type Na4MnCr(PO4)3 Demonstrating the Energy Density Record of Phosphate Cathodes for Sodium‐Ion Batteries",
+          "content_sha256": "5d7707f9789ae3aba6b15fee65ae3237147da64cf34e36ae903e38d306a08274"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797429217.446954,
+      "messages_sha256": "26d19cf6249843ecf4accb2264be35d3b94926df2fda1df5a7e14b00a1a4e0f5",
+      "input_tokens": 340,
+      "output_tokens": 174,
+      "total_tokens": 514,
+      "monetary_cost": null,
+      "output_text_chars": 570,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797429219.2240808,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "failed",
+      "started_unix": 1797429232.521836,
+      "messages_sha256": "e983579402f3a68e827b4caa2414bb2f9dc3c6f2388b294a6176d45aae161a01",
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "monetary_cost": null,
+      "output_text_chars": null,
+      "finish_reason": null,
+      "reasoning_tokens": null,
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "finished_unix": 1797429232.5668218,
+      "error_type": "APIConnectionError"
+    },
+    {
+      "position": 3,
+      "component": "answer_generation",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "failed",
+      "started_unix": 1797429232.5697432,
+      "messages_sha256": "e983579402f3a68e827b4caa2414bb2f9dc3c6f2388b294a6176d45aae161a01",
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "monetary_cost": null,
+      "output_text_chars": null,
+      "finish_reason": null,
+      "reasoning_tokens": null,
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "finished_unix": 1797429232.580392,
+      "error_type": "APIConnectionError"
+    }
+  ],
+  "usage_summary": {
+    "invocations": 3,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 2,
+    "known_usage_n": 1,
+    "unknown_usage_n": 2,
+    "known_total_tokens": 514,
+    "total_tokens": null,
+    "all_returned_usage_observed": false,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": null,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

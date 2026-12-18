@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: Not supported by the retrieved corpus\n\n**No specific capacity value for Na₂OsFe(CN)₆ at 0.1 C (1.5–4.5 V) can be grounded in the available evidence.** The compound does not appear in any retrieved passage or table.\n\n### Evidence trace\n\n| Check | Result |\n|---|---|\n| Prussian blue analogue (PBA) performance tables — the only family matching an M–[Fe(CN)₆] formula | Contain Mn-, Fe-, Co-hexacyanoferrates only: e.g. Na₁.₃₂Mn[Fe(CN)₆]₀.₈₃·3.5H₂O (109 mAh g⁻¹), R-Na₁.₈₉Mn[Fe(CN)₆]₀.₉₇ (150 mAh g⁻¹), Na₀.₆₁Fe[Fe(CN)₆]₀.₉₄·2.79H₂O (170 mAh g⁻¹), Na₁.₆₃Fe[Fe(CN)₆]₀.₈₉ (150 mAh g⁻¹). **No Os-containing entry.** [[paper:P087]] (p. 7, PBA performance tables) |\n| Layered-oxide tables/text (1.5–4.5 V, 0.1 C conditions) | Report O3-NaFe₀.₅Mn₀.₅O₂ (160.4 mAh g⁻¹, 1.5–4.5 V, 0.1 C) and related Mn/Ni/Fe oxides — different cathode family, not a hexacyanoferrate. [[paper:P1014]] (p. 27, table); [[paper:P1395]] (p. 5, Table 1) |\n| Other retrieved items (CEI review, O3 coating study, P2 Ni–Mn–Fe, P2/O3 biphasic) | No Os or Na₂M[Fe(CN)₆] stoichiometry reported. [[paper:P0477]], [[paper:P0985]], [[paper:P2087]], [[paper:P1456]] |\n\n### Notes on the query itself\n- **Cathode family implied:** Prussian blue / Prussian blue analogue (PBA), Na₂M[Fe(CN)₆] type (Na-rich, rhombohedral-like composition).\n- **Formula plausibility flag:** Os is not among the transition metals documented in the corpus PBA tables (Mn, Fe, Co, Ni, Cu, Zn), and \"Na₂OsFe(CN)₆\" is not a standard reported PBA composition. The identifier may be a transcription error (e.g., for Na₂MnFe(CN)₆, Na₂CoFe(CN)₆, or Na₂FeFe(CN)₆) or an unindexed/hypothetical entry.\n\n### To resolve\nConfirm the intended metal center, or supply the source record for Na₂OsFe(CN)₆. If the intended material is a Na-rich Mn/Fe/Co PBA, the PBA performance tables in [[paper:P087]] (p. 7) are the appropriate lookup, though note they report capacities at specific currents (mA g⁻¹) rather than at 0.1 C in a 1.5–4.5 V window, so the exact test-condition match would still need verification.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

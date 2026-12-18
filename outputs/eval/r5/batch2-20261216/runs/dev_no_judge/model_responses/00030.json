@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: No supporting value found — the premise cannot be verified in this corpus\n\n**Cathode family / formula queried:** Prussian blue analogue (hexacyanometallate), \"Na₂PtMn(CN)₆\".\n\n**Finding:** None of the eight retrieved passages contains a Pt-bearing Prussian blue analogue, and none reports a capacity for Na₂PtMn(CN)₆ at 0.1 C in a 1.5–4.5 V window. I therefore cannot supply a specific capacity (mAh g⁻¹) for this composition from the available evidence, and no numeric value should be attributed to it.\n\n### Evidence trace (what the corpus actually covers)\n\n| Evidence | Content relevant to the query | Marker |\n|---|---|---|\n| [5] Prussian blue review, p. 7 (comparison table) | Closest chemical analogues are Na–Mn hexacyanometallates, **not** Pt-based: Na₁.₉₆Mn[Mn(CN)₆]₀.₉₉·2H₂O → 209 mAh g⁻¹ at 40 mA g⁻¹ (2.8/3.6 V); R-Na₁.₈₉Mn[Fe(CN)₆]₀.₉₇ → 150 mAh g⁻¹ at 15 mA g⁻¹ (3.5 V); Na₁.₇₂Mn[Fe(CN)₆]₀.₉₉·2.0H₂O → 134 mAh g⁻¹ at 6 mA g⁻¹. No Pt entry; rates given in mA g⁻¹ or C, not the queried condition. | [[paper:P087]] |\n| [1] p. 5, Fig. 4b | The exact \"0.1 C, 1.5–4.5 V\" protocol belongs to a **layered oxide** (0.5%PMAA-AN@NLNM: 182.4 mAh g⁻¹ at 0.1 C), not a PBA. | [[paper:P1192]] |\n| [2] p. 3, Fig. 2f | Same 0.1 C / 1.5–4.5 V protocol for P2-Na₀.₆₇Ni₀.₁₁Cu₀.₂₂Mn₀.₆₇O₂ (NNCM): 157.8 mAh g⁻¹ at 0.1 C. | [[paper:P1064]] |\n| [3] p. 27, summary table | Layered Mn-based oxide table; e.g. O3-NaFe₀.₅Mn₀.₅O₂, 1.5–4.5 V, 160.4 mAh g⁻¹ at 0.1 C. No cyanide/Pt phases listed. | [[paper:P1014]] |\n\n### Why the query likely rests on a mismatched premise\n- **Chemistry:** the retrieved PBA literature frames the C-coordinated site as Fe, Mn, Co, Ni (e.g. Mn[Fe(CN)₆], Mn[Mn(CN)₆]) [[paper:P087]]; a Pt(CN)₆ framework node is not represented anywhere in the corpus.\n- **Test conditions:** 1.5–4.5 V at 0.1 C is the standard window used in the **layered-oxide** papers here [[paper:P1192]] [[paper:P1064]] [[paper:P1014]], whereas the PBA entries are reported at ~2.0–4.0 V-class plateaus (2.8/3.6 V, 3.27/3.57 V, 3.5 V) and current-density-based rates [[paper:P087]]. The formula and the protocol appear to come from different material families.\n\n### Recommended next step\nConfirm the intended formula (e.g. Na₂Mn[Fe(CN)₆] / Na₁.₉₆Mn[Mn(CN)₆]·2H₂O, or a Na–Mn–Fe PBA) or the intended source document; if a Pt-based hexacyanometallate is genuinely of interest, it requires a reference outside the present retrieved set. No capacity figure can be responsibly reported for Na₂PtMn(CN)₆ on this evidence.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

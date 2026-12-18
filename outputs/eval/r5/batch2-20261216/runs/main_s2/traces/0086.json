@@ -1,0 +1,872 @@
+{
+  "question_sha256": "d05a6a83e80bff44af306bbbbe9bfc8f8dd0905680673bda64afa3dd8d4147ef",
+  "status": "completed",
+  "provider_calls": [
+    {
+      "operation": "model",
+      "status": "completed",
+      "role": "fast",
+      "purpose": "fast",
+      "actual_messages_sha256": "b97521eb35d2d82022ddeaa2fcd96f834413259e06d3242b1bfb31f6052bc2a5",
+      "total_tokens": 1114,
+      "invoke_attempted": true
+    },
+    {
+      "operation": "dense",
+      "status": "completed",
+      "query_sha256": "d05a6a83e80bff44af306bbbbe9bfc8f8dd0905680673bda64afa3dd8d4147ef",
+      "chunks": [
+        "retrieval:1d09656d94459249735afa5912ad5f5c3b65cfda8a34cae3edd8f9c00ad4c24a",
+        "retrieval:a533ec75ef773f762741fa5156e4ded522fc7d96fe2a99fcd904c2fc5a4ce897",
+        "retrieval:b8ec73b8dcb5cd97332de3c4fda88945dbbedb92ad8841710419f6c59907c71e",
+        "retrieval:71c7f1643d2884fcfb5f4c772741605428e94bb948ba3412fd32fba3f6db661a",
+        "retrieval:d73e1c374eacc272f22b9bda941d793cb10ec97fed71fc732538737246bb0420",
+        "retrieval:21178385404cad6d237d29a6ce18dd87622a834768d4f6702bd0c1d9e8650fd3",
+        "retrieval:743bed21c0cef4518325c9929fe1250c2940cc9a85780aefb3afc8ae91fff59a",
+        "retrieval:253a81044a63c67ec9d3be736bdcfbefbcb76cfc536f31bad2acb7a664cc6bb8",
+        "retrieval:bdf9eef6c4946b55b5a16e61ae3af14fd560d023b0cbef69950ac7cab438ffea",
+        "retrieval:f39d9c849e1a1cc443a3a1400d24f3991a5db81139697163b7bf951f622a0926",
+        "retrieval:5cbf45f022aeb4434e3bab490bd5c68674da5ae78ba954b4b2eebafae592f017",
+        "retrieval:aa467f76f5bd9343bd9371c270e1f1e82bd05005f296fcd9cd6318616b1a9e7d",
+        "retrieval:708e28178e2c60dc8e71ca4802567164be8a364f471977423558d726e5567667",
+        "retrieval:89fe8fa643ef94e7af44f3ecb242af0736fc25a20300ab6436d3439f0d9bc680",
+        "retrieval:01d734dd72cfb6f661316e6947cfe9c679bf24cdf39c5c070d007143a6bce7b4",
+        "retrieval:4279802334059311fe7b8b31e794f67109d0a353246aee82d270beffadeaef36",
+        "retrieval:f04af8dd84a85268423c585d633ccc99da806d1fbbc04b582052bd9c19cd80dd",
+        "retrieval:d60ec2b97c8fd3f2d5215c34ab551cd334a2014401258f56d27e3b49df71f91f",
+        "retrieval:1fabeebb6934e6a4700da6769c787dd8a7b811799cd6c900e986959a0fd8fd72",
+        "retrieval:3a1a81c2d68b7c957e8b299917105915354e05725f1dd4233cfe3dce5deab3d0",
+        "retrieval:a91a0a8e769de3abd707d9d521b155a1340ca6fdb18fe10af6ec2073fc3a7616",
+        "retrieval:946c67af3ed02e61b384d10b4b8241b914efd88cd62798caeaee7df1eabca46e",
+        "retrieval:2d0017a18ccd8e7c28e3176dc9038de44ef14b469ad6b9e66a9c2fa5c8afc272",
+        "retrieval:50646abf4900ac413b453a275acb8cafb7a16b1ed3b0ae99086716d48c6e440d"
+      ]
+    },
+    {
+      "operation": "dense",
+      "status": "completed",
+      "query_sha256": "d05a6a83e80bff44af306bbbbe9bfc8f8dd0905680673bda64afa3dd8d4147ef",
+      "chunks": [
+        "retrieval:1d09656d94459249735afa5912ad5f5c3b65cfda8a34cae3edd8f9c00ad4c24a",
+        "retrieval:a533ec75ef773f762741fa5156e4ded522fc7d96fe2a99fcd904c2fc5a4ce897",
+        "retrieval:b8ec73b8dcb5cd97332de3c4fda88945dbbedb92ad8841710419f6c59907c71e",
+        "retrieval:71c7f1643d2884fcfb5f4c772741605428e94bb948ba3412fd32fba3f6db661a",
+        "retrieval:d73e1c374eacc272f22b9bda941d793cb10ec97fed71fc732538737246bb0420",
+        "retrieval:21178385404cad6d237d29a6ce18dd87622a834768d4f6702bd0c1d9e8650fd3",
+        "retrieval:743bed21c0cef4518325c9929fe1250c2940cc9a85780aefb3afc8ae91fff59a",
+        "retrieval:253a81044a63c67ec9d3be736bdcfbefbcb76cfc536f31bad2acb7a664cc6bb8",
+        "retrieval:bdf9eef6c4946b55b5a16e61ae3af14fd560d023b0cbef69950ac7cab438ffea",
+        "retrieval:f39d9c849e1a1cc443a3a1400d24f3991a5db81139697163b7bf951f622a0926",
+        "retrieval:5cbf45f022aeb4434e3bab490bd5c68674da5ae78ba954b4b2eebafae592f017",
+        "retrieval:aa467f76f5bd9343bd9371c270e1f1e82bd05005f296fcd9cd6318616b1a9e7d",
+        "retrieval:708e28178e2c60dc8e71ca4802567164be8a364f471977423558d726e5567667",
+        "retrieval:89fe8fa643ef94e7af44f3ecb242af0736fc25a20300ab6436d3439f0d9bc680",
+        "retrieval:01d734dd72cfb6f661316e6947cfe9c679bf24cdf39c5c070d007143a6bce7b4",
+        "retrieval:4279802334059311fe7b8b31e794f67109d0a353246aee82d270beffadeaef36",
+        "retrieval:f04af8dd84a85268423c585d633ccc99da806d1fbbc04b582052bd9c19cd80dd",
+        "retrieval:d60ec2b97c8fd3f2d5215c34ab551cd334a2014401258f56d27e3b49df71f91f",
+        "retrieval:1fabeebb6934e6a4700da6769c787dd8a7b811799cd6c900e986959a0fd8fd72",
+        "retrieval:3a1a81c2d68b7c957e8b299917105915354e05725f1dd4233cfe3dce5deab3d0"
+      ]
+    },
+    {
+      "operation": "dense",
+      "status": "completed",
+      "query_sha256": "d05a6a83e80bff44af306bbbbe9bfc8f8dd0905680673bda64afa3dd8d4147ef",
+      "chunks": [
+        "retrieval:1d09656d94459249735afa5912ad5f5c3b65cfda8a34cae3edd8f9c00ad4c24a",
+        "retrieval:a533ec75ef773f762741fa5156e4ded522fc7d96fe2a99fcd904c2fc5a4ce897",
+        "retrieval:b8ec73b8dcb5cd97332de3c4fda88945dbbedb92ad8841710419f6c59907c71e",
+        "retrieval:71c7f1643d2884fcfb5f4c772741605428e94bb948ba3412fd32fba3f6db661a",
+        "retrieval:d73e1c374eacc272f22b9bda941d793cb10ec97fed71fc732538737246bb0420",
+        "retrieval:21178385404cad6d237d29a6ce18dd87622a834768d4f6702bd0c1d9e8650fd3",
+        "retrieval:743bed21c0cef4518325c9929fe1250c2940cc9a85780aefb3afc8ae91fff59a",
+        "retrieval:253a81044a63c67ec9d3be736bdcfbefbcb76cfc536f31bad2acb7a664cc6bb8",
+        "retrieval:bdf9eef6c4946b55b5a16e61ae3af14fd560d023b0cbef69950ac7cab438ffea",
+        "retrieval:f39d9c849e1a1cc443a3a1400d24f3991a5db81139697163b7bf951f622a0926",
+        "retrieval:5cbf45f022aeb4434e3bab490bd5c68674da5ae78ba954b4b2eebafae592f017",
+        "retrieval:aa467f76f5bd9343bd9371c270e1f1e82bd05005f296fcd9cd6318616b1a9e7d",
+        "retrieval:708e28178e2c60dc8e71ca4802567164be8a364f471977423558d726e5567667",
+        "retrieval:89fe8fa643ef94e7af44f3ecb242af0736fc25a20300ab6436d3439f0d9bc680",
+        "retrieval:01d734dd72cfb6f661316e6947cfe9c679bf24cdf39c5c070d007143a6bce7b4",
+        "retrieval:4279802334059311fe7b8b31e794f67109d0a353246aee82d270beffadeaef36"
+      ]
+    },
+    {
+      "operation": "dense",
+      "status": "completed",
+      "query_sha256": "d05a6a83e80bff44af306bbbbe9bfc8f8dd0905680673bda64afa3dd8d4147ef",
+      "chunks": [
+        "retrieval:1d09656d94459249735afa5912ad5f5c3b65cfda8a34cae3edd8f9c00ad4c24a",
+        "retrieval:a533ec75ef773f762741fa5156e4ded522fc7d96fe2a99fcd904c2fc5a4ce897",
+        "retrieval:b8ec73b8dcb5cd97332de3c4fda88945dbbedb92ad8841710419f6c59907c71e",
+        "retrieval:71c7f1643d2884fcfb5f4c772741605428e94bb948ba3412fd32fba3f6db661a",
+        "retrieval:d73e1c374eacc272f22b9bda941d793cb10ec97fed71fc732538737246bb0420",
+        "retrieval:21178385404cad6d237d29a6ce18dd87622a834768d4f6702bd0c1d9e8650fd3",
+        "retrieval:743bed21c0cef4518325c9929fe1250c2940cc9a85780aefb3afc8ae91fff59a",
+        "retrieval:253a81044a63c67ec9d3be736bdcfbefbcb76cfc536f31bad2acb7a664cc6bb8",
+        "retrieval:bdf9eef6c4946b55b5a16e61ae3af14fd560d023b0cbef69950ac7cab438ffea",
+        "retrieval:f39d9c849e1a1cc443a3a1400d24f3991a5db81139697163b7bf951f622a0926",
+        "retrieval:5cbf45f022aeb4434e3bab490bd5c68674da5ae78ba954b4b2eebafae592f017",
+        "retrieval:aa467f76f5bd9343bd9371c270e1f1e82bd05005f296fcd9cd6318616b1a9e7d",
+        "retrieval:708e28178e2c60dc8e71ca4802567164be8a364f471977423558d726e5567667",
+        "retrieval:89fe8fa643ef94e7af44f3ecb242af0736fc25a20300ab6436d3439f0d9bc680",
+        "retrieval:01d734dd72cfb6f661316e6947cfe9c679bf24cdf39c5c070d007143a6bce7b4",
+        "retrieval:4279802334059311fe7b8b31e794f67109d0a353246aee82d270beffadeaef36"
+      ]
+    },
+    {
+      "operation": "rerank",
+      "status": "completed",
+      "pairs": 5
+    },
+    {
+      "operation": "model",
+      "status": "completed",
+      "role": "primary",
+      "purpose": "primary",
+      "actual_messages_sha256": "ea5037127594c6afc88d161e881c6584c7d65ef9fe66983b0ac32bb487537f48",
+      "total_tokens": 7421,
+      "invoke_attempted": true
+    },
+    {
+      "operation": "dense",
+      "status": "completed",
+      "query_sha256": "d05a6a83e80bff44af306bbbbe9bfc8f8dd0905680673bda64afa3dd8d4147ef",
+      "chunks": [
+        "retrieval:1d09656d94459249735afa5912ad5f5c3b65cfda8a34cae3edd8f9c00ad4c24a",
+        "retrieval:a533ec75ef773f762741fa5156e4ded522fc7d96fe2a99fcd904c2fc5a4ce897",
+        "retrieval:b8ec73b8dcb5cd97332de3c4fda88945dbbedb92ad8841710419f6c59907c71e",
+        "retrieval:71c7f1643d2884fcfb5f4c772741605428e94bb948ba3412fd32fba3f6db661a",
+        "retrieval:d73e1c374eacc272f22b9bda941d793cb10ec97fed71fc732538737246bb0420",
+        "retrieval:21178385404cad6d237d29a6ce18dd87622a834768d4f6702bd0c1d9e8650fd3",
+        "retrieval:743bed21c0cef4518325c9929fe1250c2940cc9a85780aefb3afc8ae91fff59a",
+        "retrieval:253a81044a63c67ec9d3be736bdcfbefbcb76cfc536f31bad2acb7a664cc6bb8",
+        "retrieval:bdf9eef6c4946b55b5a16e61ae3af14fd560d023b0cbef69950ac7cab438ffea",
+        "retrieval:f39d9c849e1a1cc443a3a1400d24f3991a5db81139697163b7bf951f622a0926",
+        "retrieval:5cbf45f022aeb4434e3bab490bd5c68674da5ae78ba954b4b2eebafae592f017",
+        "retrieval:aa467f76f5bd9343bd9371c270e1f1e82bd05005f296fcd9cd6318616b1a9e7d",
+        "retrieval:708e28178e2c60dc8e71ca4802567164be8a364f471977423558d726e5567667",
+        "retrieval:89fe8fa643ef94e7af44f3ecb242af0736fc25a20300ab6436d3439f0d9bc680",
+        "retrieval:01d734dd72cfb6f661316e6947cfe9c679bf24cdf39c5c070d007143a6bce7b4",
+        "retrieval:4279802334059311fe7b8b31e794f67109d0a353246aee82d270beffadeaef36",
+        "retrieval:f04af8dd84a85268423c585d633ccc99da806d1fbbc04b582052bd9c19cd80dd",
+        "retrieval:d60ec2b97c8fd3f2d5215c34ab551cd334a2014401258f56d27e3b49df71f91f",
+        "retrieval:1fabeebb6934e6a4700da6769c787dd8a7b811799cd6c900e986959a0fd8fd72",
+        "retrieval:3a1a81c2d68b7c957e8b299917105915354e05725f1dd4233cfe3dce5deab3d0",
+        "retrieval:a91a0a8e769de3abd707d9d521b155a1340ca6fdb18fe10af6ec2073fc3a7616",
+        "retrieval:946c67af3ed02e61b384d10b4b8241b914efd88cd62798caeaee7df1eabca46e",
+        "retrieval:2d0017a18ccd8e7c28e3176dc9038de44ef14b469ad6b9e66a9c2fa5c8afc272",
+        "retrieval:50646abf4900ac413b453a275acb8cafb7a16b1ed3b0ae99086716d48c6e440d"
+      ]
+    },
+    {
+      "operation": "dense",
+      "status": "completed",
+      "query_sha256": "d05a6a83e80bff44af306bbbbe9bfc8f8dd0905680673bda64afa3dd8d4147ef",
+      "chunks": [
+        "retrieval:1d09656d94459249735afa5912ad5f5c3b65cfda8a34cae3edd8f9c00ad4c24a",
+        "retrieval:a533ec75ef773f762741fa5156e4ded522fc7d96fe2a99fcd904c2fc5a4ce897",
+        "retrieval:b8ec73b8dcb5cd97332de3c4fda88945dbbedb92ad8841710419f6c59907c71e",
+        "retrieval:71c7f1643d2884fcfb5f4c772741605428e94bb948ba3412fd32fba3f6db661a",
+        "retrieval:d73e1c374eacc272f22b9bda941d793cb10ec97fed71fc732538737246bb0420",
+        "retrieval:21178385404cad6d237d29a6ce18dd87622a834768d4f6702bd0c1d9e8650fd3",
+        "retrieval:743bed21c0cef4518325c9929fe1250c2940cc9a85780aefb3afc8ae91fff59a",
+        "retrieval:253a81044a63c67ec9d3be736bdcfbefbcb76cfc536f31bad2acb7a664cc6bb8",
+        "retrieval:bdf9eef6c4946b55b5a16e61ae3af14fd560d023b0cbef69950ac7cab438ffea",
+        "retrieval:f39d9c849e1a1cc443a3a1400d24f3991a5db81139697163b7bf951f622a0926",
+        "retrieval:5cbf45f022aeb4434e3bab490bd5c68674da5ae78ba954b4b2eebafae592f017",
+        "retrieval:aa467f76f5bd9343bd9371c270e1f1e82bd05005f296fcd9cd6318616b1a9e7d",
+        "retrieval:708e28178e2c60dc8e71ca4802567164be8a364f471977423558d726e5567667",
+        "retrieval:89fe8fa643ef94e7af44f3ecb242af0736fc25a20300ab6436d3439f0d9bc680",
+        "retrieval:01d734dd72cfb6f661316e6947cfe9c679bf24cdf39c5c070d007143a6bce7b4",
+        "retrieval:4279802334059311fe7b8b31e794f67109d0a353246aee82d270beffadeaef36",
+        "retrieval:f04af8dd84a85268423c585d633ccc99da806d1fbbc04b582052bd9c19cd80dd",
+        "retrieval:d60ec2b97c8fd3f2d5215c34ab551cd334a2014401258f56d27e3b49df71f91f",
+        "retrieval:1fabeebb6934e6a4700da6769c787dd8a7b811799cd6c900e986959a0fd8fd72",
+        "retrieval:3a1a81c2d68b7c957e8b299917105915354e05725f1dd4233cfe3dce5deab3d0"
+      ]
+    },
+    {
+      "operation": "dense",
+      "status": "completed",
+      "query_sha256": "d05a6a83e80bff44af306bbbbe9bfc8f8dd0905680673bda64afa3dd8d4147ef",
+      "chunks": [
+        "retrieval:1d09656d94459249735afa5912ad5f5c3b65cfda8a34cae3edd8f9c00ad4c24a",
+        "retrieval:a533ec75ef773f762741fa5156e4ded522fc7d96fe2a99fcd904c2fc5a4ce897",
+        "retrieval:b8ec73b8dcb5cd97332de3c4fda88945dbbedb92ad8841710419f6c59907c71e",
+        "retrieval:71c7f1643d2884fcfb5f4c772741605428e94bb948ba3412fd32fba3f6db661a",
+        "retrieval:d73e1c374eacc272f22b9bda941d793cb10ec97fed71fc732538737246bb0420",
+        "retrieval:21178385404cad6d237d29a6ce18dd87622a834768d4f6702bd0c1d9e8650fd3",
+        "retrieval:743bed21c0cef4518325c9929fe1250c2940cc9a85780aefb3afc8ae91fff59a",
+        "retrieval:253a81044a63c67ec9d3be736bdcfbefbcb76cfc536f31bad2acb7a664cc6bb8",
+        "retrieval:bdf9eef6c4946b55b5a16e61ae3af14fd560d023b0cbef69950ac7cab438ffea",
+        "retrieval:f39d9c849e1a1cc443a3a1400d24f3991a5db81139697163b7bf951f622a0926",
+        "retrieval:5cbf45f022aeb4434e3bab490bd5c68674da5ae78ba954b4b2eebafae592f017",
+        "retrieval:aa467f76f5bd9343bd9371c270e1f1e82bd05005f296fcd9cd6318616b1a9e7d",
+        "retrieval:708e28178e2c60dc8e71ca4802567164be8a364f471977423558d726e5567667",
+        "retrieval:89fe8fa643ef94e7af44f3ecb242af0736fc25a20300ab6436d3439f0d9bc680",
+        "retrieval:01d734dd72cfb6f661316e6947cfe9c679bf24cdf39c5c070d007143a6bce7b4",
+        "retrieval:4279802334059311fe7b8b31e794f67109d0a353246aee82d270beffadeaef36"
+      ]
+    },
+    {
+      "operation": "dense",
+      "status": "completed",
+      "query_sha256": "d05a6a83e80bff44af306bbbbe9bfc8f8dd0905680673bda64afa3dd8d4147ef",
+      "chunks": [
+        "retrieval:1d09656d94459249735afa5912ad5f5c3b65cfda8a34cae3edd8f9c00ad4c24a",
+        "retrieval:a533ec75ef773f762741fa5156e4ded522fc7d96fe2a99fcd904c2fc5a4ce897",
+        "retrieval:b8ec73b8dcb5cd97332de3c4fda88945dbbedb92ad8841710419f6c59907c71e",
+        "retrieval:71c7f1643d2884fcfb5f4c772741605428e94bb948ba3412fd32fba3f6db661a",
+        "retrieval:d73e1c374eacc272f22b9bda941d793cb10ec97fed71fc732538737246bb0420",
+        "retrieval:21178385404cad6d237d29a6ce18dd87622a834768d4f6702bd0c1d9e8650fd3",
+        "retrieval:743bed21c0cef4518325c9929fe1250c2940cc9a85780aefb3afc8ae91fff59a",
+        "retrieval:253a81044a63c67ec9d3be736bdcfbefbcb76cfc536f31bad2acb7a664cc6bb8",
+        "retrieval:bdf9eef6c4946b55b5a16e61ae3af14fd560d023b0cbef69950ac7cab438ffea",
+        "retrieval:f39d9c849e1a1cc443a3a1400d24f3991a5db81139697163b7bf951f622a0926",
+        "retrieval:5cbf45f022aeb4434e3bab490bd5c68674da5ae78ba954b4b2eebafae592f017",
+        "retrieval:aa467f76f5bd9343bd9371c270e1f1e82bd05005f296fcd9cd6318616b1a9e7d",
+        "retrieval:708e28178e2c60dc8e71ca4802567164be8a364f471977423558d726e5567667",
+        "retrieval:89fe8fa643ef94e7af44f3ecb242af0736fc25a20300ab6436d3439f0d9bc680",
+        "retrieval:01d734dd72cfb6f661316e6947cfe9c679bf24cdf39c5c070d007143a6bce7b4",
+        "retrieval:4279802334059311fe7b8b31e794f67109d0a353246aee82d270beffadeaef36"
+      ]
+    },
+    {
+      "operation": "rerank",
+      "status": "completed",
+      "pairs": 5
+    },
+    {
+      "operation": "model",
+      "status": "completed",
+      "role": "judge",
+      "purpose": "judge",
+      "actual_messages_sha256": "a3964b97d13e31c5ec7211045a44cebaf173b3bbd84c6373211e0f87945f40bd",
+      "total_tokens": 8119,
+      "invoke_attempted": true
+    },
+    {
+      "operation": "model",
+      "status": "completed",
+      "role": "judge",
+      "purpose": "reflection",
+      "actual_messages_sha256": "dc115c243157fc217bb9662f584b4e440b47be40ab776f31ad793d085ae32d1e",
+      "total_tokens": 8469,
+      "invoke_attempted": true
+    }
+  ],
+  "diagnostics": [],
+  "worker": {
+    "type": "answer",
+    "ok": true,
+    "text": "Bottom line: The supplied evidence does not identify any publication reporting 89 mAh/g for NaVOP in a 2-4.3 V window after one cycle, so that attribution cannot be made. The retrieved passages concern other cathode chemistries: layered Ni-Fe-Mn oxides, including P2-Na2/3Mn1/2Fe1/4Co1/8Ni1/8O2 at 121.7 mAh/g (1.5-4.2 V) [[paper:P1287]]; Nb-doped Na3V2(PO4)3 at 114.2 mAh/g at 0.5C [[paper:P2271]]; NASICON Na3V2(PO4)3-type substituted materials, including 85 mAh/g at 1C for Na3.1V2(PO4)2.9(SiO4)0.1 [[paper:P1492]]; and layered oxide cathodes with 122.6-195 mAh/g [[paper:P1079]]. None of these passages reports NaVOP or the queried 89 mAh/g value under the stated voltage and cycling conditions. Therefore, the answer is unresolved from the supplied evidence; a targeted NaVOP source/table would be needed before citing a publication.",
+    "allowed_papers": [
+      "P0101",
+      "P1079",
+      "P1287",
+      "P1492",
+      "P2271"
+    ],
+    "diagnostics": [],
+    "origins": {
+      "backend": {
+        "relative_path": "backend/__init__.py",
+        "sha256": "b83449b4183c77489e93254de2d4e28a27c7859f0d5fbabdb945f3cbba6ab8d6"
+      },
+      "backend.application": {
+        "relative_path": "backend/application/__init__.py",
+        "sha256": "db87403d63c8b12d8af3c3726e31213fa361e5e0e0226ffb6473005da0e52345"
+      },
+      "backend.application.research_chat": {
+        "relative_path": "backend/application/research_chat/__init__.py",
+        "sha256": "09d193a7d7f35818e1a0bf4b33b59f55c754649e5c2f5cc8b704a0f49a948cfd"
+      },
+      "backend.domain": {
+        "relative_path": "backend/domain/__init__.py",
+        "sha256": "0fc2863926a6263701966965cc7ecdbe2cb737828cb166e0edf108496a131cbe"
+      },
+      "backend.domain.citation": {
+        "relative_path": "backend/domain/citation.py",
+        "sha256": "4a96543dd3d72910dde688073ba31d7810614b0c3694b0bd10c185ece4795c22"
+      },
+      "backend.domain.trust": {
+        "relative_path": "backend/domain/trust.py",
+        "sha256": "161eb6f8411287b701937acec77ba2c1dfb1d3431a6a91f92bfcb58a013700cf"
+      },
+      "backend.domain.chat": {
+        "relative_path": "backend/domain/chat.py",
+        "sha256": "1c97b9b6e873d7da81359c1aa3fd28ec199944ac67b0574a682c8fdbce5b92a6"
+      },
+      "backend.application.research_chat.dto": {
+        "relative_path": "backend/application/research_chat/dto.py",
+        "sha256": "e52d5cdd451ef767b3362475ec0e57488d402dd818fbab8221d11cdb72a9112b"
+      },
+      "backend.config": {
+        "relative_path": "backend/config/__init__.py",
+        "sha256": "08f60b292c391b186a69b407c6bc2f9cbe083fe96a476f85e7fb262e61e26c56"
+      },
+      "backend.config.settings": {
+        "relative_path": "backend/config/settings.py",
+        "sha256": "f3bd8ba24f6cb4523f388c4d9837339901c5819c1580363e7248af4ad232feb2"
+      },
+      "backend.infrastructure": {
+        "relative_path": "backend/infrastructure/__init__.py",
+        "sha256": "322187cde8ae4243ece3d5392111c516be424fae9498d3be5ab2adc762635459"
+      },
+      "backend.infrastructure.graph.loader": {
+        "relative_path": "backend/infrastructure/graph/loader.py",
+        "sha256": "f3333756efd188fe6bca2d96995a214df2757e1ed6f8565197be3d64452230d3"
+      },
+      "backend.infrastructure.graph.legacy_gateway": {
+        "relative_path": "backend/infrastructure/graph/legacy_gateway.py",
+        "sha256": "f49d7c040747b26bb0db2921b54f905297a75748e0fc30c8b870d961daa347b4"
+      },
+      "backend.infrastructure.graph": {
+        "relative_path": "backend/infrastructure/graph/__init__.py",
+        "sha256": "ec79d1a16b24a82ab09d9e21c350c64591f8785b4d98a6ed96f05ef6e8e36b03"
+      },
+      "backend.domain.cathode_taxonomy": {
+        "relative_path": "backend/domain/cathode_taxonomy.py",
+        "sha256": "da5f5da6ffe41fd1c8f72e8aa18c48d518ca16665235f7824e68808aba8e186d"
+      },
+      "backend.infrastructure.graph.builder": {
+        "relative_path": "backend/infrastructure/graph/builder.py",
+        "sha256": "c64c66b7523043034cd4f19a946c158b823339abd07b2b3cb2c7c310e4118237"
+      },
+      "backend.infrastructure.graph.retrieval": {
+        "relative_path": "backend/infrastructure/graph/retrieval.py",
+        "sha256": "3a85207f8b106f3258f70f557b32a03522a3e65b49df4b1817f13694ae3d072d"
+      },
+      "backend.infrastructure.ai": {
+        "relative_path": "backend/infrastructure/ai/__init__.py",
+        "sha256": "9f9e8b110c7b663fe8fe119828cab40f8d4ce7de37da2876d4386a4d04703216"
+      },
+      "backend.infrastructure.ai.chat_models": {
+        "relative_path": "backend/infrastructure/ai/chat_models.py",
+        "sha256": "cc575a133381d4ae84704515880bdc39be5ce463ea9d5500da0525bf8052769f"
+      },
+      "backend.infrastructure.ai.prompts": {
+        "relative_path": "backend/infrastructure/ai/prompts.py",
+        "sha256": "a298063cd42a63b47a9184067817847c2691d84fad68f477d3cb17c400577765"
+      },
+      "backend.infrastructure.research.planning": {
+        "relative_path": "backend/infrastructure/research/planning.py",
+        "sha256": "f2c0206a7e39921c11881e2fba69d398cbd4f213e1f4d9696c9cbfd8c60ebca3"
+      },
+      "backend.infrastructure.research": {
+        "relative_path": "backend/infrastructure/research/__init__.py",
+        "sha256": "d39681bb69c1b6a7df361e0292a43549181d464a86fcbbbe47e9a64f9c5cde85"
+      },
+      "backend.infrastructure.ai.embeddings": {
+        "relative_path": "backend/infrastructure/ai/embeddings.py",
+        "sha256": "22a2040c73946417573b8aa6b87c10cee0a3d2b1caaca61a6670b6b2febb4c54"
+      },
+      "backend.infrastructure.retrieval.runtime": {
+        "relative_path": "backend/infrastructure/retrieval/runtime.py",
+        "sha256": "605338639f91e50f13980b41e228b31f3b6aeda20dd481adddf0fc6db21ad1d1"
+      },
+      "backend.infrastructure.retrieval": {
+        "relative_path": "backend/infrastructure/retrieval/__init__.py",
+        "sha256": "734bc557a1e182fc3e07b04391c3215dadfc268e5846c29e5d8dc62bc6494bef"
+      },
+      "backend.infrastructure.retrieval.figures": {
+        "relative_path": "backend/infrastructure/retrieval/figures.py",
+        "sha256": "b6cff866384ffdb1a55374512c34c20a0dcc13cbd35c669028cdb3791a36dec8"
+      },
+      "backend.workflows": {
+        "relative_path": "backend/workflows/__init__.py",
+        "sha256": "c7fe27e39631bc36837cdd56594fab17b3c78f1bb553c720121634cd2a5bffab"
+      },
+      "backend.workflows.research": {
+        "relative_path": "backend/workflows/research/__init__.py",
+        "sha256": "2a6fc3ee7fa16377cb0ae2601144aaca04de1d2fc82deb19a2de7ce981504c99"
+      },
+      "backend.workflows.research.contracts": {
+        "relative_path": "backend/workflows/research/contracts.py",
+        "sha256": "09bc806ad8cb487a5c2b4fd4e16b4abeb20bcf6b579abd7d0aa50febc4b66906"
+      },
+      "backend.workflows.research.policies.retry": {
+        "relative_path": "backend/workflows/research/policies/retry.py",
+        "sha256": "adb42e21f99a0e2813b62886e3b6feb6a9f2af37399335c34a6a0bf5c4a1a90e"
+      },
+      "backend.workflows.research.policies.routing": {
+        "relative_path": "backend/workflows/research/policies/routing.py",
+        "sha256": "771575529edd49f7518e14fbec9a631c8320d2927d7926a1ea59c2d8509a97a3"
+      },
+      "backend.workflows.research.policies": {
+        "relative_path": "backend/workflows/research/policies/__init__.py",
+        "sha256": "6f0b66f3e45d4e0521941c9200cff3da9ab4b5d29fe05febf08841d16c8743e7"
+      },
+      "backend.workflows.research.policies.evidence": {
+        "relative_path": "backend/workflows/research/policies/evidence.py",
+        "sha256": "fefe942a46f04f070247cbd6855d0cf0f2d5c7a149e548cf21908ec58861748c"
+      },
+      "backend.infrastructure.research.answering": {
+        "relative_path": "backend/infrastructure/research/answering.py",
+        "sha256": "460f903421955de4f5d08089cf8a865d628520c8771da43df7f805c47c6dcf00"
+      },
+      "backend.infrastructure.retrieval.citations": {
+        "relative_path": "backend/infrastructure/retrieval/citations.py",
+        "sha256": "55b841a4e45154fd473356503a9877f5218dbd3b2a4e69266b1dc6bf83ea9bdd"
+      },
+      "backend.infrastructure.retrieval.metadata_extraction": {
+        "relative_path": "backend/infrastructure/retrieval/metadata_extraction.py",
+        "sha256": "3ae7e960fce2af3f0e95089f3e6e108b96dd366994ee724402962b2d10572fba"
+      },
+      "backend.infrastructure.retrieval.extract": {
+        "relative_path": "backend/infrastructure/retrieval/extract.py",
+        "sha256": "19479e9a07da350db98c51314f3ef3563170f8468c9099d9b00dc8a57037877c"
+      },
+      "backend.infrastructure.retrieval.filters": {
+        "relative_path": "backend/infrastructure/retrieval/filters.py",
+        "sha256": "028da2705218a5306d01a59723ac7408359ad9cb59d3810cac9446badfa6628a"
+      },
+      "backend.infrastructure.retrieval.graph_retrieval": {
+        "relative_path": "backend/infrastructure/retrieval/graph_retrieval.py",
+        "sha256": "7bb61d7f6dc574b339ce2e071d3251e590fc0bb46ddc24ba5e2065f8780cbb4f"
+      },
+      "backend.infrastructure.retrieval.multimodal": {
+        "relative_path": "backend/infrastructure/retrieval/multimodal.py",
+        "sha256": "941c4b3b95a2f3afe0e1d3e0839cab9ec3d83f0a0de034a523c2fe0bfec86b21"
+      },
+      "backend.infrastructure.retrieval.rerank": {
+        "relative_path": "backend/infrastructure/retrieval/rerank.py",
+        "sha256": "6de9eab1d364464e67375163946ba9ddf3300307bc7c367c28aead5937020aad"
+      },
+      "backend.infrastructure.retrieval.loader": {
+        "relative_path": "backend/infrastructure/retrieval/loader.py",
+        "sha256": "dae69109bb7a7f738cd4206d40a14a201a9613cc2f0e4ea36d5a09d0cab69b71"
+      },
+      "backend.infrastructure.retrieval.text_index": {
+        "relative_path": "backend/infrastructure/retrieval/text_index.py",
+        "sha256": "c2b1bfe6d5dfebbecd401c0f8444d06c41767fd73f5eee578865fa8620981923"
+      },
+      "backend.infrastructure.retrieval.bm25": {
+        "relative_path": "backend/infrastructure/retrieval/bm25.py",
+        "sha256": "57a96369d332d1381913d58d634482cf1259642007b2e9d9b90085bb01a3b49e"
+      },
+      "backend.infrastructure.retrieval.vectorstores": {
+        "relative_path": "backend/infrastructure/retrieval/vectorstores.py",
+        "sha256": "7e1e7b88dee1e8826bbfde8ec5a86f7142dfdd2cc7118b72d64e52872b93f04e"
+      },
+      "backend.infrastructure.retrieval.dense": {
+        "relative_path": "backend/infrastructure/retrieval/dense.py",
+        "sha256": "945d9070afa01f001bb7ecb05937c589ac85fcffbb1499aa3fed0b0b5485c263"
+      },
+      "backend.infrastructure.retrieval.hybrid": {
+        "relative_path": "backend/infrastructure/retrieval/hybrid.py",
+        "sha256": "5000ed0896636f631f6252e5456239e77613a89ea52fbad681113474a16e6e28"
+      },
+      "backend.infrastructure.retrieval.hyde": {
+        "relative_path": "backend/infrastructure/retrieval/hyde.py",
+        "sha256": "3cd3c7a5b2530ebbb9c9e188277f3f5717fcff7ef59734259bc890118c875ead"
+      },
+      "backend.infrastructure.retrieval.image_index": {
+        "relative_path": "backend/infrastructure/retrieval/image_index.py",
+        "sha256": "194876bcf13d0619819d9d1748311398f461fd809ebef9007e7532ed34b0fc44"
+      },
+      "backend.infrastructure.retrieval.search": {
+        "relative_path": "backend/infrastructure/retrieval/search.py",
+        "sha256": "1a38bd392fb24c9be4aad54c159c14d880574632a8dc4719890ac718e2257ed8"
+      },
+      "backend.infrastructure.research.retrieval": {
+        "relative_path": "backend/infrastructure/research/retrieval.py",
+        "sha256": "e309e2ae17437386728ebcf8b41bdde7bd77ca5e994ccec11cd59e6e792130eb"
+      },
+      "backend.infrastructure.verification.support": {
+        "relative_path": "backend/infrastructure/verification/support.py",
+        "sha256": "c9b3f84bcc6537e05d7ab85211035b0264fcca1ca1cc01cac4d658a9fa72faf5"
+      },
+      "backend.infrastructure.verification": {
+        "relative_path": "backend/infrastructure/verification/__init__.py",
+        "sha256": "7d701c6560aa2953911fb7b0eac2c30784987f6cf1e41991a50d310075bed7c4"
+      },
+      "backend.infrastructure.verification.crag": {
+        "relative_path": "backend/infrastructure/verification/crag.py",
+        "sha256": "040a6a0d4224fa6832ae1622a3e3eda22a7e1327b2ff996908b1e72a09dc3851"
+      },
+      "backend.infrastructure.verification.judge": {
+        "relative_path": "backend/infrastructure/verification/judge.py",
+        "sha256": "e253d3bc55c8d5f55de42c79188b65de17369f7b6fa08d0e4d41b7f3942983aa"
+      },
+      "backend.infrastructure.verification.runtime": {
+        "relative_path": "backend/infrastructure/verification/runtime.py",
+        "sha256": "5ac648a05510d62ae053794fe12f1b7557e982caf61bdd22a50ea002c0b0d881"
+      },
+      "backend.infrastructure.verification.self_reflection": {
+        "relative_path": "backend/infrastructure/verification/self_reflection.py",
+        "sha256": "940b3a72cc214286ad9d9e462f1b465894c1c85a446035fc4f4578e818004ac6"
+      },
+      "backend.infrastructure.research.verification": {
+        "relative_path": "backend/infrastructure/research/verification.py",
+        "sha256": "06cd5592000fe48bcee1bf543a8650d8991b9b24ed44e5e3b303d16d48370fb8"
+      },
+      "backend.infrastructure.ai.messages": {
+        "relative_path": "backend/infrastructure/ai/messages.py",
+        "sha256": "90db50f2c0ce47b9c823afa56c23fcdc01d1daba1fd039faa2ee1e1bef35f564"
+      },
+      "backend.workflows.research.nodes": {
+        "relative_path": "backend/workflows/research/nodes/__init__.py",
+        "sha256": "501a202d491a132148434174b2a001ff0f32f57d7ef9b59cb1db9f8dfe1d84f1"
+      },
+      "backend.workflows.research.state": {
+        "relative_path": "backend/workflows/research/state.py",
+        "sha256": "aa3f43a8145509fb184467f3c73bc8a3c7c40241fbc287944305e587b8b8df72"
+      },
+      "backend.workflows.research.nodes.answer": {
+        "relative_path": "backend/workflows/research/nodes/answer.py",
+        "sha256": "773ca25e10ac124b1959bdefa38806f933235eb858ba52e279f6d3294dcc1c88"
+      },
+      "backend.workflows.research.nodes.evidence_gate": {
+        "relative_path": "backend/workflows/research/nodes/evidence_gate.py",
+        "sha256": "ccf597099ef46cedeb1224dc5ce098d07e24219c248c4236502e6f602c64fabe"
+      },
+      "backend.workflows.research.nodes.finalize": {
+        "relative_path": "backend/workflows/research/nodes/finalize.py",
+        "sha256": "4ceedb613ffdc4cbd5c67f0c417de8b9921d5f06390b90a79ef09beea9f72d28"
+      },
+      "backend.workflows.research.nodes.mcp": {
+        "relative_path": "backend/workflows/research/nodes/mcp.py",
+        "sha256": "887006543e1a6ba8335ab77efb19e69651584e57a021ffdf0f794ee55190b071"
+      },
+      "backend.workflows.research.nodes.memory": {
+        "relative_path": "backend/workflows/research/nodes/memory.py",
+        "sha256": "aa317300319a6287a350283a446090837f62a40f9eef1d88aa21cd00a668fc5f"
+      },
+      "backend.workflows.research.nodes.planner": {
+        "relative_path": "backend/workflows/research/nodes/planner.py",
+        "sha256": "538b480544a70624de40add65b39d2e36cd5ebcd34b648d08e3928669891a2f9"
+      },
+      "backend.workflows.research.nodes.retrieve": {
+        "relative_path": "backend/workflows/research/nodes/retrieve.py",
+        "sha256": "fc75a426d31e463b898cc6b931b4e3f1608f39fa50bda27973d0e90a59d6f504"
+      },
+      "backend.workflows.research.nodes.verify": {
+        "relative_path": "backend/workflows/research/nodes/verify.py",
+        "sha256": "cad860982bf7f04b03e58a0d433c51515db0e55be861870925aecd1e03fcffd9"
+      },
+      "backend.workflows.research.graph": {
+        "relative_path": "backend/workflows/research/graph.py",
+        "sha256": "168eb9c54b829e510d76f11c5d469c49d04f4a04cf5367c1de0263ba1d6aa02a"
+      }
+    },
+    "retrievals": [
+      {
+        "query_sha256": "d05a6a83e80bff44af306bbbbe9bfc8f8dd0905680673bda64afa3dd8d4147ef",
+        "papers": [
+          "P1287",
+          "P2271",
+          "P1287",
+          "P1492",
+          "P1079"
+        ],
+        "chunks": [
+          "retrieval:d73e1c374eacc272f22b9bda941d793cb10ec97fed71fc732538737246bb0420",
+          "retrieval:b8ec73b8dcb5cd97332de3c4fda88945dbbedb92ad8841710419f6c59907c71e",
+          "retrieval:a533ec75ef773f762741fa5156e4ded522fc7d96fe2a99fcd904c2fc5a4ce897",
+          "retrieval:71c7f1643d2884fcfb5f4c772741605428e94bb948ba3412fd32fba3f6db661a",
+          "retrieval:1d09656d94459249735afa5912ad5f5c3b65cfda8a34cae3edd8f9c00ad4c24a"
+        ],
+        "graph_context_sha256": "efde6655768a57d61ac0947d2e17a5441becab62a37710b59634a9a6b359a750"
+      },
+      {
+        "query_sha256": "d05a6a83e80bff44af306bbbbe9bfc8f8dd0905680673bda64afa3dd8d4147ef",
+        "papers": [
+          "P1287",
+          "P2271",
+          "P1287",
+          "P1492",
+          "P1079"
+        ],
+        "chunks": [
+          "retrieval:d73e1c374eacc272f22b9bda941d793cb10ec97fed71fc732538737246bb0420",
+          "retrieval:b8ec73b8dcb5cd97332de3c4fda88945dbbedb92ad8841710419f6c59907c71e",
+          "retrieval:a533ec75ef773f762741fa5156e4ded522fc7d96fe2a99fcd904c2fc5a4ce897",
+          "retrieval:71c7f1643d2884fcfb5f4c772741605428e94bb948ba3412fd32fba3f6db661a",
+          "retrieval:1d09656d94459249735afa5912ad5f5c3b65cfda8a34cae3edd8f9c00ad4c24a"
+        ],
+        "graph_context_sha256": "efde6655768a57d61ac0947d2e17a5441becab62a37710b59634a9a6b359a750"
+      }
+    ],
+    "prompts": [
+      {
+        "purpose": "fast",
+        "actual_messages_sha256": "b97521eb35d2d82022ddeaa2fcd96f834413259e06d3242b1bfb31f6052bc2a5",
+        "allowed_papers": []
+      },
+      {
+        "purpose": "primary",
+        "actual_messages_sha256": "ea5037127594c6afc88d161e881c6584c7d65ef9fe66983b0ac32bb487537f48",
+        "allowed_papers": [
+          "P0101",
+          "P1079",
+          "P1287",
+          "P1492",
+          "P2271"
+        ]
+      },
+      {
+        "purpose": "judge",
+        "actual_messages_sha256": "a3964b97d13e31c5ec7211045a44cebaf173b3bbd84c6373211e0f87945f40bd",
+        "allowed_papers": []
+      },
+      {
+        "purpose": "reflection",
+        "actual_messages_sha256": "dc115c243157fc217bb9662f584b4e440b47be40ab776f31ad793d085ae32d1e",
+        "allowed_papers": [
+          "P0101",
+          "P1079",
+          "P1287",
+          "P1492",
+          "P2271"
+        ]
+      }
+    ],
+    "native_traces": [
+      {
+        "name": "planner",
+        "detail": "task_type=fact_qa, focus=NaVOP cathode material,specific capacity 89 mAh/g,voltage window 2-4.3 V,capacity after 1 cycle,electrochemical profile figures,capacity tables,figure captions,publication DOI,page number,source traceability",
+        "status": "completed"
+      },
+      {
+        "name": "retrieve",
+        "detail": "mode=default, documents=5",
+        "status": "completed"
+      },
+      {
+        "name": "evidence_gate",
+        "detail": "mode=local_grounded, local=sufficient, external=skipped, run_mcp=False",
+        "status": "completed"
+      },
+      {
+        "name": "mcp",
+        "detail": "skipped=policy, focus=NaVOP cathode material,specific capacity 89 mAh/g,voltage window 2-4.3 V,capacity after 1 cycle,electrochemical profile figures,capacity tables,figure captions,publication DOI,page number,source traceability, evidence_policy_run=False",
+        "status": "completed"
+      },
+      {
+        "name": "answer",
+        "detail": "result_keys=answer,evidence_policy",
+        "status": "completed"
+      },
+      {
+        "name": "verify",
+        "detail": "judge_mode=llm_judge, confidence=0.87",
+        "status": "completed"
+      }
+    ],
+    "native_trust_report": {
+      "answer_supported": true,
+      "evidence_overlap": 0.2069,
+      "unique_sources": 4,
+      "recommendation": "Answer appears grounded in retrieved evidence.",
+      "confidence": 0.87,
+      "judge_mode": "llm_judge",
+      "claim_verdicts": [
+        {
+          "claim": "No supplied retrieved passage reports a specific capacity of 89 mAh/g for NaVOP/NaVOPO4 in a 2–4.3 V or 2.0–4.3 V window after the first cycle.",
+          "verdict": "supported",
+          "evidence_ids": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "reasoning": "The supplied excerpts discuss layered Ni–Fe–Mn oxides, Na3V2(PO4)3/NVP, NASICON phosphates, and layered oxide nanostructures, but none contains NaVOP/NaVOPO4, 89 mAh/g, or the specified voltage window with that capacity. This supports the answer's limited claim about the supplied evidence, not a comprehensive literature-wide negative."
+        },
+        {
+          "claim": "NaVOP is NaVOPO4, a sodium vanadyl phosphate polyanionic cathode distinct from NASICON Na3V2(PO4)3 and layered Ni–Fe–Mn oxides.",
+          "verdict": "not_supported",
+          "evidence_ids": [],
+          "reasoning": "The supplied evidence does not mention NaVOP or NaVOPO4, nor does it define the material family. The distinction from NASICON and layered oxides is external background not established by the provided excerpts."
+        },
+        {
+          "claim": "A Ni–Fe–Mn ternary cathode review table contains P2-Na2/3Mn1/2Fe1/4Co1/8Ni1/8O2 with 121.7 mAh/g at 1.5–4.2 V.",
+          "verdict": "supported",
+          "evidence_ids": [
+            1
+          ],
+          "reasoning": "Evidence [1] includes exactly the P2-Na2/3Mn1/2Fe1/4Co1/8Ni1/8O2 row with 121.7 mAh/g and 1.5–4.2 V. The page number is not verifiable from the excerpt, but the tabular content is present."
+        },
+        {
+          "claim": "Retrieved layered-oxide tables include Al/Mg/Ti-substituted or coated layered oxides with capacities around 124.9–181 mAh/g.",
+          "verdict": "partially_supported",
+          "evidence_ids": [
+            1,
+            3
+          ],
+          "reasoning": "Evidence [3] shows layered-oxide entries including 181 mAh/g and Al2O3-coated material at 124.9 mAh/g, and [1] shows related layered-oxide capacities. However, the specific Mg/Ti substitution wording and the full 124.9–181 mAh/g range are not completely demonstrated in the supplied excerpts."
+        },
+        {
+          "claim": "An Nb5+-doped Na3V2(PO4)3 study table includes NVP@C@Nb0.15 at 114.2 mAh/g at 0.5C and NVP@C at 115.1 mAh/g at 0.1C.",
+          "verdict": "supported",
+          "evidence_ids": [
+            2
+          ],
+          "reasoning": "Evidence [2] lists NVP@C@Nb0.15 with 114.2 mAh/g at 0.5C and NVP@C with 115.1 mAh/g at 0.1C."
+        },
+        {
+          "claim": "The Nb5+-doped Na3V2(PO4)3 study table also includes LiFePO4 and NCM benchmarks.",
+          "verdict": "not_supported",
+          "evidence_ids": [
+            2
+          ],
+          "reasoning": "The supplied excerpt from [2] is truncated and does not show LiFePO4 or NCM benchmark entries, so this part of the answer is not verifiable from the provided evidence."
+        },
+        {
+          "claim": "A NASICON review table includes Si4+-, B3+-, and F−-substituted Na3V2(PO4)3 entries with 85, 33.5, 101.6, 100, and 103 mAh/g.",
+          "verdict": "partially_supported",
+          "evidence_ids": [
+            4
+          ],
+          "reasoning": "Evidence [4] shows Si4+-related Na3.1V2(PO4)2.9(SiO4)0.1 entries with 85, 33.5, and 101.6 mAh/g. The B3+-, F−-, 100, and 103 mAh/g entries are not present in the supplied excerpt."
+        },
+        {
+          "claim": "The nearest retrieved phosphate value is 85 mAh/g for Na3.1V2(PO4)2.9(SiO4)0.1 at 1C, which is a different material and condition from NaVOP/NaVOPO4.",
+          "verdict": "supported",
+          "evidence_ids": [
+            4
+          ],
+          "reasoning": "Evidence [4] lists Na3.1V2(PO4)2.9(SiO4)0.1 at 85 mAh/g @1C. This is not NaVOP/NaVOPO4, so it does not support the target NaVOP claim."
+        },
+        {
+          "claim": "A layered-oxide cathode review table includes O3/P2 nanowires, nanofibers, and nanosheets with capacities in the range 122.6–195 mAh/g.",
+          "verdict": "partially_supported",
+          "evidence_ids": [
+            5
+          ],
+          "reasoning": "Evidence [5] shows 195, 122.6, 166.7, and 160.8 mAh/g entries for O3/P2 nanowires and nanofibers. The range is broadly supported, but nanosheets are not clearly shown in the supplied excerpt."
+        },
+        {
+          "claim": "Graph context [paper:P0101] reports NaNMF442 at 140.5/118.8 mAh/g, 3.1–3.17 V, 99.5% coulombic efficiency in the 2nd cycle, and 80% retention after 80 cycles.",
+          "verdict": "not_supported",
+          "evidence_ids": [],
+          "reasoning": "The supplied evidence does not include [paper:P0101] or any passage with these NaNMF442 values, so this claim cannot be verified from the provided corpus."
+        },
+        {
+          "claim": "The '89.4' figure appearing in a community summary is a capacity-retention percentage, not 89 mAh/g, and is not tied to NaVOP.",
+          "verdict": "not_supported",
+          "evidence_ids": [],
+          "reasoning": "No supplied evidence mentions an '89.4' figure, a community summary, or its association with capacity retention versus capacity. This claim cannot be verified from the provided passages."
+        }
+      ]
+    },
+    "native_self_rag": [
+      {
+        "claim": "NaVOP is sodium vanadyl phosphate, NaVOPO4, a polyanionic phosphate-type cathode distinct from NASICON Na3V2(PO4)3 and layered Ni-Fe-Mn oxides.",
+        "is_supported": false,
+        "reasoning": "The supplied passages do not define or identify NaVOP/NaVOPO4 or classify it; they only contain other cathode chemistries.",
+        "action": "revise"
+      },
+      {
+        "claim": "The 89.4 figure appearing in a community summary is a capacity-retention percentage, not 89 mAh/g, and is not tied to NaVOP.",
+        "is_supported": false,
+        "reasoning": "No community summary or 89.4 figure is present in the supplied evidence, so this assertion is unsupported.",
+        "action": "revise"
+      }
+    ]
+  },
+  "cited_papers": [
+    "P1079",
+    "P1287",
+    "P1492",
+    "P2271"
+  ],
+  "total_tokens": 25123,
+  "elapsed_seconds": 106.79408241598867,
+  "monetary_cost": null,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "historical_fast",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797423724.094411,
+      "messages_sha256": "aa017ff240b31dc993b99f0e90af5c79b1b90f233e7a549ad7924dc36d60bca3",
+      "input_tokens": 423,
+      "output_tokens": 691,
+      "total_tokens": 1114,
+      "monetary_cost": null,
+      "output_text_chars": 1025,
+      "finish_reason": "stop",
+      "reasoning_tokens": 396,
+      "error_chain_types": [],
+      "finished_unix": 1797423732.131107,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "historical_primary",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797423747.5353332,
+      "messages_sha256": "3d024e4d7ea6285eb02048a47f02fbbee2243c9c453a7e52763377a56a63f2c5",
+      "input_tokens": 5939,
+      "output_tokens": 1482,
+      "total_tokens": 7421,
+      "monetary_cost": null,
+      "output_text_chars": 2864,
+      "finish_reason": "stop",
+      "reasoning_tokens": 391,
+      "error_chain_types": [],
+      "finished_unix": 1797423763.5465899,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "historical_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797423773.957519,
+      "messages_sha256": "2d534d20bac7a02d849b13aef5e1491b8dae4f0ab64d7453d8510e3f3b851a5e",
+      "input_tokens": 2959,
+      "output_tokens": 5160,
+      "total_tokens": 8119,
+      "monetary_cost": null,
+      "output_text_chars": 4850,
+      "finish_reason": "stop",
+      "reasoning_tokens": 3644,
+      "error_chain_types": [],
+      "finished_unix": 1797423806.225622,
+      "error_type": null
+    },
+    {
+      "position": 4,
+      "component": "historical_reflection",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797423806.245257,
+      "messages_sha256": "24ff3cb19e87606a89b166d3d13246df9f33189d3342171f83c0836e5ad9f277",
+      "input_tokens": 3524,
+      "output_tokens": 4945,
+      "total_tokens": 8469,
+      "monetary_cost": null,
+      "output_text_chars": 2503,
+      "finish_reason": "stop",
+      "reasoning_tokens": 4213,
+      "error_chain_types": [],
+      "finished_unix": 1797423830.765852,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 4,
+    "blocked_before_invoke": 0,
+    "returned": 4,
+    "failed_or_pending": 0,
+    "known_usage_n": 4,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 25123,
+    "total_tokens": 25123,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

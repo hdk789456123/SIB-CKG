@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: No supporting value found — the queried formula is not in the corpus\n\n**Material check.** `Na3Au2(PO4)2F3` (gold-based fluorophosphate) does not appear in any retrieved record. The corpus contains the vanadium analogue **Na₃V₂(PO₄)₂F₃** (sodium vanadium fluorophosphate, NASICON/polyanionic family), which is almost certainly the intended compound — \"Au\" appears to be a substitution error for \"V\". No gold-based polyanionic cathode is documented in the retrieved evidence.\n\n**Requested data point (0.1C, 1.5–4.5 V): not retrievable.** Even for Na₃V₂(PO₄)₂F₃, the corpus does not report a capacity under that rate/window combination.\n\n### Closest available evidence (not a substitute for the requested value)\n\n| Family | Formula | Voltage window | Capacity / rate | Evidence trace |\n|---|---|---|---|---|\n| Fluorophosphate (polyanionic) | Na₃V₂(PO₄)₂F₃ | 0.5–4 V (avg. 2.7 V, symmetric full cell) | 53 mAh g⁻¹, 400 cycles at **10C** | \"Symmetric sodium-ion batteries — materials, mechanisms, and prospects\", p. 16, materials table [[paper:P1782]] |\n\nNote the two mismatches: the rate is **10C, not 0.1C**, and the window is **0.5–4 V in a symmetric cell**, not 1.5–4.5 V vs. Na. This value therefore cannot be transferred to the queried condition.\n\n### Why other retrieved tables do not fill the gap\n- Mn-based polyanionic table (p. 5) lists Na₃MnTi(PO₄)₃ at 170 mAh g⁻¹ (0.1C, 1.5–4.3 V) and Na₃MnZr(PO₄)₃ at 105 mAh g⁻¹ (0.1C, 2.5–4.3 V) — different compositions, no fluorophosphate [[paper:P068]].\n- The Na₃V₂(PO₄)₃ optimization table (p. 33) includes 1.5–4.5 V entries (e.g., Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃, 178.3 mAh g⁻¹ at 0.1C), but these are **phosphates, not (PO₄)₂F₃ fluorophosphates** [[paper:P2289]].\n- Remaining hits concern layered oxides or NVP/LFP benchmarking and contain no fluorophosphate 0.1C data [[paper:P0367]] [[paper:P2308]] [[paper:P1381]] [[paper:P072]] [[paper:P0229]].\n\n### Recommendation\nConfirm the intended formula (likely Na₃V₂(PO₄)₂F₃) and re-query the corpus for its half-cell rate-performance table; a 0.1C / 1.5–4.5 V figure would need to come from a primary Na₃V₂(PO₄)₂F₃ electrochemistry paper not present in the current retrieval set. No numeric capacity should be recorded for `Na3Au2(PO4)2F3` in SIB-CKG on this evidence.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

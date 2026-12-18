@@ -1,0 +1,35 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer\n\n**Publication:** *Dual-site reinforcement unlocks high-energy O3-type layered cathodes for sodium-ion batteries* [[paper:P0131]]\n\n### Material / family\n- **Cathode family:** O3-type layered transition-metal oxide (Na–Ni–Fe–Mn–O, \"NNFM\") for sodium-ion batteries.\n- **Material:** **NNFM-CaZr**, the Ca/Zr dual-site (co-)substituted derivative of the NNFM baseline; the companion sample in the same study is NNFM-CaSn. (Exact stoichiometry is not given in the retrieved passage.)\n\n### Key electrochemical properties (as reported)\n| Condition | NNFM-CaZr | NNFM-CaSn |\n|---|---|---|\n| 0.1 C, 2.0–4.0 V, initial (1st cycle) capacity | **137.54 mAh g⁻¹** | 141.60 mAh g⁻¹ |\n| 0.1 C, charge cut-off raised to 4.2 V (vs. Na⁺/Na) | 159.09 mAh g⁻¹ | 163.33 mAh g⁻¹ |\n\nAdditional claims in the same passage: improved redox reversibility with smaller initial polarization (CV, Fig. S29), plus high cycling stability and superior rate capability (Figs. 7b, S30), attributed to dual-site engineering enhancing structural stability and reaction kinetics.\n\n### Evidence trace\n- **Source:** [[paper:P0131]], **page 12**, main text discussing **Fig. 7a and Fig. S28** (with comparison data referenced to **Table S4**).\n- **Verbatim support:** \"As shown in Figs. 7a and S28, NNFM-CaSn and NNFM-CaZr deliver an initial specific capacity of 141.60 and 137.54 mAh g⁻¹ at 0.1 C within the voltage range of 2.0–4.0 V, which can be increased to 163.33 and 159.09 mAh g⁻¹ when the charging cut-off voltage is raised to 4.2 V (versus Na⁺/Na), respectively.\"\n\n### Condition verification\n- **Rate:** 0.1 C ✔ (stated explicitly)\n- **Voltage window:** 2.0–4.0 V ✔ (stated explicitly)\n- **Cycle number:** \"initial specific capacity\" = first-cycle value ✔ (the text does not separately label charge vs. discharge for this number; the 137.54 mAh g⁻¹ figure is the initial capacity read from the first-cycle curves in Fig. 7a/S28)\n\n### Disambiguation\nOther retrieved records report similar but distinct values and should not be confused with this one — e.g., NFM at 137.9 mAh g⁻¹ and CZNFM at 154.4 mAh g⁻¹ at 0.1 C, 2.0–4.0 V [[paper:P0352]], and Co/Zr-doped NaNi₁/₃Fe₁/₃Mn₁/₃O₂ cycling data [[paper:P0399]]. Neither reports 137.54 mAh g⁻¹ for NNFM-CaZr.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 1038,
+      "prompt_tokens": 5284,
+      "total_tokens": 6322,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 278,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 5284
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen4-max",
+    "system_fingerprint": null,
+    "id": "chatcmpl-19faa1cb-9e94-96a1-88f5-50b37fd2eee3"
+  }
+}

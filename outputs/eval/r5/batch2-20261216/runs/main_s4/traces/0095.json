@@ -1,0 +1,265 @@
+{
+  "question_sha256": "824cd5e90ec98cd4f7f898e568224a73524c22c85ca28f4415ed4f9bfbeac60d",
+  "status": "operational_error",
+  "error_type": "APIConnectionError",
+  "failure_code": "uncaught_workflow_error",
+  "elapsed_seconds": 32.30631779192481,
+  "degradations": [
+    {
+      "component": "planner",
+      "code": "structured_planning_failed",
+      "error_type": "ValidationError"
+    },
+    {
+      "component": "answerer",
+      "code": "stream_failed",
+      "error_type": "APIConnectionError"
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "824cd5e90ec98cd4f7f898e568224a73524c22c85ca28f4415ed4f9bfbeac60d",
+      "documents": [
+        {
+          "chunk_id": "retrieval:8a66d8405198d3bfe49113e1fbd15367fc87052a77b37ee833dbf025fa532549",
+          "paper_id": "P2071",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.5024
+        },
+        {
+          "chunk_id": "retrieval:8be85eaa6d0c03f9bc84754cea367831d10594387c06a04f664cecb43ffcf9cc",
+          "paper_id": "P0635",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.3241
+        },
+        {
+          "chunk_id": "figure-description-6fbcb53b64aea1792e3b849d",
+          "paper_id": "P1251",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.2213
+        },
+        {
+          "chunk_id": "figure-description-37d6f5a986d4c486dd44a245",
+          "paper_id": "P1157",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.1956
+        },
+        {
+          "chunk_id": "retrieval:ca8ca968c3befde39a32045b3bca7f5057f0abac621bd275f87ad57aca4d6299",
+          "paper_id": "P1916",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.1126
+        },
+        {
+          "chunk_id": "figure-description-945c3d033cf70e6b4a90633a",
+          "paper_id": "P2218",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0745
+        },
+        {
+          "chunk_id": "retrieval:60b671e088df5298f415634af10467e8bc700e2705d669e52b820607b9d6476e",
+          "paper_id": "P1185",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.0568
+        },
+        {
+          "chunk_id": "figure-description-be478eed9d7079498eee5bbc",
+          "paper_id": "P0631",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0145
+        }
+      ],
+      "graph_evidence": [
+        "Evidence:P0521:94c4664111ba0a86",
+        "Evidence:P0668:750161e145c0812a"
+      ]
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "826e903651c77d0a92cebe68e1348048aa17b52cc60e15b8731cbd39968c220a",
+      "allowed_papers": [
+        "P0521",
+        "P0631",
+        "P0635",
+        "P0668",
+        "P1157",
+        "P1185",
+        "P1251",
+        "P1916",
+        "P2071",
+        "P2218"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P2071]]",
+          "source_name": "Ni-driven monoclinic → P2 → O3 phase evolution in NaMn1−xNixO2 cathodes: structural origin, sodium storage and hard carbon full cells",
+          "content_sha256": "84a5d1f20af89d36129b3903d7cd4c9cd4cb9a3a3aa9dc1d92a9a24d1d85f95d"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P0635]]",
+          "source_name": "Elevating redox potential towards robust single-crystalline NaNi1/3Fe1/3Mn1/3O2 via chlorination engineering",
+          "content_sha256": "81a5405d754d50d3fa84ca9142b664e7a874b7d0fbfc419da73288fbb86ddfe5"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P1251]]",
+          "source_name": "Na-Layer K + Pillaring with CeO 2 Coating Enables High-Rate and",
+          "content_sha256": "9af7ae3a7f4a20c78ad17b704ccaec1d819d3438ae9b8b5894d839ee0eb7f784"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P1157]]",
+          "source_name": "Mg doping enhances the structural stability and Na⁺ transport kinetics of P2-type transition-metal oxide cathode materials",
+          "content_sha256": "90eeecee79b6d0b841cf861a11b5bd4870a1a9e6d8c4fdc289ac577a7468024c"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P1916]]",
+          "source_name": "Towards Scalable Production of Sodium‐Ion Batteries: Solvent‐Free Layered‐Oxide Cathodes and Aqueous‐Processed Hard Carbon Anodes for Cost‐Effective Full‐Cell Manufacturing",
+          "content_sha256": "44d15d4d92c4b3fccc09403d11352f4d03272d1084cdd9e31f0546d7114b2959"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P2218]]",
+          "source_name": "A high rate and stable electrode consisting of a Na3V2O2X(PO4)2F3−2X–rGO composite with a cellulose binder for sodium-ion batteries",
+          "content_sha256": "331624c67364f79725476448fddafd20c9eb4bdc2b566314c55312e66f991672"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P1185]]",
+          "source_name": "Mitigating Oxygen Electrostatic Repulsion in P′2 Mn-Based Layered Oxide Cathodes via K+/Zn2+ Dual Pillaring for Highly Stable Sodium-Ion Batteries",
+          "content_sha256": "e505449c7cfd6b7316dbd90284a0391bf7625eedaa56aca0f38db48cffe04758"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 8,
+          "publication_marker": "[[paper:P0631]]",
+          "source_name": "Elucidating Highly Activated Transition Metal Redox Chemistry in Low‐Nickel O3‐Type Layered Oxide Cathodes for Sodium‐Ion Batteries",
+          "content_sha256": "0c39b1a1f8b4941ceb23b6161d9bd8c3615944b78553525332adb3e2f5d596dc"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P0521]]",
+          "source_name": "Deep fluorination-driven fast-charge and high-capacity sodium oxide cathode",
+          "content_sha256": "5165088b748e421e1fcdaf8db6e6f8dbc3990776b4d05cd2bb7209352573bbcd"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P0668]]",
+          "source_name": "Energy-Transfer-Modulated Structural Evolution during Lithium–Sodium Ion Exchange in Layered Oxide Cathodes",
+          "content_sha256": "1eeb744d51e23a971e0fd11c9e337cbab21bc8376e6d1c8f40d64bfc4c711d5d"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "failed",
+      "started_unix": 1797486641.6181388,
+      "messages_sha256": "73beee0fdbe0aed52ea7cdcb267f13e05188656d5b68fa31e53c01fde5716dfa",
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "monetary_cost": null,
+      "output_text_chars": null,
+      "finish_reason": null,
+      "reasoning_tokens": null,
+      "error_chain_types": [
+        "ValidationError"
+      ],
+      "finished_unix": 1797486647.675383,
+      "error_type": "ValidationError"
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "failed",
+      "started_unix": 1797486674.256811,
+      "messages_sha256": "bce353e784fac6f87dd3aa0b9834d2899f53c02c2ca0281a76e9546bc3033329",
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "monetary_cost": null,
+      "output_text_chars": null,
+      "finish_reason": null,
+      "reasoning_tokens": null,
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "finished_unix": 1797486674.2726772,
+      "error_type": "APIConnectionError"
+    },
+    {
+      "position": 3,
+      "component": "answer_generation",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "failed",
+      "started_unix": 1797486674.2771132,
+      "messages_sha256": "bce353e784fac6f87dd3aa0b9834d2899f53c02c2ca0281a76e9546bc3033329",
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "monetary_cost": null,
+      "output_text_chars": null,
+      "finish_reason": null,
+      "reasoning_tokens": null,
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "finished_unix": 1797486674.28126,
+      "error_type": "APIConnectionError"
+    }
+  ],
+  "usage_summary": {
+    "invocations": 3,
+    "blocked_before_invoke": 0,
+    "returned": 0,
+    "failed_or_pending": 3,
+    "known_usage_n": 0,
+    "unknown_usage_n": 3,
+    "known_total_tokens": 0,
+    "total_tokens": null,
+    "all_returned_usage_observed": false,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": null,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

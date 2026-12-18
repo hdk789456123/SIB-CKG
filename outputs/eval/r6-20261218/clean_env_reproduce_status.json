@@ -1,0 +1,55 @@
+{
+  "command": [
+    "make",
+    "reproduce",
+    "PY=/opt/anaconda3/envs/sib-rag-clean-20261218/bin/python",
+    "LORA_INPUT_SNAPSHOT=/Users/houdengke/Downloads/develop/sib_ckg/outputs/overnight/20261213-182815-249867-r6-ledger-isolated/lora_data/input_snapshot.jsonl",
+    "NIGHT_OUT=outputs/overnight/r6-clean-20261218-ai-r6-001"
+  ],
+  "wrapper_command": [
+    "/usr/bin/sandbox-exec",
+    "-f",
+    "/Users/houdengke/Downloads/develop/sib_ckg/outputs/eval/r6-20261218/reproduce_readonly.sb",
+    "make",
+    "reproduce",
+    "PY=/opt/anaconda3/envs/sib-rag-clean-20261218/bin/python",
+    "LORA_INPUT_SNAPSHOT=/Users/houdengke/Downloads/develop/sib_ckg/outputs/overnight/20261213-182815-249867-r6-ledger-isolated/lora_data/input_snapshot.jsonl",
+    "NIGHT_OUT=outputs/overnight/r6-clean-20261218-ai-r6-001"
+  ],
+  "returncode": 2,
+  "elapsed_seconds": 1.994,
+  "network_policy": "deny all network in reproduce subprocess tree",
+  "write_policy": "deny project writes except the new NIGHT_OUT directory; unchanged production target",
+  "night_out": "outputs/overnight/r6-clean-20261218-ai-r6-001",
+  "input_snapshot": "outputs/overnight/20261213-182815-249867-r6-ledger-isolated/lora_data/input_snapshot.jsonl",
+  "preview": false,
+  "stages": [],
+  "raw_status": {
+    "run_id": "20261218-160812-069889",
+    "started_at": "2026-12-18T16:08:12+08:00",
+    "status": "failed",
+    "stages": [],
+    "r7": {
+      "input_snapshot": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/overnight/20261213-182815-249867-r6-ledger-isolated/lora_data/input_snapshot.jsonl",
+      "input_snapshot_sha256": "720c8d40ba9e4f07439e92b4545adbaaa4f616621915f532d027913d8b114b9a",
+      "model": "qwen3.7-plus",
+      "prompt_version": "extract_v2",
+      "papers": 1934,
+      "artifact_status": "candidate_only",
+      "quality_certified": false,
+      "training_authorized": false,
+      "source_audit_passed": false,
+      "technical_checks_passed": false
+    },
+    "updated_at": "2026-12-18T16:08:12+08:00",
+    "error": "PermissionError: [Errno 1] Operation not permitted: '/Users/houdengke/Downloads/develop/sib_ckg/outputs/overnight/latest.json'",
+    "finished_at": "2026-12-18T16:08:12+08:00"
+  },
+  "failure_is_preview": false,
+  "completed": false,
+  "R7_data_preparation": "not_started",
+  "API_calls": 0,
+  "GPU": 0,
+  "cost_CNY": 0,
+  "blocked_reason": "unchanged make reproduce first saves latest.json and historical document blocks, incompatible with this step read-only/three-line constraints; later LoRA preparation is also out of scope"
+}

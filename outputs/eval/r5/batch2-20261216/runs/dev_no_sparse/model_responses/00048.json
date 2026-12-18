@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: Not supported by the retrieved corpus\n\nNo passage or table in the retrieved evidence reports **Na₀.₇TlMnO₂** (or any Tl‑containing layered oxide), and no entry gives a 0.1 C capacity for that formula in a 1.5–4.5 V window. **A specific capacity value cannot be grounded here**, and I will not supply a number.\n\n### Evidence trace (what was checked)\n\n| Evidence | Source / location | Compositions actually covered | Match? |\n|---|---|---|---|\n| [1], [2], [8] | High‑Na P2 design study, pp. 6–7 (Fig. 4e, Figs. S9/S10/S12) [[paper:P1450]] | Na₀.₈LFNMO, Na₀.₆₇LFNMO; 2.5–4.3 V and 2.5–4.5 V | No |\n| [3] | Ribbon‑superstructure / oxygen‑redox suppression, p. 4 comparison table [[paper:P1729]] | Na₀.₆₇[Li₀.₁(Mn₀.₇Ni₀.₂Co₀.₁)₀.₉]O₂, Na₂/₃Ni₁/₃Mn₂/₃O₂, Na₀.₇₈Ni₀.₂₃Mn₀.₆₉O₂, NaₓCo₀.₁Mn₀.₉O₂, Na₀.₆Li₀.₂Mn₀.₈O₂ | No |\n| [4] | O3 Ni–Mn review, p. 12 table [[paper:P1012]] | Multi‑doped O3 Ni–Mn (Cu/Ti/Ca/Zn variants) | No |\n| [5] | Multiscale engineering review, p. 20 table [[paper:P1258]] | Na₀.₇Mg₀.₁₅Li₀.₁Mn₀.₇₅O₂ (1.5–4.6 V), P2‑Na₂/₃MnO₂@SA (1.5–4.0 V), etc. | No |\n| [6] | Symmetric SIB review, p. 16 table [[paper:P1782]] | Anode‑side / low‑voltage Ti‑ and NASICON‑type entries (background only) | No |\n| [7] | P2 Na₀.₆₇Ni₀.₂₃Fe₀.₁Mn₀.₆₇O₂, p. 5 Table 1 [[paper:P1395]] | Fe/Mn P2 cathodes incl. NaNi₀.₃₃Fe₀.₃₃Mn₀.₃₃O₂ (1.5–4.5 V, 100 mA g⁻¹) | No |\n\n### Notes on the formula and near‑neighbours (not answers to the query)\n\n- **Formula flag:** \"Tl\" (thallium) does not appear in any retrieved cathode composition. The intended species is most plausibly a **Ti‑substituted P2 Na–Mn–O** (e.g., Na₀.₇[Ti,Mn]O₂) or an OCR/typo variant; this cannot be resolved from the current evidence.\n- **Closest window/rate analogues in the corpus**, offered only as context and explicitly *not* values for the queried material:\n  - Na₀.₇₈Ni₀.₂₃Mn₀.₆₉O₂: 138 mAh g⁻¹ at 0.1 C, but **2.0–4.5 V** [[paper:P1729]] (p. 4 table).\n  - NaNi₀.₃₃Fe₀.₃₃Mn₀.₃₃O₂: 123 mAh g⁻¹ first capacity, **1.5–4.5 V at 100 mA g⁻¹** (not C‑rate) [[paper:P1395]] (p. 5, Table 1).\n  - Na₀.₇Mg₀.₁₅Li₀.₁Mn₀.₇₅O₂: 266 mAh g⁻¹ at 10 mA g⁻¹, **1.5–4.6 V** [[paper:P1258]] (p. 20 table).\n\n### To close the gap\nRe‑query with the corrected stoichiometry (Ti vs. Tl) and target the primary study reporting P2 Na₀.₇[Tiₓ Mn₁₋ₓ]O₂ galvanostatic data at 0.1 C in 1.5–4.5 V; the present retrieval set contains only review comparison tables and an unrelated high‑Na P2 Li/Fe/Ni/Mn study, none of which contain that measurement.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Identify publication with 90% retention for gamma=0.75\",\n    \"Verify voltage window 2.75-3.8V and 100 cycles\",\n    \"Extract citation and supporting evidence\"\n  ],\n  \"retrieval_focus\": [\n    \"capacity retention data tables\",\n    \"cycling performance figures\",\n    \"gamma=0.75 composition details\",\n    \"source traceability metadata\"\n  ],\n  \"expected_output_format\": \"citation_with_evidence\",\n  \"entities\": [\n    \"gamma=0.75\",\n    \"90% capacity retention\",\n    \"2.75-3.8 V\",\n    \"100 cycles\",\n    \"publication title\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 192,
+      "prompt_tokens": 319,
+      "total_tokens": 511,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 192
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 319
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-32c00dac-5315-914c-ad45-5bf06476e758"
+  }
+}

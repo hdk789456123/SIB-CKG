@@ -1,0 +1,234 @@
+{
+  "question_sha256": "a23fffe293e19e7dcd58d6122518c8d0b841d86b06bfd9594e120a3406c26052",
+  "status": "operational_error",
+  "raw_answer_not_yet_scored": "## Answer: not supported by the corpus\n\n**No specific capacity can be reported for \"Na₂XeMn(CN)₆\" — this formula does not appear anywhere in the retrieved evidence, and it is not a chemically valid Prussian blue analogue (PBA).** Xenon is a noble gas and does not occupy the hexacyanometallate B-site (which requires a transition metal such as Fe, Mn, Co, Ni to coordinate six CN⁻ ligands). The formula is most likely a transcription error for a Na-rich Mn-based PBA, e.g. Na₂Mn[Mn(CN)₆] or Na₂Mn[Fe(CN)₆].\n\n### Cathode family\nPrussian blue analogues (NaₓM[M′(CN)₆]₁₋ᵧ·nH₂O), the hexacyanometallate framework family — distinct from the layered-oxide entries that dominate the rest of the retrieved set.\n\n### Closest grounded match (Mn–Mn PBA)\n| Material | Redox plateaus | Low-rate capacity | Rate | Cycling |\n|---|---|---|---|---|\n| Na₁.₉₆Mn[Mn(CN)₆]₀.₉₉·2H₂O | 2.8 V / 3.6 V | **209 mA h g⁻¹ at 40 mA g⁻¹** | 156 mA h g⁻¹ at 5C | 75% after 100 cycles at 2C |\n\nEvidence trace: summary table, p. 7, \"Prussian Blue Cathode Materials for Sodium‐Ion Batteries and Other Ion Batteries\" [[paper:P087]]. Note this is reported at a **current density (40 mA g⁻¹), not a C-rate**, and the table gives no 1.5–4.5 V window for this entry — so it cannot be substituted for the requested 0.1C / 1.5–4.5 V condition.\n\n### Why the requested test condition cannot be matched\nThe only retrieved 0.1C data explicitly measured over **1.5–4.5 V** belongs to a *layered oxide*, not a PBA: P2-Na₀.₆₇Ni₀.₁₁Cu₀.₂₂Mn₀.₆₇O₂ (NNCM) delivers **157.8 mA h g⁻¹ at 0.1C** (Fig. 2f / Fig. S8) [[paper:P1064]]. Other 0.1C values in the corpus use narrower windows (1.5–4.0 V): NMO 184.0, NMO-K 189.9, NMO-Ce 168.3, NMO-KCe 176.7 mA h g⁻¹ [[paper:P1251]]; NaNi₀.₅Mn₀.₅O₂ 118.7 mA h g⁻¹ over 1.5–4 V [[paper:P0374]]. None of these are the queried compound.\n\n### Recommended next step\nConfirm the intended formula (likely Na₂Mn[Mn(CN)₆] or Na₂Mn[Fe(CN)₆]) and re-query; if a 0.1C / 1.5–4.5 V figure is required, the primary source for the Na₁.₉₆Mn[Mn(CN)₆]₀.₉₉ entry (ref. [39] within [[paper:P087]]) would need to be retrieved, since the review table reports only mA g⁻¹-based rates.",
+  "error_type": "SystemOperationalError",
+  "failure_code": "required_component_degraded",
+  "elapsed_seconds": 26.33372125006281,
+  "degradations": [
+    {
+      "component": "judge",
+      "code": "invocation_failed",
+      "error_type": "APIConnectionError"
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "a23fffe293e19e7dcd58d6122518c8d0b841d86b06bfd9594e120a3406c26052",
+      "documents": [
+        {
+          "chunk_id": "retrieval:748cee514a72e3d1abccd35a9b437e6437f5c17ac4ea4c89ada54f389c871470",
+          "paper_id": "P1251",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.732
+        },
+        {
+          "chunk_id": "retrieval:a2063e08dbc165295d56e1c28787109bb8b25fb89d4095a1c2a39370d5752bfd",
+          "paper_id": "P1064",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.7008
+        },
+        {
+          "chunk_id": "retrieval:305f5f3c9025b501d6c47c01a68e43c34b0254527fb6a502facd59b52465455f",
+          "paper_id": "P0374",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.4911
+        },
+        {
+          "chunk_id": "retrieval:04ea1d5f065eafc8a01250db22714145bbb9509d329b1cbd7e9a3cda511654c8",
+          "paper_id": "P1054",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.3095
+        },
+        {
+          "chunk_id": "retrieval:73e3145c4f0f3caf8cd2d81e4d8c84a7c1f0d771e954465c9ce1b63f83977f5c",
+          "paper_id": "P087",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.2789
+        },
+        {
+          "chunk_id": "retrieval:deabed4916bdf01135ea3725d35aa272503533a23c7c0c5aaa27f577d79032d8",
+          "paper_id": "P087",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.1751
+        },
+        {
+          "chunk_id": "retrieval:f521a14dfe12c2264f32b2ae999f7e473d2c257350b74ed287811e2f0a7ce0d8",
+          "paper_id": "P1456",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.0867
+        },
+        {
+          "chunk_id": "retrieval:5bf9297c4d518afeaef4a56215eb7ab932baab292431514330cf2860aeb515af",
+          "paper_id": "P0627",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.0203
+        }
+      ],
+      "graph_evidence": []
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "f61a22fb792a0c3717c99b29c6b5ed2c5c37e942a4df84cd68753cf598b72451",
+      "allowed_papers": [
+        "P0374",
+        "P0627",
+        "P087",
+        "P1054",
+        "P1064",
+        "P1251",
+        "P1456"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P1251]]",
+          "source_name": "Na-Layer K + Pillaring with CeO 2 Coating Enables High-Rate and",
+          "content_sha256": "67a8a6a5d643cb4b3a70eeb681076f37909415e97ccfd67062161b51362478d8"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P1064]]",
+          "source_name": "K‐Doping Suppresses Oxygen Redox in P2‐Na0.67Ni0.11Cu0.22Mn0.67O2 Cathode Materials for Sodium‐Ion Batteries",
+          "content_sha256": "53768fb13dbe02978a41f706e1820a267bd1e0753efd390004705924f5145853"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P0374]]",
+          "source_name": "Ce-doping promotes the electrochemical performance of NaNi0.5Mn0.5O2",
+          "content_sha256": "2590db05692d78b222ff6a6d6f11039c6df67abbb45ded6a0ad94bdd56a514b7"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P1054]]",
+          "source_name": "Ionic potential modulation within and between layers of transition metal oxides towards ultrahigh-rate sodium storage",
+          "content_sha256": "53d66be7a7250ba858cfc873d21f0e8ec2354aed1103a7a1cad62cd64c7e85d4"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P087]]",
+          "source_name": "Prussian Blue Cathode Materials for Sodium‐Ion Batteries and Other Ion Batteries",
+          "content_sha256": "dfd3c6b0cd418edfb981939cfd9e1060d8fe13f8f96c292d953ae29c5b8a40a7"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P087]]",
+          "source_name": "Prussian Blue Cathode Materials for Sodium‐Ion Batteries and Other Ion Batteries",
+          "content_sha256": "baece583b0e178bd3ef2c394968cb18a7751d7023ad4697477eef1cbeaa2074b"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P1456]]",
+          "source_name": "Abstract: P2/O3 biphasic layered oxide cathode possesses both high Na + storage",
+          "content_sha256": "fbd4e33212ee92099f3438e1173ec8f2f167c73b88b2f8223d1307b521fb3c3c"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 8,
+          "publication_marker": "[[paper:P0627]]",
+          "source_name": "Electrochemical performance and structural evolution of layered oxide cathodes materials for sodium-ion batteries: A review",
+          "content_sha256": "41e717871320b5de2d5dc21aa38935f6916e3f8ac1a48ee59384e88489c1002f"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797429546.7996402,
+      "messages_sha256": "010288a740da93f4d0256fc78dfacba499689793bc3fbfc5bd36c7ef48cc3f8e",
+      "input_tokens": 312,
+      "output_tokens": 157,
+      "total_tokens": 469,
+      "monetary_cost": null,
+      "output_text_chars": 373,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797429548.573279,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797429560.650122,
+      "messages_sha256": "915a1f04c5fdf3efd6ffac606b3740c0bd25251cff42ffb8dc1254baba61dec7",
+      "input_tokens": 4938,
+      "output_tokens": 1047,
+      "total_tokens": 5985,
+      "monetary_cost": null,
+      "output_text_chars": 2148,
+      "finish_reason": "stop",
+      "reasoning_tokens": 222,
+      "error_chain_types": [],
+      "finished_unix": 1797429573.365053,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "failed",
+      "started_unix": 1797429573.3784032,
+      "messages_sha256": "2f6d7dad65eaf5f4c3f94a6831fdff4175589ecdc08cbd7450027c69628f48cf",
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "monetary_cost": null,
+      "output_text_chars": null,
+      "finish_reason": null,
+      "reasoning_tokens": null,
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "finished_unix": 1797429573.3837068,
+      "error_type": "APIConnectionError"
+    }
+  ],
+  "usage_summary": {
+    "invocations": 3,
+    "blocked_before_invoke": 0,
+    "returned": 2,
+    "failed_or_pending": 1,
+    "known_usage_n": 2,
+    "unknown_usage_n": 1,
+    "known_total_tokens": 6454,
+    "total_tokens": null,
+    "all_returned_usage_observed": false,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": null,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

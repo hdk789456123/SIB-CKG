@@ -1,0 +1,7 @@
+(version 1)
+(allow default)
+(deny network*)
+(deny file-write* (subpath "/Users/houdengke/Downloads/develop/sib_ckg"))
+(deny file-write* (subpath "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/audit"))
+(deny file-write* (subpath "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/outputs/eval/r6-20261218"))
+(deny file-write* (subpath "/opt/anaconda3/envs/sib-rag-py311"))

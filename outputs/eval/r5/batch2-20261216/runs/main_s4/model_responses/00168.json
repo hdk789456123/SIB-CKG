@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: |Δ| = 31.1 mAh g⁻¹\n\n**Cathode family / material:** Prussian‑blue analogue (sodium iron hexacyanoferrate, FeHCF); specifically **C‑FeHCF**, the citric‑acid‑assisted solvothermal variant with high Fe^LS(C) electrochemical activity [[paper:P099]].\n\n### The two reported measurements (both initial/1st‑cycle discharge, 2.0–4.0 V)\n\n| Condition | Reported specific capacity | Source quote |\n|---|---|---|\n| 0.1 C (10 mA g⁻¹), 2–4 V, cycle 1 | **126.9 mAh g⁻¹** | \"the initial discharge capacity of C‑FeHCF was 126.9 mAh g⁻¹ at 0.1 C\" (p. 5) [[paper:P099]] |\n| 10 C, 2–4 V, cycle 1 | **95.8 mAh g⁻¹** | \"the initial discharge capacity of the C‑FeHCF cathode is 95.8 mAh g⁻¹ at 10 C\" [[paper:P099]] |\n\n### Calculation\n|126.9 − 95.8| = **31.1 mAh g⁻¹** (the 10 C value is ~75.5 % of the 0.1 C value).\n\n### Scope and caveats\n- This is a **descriptive comparison of two separately reported measurements** at different C‑rates; no causal effect of rate on capacity is inferred, and the two values come from different test protocols/cells rather than a single controlled rate sweep.\n- Note a distinct dataset in the same paper: the **rate‑capability test (Figure 4A)** lists 122.6 mAh g⁻¹ at 0.1 C and 110.2 mAh g⁻¹ at 10 C [[paper:P099]]. Those are sequential rate‑step values, not the \"initial discharge capacity, cycle 1\" measurements requested, so they were not used in the calculation.\n- Evidence trace: retrieved evidence [1] (0.1 C, 126.9 mAh g⁻¹; conditions 10 mA g⁻¹, 2.0–4.0 V, 1 cycle) and [2] (10 C, 95.8 mAh g⁻¹; 2.0–4.0 V, 1 cycle), both from P099, DOI 10.1002/cey2.314; claim support status \"not_assessed\".",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

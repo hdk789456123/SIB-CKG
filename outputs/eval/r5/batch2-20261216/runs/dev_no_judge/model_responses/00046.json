@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer\n\n**Publication:** *Structural and Electrochemical Sodium (De)intercalation Properties of Carbon‐Coated NASICON‐Na₃₊ᵧV₂₋ᵧMnᵧ(PO₄)₃ Cathodes for Na‐Ion Batteries* (paper_id = P058; DOI: 10.1002/aesr.202200081) [[paper:P058]]\n\n## Material and property match\n\n| Item | Value |\n|---|---|\n| Cathode family | NASICON-type polyanionic phosphate (carbon-coated) |\n| Series / composition variable | Na₃₊ᵧV₂₋ᵧMnᵧ(PO₄)₃, γ = 0.75 |\n| Formula | Na₃.₇₅V₁.₂₅Mn₀.₇₅(PO₄)₃ |\n| Capacity retention | 90.0 % |\n| Voltage window | 2.75–3.8 V |\n| Cycle number | 100 |\n\n## Supporting evidence\n\n- **Direct source quote:** \"γ=0.75 retained 90% of its initial capacity after 100 cycles\" — traceable graph evidence [1], publication P058 [[paper:P058]].\n- **Recorded measurement conditions:** `capacity_retention = 90.0 %`, `voltage_low_V = 2.75`, `voltage_high_V = 3.8`, `cycle_number = 100`, matching all three constraints in the query.\n- **Evidence trace (for audit):**\n  - evidence_id = `Evidence:P058:ffd275fb6c3edb88`; chunk_id = `ffd275fb6c3edb88`\n  - measurement_id = `Measurement:source:3fd75bd0c545dcc325de4e25159c051f458dea7627cfc54d9fab26c8fdc6e3ad`\n  - sample_key = `f2b6244f94d05af62d947255`; source_line_number = 4976\n  - graph_schema = `kg-source-measurements-v2.2`; grounding_status = `pass`; claim_support = `not_assessed`\n\n## Notes on other retrieved items\n\nThe other retrieved hits report different systems and conditions and do **not** support this claim: Mn–O coordination / T-NMO layered oxide (88.01 % and 90.8 % retention, 2.0–3.8 V) [[paper:P2004]], Ti/Mg co-doped O3 oxide (88.4 % after 100 cycles, 2.0–4.0 V) [[paper:P1922]], and Mg-doped P2 NLNMMO cycling figures (200 cycles, 1C/5C) [[paper:P1157]]. No figure-level panel for the γ = 0.75 cycling curve was returned in this retrieval; the numeric claim rests on the quoted source text and its measurement record in P058, so the exact figure/table number within P058 is not verified here.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

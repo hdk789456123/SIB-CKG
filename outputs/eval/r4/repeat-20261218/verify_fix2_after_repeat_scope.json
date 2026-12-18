@@ -1,0 +1,13 @@
+{
+  "before_repeat_passed": true,
+  "old_verifier_modified": false,
+  "code_and_immutable_evidence_checks": "passed_by_repeat_guard",
+  "old_ledger_prefix_sha256": "2634618b3499b05184e231cc326be3c849eb50ba784006ae19c1248477792616",
+  "after_repeat": "expected_inventory_assertion_failure",
+  "failure_line": {
+    "file": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/eval/r4/fix2-20261218/verify_fix2.py",
+    "line": 89
+  },
+  "original_assertion": "assert inventory(prefix) == {n for n in guard['protected_sha256'] if n.startswith(prefix + '/')}, prefix",
+  "reason": "old verifier requires exact old outputs/eval/r4 path inventory; authorized repeat directory adds paths; old code/inputs unchanged"
+}

@@ -1,0 +1,35 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Bottom line\n\n**No value can be reported: the corpus contains no material \"Na₂XeMn(CN)₆,\" and the formula itself is not chemically viable.** In Prussian blue analogues (PBAs) Na₂M[M′(CN)₆], both the N‑coordinated M and C‑coordinated M′ sites must be transition metals (Mn, Fe, Co, Ni, Cu…). Xe is a noble gas and does not occupy either framework site, so \"Na₂XeMn(CN)₆\" is almost certainly a corrupted formula (likely intended: Na₂Mn[Mn(CN)₆] or Na₂Mn[Fe(CN)₆]). No retrieved passage reports any capacity at 0.1C in a 1.5–4.5 V window for such a composition.\n\n## Closest grounded evidence (not a substitute for the queried value)\n\n**Family: Prussian blue analogues (Mn-based hexacyanometallates)**\n\n| Material | Redox plateaus | Reported capacity | Rate basis | Trace |\n|---|---|---|---|---|\n| Na₁.₉₆Mn[Mn(CN)₆]₀.₉₉·2H₂O | 2.8 V / 3.6 V | 209 mA h g⁻¹ | 40 mA g⁻¹ (not stated as C-rate) | Review comparison table, p. 7 [[paper:P087]] |\n| R-Na₁.₈₉Mn[Fe(CN)₆]₀.₉₇ | 3.5 V | 150 mA h g⁻¹ | 15 mA g⁻¹ | Same table, p. 7 [[paper:P087]] |\n| Na₁.₇₂Mn[Fe(CN)₆]₀.₉₉·2.0H₂O | 3.27 V / 3.57 V | 134 mA h g⁻¹ | 6 mA g⁻¹ | Same table, p. 7 [[paper:P087]] |\n\nCaveats: these are **table entries**, not figure/caption-derived; rates are given in mA g⁻¹, so a \"0.1C\" designation cannot be confirmed without the original C-rate definition; and the table does not specify a 1.5–4.5 V window (PBA cells are typically cycled ~2.0–4.2 V vs Na⁺/Na).\n\n**Family: layered oxides — the only 0.1C / 1.5–4.5 V data retrieved (different chemistry, background only)**\n- P2-Na₀.₆₇Ni₀.₁₁Cu₀.₂₂Mn₀.₆₇O₂ (NNCM): **157.8 mA h g⁻¹ at 0.1C, 1.5–4.5 V**, from the rate-capability panel Figure 2f (with Figure S8) [[paper:P1064]]. This is a layered oxide, not a hexacyanoferrate/manganate, and must not be attributed to the queried formula.\n\n## What is needed to answer as asked\n1. Confirm the intended formula (e.g., Na₂Mn[Mn(CN)₆] vs Na₂Mn[Fe(CN)₆]) and its Na/water content.\n2. Retrieve the primary PBA paper's galvanostatic profile or figure caption stating the C-rate definition (1C in mA g⁻¹) and the 1.5–4.5 V cutoffs.\n\nUntil then, no specific capacity at 0.1C / 1.5–4.5 V is supportable for \"Na₂XeMn(CN)₆.\"",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 1215,
+      "prompt_tokens": 6733,
+      "total_tokens": 7948,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 359,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 6733
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen4-max",
+    "system_fingerprint": null,
+    "id": "chatcmpl-bc9a5463-e08d-9b59-8d72-383335aa891b"
+  }
+}

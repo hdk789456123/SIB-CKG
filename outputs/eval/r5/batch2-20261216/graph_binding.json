@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "changed_protocol_fields": [
+    "common.graph_nodes.path",
+    "common.graph_nodes.sha256",
+    "common.graph_edges.path",
+    "common.graph_edges.sha256"
+  ],
+  "model_api_calls": 0,
+  "graph_writes": 0,
+  "blocked_network_attempts": [],
+  "database": {
+    "nodes": 51091,
+    "edges": 106626,
+    "content_sha256": "51945a9651095e13eee8bf6398d8a0739fd82620553ecff433ab1fe96fce8138",
+    "dedicated_database_matches_bound_graph": true,
+    "scientific_quality_certified": false
+  },
+  "measurements": 34942,
+  "materials": 5256,
+  "multiply_owned_measurements": 0,
+  "actual_v2_retrieval_documents": 1,
+  "optional_graph_auxiliary_files_required": false,
+  "protocol_files_sha256": {
+    "simple.json": "52e751c05030ed00f2798ec069216a9a7dd1eea376767ad5945c02d527cff403",
+    "common.json": "a41aec6ae76f558e7702cb5db937aeac91fdc9b4b54687e473f498775520c0d3",
+    "unlinked.json": "cdec538abce49525c240b95a01f265b45dace124abee211898db6353e09da770",
+    "s2.json": "b31479e7f092c281d1457fa4af67bd4623048a0f2b9e2c8268de499d51f6b3d0",
+    "regex.json": "b81f1cf6094435e34b18a1d05c342d03dc219abe784ba355f4f51c8b65828257"
+  },
+  "material_resolution_counts": {
+    "formula": 2574,
+    "paper_scoped": 2681,
+    "alias": 1
+  },
+  "neo4j_uri": "bolt://127.0.0.1:7687",
+  "port_roles": {
+    "structured_graph": "7687",
+    "regex_data": "17687"
+  }
+}

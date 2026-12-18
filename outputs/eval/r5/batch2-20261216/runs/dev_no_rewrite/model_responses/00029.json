@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: No such value exists in the corpus — the compound is not evidenced\n\n**Family queried:** Prussian blue analogues (PBAs) / hexacyanoferrates, Na₂M[Fe(CN)₆].\n**Material queried:** Na₂OsFe(CN)₆ (osmium hexacyanoferrate).\n\n**Finding:** The parsed corpus contains **no record of an Os-containing Prussian blue analogue**, and therefore no specific capacity at 0.1 C in 1.5–4.5 V can be reported for Na₂OsFe(CN)₆. Any number would be fabricated.\n\n### Evidence trace\n\n| Check | What the corpus actually contains | Source |\n|---|---|---|\n| PBA composition tables (transition-metal site M) | Only Mn, Fe, Co (and related) hexacyanoferrates/hexacyanomanganates: Na₁.₃₂Mn[Fe(CN)₆]₀.₈₃·3.5H₂O, Na₁.₇₂Mn[Fe(CN)₆]₀.₉₉·2.0H₂O, R-Na₁.₈₉Mn[Fe(CN)₆]₀.₉₇, Na₁.₉₆Mn[Mn(CN)₆]₀.₉₉·2H₂O, Na₁.₆₀Co[Fe(CN)₆]₀.₉₀ — **no Os entry** | [[paper:P087]] p. 7, PBA performance table (ev. 3) |\n| Fe-based PBA table | FeFe(CN)₆; Na₀.₆₁Fe[Fe(CN)₆]₀.₉₄·□₀.₀₆·2.79H₂O; Na₁.₅₆FeFe(CN)₆·3.1H₂O; Na₁.₆₃Fe[Fe(CN)₆]₀.₈₉·□₀.₁₁; Na₁.₇₀FeFe(CN)₆ — **no Os entry** | [[paper:P087]] p. 7, PBA performance table (ev. 5) |\n| Where \"0.1 C, 1.5–4.5 V\" reporting does appear | Layered **oxide** cathodes, not PBAs: O3-NaFe₀.₅Mn₀.₅O₂, 1.5–4.5 V, 160.4 mAh g⁻¹ at 0.1 C; NaNi₀.₃₃Fe₀.₃₃Mn₀.₃₃O₂, 1.5–4.5 V, 123 mAh g⁻¹ at 100 mA g⁻¹ | [[paper:P1014]] p. 27 table (ev. 1); [[paper:P1395]] p. 5 Table 1 (ev. 7) |\n\n### Two secondary caveats\n1. **Reporting convention mismatch:** the PBA tables in this corpus express rate as specific current (mA g⁻¹) or C-rate against a stated capacity, and give average discharge voltages (~2.7–3.6 V) rather than a 1.5–4.5 V test window; the 1.5–4.5 V / 0.1 C pairing is characteristic of the layered-oxide tables [[paper:P1014]][[paper:P1395]].\n2. **Chemical plausibility:** Os is not among the 3d transition metals used in Na-ion PBA cathodes in this corpus; a Na₂OsFe(CN)₆ entry should be treated as an unverified or erroneous formula until a primary source is supplied.\n\n### Closest verifiable PBA data points (for reference only, not the queried compound)\n- Na₀.₆₁Fe[Fe(CN)₆]₀.₉₄·□₀.₀₆·2.79H₂O: 170 mAh g⁻¹ at 25 mA g⁻¹; 3.4/2.7 V; 100% after 150 cycles at 0.2 C [[paper:P087]]\n- R-Na₁.₈₉Mn[Fe(CN)₆]₀.₉₇: 150 mAh g⁻¹ at 15 mA g⁻¹; 3.5 V; 121 mAh g⁻¹ at 20 C [[paper:P087]]\n- Na₁.₉₆Mn[Mn(CN)₆]₀.₉₉·2H₂O: 209 mAh g⁻¹ at 40 mA g⁻¹; 2.8/3.6 V [[paper:P087]]\n\n**Recommended next step:** confirm the intended formula (e.g., Na₂FeFe(CN)₆ or Na₂MnFe(CN)₆ / Na₂CoFe(CN)₆) or supply the primary reference for the Os analogue; the corpus can then be re-queried for an exact 0.1 C, 1.5–4.5 V capacity.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

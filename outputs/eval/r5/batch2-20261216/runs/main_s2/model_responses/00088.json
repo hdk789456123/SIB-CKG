@@ -1,0 +1,37 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"unsupported_claims\": [\n    {\n      \"claim\": \"我没有在本地知识库和外部补充检索中找到足够可靠的证据\",\n      \"issue\": \"“外部补充检索”这一过程性断言没有证据支持；所提供证据仅显示若干无关材料，无法确认外部检索情况。\",\n      \"action\": \"revise\"\n    },\n    {\n      \"claim\": \"检查 data/raw 是否已加入相关论文；重新运行 PDF 审计和索引构建；如需探索性回答，可显式开启 answer_with_warning / ALLOW_UNGROUNDED_ANSWER。\",\n      \"issue\": \"这些操作建议与排名问题无关，也不是基于所提供证据的回答。\",\n      \"action\": \"revise\"\n    }\n  ],\n  \"revised_answer\": \"无法回答：所提供证据未包含 NMMCO、NNFM-CaSn 或 PNHEOF 在指定条件下的具体容量数值，无法进行排名。\"\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 1289,
+      "prompt_tokens": 2434,
+      "total_tokens": 3723,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 1086,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 202
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "image_tokens": 0,
+        "text_tokens": 2434
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "deepseek-v4.1-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-90b27766-7928-9632-b66f-c049d39044a1"
+  }
+}

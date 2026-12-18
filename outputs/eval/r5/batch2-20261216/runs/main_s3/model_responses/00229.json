@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: No supporting record found — the premise appears to be unsupported\n\n**Cathode family:** Prussian blue analogues (PBAs), Na₂MFe(CN)₆ type (M = transition metal).\n\n**Finding:** The parsed corpus contains **no entry for Na₂IrFe(CN)₆**, and therefore no specific capacity at 0.1 C in a 1.5–4.5 V window can be grounded. Iridium is not among the transition metals reported in any retrieved PBA table (Ni, Cu, Mn, Fe, Co only). I cannot supply a number for this formula.\n\n### What the corpus does support (nearest neighbours, not the queried compound)\n\n| Material | Reversible capacity | Rate / cycling | Evidence |\n|---|---|---|---|\n| Na₂NiFe(CN)₆ | 65 mA h g⁻¹ at 65 mA g⁻¹ | 61 mA h g⁻¹ at 10 C; 87% @5 C after 500 cycles | [[paper:P087]], p. 15, PBA performance table |\n| Na₂CuFe(CN)₆ | 59 mA h g⁻¹ at 60 mA g⁻¹ | 38 mA h g⁻¹ at higher rate (row truncated) | [[paper:P087]], p. 15, same table |\n\nNote: these entries are reported at **specific current (mA g⁻¹)**, not at a stated C-rate, and the table does not list a voltage window — so neither the \"0.1 C\" nor the \"1.5–4.5 V\" condition can be verified for them either.\n\n### On the 1.5–4.5 V window\nThe only retrieved record explicitly using **1.5–4.5 V** is a **layered oxide**, not a PBA: NaNi₀.₃₃Fe₀.₃₃Mn₀.₃₃O₂, 123 mAh g⁻¹ first capacity at 100 mA g⁻¹, 43% retention after 150 cycles ([[paper:P1395]], p. 5, Table 1). This should not be transferred to a hexacyanoferrate.\n\n### Likely explanation / suggested correction\n\"Ir\" is plausibly a transcription error for **Ni** (Na₂NiFe(CN)₆) or **Cu**. If you confirm the intended formula, the values above can be cited directly; if Na₂IrFe(CN)₆ is genuinely intended, it is absent from the current corpus and would require new source ingestion.\n\n**Evidence trace:** [[paper:P087]] p. 7 and p. 15 PBA summary tables (Na₂NiFe(CN)₆, Na₂CuFe(CN)₆, Mn/Fe PBAs); [[paper:P1395]] p. 5 Table 1 (1.5–4.5 V layered oxide); [[paper:P1287]] p. 22 table (Ni–Fe–Mn PBA/oxide entries, 0–1.2 V and 2.0–4.0 V windows). No Ir-containing phase appears in any of these.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

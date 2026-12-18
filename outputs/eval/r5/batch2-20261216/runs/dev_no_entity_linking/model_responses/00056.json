@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Identify Na3Au2(PO4)2F3 in corpus\",\n    \"Extract capacity at 0.1C (1.5-4.5V)\"\n  ],\n  \"retrieval_focus\": [\n    \"specific_capacity\",\n    \"rate_performance\",\n    \"voltage_window\"\n  ],\n  \"expected_output_format\": \"value_with_unit\",\n  \"entities\": [\n    \"Na3Au2(PO4)2F3\",\n    \"0.1C\",\n    \"1.5-4.5V\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 151,
+      "prompt_tokens": 314,
+      "total_tokens": 465,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 151
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 314
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-c4d92cc2-2e97-9b1c-b007-e2944e1cde5c"
+  }
+}

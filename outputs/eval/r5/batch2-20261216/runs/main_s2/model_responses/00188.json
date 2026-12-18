@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Search SIB-CKG for publications mentioning NMCP with a first-cycle specific capacity of 130 mAh/g\",\n    \"Filter candidates by voltage window 1.5-4.5 V and cycle count after 1 cycle\",\n    \"Identify the publication title, authors, journal/year, and DOI if available\",\n    \"Locate supporting evidence such as a first-cycle charge-discharge curve, capacity table, or explicit text statement\",\n    \"Verify that the reported material is NMCP and that the capacity, voltage window, and cycle number match the query\",\n    \"Return the publication citation together with the evidence location, such as page, figure, table, or caption\"\n  ],\n  \"retrieval_focus\": [\n    \"NMCP\",\n    \"Na2MnCo(PO4)2\",\n    \"specific capacity 130 mAh/g\",\n    \"1.5 V to 4.5 V\",\n    \"after 1 cycle\",\n    \"first-cycle galvanostatic charge-discharge curve\",\n    \"publication title\",\n    \"DOI\",\n    \"page number\",\n    \"figure caption\",\n    \"table caption\"\n  ],\n  \"expected_output_format\": \"answer_with_citation\",\n  \"entities\": [\n    \"NMCP\",\n    \"Na2MnCo(PO4)2\",\n    \"130 mAh/g\",\n    \"1.5-4.5 V\",\n    \"after 1 cycle\",\n    \"publication\",\n    \"supporting evidence\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 2734,
+      "prompt_tokens": 425,
+      "total_tokens": 3159,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 2369,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 364
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 425
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-b34b11fd-117b-967d-8501-2391c08f9201"
+  }
+}

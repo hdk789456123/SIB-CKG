@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: not supported by the corpus\n\n**No specific capacity for Na₀.₇AuO₂ can be reported.** None of the eight retrieved passages contains a gold (Au)-containing layered oxide, and no entry combines \"Na₀.₇AuO₂\" with a 0.1C rate and a 1.5–4.5 V window. The formula appears to be either an OCR/parsing artifact or an unsupported premise; Au-based O3/P2 layered oxides are not among the cathode families documented in this evidence set (which covers Mn-, Fe-, Ni-, Cu-, Co-, Li-, Mg-, Ti-, V-based systems).\n\n## Closest verified entries matching the stated test conditions\n\nThese are **different materials**, offered only to show what the corpus actually documents at 1.5–4.5 V / 0.1C — they must not be attributed to Na₀.₇AuO₂.\n\n| Family | Formula | Voltage window | Capacity | Rate | Evidence trace |\n|---|---|---|---|---|---|\n| O3 layered | NaFe₀.₅Mn₀.₅O₂ | 1.5–4.5 V | 160.4 mAh g⁻¹ | 0.1 C | [[paper:P1014]] p. 27, comparison table (ref. [56] therein); retention 46.7% after 50 cycles at 1 C |\n| O3 layered (Ni/Fe/Mn) | NaNi₀.₃₃Fe₀.₃₃Mn₀.₃₃O₂ | 1.5–4.5 V | 123 mAh g⁻¹ (first) | 100 mA g⁻¹ | [[paper:P1395]] p. 5, Table 1 (ref. [38]); 43% retention, 150 cycles |\n| P2 layered | Na₀.₆₇Mg₀.₁Mn₀.₈Fe₀.₁O₂ | 1.5–4.5 V | 174.7 mAh g⁻¹ | 20 mA g⁻¹ (not 0.1 C) | [[paper:P2087]] p. 8, comparison table (ref. [24]); 78.5% at 100th cycle |\n\nNote also that the only \"Na₀.₇…\" entry near this voltage range is Na₀.₇Mg₀.₁₅Li₀.₁Mn₀.₇₅O₂ (1.5–4.6 V, 266 mAh g⁻¹ at 10 mA g⁻¹) [[paper:P1258]] p. 20, table — again a different composition and rate.\n\n## Recommendation for SIB-CKG\n\n- Do **not** create a capacity node for Na₀.₇AuO₂ from this evidence; flag the formula for provenance re-check against the original PDF (possible subscript/element-symbol misparse, e.g. \"Au\" vs. \"Cu\"/\"Al\"/\"Mn\" fragments).\n- If the intended record was a 1.5–4.5 V, 0.1C measurement, the strongest corpus-grounded candidate is **O3-NaFe₀.₅Mn₀.₅O₂, 160.4 mAh g⁻¹** [[paper:P1014]], but confirming that substitution requires the user's source page, not inference.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

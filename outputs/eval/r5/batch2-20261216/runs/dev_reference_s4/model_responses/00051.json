@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: Not supported by the retrieved corpus\n\n**No specific capacity value for Na₀.₆₇IrO₂ at 0.1 C (1.5–4.5 V) can be grounded in the currently parsed evidence.** None of the eight retrieved passages mention an iridium-containing layered oxide, so any numeric value would be unsupported.\n\n### Material / family check\n- **Requested material:** Na₀.₆₇IrO₂ — nominally a P2-type layered transition-metal oxide (NaₓTMO₂ family), Ir-based.\n- **Retrieved coverage:** the corpus hits are confined to **Mn-based P2/O3 layered oxides** (Ni/Fe/Co/Cu/Li/Mg-substituted), high-entropy layered oxides, and **polyanionic phosphate** cathodes. No Ir-based entry appears in any of the comparative performance tables retrieved.\n\n### Evidence trace (what was actually checked)\n| Evidence | Location | Content relevant to query | Marker |\n|---|---|---|---|\n| [1] | p. 4, comparison table | Practical capacities for Na₀.₆₇[Li₀.₁(Mn₀.₇Ni₀.₂Co₀.₁)₀.₉]O₂, Na₂/₃Ni₁/₃Mn₂/₃O₂, Na₀.₇₈Ni₀.₂₃Mn₀.₆₉O₂ (138 mAh g⁻¹, 0.1 C, 2.0–4.5 V), NaₓCo₀.₁Mn₀.₉O₂ — **no Ir phase** | [[paper:P1729]] |\n| [2] | p. 27, P2/O3 performance table | Entries at 0.1 C incl. Na₀.₆₇Mn₀.₅Fe₀.₂₅Co₀.₂₅O₂ (159 mAh g⁻¹, 2.1–4.5 V) and NaFe₀.₅Mn₀.₅O₂ (160.4 mAh g⁻¹, 1.5–4.5 V) — **no Ir phase** | [[paper:P1014]] |\n| [4] | p. 20, engineering summary table | Li/Mg/Cu-substituted P2 and Na₃V(PO₃)₃N entries — **no Ir phase** | [[paper:P1258]] |\n| [6] | p. 5, Table 1 | Fe/Mn-based P2 cathodes, incl. a 1.5–4.5 V entry (NaNi₀.₃₃Fe₀.₃₃Mn₀.₃₃O₂, 123 mAh g⁻¹ at 100 mA g⁻¹) — **no Ir phase** | [[paper:P1395]] |\n| [3], [5], [7], [8] | pp. 10, 7, 11, 2 | CEI/electrolyte tables, high-Na P2 design, entropy-mediated cryogenic cathodes, phosphate cathodes — none report Na₀.₆₇IrO₂ | [[paper:P0477]] [[paper:P1450]] [[paper:P0753]] [[paper:P2312]] |\n\n### Important caveat\nThe 0.1 C / 1.5–4.5 V values above belong to **chemically different Mn-based cathodes** and must **not** be transferred to Na₀.₆₇IrO₂. Note also that Ir-based layered oxides have a much higher formula weight than 3d-TM analogues, so their gravimetric capacity is not comparable by analogy.\n\n### To resolve\nRetrieve the primary Ir-based layered-oxide literature (P2/O3 Na–Ir–O oxygen-redox studies) or query the SIB-CKG for a `Na0.67IrO2` node with a `specific_capacity` edge carrying `rate = 0.1C` and `voltage_window = 1.5–4.5 V`. Until such a record is returned, this field should remain **null / not-reported** rather than populated with an estimate.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

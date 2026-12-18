@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: no grounded value found for this exact formula/condition\n\n**The parsed corpus does not contain a specific-capacity entry for \"Na₂XeFe(CN)₆\" at 0.1 C in a 1.5–4.5 V window.** I cannot supply a number without fabricating it.\n\n### Why the query cannot be resolved as stated\n- **Formula appears corrupted.** \"Xe\" is xenon, which does not occupy the N-coordinated transition-metal site in Prussian blue analogues (PBAs). The intended composition is most likely an Fe- or Mn-based PBA such as Na₂Fe[Fe(CN)₆] / Na_xFe[Fe(CN)₆] or Na₂Mn[Fe(CN)₆] — an OCR/subscript error in the source string.\n- **Voltage-window mismatch.** The PBA summary tables retrieved report *average/redox plateau voltages* (e.g., 3.4 V/2.7 V), not cycling windows, and none of the retrieved rows specifies 1.5–4.5 V at 0.1 C. The Ni–Fe–Mn ternary PBA table lists windows of 0–1.2 V and 2.0–4.0 V only [[paper:P1287]] (p. 22, table).\n\n### Closest grounded evidence (Prussian blue / PBA cathode family)\nFrom the PBA performance table, \"Prussian Blue Cathode Materials for Sodium-Ion Batteries and Other Ion Batteries,\" p. 7 [[paper:P087]]:\n\n| Material | Voltage (plateaus) | Specific capacity (rate as reported) |\n|---|---|---|\n| Na₀.₆₁Fe[Fe(CN)₆]₀.₉₄·□₀.₀₆·2.79H₂O | 3.4 V / 2.7 V | 170 mAh g⁻¹ at 25 mA g⁻¹ |\n| Na₁.₆₃Fe[Fe(CN)₆]₀.₈₉·□₀.₁₁ | 3.5 V / 2.6 V | 150 mAh g⁻¹ at 25 mA g⁻¹ |\n| Na₁.₅₆FeFe(CN)₆·3.1H₂O | 3.4 V / 2.9 V | 103.6 mAh g⁻¹ at 20 mA g⁻¹ |\n| FeFe(CN)₆ | 3.4 V / 2.8 V | 120 mAh g⁻¹ at 60 mA g⁻¹ |\n| R-Na₁.₈₉Mn[Fe(CN)₆]₀.₉₇ | 3.5 V | 150 mAh g⁻¹ at 15 mA g⁻¹ |\n\nThese are current-density-based rates, **not** explicitly 0.1 C, and the cycling windows are not given in the retrieved rows — so they cannot be substituted for the requested value.\n\n### Evidence trace\n- [[paper:P087]] p. 7, PBA summary tables (Fe–Fe and Mn–Fe hexacyanoferrate rows) — nearest compositional matches; no 0.1 C / 1.5–4.5 V entry.\n- [[paper:P1287]] p. 22, Ni–Fe–Mn ternary PBA table — windows 0–1.2 V and 2.0–4.0 V; no 1.5–4.5 V entry.\n\n### To proceed\nPlease confirm the intended composition (e.g., Na₂Fe[Fe(CN)₆], Na_xMn[Fe(CN)₆], or a doped variant) and, if possible, the source paper. With a corrected formula I can re-query the corpus for a 0.1 C, 1.5–4.5 V discharge capacity; note that 1.5–4.5 V is an unusually wide window for a PBA and is more typical of layered-oxide cathode testing, which may indicate the formula and the test conditions come from different records.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

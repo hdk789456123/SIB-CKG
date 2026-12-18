@@ -1,0 +1,236 @@
+FFFFFFFFFFF                                                              [100%]
+=================================== FAILURES ===================================
+_ test_text2cypher_invalid_output_is_not_refusal_and_returns_after_one_attempt[[{"value": 95}]] _
+
+reply = '[{"value": 95}]'
+
+    @pytest.mark.parametrize("reply", [
+        '[{"value": 95}]', 'not JSON', '{}', '{"value": 95}', '{"cypher": ""}',
+        '{"cypher": "  "}', '{"cypher": false}', '{"cypher": 42}', '{"cypher": []}',
+    ])
+    def test_text2cypher_invalid_output_is_not_refusal_and_returns_after_one_attempt(reply):
+        # C1 restores call_json's internal object retries; valid objects are not retried.
+        object_reply = reply.strip().startswith("{")
+        expected_calls = 1 if object_reply else 3
+        backend, reader = _RawBackend([reply] * expected_calls), _Reader()
+        result = asyncio.run(Text2Cypher(backend, reader).run("capacity?"))
+>       assert result.status == "invalid_output" and result.attempts == 1
+E       AssertionError: assert ('invalid_output' == 'invalid_output'
+E         
+E           invalid_output and 2 == 1)
+E        +  where 2 = Text2CypherResult(question='capacity?', cypher=None, rows=[], status='invalid_output', attempts=2, errors=['invalid_output: expected a JSON object with a cypher key', 'invalid_output: expected a JSON object with a cypher key']).attempts
+
+tests/infrastructure/tools/test_r4_tools.py:139: AssertionError
+_ test_text2cypher_invalid_output_is_not_refusal_and_returns_after_one_attempt[not JSON] _
+
+reply = 'not JSON'
+
+    @pytest.mark.parametrize("reply", [
+        '[{"value": 95}]', 'not JSON', '{}', '{"value": 95}', '{"cypher": ""}',
+        '{"cypher": "  "}', '{"cypher": false}', '{"cypher": 42}', '{"cypher": []}',
+    ])
+    def test_text2cypher_invalid_output_is_not_refusal_and_returns_after_one_attempt(reply):
+        # C1 restores call_json's internal object retries; valid objects are not retried.
+        object_reply = reply.strip().startswith("{")
+        expected_calls = 1 if object_reply else 3
+        backend, reader = _RawBackend([reply] * expected_calls), _Reader()
+        result = asyncio.run(Text2Cypher(backend, reader).run("capacity?"))
+>       assert result.status == "invalid_output" and result.attempts == 1
+E       AssertionError: assert ('invalid_output' == 'invalid_output'
+E         
+E           invalid_output and 2 == 1)
+E        +  where 2 = Text2CypherResult(question='capacity?', cypher=None, rows=[], status='invalid_output', attempts=2, errors=['invalid_output: expected a JSON object with a cypher key', 'invalid_output: expected a JSON object with a cypher key']).attempts
+
+tests/infrastructure/tools/test_r4_tools.py:139: AssertionError
+_ test_text2cypher_invalid_output_is_not_refusal_and_returns_after_one_attempt[{}] _
+
+reply = '{}'
+
+    @pytest.mark.parametrize("reply", [
+        '[{"value": 95}]', 'not JSON', '{}', '{"value": 95}', '{"cypher": ""}',
+        '{"cypher": "  "}', '{"cypher": false}', '{"cypher": 42}', '{"cypher": []}',
+    ])
+    def test_text2cypher_invalid_output_is_not_refusal_and_returns_after_one_attempt(reply):
+        # C1 restores call_json's internal object retries; valid objects are not retried.
+        object_reply = reply.strip().startswith("{")
+        expected_calls = 1 if object_reply else 3
+        backend, reader = _RawBackend([reply] * expected_calls), _Reader()
+        result = asyncio.run(Text2Cypher(backend, reader).run("capacity?"))
+>       assert result.status == "invalid_output" and result.attempts == 1
+E       AssertionError: assert ('error' == 'invalid_output'
+E         
+E         - invalid_output
+E         + error)
+
+tests/infrastructure/tools/test_r4_tools.py:139: AssertionError
+_ test_text2cypher_invalid_output_is_not_refusal_and_returns_after_one_attempt[{"value": 95}] _
+
+reply = '{"value": 95}'
+
+    @pytest.mark.parametrize("reply", [
+        '[{"value": 95}]', 'not JSON', '{}', '{"value": 95}', '{"cypher": ""}',
+        '{"cypher": "  "}', '{"cypher": false}', '{"cypher": 42}', '{"cypher": []}',
+    ])
+    def test_text2cypher_invalid_output_is_not_refusal_and_returns_after_one_attempt(reply):
+        # C1 restores call_json's internal object retries; valid objects are not retried.
+        object_reply = reply.strip().startswith("{")
+        expected_calls = 1 if object_reply else 3
+        backend, reader = _RawBackend([reply] * expected_calls), _Reader()
+        result = asyncio.run(Text2Cypher(backend, reader).run("capacity?"))
+>       assert result.status == "invalid_output" and result.attempts == 1
+E       AssertionError: assert ('error' == 'invalid_output'
+E         
+E         - invalid_output
+E         + error)
+
+tests/infrastructure/tools/test_r4_tools.py:139: AssertionError
+_ test_text2cypher_invalid_output_is_not_refusal_and_returns_after_one_attempt[{"cypher": ""}] _
+
+reply = '{"cypher": ""}'
+
+    @pytest.mark.parametrize("reply", [
+        '[{"value": 95}]', 'not JSON', '{}', '{"value": 95}', '{"cypher": ""}',
+        '{"cypher": "  "}', '{"cypher": false}', '{"cypher": 42}', '{"cypher": []}',
+    ])
+    def test_text2cypher_invalid_output_is_not_refusal_and_returns_after_one_attempt(reply):
+        # C1 restores call_json's internal object retries; valid objects are not retried.
+        object_reply = reply.strip().startswith("{")
+        expected_calls = 1 if object_reply else 3
+        backend, reader = _RawBackend([reply] * expected_calls), _Reader()
+        result = asyncio.run(Text2Cypher(backend, reader).run("capacity?"))
+>       assert result.status == "invalid_output" and result.attempts == 1
+E       AssertionError: assert ('error' == 'invalid_output'
+E         
+E         - invalid_output
+E         + error)
+
+tests/infrastructure/tools/test_r4_tools.py:139: AssertionError
+_ test_text2cypher_invalid_output_is_not_refusal_and_returns_after_one_attempt[{"cypher": "  "}] _
+
+reply = '{"cypher": "  "}'
+
+    @pytest.mark.parametrize("reply", [
+        '[{"value": 95}]', 'not JSON', '{}', '{"value": 95}', '{"cypher": ""}',
+        '{"cypher": "  "}', '{"cypher": false}', '{"cypher": 42}', '{"cypher": []}',
+    ])
+    def test_text2cypher_invalid_output_is_not_refusal_and_returns_after_one_attempt(reply):
+        # C1 restores call_json's internal object retries; valid objects are not retried.
+        object_reply = reply.strip().startswith("{")
+        expected_calls = 1 if object_reply else 3
+        backend, reader = _RawBackend([reply] * expected_calls), _Reader()
+        result = asyncio.run(Text2Cypher(backend, reader).run("capacity?"))
+>       assert result.status == "invalid_output" and result.attempts == 1
+E       AssertionError: assert ('error' == 'invalid_output'
+E         
+E         - invalid_output
+E         + error)
+
+tests/infrastructure/tools/test_r4_tools.py:139: AssertionError
+_ test_text2cypher_invalid_output_is_not_refusal_and_returns_after_one_attempt[{"cypher": false}] _
+
+reply = '{"cypher": false}'
+
+    @pytest.mark.parametrize("reply", [
+        '[{"value": 95}]', 'not JSON', '{}', '{"value": 95}', '{"cypher": ""}',
+        '{"cypher": "  "}', '{"cypher": false}', '{"cypher": 42}', '{"cypher": []}',
+    ])
+    def test_text2cypher_invalid_output_is_not_refusal_and_returns_after_one_attempt(reply):
+        # C1 restores call_json's internal object retries; valid objects are not retried.
+        object_reply = reply.strip().startswith("{")
+        expected_calls = 1 if object_reply else 3
+        backend, reader = _RawBackend([reply] * expected_calls), _Reader()
+        result = asyncio.run(Text2Cypher(backend, reader).run("capacity?"))
+>       assert result.status == "invalid_output" and result.attempts == 1
+E       AssertionError: assert ('error' == 'invalid_output'
+E         
+E         - invalid_output
+E         + error)
+
+tests/infrastructure/tools/test_r4_tools.py:139: AssertionError
+_ test_text2cypher_invalid_output_is_not_refusal_and_returns_after_one_attempt[{"cypher": 42}] _
+
+reply = '{"cypher": 42}'
+
+    @pytest.mark.parametrize("reply", [
+        '[{"value": 95}]', 'not JSON', '{}', '{"value": 95}', '{"cypher": ""}',
+        '{"cypher": "  "}', '{"cypher": false}', '{"cypher": 42}', '{"cypher": []}',
+    ])
+    def test_text2cypher_invalid_output_is_not_refusal_and_returns_after_one_attempt(reply):
+        # C1 restores call_json's internal object retries; valid objects are not retried.
+        object_reply = reply.strip().startswith("{")
+        expected_calls = 1 if object_reply else 3
+        backend, reader = _RawBackend([reply] * expected_calls), _Reader()
+        result = asyncio.run(Text2Cypher(backend, reader).run("capacity?"))
+>       assert result.status == "invalid_output" and result.attempts == 1
+E       AssertionError: assert ('error' == 'invalid_output'
+E         
+E         - invalid_output
+E         + error)
+
+tests/infrastructure/tools/test_r4_tools.py:139: AssertionError
+_ test_text2cypher_invalid_output_is_not_refusal_and_returns_after_one_attempt[{"cypher": []}] _
+
+reply = '{"cypher": []}'
+
+    @pytest.mark.parametrize("reply", [
+        '[{"value": 95}]', 'not JSON', '{}', '{"value": 95}', '{"cypher": ""}',
+        '{"cypher": "  "}', '{"cypher": false}', '{"cypher": 42}', '{"cypher": []}',
+    ])
+    def test_text2cypher_invalid_output_is_not_refusal_and_returns_after_one_attempt(reply):
+        # C1 restores call_json's internal object retries; valid objects are not retried.
+        object_reply = reply.strip().startswith("{")
+        expected_calls = 1 if object_reply else 3
+        backend, reader = _RawBackend([reply] * expected_calls), _Reader()
+        result = asyncio.run(Text2Cypher(backend, reader).run("capacity?"))
+>       assert result.status == "invalid_output" and result.attempts == 1
+E       AssertionError: assert ('error' == 'invalid_output'
+E         
+E         - invalid_output
+E         + error)
+
+tests/infrastructure/tools/test_r4_tools.py:139: AssertionError
+__ test_text2cypher_repairs_array_on_second_api_within_first_logical_attempt ___
+
+    def test_text2cypher_repairs_array_on_second_api_within_first_logical_attempt():
+        backend, reader = _RawBackend(['[{"value": 95}]', json.dumps({"cypher": GOOD})]), _Reader()
+        result = asyncio.run(Text2Cypher(backend, reader).run("capacity?"))
+>       assert result.status == "ok" and result.attempts == 1
+E       AssertionError: assert ('ok' == 'ok'
+E         
+E           ok and 2 == 1)
+E        +  where 2 = Text2CypherResult(question='capacity?', cypher='MATCH (m:Material)-[:HAS_MEASUREMENT]->(x:Measurement) WHERE x.value >... 'NVP', 'value': 117.0}], status='ok', attempts=2, errors=['invalid_output: expected a JSON object with a cypher key']).attempts
+
+tests/infrastructure/tools/test_r4_tools.py:149: AssertionError
+_________ test_text2cypher_c1_prompt_and_schema_restore_original_hash __________
+
+    def test_text2cypher_c1_prompt_and_schema_restore_original_hash():
+        import hashlib
+        from backend.infrastructure.graph.ontology import schema_description
+        from backend.infrastructure.tools.text2cypher import FEW_SHOT, SYSTEM_PROMPT
+    
+>       assert "mentions (list of strings)" not in schema_description()
+E       AssertionError: assert 'mentions (list of strings)' not in 'Node labels...]->(:Method)'
+E         
+E         'mentions (list of strings)' is contained here:
+E           solution, mentions (list of strings)
+E           Evidence properties: quotes (aggregate list for a chunk), modality (text | table | caption), chunk_id
+E           SUPPORTED_BY relationship property: quote (the original quote for this measurement)
+E           Material matching MUST JOIN (m:Material)-[:HAS_MEASUREMENT]->(x:Measurement).
+E           Match m.label / m.formula / m.canonical / m.mentions, never x.material_mention....
+E         
+E         ...Full output truncated (11 lines hidden), use '-vv' to show
+
+tests/infrastructure/tools/test_r4_tools.py:167: AssertionError
+=========================== short test summary info ============================
+FAILED tests/infrastructure/tools/test_r4_tools.py::test_text2cypher_invalid_output_is_not_refusal_and_returns_after_one_attempt[[{"value": 95}]]
+FAILED tests/infrastructure/tools/test_r4_tools.py::test_text2cypher_invalid_output_is_not_refusal_and_returns_after_one_attempt[not JSON]
+FAILED tests/infrastructure/tools/test_r4_tools.py::test_text2cypher_invalid_output_is_not_refusal_and_returns_after_one_attempt[{}]
+FAILED tests/infrastructure/tools/test_r4_tools.py::test_text2cypher_invalid_output_is_not_refusal_and_returns_after_one_attempt[{"value": 95}]
+FAILED tests/infrastructure/tools/test_r4_tools.py::test_text2cypher_invalid_output_is_not_refusal_and_returns_after_one_attempt[{"cypher": ""}]
+FAILED tests/infrastructure/tools/test_r4_tools.py::test_text2cypher_invalid_output_is_not_refusal_and_returns_after_one_attempt[{"cypher": "  "}]
+FAILED tests/infrastructure/tools/test_r4_tools.py::test_text2cypher_invalid_output_is_not_refusal_and_returns_after_one_attempt[{"cypher": false}]
+FAILED tests/infrastructure/tools/test_r4_tools.py::test_text2cypher_invalid_output_is_not_refusal_and_returns_after_one_attempt[{"cypher": 42}]
+FAILED tests/infrastructure/tools/test_r4_tools.py::test_text2cypher_invalid_output_is_not_refusal_and_returns_after_one_attempt[{"cypher": []}]
+FAILED tests/infrastructure/tools/test_r4_tools.py::test_text2cypher_repairs_array_on_second_api_within_first_logical_attempt
+FAILED tests/infrastructure/tools/test_r4_tools.py::test_text2cypher_c1_prompt_and_schema_restore_original_hash
+11 failed, 30 deselected in 0.24s

@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Short answer\n\n**The corpus does not support a value for this query as written.** No retrieved passage reports any Au‑containing fluorophosphate `Na3Au2(PO4)2F3`, and no retrieved record gives a 0.1 C capacity in a 1.5–4.5 V window for the corresponding vanadium phase `Na3V2(PO4)2F3`. The specific number requested is therefore **not verifiable from local evidence**.\n\n## Material / family check\n\n- **Family:** NASICON‑type sodium fluorophosphate (polyanionic cathode), general formula Na₃M₂(PO₄)₂F₃ (M = V, Fe, Mn, Al…).\n- **Formula issue:** `Au` (gold) is not a reported M‑site cation in this family in the retrieved literature; the formula is almost certainly a transcription/OCR variant of **Na₃V₂(PO₄)₂F₃ (NVPF)**. This should be confirmed with the user before any capacity value is recorded in SIB‑CKG.\n\n## Closest evidence actually available (not a match)\n\n| Material | Window / avg. V | Reported figure | Rate / cycling | Source |\n|---|---|---|---|---|\n| Na₃V₂(PO₄)₂F₃ | 0.5–4 V / 2.7 V | 53 | 400 cycles / 10 C | Symmetric Na‑ion battery review, p. 16, table [[paper:P1782]] |\n\nCaveats: this row comes from a **symmetric/full‑cell** summary table, not a half‑cell 0.1 C test; the voltage window (0.5–4 V) and rate (10 C) do not match the query, and the column semantics of \"53\" are not fully resolved in the parsed fragment. It must not be substituted for the requested 0.1 C / 1.5–4.5 V value.\n\nFor context only, the corpus does contain genuine **1.5–4.5 V, 0.1 C** entries, but for a different (high‑entropy NASICON) composition: Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃ → **178.3 mAh g⁻¹ at 0.1 C**, 69.48 % retention after 5000 cycles at 5 C (p. 33 table) [[paper:P2289]]. This is not NVPF and should not be conflated with it.\n\n## Evidence trace\n\n- Searched local tables/text on Mn‑based polyanionics [[paper:P068]], NVP optimization [[paper:P2289]], multi‑electron vanadium phosphates [[paper:P2308]], symmetric cells [[paper:P1782]] — none contain \"Au\" in a Na₃M₂(PO₄)₂F₃ formula, and none pair NVPF with 0.1 C + 1.5–4.5 V.\n- No external evidence was supplied; no graph aggregate markers were available.\n\n## Recommended next step\n\nRe‑query the corpus with the corrected formula **Na₃V₂(PO₄)₂F₃** plus filters `voltage_window = 1.5–4.5 V` and `rate = 0.1 C` (half‑cell vs. Na). Until such a record is retrieved, the field should be left **null / \"not reported in corpus\"** rather than filled with a literature‑typical value (~120–130 mAh g⁻¹), which would be ungrounded here.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

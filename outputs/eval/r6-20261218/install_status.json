@@ -1,0 +1,30 @@
+{
+  "review_entry": "AI-R6-001",
+  "created_unix": 1797580822.106194,
+  "conda_create": {
+    "command": [
+      "/opt/anaconda3/bin/conda",
+      "create",
+      "--yes",
+      "--name",
+      "sib-rag-clean-20261218",
+      "python=3.11",
+      "pip"
+    ],
+    "returncode": 0
+  },
+  "pip_install": {
+    "command": [
+      "/opt/anaconda3/envs/sib-rag-clean-20261218/bin/python",
+      "-m",
+      "pip",
+      "install",
+      "-e",
+      ".[dev,research]"
+    ],
+    "returncode": 1,
+    "elapsed_seconds": 296.292
+  },
+  "environment": "/opt/anaconda3/envs/sib-rag-clean-20261218",
+  "original_environment_modified": false
+}

@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer\n\n**Publication:** *Enhancing reversible Na-ion intercalation by introducing K-ions into layered vanadyl phosphate for sodium-ion battery cathodes* — paper_id **P079**, DOI **10.1088/2515-7655/ad3c27** [[paper:P079]]\n\n### Material and cathode family\n- **Material label:** NaVOP; **formula:** NaVOPO₄\n- **Family:** layered vanadyl phosphate (polyanion/phosphate-type Na-ion cathode), used in this work as the Na-only baseline against the K-substituted analogue KVOP.\n\n### Matching electrochemical record\n| Property | Value |\n|---|---|\n| Specific capacity (discharge) | **89 mAh/g** |\n| Voltage window | **2.0–4.3 V** |\n| Cycle number | **1** (initial cycle) |\n| Current density | 10 mA/g |\n| Companion charge capacity | 147 mAh/g |\n\n### Supporting evidence\n- Verbatim source sentence: *\"being higher than those of NaVOP (147 mAh/g for charging and 89 mAh/g for discharging)\"* [[paper:P079]]\n- Evidence trace: `Evidence:P079:c4b5782d023e9c64`; source_line_number **5082**; measurement_id `Measurement:source:31b928277495be351731ad96a41c9f75acc9e040bf4bb1d82f69e8ec02b3e173`; grounding_status = pass; graph schema kg-source-measurements-v2.2 [[paper:P079]]\n\n### Disambiguation (other NaVOP values in the same paper — not the queried record)\n- **92 mAh/g**, 2.0–4.3 V, 10 mA/g (KVOP 130 vs. NaVOP 92 mAh/g comparison) — line 5103, `Evidence:P079:7de894e39e4d8e36` [[paper:P079]]\n- **70 mAh/g**, 2.0–**4.0** V, cycle 1 (reduced cut-off) — line 5101 [[paper:P079]]\n- **72 mAh/g**, 2.0–4.3 V, cycle **150** (81% retention) — line 5085 [[paper:P079]]\n\nOnly the line-5082 record simultaneously matches 89 mAh/g, 2–4.3 V, and cycle 1. The other retrieved sources (Ni-Fe-Mn layered oxides, NASICON Na₃V₂(PO₄)₃ reviews/doping studies, NVOPF–rGO, Mg-doped P2 oxides) contain no NaVOP 89 mAh/g entry and are not supporting citations here.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

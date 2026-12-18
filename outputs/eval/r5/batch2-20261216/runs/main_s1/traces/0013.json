@@ -1,0 +1,112 @@
+{
+  "question_sha256": "f76af3d774ecbf4c72039f9f7aa7dec390cedac6e5f9c5372687313f19e5e8d0",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "ee6bce41726d1e10830e9459ae56f23681541bb82f538a8a4adedce86b284628",
+      "total_tokens": 2256,
+      "status": "returned",
+      "raw_response_not_yet_scored": "I cannot answer this question. None of the retrieved excerpts [E1]–[E6] come from the paper “High FeLS(C) electrochemical activity of an iron hexacyanoferrate cathode boosts superior sodium ion storage,” and none report any data for a sample labeled C-FeHCF/GPE/Na. Without evidence for that material's specific capacity at 0.2C after 1 cycle, the requested record cannot be established."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "f76af3d774ecbf4c72039f9f7aa7dec390cedac6e5f9c5372687313f19e5e8d0",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:12bddb66f3bebf1f1ac49fd2eeb9eb05b01a539b39e6a63bfa1cecd8e125b02e",
+          "paper_id": "P0918",
+          "page": 6,
+          "text_sha256": "a5ed1d3ecc58d6453f882df2088d97b6f46070bb58ab7327205ecf9711de849d",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:6314f17e45d8f1e89e9e778625ae03da93403bc77cbd19550718e3a81f33ba47",
+          "paper_id": "P2030",
+          "page": 1,
+          "text_sha256": "3794866cf24b5fb03103155fa85171366760485627e23f186cbc464146d859db",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:1894f770e635c9540edf7ce2fa4544985e5e0479b301a48c14f58a7512a43e28",
+          "paper_id": "P0593",
+          "page": 6,
+          "text_sha256": "2ec450d322e1e00b0ad55b7454523c8fbe0d5002e8b8ccbefbcfe725ab4d06d4",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:d9a09635818ac6b8f39ee5fd220f902b2bb0ec57b2e08b4bc191d4e98a5c4e0f",
+          "paper_id": "P0487",
+          "page": 3,
+          "text_sha256": "85f7b7650e1ffe52e8e3a715e752721c65f06270272bc2cc42b809e493bad3c3",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:e88f60a37d3dafe4fe49e23e688649e2e00f1fb803b01eb5940fba138c051bdb",
+          "paper_id": "P1659",
+          "page": 8,
+          "text_sha256": "b49be8b1209e9b13354490f68ede18a93a06994f8fb87c79b8f1befaf3de8c21",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:8ad35ca6a3e74eb63161aa08332c8469f83cdec981ff3e2f82b3d693704893e3",
+          "paper_id": "P1582",
+          "page": 7,
+          "text_sha256": "e72c011695fa7ce968a24fffa345ab9bc0c404743cb7c10527ccdd2356471717",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "7237ab706554a62fb01ee613871010db4460da254c884d5e98872ce8be6d3273",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 2256,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "I cannot answer this question. None of the retrieved excerpts [E1]–[E6] come from the paper “High FeLS(C) electrochemical activity of an iron hexacyanoferrate cathode boosts superior sodium ion storage,” and none report any data for a sample labeled C-FeHCF/GPE/Na. Without evidence for that material's specific capacity at 0.2C after 1 cycle, the requested record cannot be established.",
+  "cited_papers": [
+    "P0918",
+    "P1582"
+  ],
+  "elapsed_seconds": 6.261401665979065,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414382.943459,
+      "messages_sha256": "4bffebe06d1834567691b49fb4b9a67b9756110bd00c5b7a5dbede7bb2390f88",
+      "input_tokens": 2137,
+      "output_tokens": 119,
+      "total_tokens": 2256,
+      "monetary_cost": null,
+      "output_text_chars": 387,
+      "finish_reason": "stop",
+      "reasoning_tokens": 22,
+      "error_chain_types": [],
+      "finished_unix": 1797414385.89103,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 2256,
+    "total_tokens": 2256,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

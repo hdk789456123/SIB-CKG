@@ -1,0 +1,135 @@
+{
+  "round": "round-05",
+  "review_entry": "AI-R4-004",
+  "review_method": "AI辅助审核",
+  "quality_certified": false,
+  "plan_acceptance_claimed": false,
+  "expected_questions": 29,
+  "executed_questions": 29,
+  "complete": true,
+  "stop_reason": null,
+  "unrun_ids": [],
+  "metrics": {
+    "overall": {
+      "total": 29,
+      "ok": 14,
+      "executable_rate": 0.4827586206896552,
+      "correct": 7,
+      "correctness_denominator": 26,
+      "result_accuracy": 0.2692307692307692,
+      "status_counts": {
+        "ok": 14,
+        "unanswerable": 6,
+        "invalid_output": 8,
+        "rejected": 0,
+        "error": 1
+      }
+    },
+    "by_category": {
+      "numeric": {
+        "total": 10,
+        "ok": 6,
+        "executable_rate": 0.6,
+        "correct": 1,
+        "correctness_denominator": 10,
+        "result_accuracy": 0.1,
+        "status_counts": {
+          "ok": 6,
+          "unanswerable": 0,
+          "invalid_output": 3,
+          "rejected": 0,
+          "error": 1
+        }
+      },
+      "aggregate": {
+        "total": 3,
+        "ok": 0,
+        "executable_rate": 0.0,
+        "correct": 0,
+        "correctness_denominator": 3,
+        "result_accuracy": 0.0,
+        "status_counts": {
+          "ok": 0,
+          "unanswerable": 3,
+          "invalid_output": 0,
+          "rejected": 0,
+          "error": 0
+        }
+      },
+      "multihop": {
+        "total": 3,
+        "ok": 2,
+        "executable_rate": 0.6666666666666666,
+        "correct": 0,
+        "correctness_denominator": 3,
+        "result_accuracy": 0.0,
+        "status_counts": {
+          "ok": 2,
+          "unanswerable": 0,
+          "invalid_output": 1,
+          "rejected": 0,
+          "error": 0
+        }
+      },
+      "unanswerable": {
+        "total": 10,
+        "ok": 6,
+        "executable_rate": 0.6,
+        "correct": 6,
+        "correctness_denominator": 10,
+        "result_accuracy": 0.6,
+        "status_counts": {
+          "ok": 6,
+          "unanswerable": 0,
+          "invalid_output": 4,
+          "rejected": 0,
+          "error": 0
+        }
+      },
+      "mechanism": {
+        "total": 3,
+        "ok": 0,
+        "executable_rate": 0.0,
+        "correct": 0,
+        "correctness_denominator": 0,
+        "result_accuracy": null,
+        "status_counts": {
+          "ok": 0,
+          "unanswerable": 3,
+          "invalid_output": 0,
+          "rejected": 0,
+          "error": 0
+        }
+      }
+    },
+    "logical_attempts": 34
+  },
+  "tokens": {
+    "input_tokens": 128258,
+    "output_tokens": 25024,
+    "total_tokens": 153282
+  },
+  "budget": {
+    "actual_API_requests": 59,
+    "known_public_rate_subtotal_CNY": 2.0333,
+    "unknown_usage_calls": 0,
+    "unknown_usage_reserve_CNY": 0.0,
+    "batch_public_rate_total_CNY": 2.0333,
+    "batch_planning_total_CNY": 2.0333,
+    "vendor_invoice_CNY": null,
+    "historical_vendor_invoice_CNY": null,
+    "historical_planning_reservation_CNY": 750,
+    "previous_R4_public_rate_CNY": {
+      "AI-R4-001": 1.68946,
+      "AI-R4-002": 1.6476,
+      "AI-R4-003": 2.24047
+    },
+    "previous_R4_public_rate_total_CNY": 5.57753,
+    "combined_R4_planning_CNY": 7.61083,
+    "combined_R4_stop_CNY": 50,
+    "global_cap_CNY": 800,
+    "global_planning_total_CNY": 757.6108300000001,
+    "maximum_API_requests": 435,
+    "unknown_invoice_is_not_zero": true
+  }
+}

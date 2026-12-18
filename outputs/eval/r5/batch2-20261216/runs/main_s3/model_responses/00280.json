@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer\n\n**Publication:** *\"Cathode material for sodium-ion batteries based on manganese hexacyanoferrate: the role of the binder component\"* [[paper:P093]]\n\n### Material / cathode family\n- **Family:** Prussian blue analogue (PBA) — sodium manganese hexacyanoferrate (**NaMnHCF**, Na–Mn–[Fe(CN)₆] framework).\n- **Sample label:** **S1** = NaMnHCF electrode with conventional **PVDF** binder; **S2** = same active material with conductive **PEDOT:PSS/CMC** binder [[paper:P093]] (p. 8).\n\n### Key electrochemical evidence for 108 mAh/g\n| Claim element | Supporting evidence |\n|---|---|\n| 108 mAh/g for S1 (PVDF) at **70 mA/g** | \"For discharge current density of 70 mA g⁻¹, the average specific capacities found for S2 electrodes with a conductive binder were 130 ± 3 mAh g⁻¹ and **108 ± 3 mAh g⁻¹ for S1 electrodes with PVDF binder**.\" — p. 5 [[paper:P093]] |\n| Initial capacity confirmation | \"The initial specific capacity values of NaMnHCF material with PVDF was found as **108 mAh g⁻¹**, whereas for NaMnHCF with conductive binder, it was 130 mAh g⁻¹.\" — p. 8 [[paper:P093]] |\n| Cycling context (different rate) | At 120 mA g⁻¹, PVDF-bound S1 capacity decreased \"from **108 to 104 mAh g⁻¹**\" over 30 cycles (Fig. 8), vs. 130 → 96 mAh g⁻¹ for the conductive binder — p. 7 [[paper:P093]] |\n\n### Caveat on the stated conditions\nThe retrieved passages explicitly confirm the **108 mAh/g value, the S1/PVDF assignment, and the 70 mA/g discharge current density**. The **2.8–3.8 V window and 20 °C** test temperature are **not contained in the retrieved excerpts**; they would need verification against the paper's experimental section (not supplied here).\n\n### Disambiguation (why not the other candidates)\n- [[paper:P0105]] also uses the label \"S1\", but for **O3-type NaNi₀.₃₃Fe₀.₁₇Mn₀.₅O₂** tested at **2.0–4.0 V**, with rate-series capacities 130/118/107/86/70/45/103 mAh/g — no 108 mAh/g point and no PVDF-binder comparison (evidence rows 80–84, chunk c930daa3d2c2c8a3).\n- [[paper:P1248]] (binder review) lists **108.9 mAh/g for NVP/Super P/SFPDA** at 1180 mA/g (Table, p. 11) — a different material, binder, and rate; its PVDF entries are 65.9 and ~60 mAh/g.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

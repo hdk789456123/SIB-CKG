@@ -1,0 +1,18 @@
+{
+  "review_method": "AI辅助审核",
+  "review_entry": "AI-R5-008",
+  "cases": 10,
+  "sample_method": "Random(42)分层候选；numeric4/aggregate3/multihop3；unanswerable错误0不补凑",
+  "group_scope": "S1 only; does not represent S4 or full experiment",
+  "failure_class_counts": {
+    "retrieval_source_miss": 3,
+    "retrieval_record_miss": 1,
+    "comparison_evidence_gap": 2,
+    "ranking_evidence_gap": 1,
+    "publication_evidence_gap": 1,
+    "citation_scope_penalty": 2
+  },
+  "model_calls": 0,
+  "frozen_scores_changed": 0,
+  "human_review_completed": false
+}

@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Locate paper 'A High-Energy NASICON-Type Cathode Material for Na-Ion Batteries'\",\n    \"Find specific capacity of NMCP at 2C in voltage range 1.5-4.5 V\"\n  ],\n  \"retrieval_focus\": [\n    \"specific_capacity\",\n    \"NMCP\",\n    \"2C rate\",\n    \"voltage window 1.5-4.5V\"\n  ],\n  \"expected_output_format\": \"json_record\",\n  \"entities\": [\n    \"NMCP\",\n    \"NASICON\",\n    \"sodium-ion battery\",\n    \"cathode material\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 169,
+      "prompt_tokens": 535,
+      "total_tokens": 704,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 169
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 535
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-5e11e89e-da06-9ee8-a0ba-078e982f04b1"
+  }
+}

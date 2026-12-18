@@ -1,0 +1,34 @@
+{
+  "version": "v2.4-material-hygiene",
+  "parent": "data/kg/v2.3-voltage-backfill-final",
+  "parent_sha256": {
+    "decisions.jsonl": "d6936715a6abb06ac2248cbe5761c5e6de12410697fb7e40df8699335883c4b9",
+    "backfill_report.json": "12a939381c2a5abf598fe076e7526517fc17ef68ebf11dd5bd37fdad8fc1805c",
+    "conflicts.jsonl": "00e3b5f9d0a0f6f8ec3afe46b277fd3ad3964d18ab9dbb07898ade507a3241ae",
+    "edges.jsonl": "3f3815a9c5ecac915871d2c05d329ff4bac23b215e5576c83c7f81f87298fad6",
+    "nodes.jsonl": "ab96c83c3714415df9b7cec4c45f2e544b2ed942c9da431912f0c1f994bf472e"
+  },
+  "model_calls": 0,
+  "stats": {
+    "formula_rejected_before": 262,
+    "formula_still_unparseable": 209,
+    "formula_merged": 19,
+    "formula_upgraded": 34,
+    "edges_after_dedupe": 106626,
+    "edges_before": 106666,
+    "full_cell_measurements": 627,
+    "full_cell_alias_added": 25,
+    "nodes_before": 51110,
+    "nodes_after": 51091
+  },
+  "allowed_changes": [
+    "Material.formula/canonical/resolution upgrade for parser-rejected spellings",
+    "Material merge into canonical formula twin with edge retargeting",
+    "Material.mentions gains whole-cell spellings of the same electrode"
+  ],
+  "output_sha256": {
+    "nodes.jsonl": "67e8a055217a337802c8843033194795348b12d8c957f8a5b60007976a271059",
+    "edges.jsonl": "375768a5b45c8d7a809cc9f1431c989c6f87b56b3d6a5e13328894e0b60cacc4"
+  },
+  "quality_certified": false
+}

@@ -1,0 +1,307 @@
+{
+  "question_sha256": "56112dca31e77ecf38e1e0fed99e84998587628d385326e162cb78e2d57b2b06",
+  "status": "completed",
+  "raw_answer_not_yet_scored": "## Short answer\n\nThe authors treat Ni substitution as a single structural fix with three coupled consequences: it **suppresses framework distortion during cycling (lattice stability)**, **lowers the Na⁺ migration barrier (ion kinetics)**, and **raises electronic conductivity (electron transport)** — the three factors they identify as the root causes of CoHCF's poor cycling and rate capability [[paper:P083]].\n\n## Cathode family and material\n\n- **Family:** Prussian blue analogue (PBA) cathode for sodium-ion batteries; cobalt hexacyanoferrate (CoHCF) with an open 3D framework, high theoretical capacity, good voltage platform, and essentially no Jahn–Teller distortion (p. 1) [[paper:P083]].\n- **Ni-substituted composition:** low-defect, Na-enriched **Na₂Co₀.₇Ni₀.₃[Fe(CN)₆] (Co₀.₇Ni₀.₃HCF)**, made by a chelate- and sodium-salt-assisted coprecipitation route (p. 1) [[paper:P083]].\n- **Baseline:** CoHCF, indexed in the knowledge graph as Na₂.₀₄₇Co[Fe(CN)₆]₀.₉₉₇·2.19H₂O [[paper:P083]].\n\n## The three mechanistic links (as stated by the authors)\n\n| Link | Author statement | Consequence claimed |\n|---|---|---|\n| **Lattice stability** | \"The introduction of Ni inhibits large lattice distortion during cycling\" (p. 11); the abstract attributes CoHCF's poor cycling to \"huge distortion of frame structure\" (p. 1) | Structural reversibility → long cycle life; at −30 °C a **reversible monoclinic ↔ cubic two-phase transition** is sustained because of adequate Na⁺ insertion (p. 11) [[paper:P083]] |\n| **Sodium migration** | Ni \"reduces the migration barrier of sodium ions\" (p. 11) | Faster Na⁺ diffusion → improved rate capability and low-temperature operation [[paper:P083]] |\n| **Electronic transport** | Ni \"improves the electronic conductivity\" (p. 11); pristine CoHCF limited by \"poor conductivity\" (p. 1) | Better electron percolation/charge transfer, complementing the ionic-kinetic gain [[paper:P083]] |\n\nThe logic chain is therefore: **Ni on the Co (N-coordinated) site → stiffer, less-distorting framework + lower Na⁺ hopping barrier + higher electronic conductivity → higher usable capacity, better retention, and all-climate (including −30 °C) operation.** The low-defect/Na-rich starting composition is a prerequisite, since it supplies the Na inventory needed for the reversible phase transition [[paper:P083]].\n\n## Supporting electrochemical evidence\n\n**Ni-substituted Co₀.₇Ni₀.₃HCF** (p. 11) [[paper:P083]]:\n- Capacity up to **142.2 mAh g⁻¹**\n- **>80% retention after 500 cycles** at room temperature\n- Reversible monoclinic↔cubic two-phase reaction retained at **−30 °C**\n\n**Unsubstituted CoHCF baseline** (graph-extracted measurements, 2.0–4.2 V) [[paper:P083]]:\n- 149.7 mAh g⁻¹ at 0.2C; **102.2 mAh g⁻¹ at 5C**; **78.4 mAh g⁻¹ at 20C** (25 °C)\n- **57.2% retention after 500 cycles at 5C**, 25 °C\n- **25.7 mAh g⁻¹ at 0.1C, −30 °C**\n\nThe 5C/20C and −30 °C gaps are the experimental signature the authors map onto the barrier-lowering and conductivity claims; the 500-cycle retention gap maps onto the suppressed lattice distortion.\n\n## Evidence trace and limits\n\n- Mechanistic statements: conclusion, **p. 11**; problem framing and composition/synthesis: abstract, **p. 1** [[paper:P083]].\n- Baseline numbers: graph records for CoHCF, source lines 5130, 5131, 5138–5140 (evidence_id `Evidence:P083:ef4f68de9aa407f0`, `Evidence:P083:b27c04079a4139c0`) [[paper:P083]].\n- **Caveat:** the retrieved excerpts state the three effects qualitatively; they do **not** contain the underlying quantitative support (e.g., DFT migration-barrier values in eV, DOS/band-gap or conductivity measurements, XRD lattice-strain/volume-change figures). Those specific numbers cannot be quoted from the present evidence.\n- Other retrieved items (TM–N ICOHP / migration-barrier comparisons in Na- vs K-based frameworks [[paper:P1565]]; Ni-PB interplanar-spacing and cubic→monoclinic arguments [[paper:P2160]]) are **different publications** and are context only — they are not evidence for this paper's Ni-in-CoHCF mechanism.",
+  "answer_sha256": "9b18d1703a651fa016d381202a5f8c623203e9075d06d81710f40c9a5b532a58",
+  "cited_papers": [
+    "P083",
+    "P1565",
+    "P2160"
+  ],
+  "available_papers": [
+    "P083",
+    "P1565",
+    "P2160",
+    "P2213",
+    "P2292"
+  ],
+  "cited_graph_aggregates": [],
+  "available_graph_aggregates": [],
+  "workflow_traces": [
+    {
+      "name": "planner",
+      "detail": "task_type=fact_qa, focus=structural characterization (XRD, Raman),electrochemical kinetics analysis (CV, EIS),mechanistic discussion sections",
+      "status": "completed"
+    },
+    {
+      "name": "retrieve",
+      "detail": "mode=default, documents=8",
+      "status": "completed"
+    },
+    {
+      "name": "evidence_gate",
+      "detail": "mode=local_grounded, local=sufficient, external=skipped, run_mcp=False",
+      "status": "completed"
+    },
+    {
+      "name": "mcp",
+      "detail": "skipped=policy, focus=structural characterization (XRD, Raman),electrochemical kinetics analysis (CV, EIS),mechanistic discussion sections, evidence_policy_run=False",
+      "status": "completed"
+    },
+    {
+      "name": "answer",
+      "detail": "result_keys=answer,evidence_policy",
+      "status": "completed"
+    },
+    {
+      "name": "verify",
+      "detail": "phase=initial, judge_mode=llm_judge, confidence=1.0",
+      "status": "completed"
+    }
+  ],
+  "elapsed_seconds": 34.791696041007526,
+  "degradations": [],
+  "retrievals": [
+    {
+      "query_sha256": "56112dca31e77ecf38e1e0fed99e84998587628d385326e162cb78e2d57b2b06",
+      "documents": [
+        {
+          "chunk_id": "retrieval:1cd383d3de898f2ccbf2907acd840dd7eeeeb9aafdffef53343c7e75bd0df2b9",
+          "paper_id": "P083",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.9745
+        },
+        {
+          "chunk_id": "retrieval:e1525add6f12a0625290df1286051732d8a80bd783f57d3d3e258e2915d15ff4",
+          "paper_id": "P083",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.9541
+        },
+        {
+          "chunk_id": "retrieval:ec8442f1543d0f3910f2eb61b16e62dde446f32137a556877699131c744ce66b",
+          "paper_id": "P083",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.5218
+        },
+        {
+          "chunk_id": "retrieval:d645ec2d2d30154fa67ab074c248889b32a84f0d5bd608913ba5794e2b49c20d",
+          "paper_id": "P083",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.3604
+        },
+        {
+          "chunk_id": "figure-description-149fdccb61c29e11a705324d",
+          "paper_id": "P1565",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0222
+        },
+        {
+          "chunk_id": "figure-description-00a8debebdf2c3315d5cf8ab",
+          "paper_id": "P2160",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0142
+        },
+        {
+          "chunk_id": "figure-description-f0d8de37a50766e2df660bbb",
+          "paper_id": "P2213",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0045
+        },
+        {
+          "chunk_id": "figure-description-94935168ae0000b5f3c3b7da",
+          "paper_id": "P2292",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0036
+        }
+      ],
+      "graph_evidence": [
+        "Evidence:P083:ef4f68de9aa407f0",
+        "Evidence:P083:ef4f68de9aa407f0",
+        "Evidence:P083:ef4f68de9aa407f0",
+        "Evidence:P083:ef4f68de9aa407f0",
+        "Evidence:P083:b27c04079a4139c0"
+      ]
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "7ddbb2ff81977ebac5c17c72ebedc855b04a097d032ed7a8e030ca578e5cddd6",
+      "allowed_papers": [
+        "P083",
+        "P1565",
+        "P2160",
+        "P2213",
+        "P2292"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P083]]",
+          "source_name": "Enhanced all-climate sodium-ion batteries performance in a low-defect and Na-enriched Prussian blue analogue cathode by nickel substitution",
+          "content_sha256": "216b01b433f8949f4daf791a875d4294c6abba9b61f90044d13a5887b2fc1263"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P083]]",
+          "source_name": "Enhanced all-climate sodium-ion batteries performance in a low-defect and Na-enriched Prussian blue analogue cathode by nickel substitution",
+          "content_sha256": "6d5fa8974fe382c91fd6a603b313f1dbbd0e6cdafc3b86aed31fe8194e446ab0"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P083]]",
+          "source_name": "Enhanced all-climate sodium-ion batteries performance in a low-defect and Na-enriched Prussian blue analogue cathode by nickel substitution",
+          "content_sha256": "38dc32b3bfb50c08b35da5c0b01588b0119fe1de10a5800060084e47bffcd7e5"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P083]]",
+          "source_name": "Enhanced all-climate sodium-ion batteries performance in a low-defect and Na-enriched Prussian blue analogue cathode by nickel substitution",
+          "content_sha256": "d3d7b3a26692f42ac023131692d3fbd26f261bd31aba840d93a754af81920455"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P1565]]",
+          "source_name": "Selection Rules of Transition Metal Dopants for Prussian Blue Analogs Enabling Highly Reversible Sodium Storage",
+          "content_sha256": "caab3116cbf2f18944bc453bd6c38b31aa6de5447a251d98f2225fdf8cbb0aaa"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P2160]]",
+          "source_name": "Ternary Ni‐based Prussian blue analogue with superior sodium storage performance induced by synergistic effect of Co and Fe",
+          "content_sha256": "ca778f721a9a46db315f5923d3d2b6956f9cd97b6f98d7f18003e9d87727ac8b"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P2213]]",
+          "source_name": "How simple are the models of Na intercalation in aqueous media?",
+          "content_sha256": "2790756a94c90f80169e865b932748d969171b3222c696d4dab89ec18fb25862"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 8,
+          "publication_marker": "[[paper:P2292]]",
+          "source_name": "Realizing high-performance Na3V2(PO4)2O2F cathode for sodium-ion batteries",
+          "content_sha256": "d0aeb9f1c4d03d0e54189daca6f7037b25b7ca943b76f5ff4896bd012042c071"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P083]]",
+          "source_name": "Enhanced all-climate sodium-ion batteries performance in a low-defect and Na-enriched Prussian blue analogue cathode by nickel substitution",
+          "content_sha256": "0d1234726e1fdeff135ef90d198be0e5e78cfeb89d07136f34890d4252a1920a"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P083]]",
+          "source_name": "Enhanced all-climate sodium-ion batteries performance in a low-defect and Na-enriched Prussian blue analogue cathode by nickel substitution",
+          "content_sha256": "08e49301198bcc9916257e4210d75ac7603dac771cd5c2b842c5851990ea405c"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P083]]",
+          "source_name": "Enhanced all-climate sodium-ion batteries performance in a low-defect and Na-enriched Prussian blue analogue cathode by nickel substitution",
+          "content_sha256": "d9b495719ace60680b04d6c98aa5d2536b29392852439232ae12a00fab00edaa"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P083]]",
+          "source_name": "Enhanced all-climate sodium-ion batteries performance in a low-defect and Na-enriched Prussian blue analogue cathode by nickel substitution",
+          "content_sha256": "962e147c259c35c5c8d56281ce6161d8c4b237be0661a7c6edc1f00a78484820"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P083]]",
+          "source_name": "Enhanced all-climate sodium-ion batteries performance in a low-defect and Na-enriched Prussian blue analogue cathode by nickel substitution",
+          "content_sha256": "7ac1789b8f2d945f5eba96e9810affa15712cebac09d6d964fa88ee7c979ea48"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797485438.699059,
+      "messages_sha256": "5a50dfd0fca29c326ed963813bd8a4c9b44a6be18151e649d30d35901a3e3117",
+      "input_tokens": 327,
+      "output_tokens": 167,
+      "total_tokens": 494,
+      "monetary_cost": null,
+      "output_text_chars": 600,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797485440.777799,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797485453.611286,
+      "messages_sha256": "dff8f5097f670844a7969bedb561a19c47d05f03c2547ac6335d99d947d85fac",
+      "input_tokens": 11942,
+      "output_tokens": 1678,
+      "total_tokens": 13620,
+      "monetary_cost": null,
+      "output_text_chars": 4023,
+      "finish_reason": "stop",
+      "reasoning_tokens": 463,
+      "error_chain_types": [],
+      "finished_unix": 1797485472.486062,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797485472.504063,
+      "messages_sha256": "b49117619826a1431942f5e0b94f9db45153d66cd8b2b432fd257dc19185c9b2",
+      "input_tokens": 3714,
+      "output_tokens": 37,
+      "total_tokens": 3751,
+      "monetary_cost": null,
+      "output_text_chars": 91,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797485473.4751208,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 3,
+    "blocked_before_invoke": 0,
+    "returned": 3,
+    "failed_or_pending": 0,
+    "known_usage_n": 3,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 17865,
+    "total_tokens": 17865,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": 17865,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

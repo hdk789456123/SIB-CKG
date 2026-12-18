@@ -1,0 +1,276 @@
+{
+  "question_sha256": "c456b77dfa80f125106ce57fc6fccf3cd27e3ebd19a7938c3d98e2f5a7fd4abb",
+  "status": "completed",
+  "raw_answer_not_yet_scored": "## Answer: not retrievable from the current corpus\n\n**No specific capacity value at 0.1C (1.5–4.5 V) for \"Na4FeOs(PO4)2P2O7\" is present in the retrieved evidence.** None of the eight retrieved passages mention this composition, and none report a 1.5–4.5 V window for a mixed phosphate–pyrophosphate cathode. I cannot supply a number without fabricating it.\n\n### Formula caveat\n\"Na4FeOs(PO4)2P2O7\" is not a charge-balanced formula as written. It most likely corresponds to the mixed-polyanion family **Na₄Fe₃(PO₄)₂P₂O₇** (phosphate/pyrophosphate intergrowth, Fe²⁺/Fe³⁺ redox), where \"Os\" appears to be an OCR/parsing artifact. Confirming the intended stoichiometry is a prerequisite for a reliable lookup.\n\n### What the corpus does contain (nearest neighbours, not the queried material)\n\n| Family | Material | Voltage (V) | Reported capacity | Evidence trace |\n|---|---|---|---|---|\n| Orthophosphate (olivine) | NaFePO₄ | 1.5–4.2 | 142 mAh g⁻¹ (0.05C); 95% / 200 cycles | Review table, p. 17 [[paper:P0255]] |\n| Orthophosphate (olivine) | NaFePO₄ | — (2.8 V avg.) | 154 theor. / 142 (0.1C); 92% (0.1C, 200) | Table, p. 19 [[paper:P059]] |\n| NASICON | Na₃Fe₂(PO₄)₃ | — (2.5 V avg.) | 115 theor. / 61 (1C) | Table, p. 19 [[paper:P059]] |\n| NASICON | Na₃V₂(PO₄)₃ | 2.5–3.8 | 98.2 mAh g⁻¹ (0.1C) | Review table, p. 17 [[paper:P0255]] |\n| Pyrophosphate (background) | Na₂MP₂O₇ (M = Fe, Co, Mn) | high-voltage | capacity \"restricted by the one-electron reaction process\" (no numeric value) | Intro text, p. 1 [[paper:P063]] |\n\nThe only pyrophosphate-related statement retrieved is qualitative — Na₂MP₂O₇ is described as high-voltage but one-electron-limited [[paper:P063]] — which is context for, not evidence about, Na₄Fe₃(PO₄)₂P₂O₇.\n\n### Evidence trace / gap\n- Searched channels: dense + hybrid retrieval over polyanion cathode reviews and Fe-based polyanion papers; hits returned orthophosphates, NASICONs, sulfates (NaFe₂PO₄(SO₄)₂) [[paper:P2113]] [[paper:P047]], and P2 layered oxides [[paper:P1395]] [[paper:P0367]] — no phosphate–pyrophosphate mixed-polyanion entry.\n- No figure/panel or graph aggregate evidence was supplied for this composition.\n\n### Recommended next step\nRe-query the corpus with the corrected formula variants `Na4Fe3(PO4)2P2O7`, `Na₄Fe₃(PO₄)₂(P₂O₇)`, and \"mixed polyanion / phosphate–pyrophosphate Fe-based cathode\", targeting rate-performance figures with a 1.5–4.5 V window. Until such a passage is retrieved, the 0.1C capacity should be recorded as **unknown** in SIB-CKG rather than inferred from NaFePO₄ or Na₂FeP₂O₇ analogues.",
+  "answer_sha256": "ee37f791927bb57a96b9356624a3a9080b8c2f2d98e0b69f9bd8cebd4a9383aa",
+  "cited_papers": [
+    "P0255",
+    "P0367",
+    "P047",
+    "P059",
+    "P063",
+    "P1395",
+    "P2113"
+  ],
+  "available_papers": [
+    "P0255",
+    "P0367",
+    "P047",
+    "P0477",
+    "P059",
+    "P063",
+    "P1395",
+    "P2113"
+  ],
+  "cited_graph_aggregates": [],
+  "available_graph_aggregates": [],
+  "workflow_traces": [
+    {
+      "name": "planner",
+      "detail": "task_type=fact_qa, focus=specific capacity values,rate capability data,voltage window specifications",
+      "status": "completed"
+    },
+    {
+      "name": "retrieve",
+      "detail": "mode=default, documents=8",
+      "status": "completed"
+    },
+    {
+      "name": "evidence_gate",
+      "detail": "mode=local_grounded, local=sufficient, external=skipped, run_mcp=False",
+      "status": "completed"
+    },
+    {
+      "name": "mcp",
+      "detail": "skipped=policy, focus=specific capacity values,rate capability data,voltage window specifications, evidence_policy_run=False",
+      "status": "completed"
+    },
+    {
+      "name": "answer",
+      "detail": "result_keys=answer,evidence_policy",
+      "status": "completed"
+    },
+    {
+      "name": "verify",
+      "detail": "phase=initial, judge_mode=llm_judge, confidence=1.0",
+      "status": "completed"
+    }
+  ],
+  "elapsed_seconds": 25.255778625025414,
+  "degradations": [],
+  "retrievals": [
+    {
+      "query_sha256": "c456b77dfa80f125106ce57fc6fccf3cd27e3ebd19a7938c3d98e2f5a7fd4abb",
+      "documents": [
+        {
+          "chunk_id": "retrieval:2631faaa1ec979f93874ad37a0a4845b516d354c15c1669bdf2ae0abd7f657f0",
+          "paper_id": "P0255",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.5987
+        },
+        {
+          "chunk_id": "retrieval:de3882c832535d1ce60ed8e2d264236bd100ee1852cf4c353081f2c02a86291a",
+          "paper_id": "P0367",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.5826
+        },
+        {
+          "chunk_id": "retrieval:ef2e741314f322b14c81bd909ba16382691a971d9275796b249f1feb96fa99a7",
+          "paper_id": "P063",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.5564
+        },
+        {
+          "chunk_id": "retrieval:28b2723cb61bd60480ac473b30bc036f539ca26b5dda6e31413d590439113581",
+          "paper_id": "P0477",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.4582
+        },
+        {
+          "chunk_id": "retrieval:4b53c6df478c183c0c32d5b41d63e736f55044f1a82b6b6b0779dc2fff8e4bee",
+          "paper_id": "P059",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.3681
+        },
+        {
+          "chunk_id": "retrieval:d06b569394f434640718fe51c73658ab79d32cfdba28e7c42cb16857d112ae63",
+          "paper_id": "P2113",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.2671
+        },
+        {
+          "chunk_id": "retrieval:56091860555901247d56fbecb5e0f7e98007d4f409877979a7c165a4059f4ea1",
+          "paper_id": "P1395",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.143
+        },
+        {
+          "chunk_id": "retrieval:3c3147cba504edd208af42bb7e20fc28a1b8f30c3f1654a64b7a4918c12d2a2c",
+          "paper_id": "P047",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.1387
+        }
+      ],
+      "graph_evidence": []
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "d33d4ab3682205d34f23ded55d69564101d4fdf996322eaa827587170d11fbf8",
+      "allowed_papers": [
+        "P0255",
+        "P0367",
+        "P047",
+        "P0477",
+        "P059",
+        "P063",
+        "P1395",
+        "P2113"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P0255]]",
+          "source_name": "Advancements in cathode technology, recycling strategies, and market dynamics: A comprehensive review of sodium ion batteries",
+          "content_sha256": "e49b4b0185f411234e29e95bca7ed24dfca76e4551eb72fe29293dc6aa9035ec"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P0367]]",
+          "source_name": "Carbon additives for P2–layered sodium–manganese–cobalt oxide cathode for Na-ion batteries: percolation characteristics and electrochemical performance",
+          "content_sha256": "484429f3425737f60c4006d23532f7638f3d7a3164c15dbf34d198de66970efc"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P063]]",
+          "source_name": "A Novel NASICON‐Type Na4MnCr(PO4)3 Demonstrating the Energy Density Record of Phosphate Cathodes for Sodium‐Ion Batteries",
+          "content_sha256": "51436ebcc7ba4f5887bf37b76237ab0336f3397932eada571677457d7a2e92fb"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P0477]]",
+          "source_name": "Critical review on cathode electrolyte interphase towards stabilization for sodium-ion batteries",
+          "content_sha256": "ce56ba402b046fed08b97f9e0f937681db2e46e5a88df983a93e2690a06d6195"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P059]]",
+          "source_name": "Low‐Cost Polyanion‐Type Cathode Materials for Sodium‐Ion Battery",
+          "content_sha256": "fdaad90e6296510c71fa6f0d7c7b86824de1e46dd96c873abed9144a06693475"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P2113]]",
+          "source_name": "Site-selective Mg-doping regulated charge storage in NaFe2PO4(SO4)2 for high energy sodium-ion batteries",
+          "content_sha256": "118fd4ea648a4c16c99c9e31e6e90233448d86d5072561d2cd6dc390662fe2c8"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P1395]]",
+          "source_name": "P2‐Type Na0.67Ni0.23Fe0.1Mn0.67O2 Cathode Material with Suppressed P2−O2 Phase Transition for Sodium‐Ion Batteries",
+          "content_sha256": "d1e47329adffec111affe62bcbf3df1c1305e1d2ed50dffb552a4bb96b42a4d8"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 8,
+          "publication_marker": "[[paper:P047]]",
+          "source_name": "Optimization of the compositions of polyanionic sodium-ion battery cathode NaFe2−xVx(PO4)(SO4)2",
+          "content_sha256": "7cefa8bd98507be1509f158b39c966dc72cf432b524aa8fff12fb562ee987ebf"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797429477.0105238,
+      "messages_sha256": "80743f8f12d4ea4f4218e12d6f1f216338534ebb221e48719bd8c3fd297ddf84",
+      "input_tokens": 316,
+      "output_tokens": 159,
+      "total_tokens": 475,
+      "monetary_cost": null,
+      "output_text_chars": 390,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797429478.765861,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797429493.233252,
+      "messages_sha256": "ef9b1681ae2923e12e6e3a54018ab7460243d8d46c8ca73bd3e9996f43d6dc3e",
+      "input_tokens": 5549,
+      "output_tokens": 1190,
+      "total_tokens": 6739,
+      "monetary_cost": null,
+      "output_text_chars": 2554,
+      "finish_reason": "stop",
+      "reasoning_tokens": 287,
+      "error_chain_types": [],
+      "finished_unix": 1797429501.424694,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797429501.439952,
+      "messages_sha256": "58ea24e20d4ed4c45a4adb91c0ef0d9e486d6000eda7c642ffed60d5929d49ec",
+      "input_tokens": 3607,
+      "output_tokens": 34,
+      "total_tokens": 3641,
+      "monetary_cost": null,
+      "output_text_chars": 84,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797429502.255168,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 3,
+    "blocked_before_invoke": 0,
+    "returned": 3,
+    "failed_or_pending": 0,
+    "known_usage_n": 3,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 10855,
+    "total_tokens": 10855,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": 10855,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

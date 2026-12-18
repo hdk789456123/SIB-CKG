@@ -1,0 +1,51 @@
+{
+  "id": "A056",
+  "category": "numeric",
+  "question": "In the paper titled “Manganese hexacyanoferrate reinforced by PEDOT coating towards high-rate and long-life sodium-ion battery cathode”, what capacity retention is reported for the sample MnHCF@PEDOT-20 at 1C, between 2 and 4 V, after 500 cycles, at -10 °C?",
+  "cypher": null,
+  "rows": [],
+  "status": "unanswerable",
+  "attempts": 1,
+  "errors": [],
+  "row_count": 0,
+  "latency_seconds": 9.303883375017904,
+  "API_calls": [
+    {
+      "item_id": "A056",
+      "started_unix": 1797571355.648902,
+      "input_token_ceiling_method": "UTF8_bytes_plus1024",
+      "request_ceiling_CNY": 0.20422,
+      "response_text": "[\n  {\n    \"material\": \"MnHCF@PEDOT-20\",\n    \"property\": \"capacity_retention\",\n    \"value\": 78.6,\n    \"unit\": \"%\",\n    \"current_density_mA_g\": null,\n    \"c_rate\": 1,\n    \"voltage_low_V\": 2,\n    \"voltage_high_V\": 4,\n    \"cycle_number\": 500,\n    \"temperature_C\": -10,\n    \"paper_id\": \"pub_2021_mnhcf_pedot\",\n    \"doi\": \"10.1016/j.cej.2020.127416\",\n    \"evidence\": \"MnHCF@PEDOT-20 delivers a capacity retention of 78.6% after 500 cycles at 1C between 2 and 4 V at −10 °C.\",\n    \"grounding_status\": \"grounded\",\n    \"confidence\": 0.95\n  }\n]",
+      "finish_reason": "stop",
+      "latency_seconds": 3.1036248749587685
+    },
+    {
+      "item_id": "A056",
+      "started_unix": 1797571358.752623,
+      "input_token_ceiling_method": "UTF8_bytes_plus1024",
+      "request_ceiling_CNY": 0.20993,
+      "response_text": "[\n  {\n    \"material\": \"MnHCF@PEDOT-20\",\n    \"property\": \"capacity_retention\",\n    \"value\": 78.6,\n    \"unit\": \"%\",\n    \"current_density_mA_g\": null,\n    \"c_rate\": 1,\n    \"voltage_low_V\": 2,\n    \"voltage_high_V\": 4,\n    \"cycle_number\": 500,\n    \"temperature_C\": -10,\n    \"paper_id\": \"pub_2021_mnhcf_pedot\",\n    \"doi\": \"10.1016/j.cej.2020.127416\",\n    \"evidence\": \"MnHCF@PEDOT-20 delivers a capacity retention of 78.6% after 500 cycles at 1C between 2 and 4 V at −10 °C.\",\n    \"grounding_status\": \"grounded\",\n    \"confidence\": 0.95\n  }\n]",
+      "finish_reason": "stop",
+      "latency_seconds": 3.397752207936719
+    },
+    {
+      "item_id": "A056",
+      "started_unix": 1797571362.150474,
+      "input_token_ceiling_method": "UTF8_bytes_plus1024",
+      "request_ceiling_CNY": 0.21564,
+      "response_text": "[\n  {\n    \"material\": \"MnHCF@PEDOT-20\",\n    \"property\": \"capacity_retention\",\n    \"value\": 78.6,\n    \"unit\": \"%\",\n    \"current_density_mA_g\": null,\n    \"c_rate\": 1,\n    \"voltage_low_V\": 2,\n    \"voltage_high_V\": 4,\n    \"cycle_number\": 500,\n    \"temperature_C\": -10,\n    \"paper_id\": \"pub_2021_mnhcf_pedot\",\n    \"doi\": \"10.1016/j.cej.2020.127416\",\n    \"evidence\": \"MnHCF@PEDOT-20 delivers a capacity retention of 78.6% after 500 cycles at 1C between 2 and 4 V at −10 °C.\",\n    \"grounding_status\": \"grounded\",\n    \"confidence\": 0.95\n  }\n]",
+      "finish_reason": "stop",
+      "latency_seconds": 2.8021195830078796
+    }
+  ],
+  "neo4j_reads": [],
+  "usage_positions": [
+    15,
+    16,
+    17
+  ],
+  "score": {
+    "correct": false,
+    "reason": "execution_failed_or_empty"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "question_sha256": "6e01fe6b72286a25cdf3db86ade78f9a8b4392bdb8c8219d304f5e6e9cc04265",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "52b5132e95f182626ebb878b2f51163a80f859c2695ee79ffc975182fa7a431d",
+      "total_tokens": 2352,
+      "status": "returned",
+      "raw_response_not_yet_scored": "I cannot answer this. None of the retrieved excerpts come from the paper titled “Dual-site reinforcement unlocks high-energy O3-type layered cathodes for sodium-ion batteries,” and none report a sample labeled “NNFM-Ca” or a capacity retention at 1C between 2 and 4 V after 500 cycles. The available excerpts concern different papers and different samples (e.g., NaNFM/NaCaNFMN in [E1], [E2], tested at 2–4.2 V), so the requested record cannot be established from the provided evidence."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "6e01fe6b72286a25cdf3db86ade78f9a8b4392bdb8c8219d304f5e6e9cc04265",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:1894f770e635c9540edf7ce2fa4544985e5e0479b301a48c14f58a7512a43e28",
+          "paper_id": "P0593",
+          "page": 6,
+          "text_sha256": "2ec450d322e1e00b0ad55b7454523c8fbe0d5002e8b8ccbefbcfe725ab4d06d4",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:b23106729ba5cae2ce43aef452f9a977b177ff2053544fa499c07fa3def5c2a6",
+          "paper_id": "P0593",
+          "page": 6,
+          "text_sha256": "90480ee8e523a8adc4b0349724bd6e54dd790957859736faf6a8e5a7922f07c3",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:34fa41da25aeeadba34f358e5e75e9da1b94e1f5e715476bb8e97a55cd41cf6b",
+          "paper_id": "P0899",
+          "page": 6,
+          "text_sha256": "b80e00f8f21fd8fd344142933c87449241ea943fddfe9619f7e269bce826a7a6",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:749b648faf81497390fda838de5471c13358be8ec022997cafc07a89711655fe",
+          "paper_id": "P1267",
+          "page": 6,
+          "text_sha256": "bedc694c210e72922d42c3c4b84b3e538fab75ee5269c206093db09489cb44a1",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:6314f17e45d8f1e89e9e778625ae03da93403bc77cbd19550718e3a81f33ba47",
+          "paper_id": "P2030",
+          "page": 1,
+          "text_sha256": "3794866cf24b5fb03103155fa85171366760485627e23f186cbc464146d859db",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:3c47a9e33bfece069ea521a1a24c2426f83da08a9f654a2dac2499d61d30efa2",
+          "paper_id": "P0363",
+          "page": 7,
+          "text_sha256": "ba3af12b6c01ef5afc64b20dd674a1fa5a7e2c46c3d75609443b02264ae9239e",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "35e1520478657485e6b46e5363b0cfcdcbbaf1d9d6eb749bea41e4e8b41565d4",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 2352,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "I cannot answer this. None of the retrieved excerpts come from the paper titled “Dual-site reinforcement unlocks high-energy O3-type layered cathodes for sodium-ion batteries,” and none report a sample labeled “NNFM-Ca” or a capacity retention at 1C between 2 and 4 V after 500 cycles. The available excerpts concern different papers and different samples (e.g., NaNFM/NaCaNFMN in [E1], [E2], tested at 2–4.2 V), so the requested record cannot be established from the provided evidence.",
+  "cited_papers": [
+    "P0593"
+  ],
+  "elapsed_seconds": 5.896956166950986,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414473.815084,
+      "messages_sha256": "63bb87c579d90b7a9ab44a7813cb5016beff2a49ef672798c884a8c5cefbc277",
+      "input_tokens": 2102,
+      "output_tokens": 250,
+      "total_tokens": 2352,
+      "monetary_cost": null,
+      "output_text_chars": 486,
+      "finish_reason": "stop",
+      "reasoning_tokens": 129,
+      "error_chain_types": [],
+      "finished_unix": 1797414477.028456,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 2352,
+    "total_tokens": 2352,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

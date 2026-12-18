@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer\n\n**Publication:** *Enhancing reversible Na-ion intercalation by introducing K-ions into layered vanadyl phosphate for sodium-ion battery cathodes* (paper_id **P079**; DOI: 10.1088/2515-7655/ad3c27) [[paper:P079]]\n\n## Material and property\n\n| Item | Value |\n|---|---|\n| Cathode family | Layered vanadyl phosphate (VOPO₄·nH₂O-type, alkali pre-intercalated) |\n| Materials | KVOP (KVOPO₄) and NaVOP (NaVOPO₄) |\n| Average discharge voltage | **3.5 V** (both samples), sloping discharge plateau 3.3–3.9 V |\n| Voltage window | **2.0–4.3 V vs. Na⁺/Na** |\n| Cell / electrolyte (background) | Na half-cells, 1 M NaClO₄ in EC:PC (50:50 vol.) |\n| Cycle | Initial-cycle GCD, figure 3(b) |\n\n## Supporting evidence\n\n- **Direct quote (p. 6, discussion of figure 3(b)):** \"Both exhibited a slope discharge plateau between 3.3–3.9 V with a high average voltage of 3.5 V, which is in consistence with previous reports [13, 48].\" — retrieved evidence [2] [[paper:P079]]\n- **Test conditions (p. 6):** \"The electrochemical performance of Na half-cells was tested using 1 M NaClO₄ in EC:PC (50:50% vol.) as the electrolyte in the voltage range of 2.0–4.3 V (vs. Na⁺/Na).\" — retrieved evidence [1] [[paper:P079]]\n- **Graph record (traceable):** KVOP / KVOPO₄, `average_voltage = 3.5 V`, conditions `voltage_low_V = 2.0; voltage_high_V = 4.3`; source_line_number 5083; measurement_id `Measurement:source:872f46ca…de5e9f1`; evidence_id `Evidence:P079:c4b5782d023e9c64`; grounding_status = pass [[paper:P079]]\n\n## Disambiguation note\n\nThe same paper also reports a **different** average discharge voltage of **3.2 V for KVOP at 1000 mA g⁻¹** (2.0–4.3 V; source row 5094, `Evidence:P079:c4b5782d023e9c64`) — that is a high-rate value, not the 3.5 V initial-cycle average asked about [[paper:P079]]. Contextual capacities in the same 2.0–4.3 V window: KVOP 163/120 mAh g⁻¹ (charge/discharge) vs. NaVOP 147/89 mAh g⁻¹ (retrieved evidence [2]) [[paper:P079]].",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Identify material with gamma=0.75 and 90% retention at 100 cycles\",\n    \"Locate specific publication reporting this data\",\n    \"Extract figure or table evidence for traceability\"\n  ],\n  \"retrieval_focus\": [\n    \"capacity retention metrics\",\n    \"gamma parameter composition\",\n    \"voltage window 2.75-3.8V\",\n    \"publication source citation\"\n  ],\n  \"expected_output_format\": \"citation_with_evidence\",\n  \"entities\": [\n    \"gamma=0.75\",\n    \"90% capacity retention\",\n    \"100 cycles\",\n    \"layered oxide cathode\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 181,
+      "prompt_tokens": 319,
+      "total_tokens": 500,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 181
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 319
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-feec690a-d107-93ae-b7dd-93dd7de5d388"
+  }
+}

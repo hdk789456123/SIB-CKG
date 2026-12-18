@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: not supported by the corpus\n\n**No capacity value can be reported.** None of the retrieved evidence contains the formula **Na₄NiTh(PO₄)₃**, and no entry matches a Ni/Th-containing NASICON-type phosphate cathode. The queried 0.1 C / 1.5–4.5 V figure therefore cannot be grounded, and I will not supply a number.\n\nTwo additional flags on the premise:\n- **Thorium is not a reported redox-active or structural cation** in any sodium-ion NASICON cathode in this corpus; the Th⁴⁺ substitution implied by the formula has no literature basis here.\n- The formula appears to be a **non-existent or corrupted composition** (possibly a garbled variant of the well-documented Na₄MM′(PO₄)₃ family).\n\n## Closest verified analogues (Na₄MM′(PO₄)₃ family, NASICON-type polyanionic cathodes)\n\n| Material | Redox couples | Window (V) | Capacity (rate) |\n|---|---|---|---|\n| Na₄MnCr(PO₄)₃ | Mn⁴⁺/³⁺/²⁺ | 1.5–4.3 | 108.4 mAh g⁻¹ (0.1 C) |\n| Na₄MnCr(PO₄)₃ | Mn⁴⁺/³⁺/²⁺, Cr⁴⁺/³⁺ | 1.4–4.6 | 160.5 mAh g⁻¹ (0.05 C) |\n| Na₄MnAl(PO₄)₃ | Mn⁴⁺/³⁺/²⁺ | 1.5–4.3 | 90 mAh g⁻¹ (0.1 C) |\n| Na₄Mn₀.₉Mg₀.₁Cr(PO₄)₃ | Mn⁴⁺/³⁺/²⁺, Cr⁴⁺/³⁺ | 1.4–4.6 | 154.6 mAh g⁻¹ (0.1 C) |\n| Na₄MnV(PO₄)₃ | Mn³⁺/²⁺, V⁴⁺/³⁺ | 2.5–3.8 | 109.9 mAh g⁻¹ (0.2 C) |\n\nEvidence trace: comparison table, \"Manganese-based polyanionic cathodes for sodium-ion batteries,\" p. 5 [[paper:P068]]. Note that even these entries do **not** use the exact 1.5–4.5 V window at 0.1 C specified in the query.\n\n## Recommendation\nPlease confirm the intended formula. If you meant a Mn-based Na₄MM′(PO₄)₃ (e.g., Na₄MnCr(PO₄)₃ or Na₄MnAl(PO₄)₃), the values above apply directly; if you meant a Ni-substituted Na₄VMn(PO₄)₃-type composition, a targeted re-retrieval is needed, as the current evidence set covers only V/Mn/Cr/Al/Mg/Cu substitutions [[paper:P068]] [[paper:P2289]] [[paper:P072]].",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

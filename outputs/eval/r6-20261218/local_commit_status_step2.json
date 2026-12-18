@@ -1,0 +1,40 @@
+{
+  "review_entry": "AI-R6-002",
+  "branch": "codex/night-reinforcement-20261212",
+  "HEAD_before": "f61fe3ef3fb70e9b698b133e33a46693f9184ebf",
+  "HEAD_after": "f61fe3ef3fb70e9b698b133e33a46693f9184ebf",
+  "local_commit_status": "not_run",
+  "reason": "user requires install+lint+all pytest and isolated reproduce acceptance; pytest has 1 failure; do not commit",
+  "new_commit_hash": null,
+  "new_commit_file_count": 0,
+  "push_status": "not_run",
+  "remote_CI_status": "not_run",
+  "tag_status": "not_created",
+  "preexisting_staged_index_preserved": true,
+  "local_ref_difference_command": [
+    "git",
+    "log",
+    "--format=%H %s",
+    "HEAD",
+    "--not",
+    "--remotes"
+  ],
+  "local_commits_not_in_cached_remote_refs": [
+    "f61fe3ef3fb70e9b698b133e33a46693f9184ebf fix: add bound record lookup and retain failed R5 graph gate (AI-R5-004)",
+    "4313d22ac1d07aae0d9bc3bbcd87f82866cd3486 fix: enforce compact judge schema and accept R5 retest (AI-R5-003)",
+    "b233d6a99ba12019f674141c512937f026614da4 eval: retain compact-judge format failure evidence (AI-R5-003)",
+    "04e699988e4d9c91896dddeb7efb6070757355d4 fix: bound R5 outputs and isolate Text2Cypher client loops (AI-R5-003)",
+    "452d3ef8ecc83bbbaf8f1809343c79f9e308443f eval: record R5 ten-question cost pilot (AI-R5-002)",
+    "a24d0f68789574bf55c0763d5dcb291c71de8ad3 data: freeze 124 R5 questions with AI-R5-001 source review",
+    "fd5ec158ffaa6bf6656896c5b88be26d4296c2d1 data: correct R0 evidence anchors and freeze both sensitivity scopes",
+    "0007f392940f2de473b9745d972f64d7db05d634 data: freeze R0 batch 1 dispositions (AI-R0-008)",
+    "6e6c1981d3c4fa4e6ca4a54ba2dc39ae04ad0e05 fix: make optional test dependencies explicit and preserve legacy gold regression",
+    "4b8fe7f52760fa129984744948de253cfd84fcb9 chore: freeze batch 0 engineering and data checkpoints",
+    "ba2ec9d2589e1a249cbea1458c08f2ba6e98e20b data: add first-pass review of flagged gold rows",
+    "cff24e64c5f93495eb53c05e224aa8223bd2b29f data: add blind re-annotation templates for inter-annotator agreement",
+    "d05da71e2c3ace1d8fb8422ae23d96215912d37b data: add gold standard annotations (30 papers, 569 rows)",
+    "ecc53b8f9241eeb015216e75332935f510b3c529 docs: add pelican bike svg implementation plan",
+    "c84359c28a5d27e6856e7e22977735890dce52ea docs: define pelican bike svg animation design"
+  ],
+  "remote_tracking_limitation": "only cached refs inspected; no fetch/push; remote branch tip is not established by these local refs"
+}

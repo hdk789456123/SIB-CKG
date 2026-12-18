@@ -1,0 +1,35 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: not supported by the parsed corpus\n\n**No specific capacity can be reported for Na₂PtFe(CN)₆·2H₂O at 0.1 C in 1.5–4.5 V.** No retrieved passage, table row, or graph node in this corpus mentions a Pt-containing Prussian blue analogue (PBA), and no evidence entry pairs a \"Na₂MFe(CN)₆·2H₂O\" composition with that rate/window combination. Reporting a number here would be fabrication.\n\n### What the retrieved evidence actually covers\n\n**Cathode family:** Prussian blue analogues (hexacyanoferrates), Naₓ M[Fe(CN)₆]₁₋ᵧ·nH₂O with M = Fe, Mn, Co — not Pt.\n\n| Material (as parsed) | Voltage / redox | Capacity | Trace |\n|---|---|---|---|\n| Na₀.₆₁Fe[Fe(CN)₆]₀.₉₄·□₀.₀₆·2.79H₂O | 3.4 / 2.7 V | 170 mAh g⁻¹ at 25 mA g⁻¹ | [[paper:P087]] p. 7, PBA performance table |\n| Na₁.₇₂Mn[Fe(CN)₆]₀.₉₉·2.0H₂O | 3.27 / 3.57 V | 134 mAh g⁻¹ (low-rate) | [[paper:P087]] p. 7, same table |\n| Na₁.₃₂Mn[Fe(CN)₆]₀.₈₃·3.5H₂O | 3.2 / 3.6 V | 109 mAh g⁻¹ | [[paper:P087]] p. 7, same table |\n| Monoclinic M-NaFe(CN)·2H₂O | 2.0–3.9 V | 84 mAh g⁻¹ at C/4.5 (≈1.1 Na per formula unit; 76.6 mAh g⁻¹ = 1 Na theoretical) | [[paper:P2203]] p. 5, Fig. 2b–c discussion |\n\nThe 1.5–4.5 V window at 0.1 C does appear in the corpus, but only for **layered oxides**, e.g. O3-NaFe₀.₅Mn₀.₅O₂ → 160.4 mAh g⁻¹ (0.1 C, 1.5–4.5 V) [[paper:P1014]] p. 27, summary table; and NaNi₀.₃₃Fe₀.₃₃Mn₀.₃₃O₂ → 123 mAh g⁻¹ (1.5–4.5 V, 100 mA g⁻¹) [[paper:P1395]] p. 5, Table 1. These are a different cathode family and must not be transferred to the queried formula.\n\n### Caveats and next step\n- The formula as written is chemically atypical for a SIB PBA cathode (Pt in the N-coordinated M site is not represented anywhere in this corpus); it may be a transcription error for a Na₂M[Fe(CN)₆]·2H₂O species with M = Fe/Mn/Co/Ni/Zn.\n- To resolve, please confirm the intended transition metal, or supply the source document containing the Pt analogue. If the intended target is a Na-rich Fe- or Mn-based PBA, the dihydrate entries above are the closest grounded comparators, though none is reported at 0.1 C over 1.5–4.5 V in the parsed text.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 1219,
+      "prompt_tokens": 6221,
+      "total_tokens": 7440,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 352,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 6221
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen4-max",
+    "system_fingerprint": null,
+    "id": "chatcmpl-3b603953-7258-903d-a20c-830402af542b"
+  }
+}

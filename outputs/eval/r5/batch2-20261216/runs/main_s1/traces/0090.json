@@ -1,0 +1,111 @@
+{
+  "question_sha256": "5b1c6c742b6b49fa80919d0efbbe97bfb8d0c5dee7ea9f893cbdcff3f52618f8",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "c097e7e912e02f44f7ec8988e8c0f56c1fb0a8d639adf46f012f993bd0273515",
+      "total_tokens": 2851,
+      "status": "returned",
+      "raw_response_not_yet_scored": "**Publication:** *\"Sodium Rich Vanadium Oxy‐Fluorophosphate – Na3.2Ni0.2V1.8(PO4)2F2O – as Advanced Cathode for Sodium Ion Batteries.\"*\n\n**Supporting evidence:**\n\n- The abstract of this publication states that Na3.2Ni0.2V1.8(PO4)2F2O \"delivers an initial reversible capacity of 117 mAh g⁻¹ between 2.5 and 4.5 V under the 1C rate at room temperature, with 85% capacity retention after 900 cycles\" — matching the reported value, rate, voltage window, and first-cycle (initial) capacity [E1].\n- The corresponding measurement conditions are documented in Figure 2b: charge/discharge curves of the Na3.2Ni0.2V1.8(PO4)2F2O sample recorded at room temperature in CC mode at 1C rate in the voltage range 2.5–4.5 V vs. Na⁺/Na [E3].\n\n**Caveat:** The same paper's summary section states an initial capacity of 117 mAh g⁻¹ at **0.1C** rather than 1C [E6], so the excerpts are internally inconsistent about the C-rate; the 1C attribution rests on [E1] and [E3]."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "5b1c6c742b6b49fa80919d0efbbe97bfb8d0c5dee7ea9f893cbdcff3f52618f8",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:d60aa6e1f1fdcaa73ef6ad1b5f1c3ed145c3daaa2984ea57da56c3025c9b8514",
+          "paper_id": "P064",
+          "page": 1,
+          "text_sha256": "035f7bd9d98beb5dfdb80cde4e6e283c228de1cdb77cf6f2a23b6cf46bba652e",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:3baa35cc6f5f3c2ecaaad81a4c75b78b063ae87ea8849529a26aedd76488a400",
+          "paper_id": "P064",
+          "page": 5,
+          "text_sha256": "3f6730b39402ef93622969d37ab047c899b9449fcbd4db27e6f470ed76ac5248",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:8488ea5f052bf6324027eb1f7a8ccebfafadea279396237bcd9feca33c457c3c",
+          "paper_id": "P064",
+          "page": 5,
+          "text_sha256": "eb439856c7b34ddb4b016247bf6cb6c9bbc62fef4dc0dfa49291511a45da571a",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:6ad2c0273189b6e6a24abb9a46ac65be6cd66c2cfdcf218644e5321452075fdb",
+          "paper_id": "P064",
+          "page": 4,
+          "text_sha256": "4f638c9fb38210caeedfef53393ed1d0a25534d66ed22987ee55117ee97550be",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:94749b8c5928aaa0be67fbcaf71c3de5fe9ae529c77e4def42f0fd90b5d07f08",
+          "paper_id": "P064",
+          "page": 1,
+          "text_sha256": "b2b8e4c1574608dbd2c66f3595873a79f28d42ecb9fe12bf21a5f006c7cd394d",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:b9fd68c6af5668b31d46f821de8c7f7324ea596d56c3912e7310608fa8ec1939",
+          "paper_id": "P064",
+          "page": 8,
+          "text_sha256": "2814b64759a59600e8abca71c7a620b4046db0e20927c0eb8af0c8cc8a9e94a0",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "8c375968c61edd7e6e07923eadef0e9d781076afa62410fe3b7b1b3d40117747",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 2851,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "**Publication:** *\"Sodium Rich Vanadium Oxy‐Fluorophosphate – Na3.2Ni0.2V1.8(PO4)2F2O – as Advanced Cathode for Sodium Ion Batteries.\"*\n\n**Supporting evidence:**\n\n- The abstract of this publication states that Na3.2Ni0.2V1.8(PO4)2F2O \"delivers an initial reversible capacity of 117 mAh g⁻¹ between 2.5 and 4.5 V under the 1C rate at room temperature, with 85% capacity retention after 900 cycles\" — matching the reported value, rate, voltage window, and first-cycle (initial) capacity [E1].\n- The corresponding measurement conditions are documented in Figure 2b: charge/discharge curves of the Na3.2Ni0.2V1.8(PO4)2F2O sample recorded at room temperature in CC mode at 1C rate in the voltage range 2.5–4.5 V vs. Na⁺/Na [E3].\n\n**Caveat:** The same paper's summary section states an initial capacity of 117 mAh g⁻¹ at **0.1C** rather than 1C [E6], so the excerpts are internally inconsistent about the C-rate; the 1C attribution rests on [E1] and [E3].",
+  "cited_papers": [
+    "P064"
+  ],
+  "elapsed_seconds": 5.9006438329815865,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414862.1355362,
+      "messages_sha256": "463f24c5c4514922d907bfcfe944a7e487747034ee167f5bd07ed84fae061eed",
+      "input_tokens": 2366,
+      "output_tokens": 485,
+      "total_tokens": 2851,
+      "monetary_cost": null,
+      "output_text_chars": 949,
+      "finish_reason": "stop",
+      "reasoning_tokens": 178,
+      "error_chain_types": [],
+      "finished_unix": 1797414866.975575,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 2851,
+    "total_tokens": 2851,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

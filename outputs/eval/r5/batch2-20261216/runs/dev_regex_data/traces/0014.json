@@ -1,0 +1,271 @@
+{
+  "question_sha256": "533844b13bb0da04bee7db2513064a2c6f9216ce92579f82087422eb509804f9",
+  "status": "completed",
+  "raw_answer_not_yet_scored": "## Answer: not supported by the retrieved corpus\n\n**No specific capacity value for Na₀.₇TlMnO₂ at 0.1 C in 1.5–4.5 V can be grounded in the parsed evidence.** None of the eight retrieved passages (text or tables) contains this composition, and none reports a 0.1 C measurement in a 1.5–4.5 V window for a Tl- (or Ti-) substituted Na–Mn P2 oxide.\n\n### Evidence check\n| Retrieved source | Compositions / conditions actually reported | Match to query |\n|---|---|---|\n| High-Na P2 design study, pp. 6–7 | N0.8LFNMO / N0.67LFNMO; 2.5–4.3 V and 2.5–4.5 V; 0.1 C ≈ 102 mAh g⁻¹ (2.5–4.3 V), 65.6 mAh g⁻¹ at 10 C (2.5–4.5 V) [[paper:P1450]] | Different material and window |\n| Ribbon-superstructure / oxygen-redox suppression, p. 4 table | Na₀.₇₈Ni₀.₂₃Mn₀.₆₉O₂: 138 mAh g⁻¹ at 0.1 C, **2.0–4.5 V**; NaxCo₀.₁Mn₀.₉O₂: 183 mAh g⁻¹, 1.5–3.6 V [[paper:P1729]] | 0.1 C benchmark, but not 1.5–4.5 V and not Tl/Ti–Mn |\n| Multiscale structural engineering, p. 20 table | Na₀.₇Mg₀.₁₅Li₀.₁Mn₀.₇₅O₂: 266 mAh g⁻¹, 1.5–4.6 V, 10 mA g⁻¹; P2-Na₂/₃MnO₂@SA: 154.2 mAh g⁻¹, 1.5–4.0 V, 100 mA g⁻¹ [[paper:P1258]] | Wide-window Mn-based P2, no Tl/Ti analogue |\n| P2-Na₀.₆₇Ni₀.₂₃Fe₀.₁Mn₀.₆₇O₂, p. 5 Table 1 | NaNi₀.₃₃Fe₀.₃₃Mn₀.₃₃O₂: 123 mAh g⁻¹, 1.5–4.5 V, 100 mA g⁻¹; Na₀.₆₇Ni₀.₂₃Fe₀.₁Mn₀.₅₇Ti₀.₁O₂: 2.6–4.3 V, 100 mA g⁻¹ (first capacity not listed) [[paper:P1395]] | Closest Ti-containing P2 entry, but no capacity value and different window |\n| O3 Ni–Mn review, p. 12 table; symmetric-cell review, p. 16 table | Ti-doped O3 cathodes (2–4.2/4.3 V) [[paper:P1012]]; Ti-based **anode-side** entries Na₀.₅Ni₀.₂₅Mn₀.₆₀Ti₀.₁₅O₂ (1–2.5 V) and Na₀.₆₆Li₀.₂Mn₀.₅Ti₀.₅O₂ (0.6–3.2 V) [[paper:P1782]] | Not cathode-side 1.5–4.5 V data |\n\n### Interpretation notes\n- **Formula caution:** \"Tl\" (thallium) is not a reported substituent anywhere in this corpus; it is most plausibly an OCR/typographic rendering of **Ti** (titanium), i.e., a P2-type Na₀.₇[Ti,Mn]O₂. Even under that reading, the corpus contains no matching 0.1 C / 1.5–4.5 V record.\n- **Family context (background only):** the nearest cathode family in the corpus is Mn-based **P2 layered oxides** cycled in wide windows (1.5–4.0/4.6 V), where deep discharge to 1.5 V typically inflates first-cycle capacity but accelerates fade — e.g., 266 mAh g⁻¹ at 10 mA g⁻¹ for Na₀.₇Mg₀.₁₅Li₀.₁Mn₀.₇₅O₂ (1.5–4.6 V) [[paper:P1258]] versus 123 mAh g⁻¹ with only 43% retention over 150 cycles for NaNi₀.₃₃Fe₀.₃₃Mn₀.₃₃O₂ (1.5–4.5 V) [[paper:P1395]]. These are analogues, **not** the requested value.\n\n### Recommended next step\nRe-query the corpus with the corrected stoichiometry (e.g., \"Na0.7Ti0.3Mn0.7O2\", \"Na0.7[Ti,Mn]O2\", \"Ti-substituted P2 Na0.7MnO2\") and target rate-performance figures/tables reporting C-rate normalization, since 0.1 C values are usually given in figure panels rather than the summary tables retrieved here. Until such a record is retrieved, no numeric capacity should be attributed to Na₀.₇TlMnO₂.",
+  "answer_sha256": "1a83f5871966cc3d62fa9d6065d3d22711658415211ed240cfc3c70e3d71d5d0",
+  "cited_papers": [
+    "P1012",
+    "P1258",
+    "P1395",
+    "P1450",
+    "P1729",
+    "P1782"
+  ],
+  "available_papers": [
+    "P1012",
+    "P1258",
+    "P1395",
+    "P1450",
+    "P1729",
+    "P1782"
+  ],
+  "cited_graph_aggregates": [],
+  "available_graph_aggregates": [],
+  "workflow_traces": [
+    {
+      "name": "planner",
+      "detail": "task_type=fact_qa, focus=specific capacity values,rate capability data,voltage window specifications",
+      "status": "completed"
+    },
+    {
+      "name": "retrieve",
+      "detail": "mode=default, documents=8",
+      "status": "completed"
+    },
+    {
+      "name": "evidence_gate",
+      "detail": "mode=local_grounded, local=sufficient, external=skipped, run_mcp=False",
+      "status": "completed"
+    },
+    {
+      "name": "mcp",
+      "detail": "skipped=policy, focus=specific capacity values,rate capability data,voltage window specifications, evidence_policy_run=False",
+      "status": "completed"
+    },
+    {
+      "name": "answer",
+      "detail": "result_keys=answer,evidence_policy",
+      "status": "completed"
+    },
+    {
+      "name": "verify",
+      "detail": "phase=initial, judge_mode=llm_judge, confidence=1.0",
+      "status": "completed"
+    }
+  ],
+  "elapsed_seconds": 34.97709725005552,
+  "degradations": [],
+  "retrievals": [
+    {
+      "query_sha256": "533844b13bb0da04bee7db2513064a2c6f9216ce92579f82087422eb509804f9",
+      "documents": [
+        {
+          "chunk_id": "retrieval:d0c9e106ee0b791a4a8e10814944bb24612f591271f4d29313426b6a38cfdc38",
+          "paper_id": "P1450",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.6851
+        },
+        {
+          "chunk_id": "retrieval:b12928f1f688e3d1155af29797cc7273b984c05a70094f2c6717c9753a890fa7",
+          "paper_id": "P1450",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.5488
+        },
+        {
+          "chunk_id": "retrieval:44ba032416c85d75761c94275999932f522ab9d201b675186864e1d29c7d6203",
+          "paper_id": "P1729",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.4724
+        },
+        {
+          "chunk_id": "retrieval:1c0801edf6986be6f4793ad9a79ececd8942ef09b68ee2433f8616b4ba785bed",
+          "paper_id": "P1012",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.3886
+        },
+        {
+          "chunk_id": "retrieval:62624deafddd13effd2c5bb7636cab2c17f245e4c123d47ee2262e0771f78fbe",
+          "paper_id": "P1258",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.2856
+        },
+        {
+          "chunk_id": "retrieval:125a41c0cd103d6df89bec6db8ccb21ff478323f5019b22612446bdb992c7be5",
+          "paper_id": "P1782",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.2354
+        },
+        {
+          "chunk_id": "retrieval:56091860555901247d56fbecb5e0f7e98007d4f409877979a7c165a4059f4ea1",
+          "paper_id": "P1395",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.1176
+        },
+        {
+          "chunk_id": "retrieval:cbb07e80575cb958a79c8fd20c736eda9dc308223130519367135483c3a7504c",
+          "paper_id": "P1450",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.1027
+        }
+      ],
+      "graph_evidence": []
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "f498c50d217639b744df9a69c0e3fa5df7314bc470ce25eb1f362c4f0a45226e",
+      "allowed_papers": [
+        "P1012",
+        "P1258",
+        "P1395",
+        "P1450",
+        "P1729",
+        "P1782"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P1450]]",
+          "source_name": "Rational Design of High-Na P2-Type Cathodes for Sodium-Ion Batteries: Unveiling Phase Formation Principles and Composition–Structure–Performance Correlations",
+          "content_sha256": "0b3977e34fcb9bbd0788d6312bb98607c569d8bc9419122525087604621ca011"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P1450]]",
+          "source_name": "Rational Design of High-Na P2-Type Cathodes for Sodium-Ion Batteries: Unveiling Phase Formation Principles and Composition–Structure–Performance Correlations",
+          "content_sha256": "5806b51e36a50d65996f846369c1fdbc341232a2dd67c3424e811009de8881e4"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P1729]]",
+          "source_name": "Suppressing oxygen redox in layered oxide cathode of sodium-ion batteries with ribbon superstructure and solid-solution behavior",
+          "content_sha256": "c58a1450076cab24f819f96d111e901ad38ac9fafb818982987df625c9fdb2af"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P1012]]",
+          "source_name": "Insight into O3-type Ni-Mn-based layered oxides: Challenges, advances in element doping, and mechanism",
+          "content_sha256": "c5b53854ff9c1b80e903bdc050724bdc25f8763cf45b07df5455a337465ec348"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P1258]]",
+          "source_name": "Multiscale structural engineering of layered oxide cathode materials for sodium-ion batteries: From atomic modulation to electrode architecture",
+          "content_sha256": "d47ca9452025be2e20f7cad806b0b62fa650ae69e43c2dc2237ad67288e87cb0"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P1782]]",
+          "source_name": "Symmetric sodium-ion batteries-materials, mechanisms, and prospects",
+          "content_sha256": "b5b4e946f34346e7f1170b6ccaaaa36932f03ec7fdf2decbb14082b6802f35ab"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P1395]]",
+          "source_name": "P2‐Type Na0.67Ni0.23Fe0.1Mn0.67O2 Cathode Material with Suppressed P2−O2 Phase Transition for Sodium‐Ion Batteries",
+          "content_sha256": "d1e47329adffec111affe62bcbf3df1c1305e1d2ed50dffb552a4bb96b42a4d8"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 8,
+          "publication_marker": "[[paper:P1450]]",
+          "source_name": "Rational Design of High-Na P2-Type Cathodes for Sodium-Ion Batteries: Unveiling Phase Formation Principles and Composition–Structure–Performance Correlations",
+          "content_sha256": "83349d872289a3486091302aebacfdabf57371015d0a41016dbb1a58e40d31c5"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797514678.010271,
+      "messages_sha256": "78f84e4f45286970607144b275208aa107eed2460a69ef4ef234003641f82bda",
+      "input_tokens": 313,
+      "output_tokens": 159,
+      "total_tokens": 472,
+      "monetary_cost": null,
+      "output_text_chars": 403,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797514679.741759,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797514692.78384,
+      "messages_sha256": "63f13db7e8444c13d8765079f77f6d741c9fc540cd4a80d5b2674450c0d46f3a",
+      "input_tokens": 5235,
+      "output_tokens": 1904,
+      "total_tokens": 7139,
+      "monetary_cost": null,
+      "output_text_chars": 2927,
+      "finish_reason": "stop",
+      "reasoning_tokens": 601,
+      "error_chain_types": [],
+      "finished_unix": 1797514712.0877922,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797514712.105002,
+      "messages_sha256": "4a50953dab8a9f21a13c59c153a58a2fa8cdb53a684eb1a034feb05d4a0616f2",
+      "input_tokens": 3951,
+      "output_tokens": 37,
+      "total_tokens": 3988,
+      "monetary_cost": null,
+      "output_text_chars": 86,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797514712.973176,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 3,
+    "blocked_before_invoke": 0,
+    "returned": 3,
+    "failed_or_pending": 0,
+    "known_usage_n": 3,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 11599,
+    "total_tokens": 11599,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": 11599,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

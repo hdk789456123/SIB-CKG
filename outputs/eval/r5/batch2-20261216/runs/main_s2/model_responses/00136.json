@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Identify mentions of Na3Au2(SO4)3 in the parsed literature corpus\",\n    \"Locate electrochemical data reported for Na3Au2(SO4)3 at 0.1C\",\n    \"Restrict extraction to measurements within the 1.5 to 4.5 V voltage window\",\n    \"Extract the specific capacity value and units\",\n    \"Record supporting source metadata, including document, page, figure, or table if available\"\n  ],\n  \"retrieval_focus\": [\n    \"Na3Au2(SO4)3\",\n    \"specific capacity\",\n    \"0.1C\",\n    \"1.5 V\",\n    \"4.5 V\",\n    \"voltage window\",\n    \"galvanostatic charge-discharge\",\n    \"cathode material\",\n    \"sodium-ion battery\",\n    \"sulfate cathode\",\n    \"table\",\n    \"figure\"\n  ],\n  \"expected_output_format\": \"answer\",\n  \"entities\": [\n    \"Na3Au2(SO4)3\",\n    \"sodium-ion battery cathode\",\n    \"specific capacity\",\n    \"0.1C\",\n    \"1.5-4.5 V\",\n    \"parsed literature corpus\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 555,
+      "prompt_tokens": 423,
+      "total_tokens": 978,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 244,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 310
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 423
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-8cec90c5-f750-9706-8a18-f065f77befaa"
+  }
+}

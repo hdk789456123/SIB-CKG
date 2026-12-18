@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: not retrievable from the current evidence\n\n**No specific capacity value for Na₂PtMn(CN)₆ at 0.1 C (1.5–4.5 V) is present in the retrieved corpus.** I cannot supply a number without fabricating it.\n\n### What was checked\n\n| Item | Result |\n|---|---|\n| Cathode family | Prussian blue analogue (PBA) / hexacyanometallate, Na-rich Mn–N≡C–M type |\n| Target formula | Na₂PtMn(CN)₆ — **no match** in any retrieved passage or table row |\n| Closest family source | PBA review comparison table, p. 7 [[paper:P087]] |\n| Requested test condition (0.1 C, 1.5–4.5 V) | Present in the corpus, but only for **layered oxides**, not PBAs |\n\n### Evidence trace\n\n- The only PBA-family evidence retrieved is the review performance table on p. 7 [[paper:P087]]. Its visible rows cover Na₁.₃₂Mn[Fe(CN)₆]₀.₈₃·3.5H₂O (109 mAh g⁻¹ at 50 mA g⁻¹), Na₁.₇₂Mn[Fe(CN)₆]₀.₉₉·2.0H₂O (134 mAh g⁻¹), R-Na₁.₈₉Mn[Fe(CN)₆]₀.₉₇ (150 mAh g⁻¹ at 15 mA g⁻¹), Na₁.₉₆Mn[Mn(CN)₆]₀.₉₉·2H₂O (209 mAh g⁻¹ at 40 mA g⁻¹), and Na₁.₆₀Co[Fe(CN)₆]₀.₉₀. **No Pt-containing hexacyanometallate row appears**, and these entries are reported at fixed specific currents (mA g⁻¹) rather than at 0.1 C in a 1.5–4.5 V window.\n- The 0.1 C / 1.5–4.5 V condition does occur in the corpus, but for chemically unrelated layered oxides: 0.5%PMAA-AN@NLNM at 182.4 mAh g⁻¹ (Fig. 4b, p. 5) [[paper:P1192]]; P2-Na₀.₆₇Ni₀.₁₁Cu₀.₂₂Mn₀.₆₇O₂ at 157.8 mAh g⁻¹ (Fig. 2f, p. 3) [[paper:P1064]]; O3-NaFe₀.₅Mn₀.₅O₂ at 160.4 mAh g⁻¹ (summary table, p. 27) [[paper:P1014]]. These **must not be transferred** to Na₂PtMn(CN)₆.\n\n### Why substitution is invalid\n\nPBAs and layered oxides differ in redox chemistry (Fe/Mn–C≡N framework vs. TMO₂ slabs), theoretical capacity, and typical voltage windows (PBA plateaus ~2.8–3.6 V per [[paper:P087]]), so a layered-oxide 0.1 C value is not a proxy for a Pt-bridged PBA.\n\n### To resolve the query\n\nRetrieve the full PBA comparison table from [[paper:P087]] (rows beyond the truncated excerpt, including any M = Pt/Ni/Cu hexacyanometallates), or index a primary report on Na₂PtMn(CN)₆ specifying C-rate definition (1C = ? mA g⁻¹) and the 1.5–4.5 V window. Until then, the capacity remains **unverified in this corpus**.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

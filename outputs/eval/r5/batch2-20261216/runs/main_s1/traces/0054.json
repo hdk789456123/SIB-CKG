@@ -1,0 +1,113 @@
+{
+  "question_sha256": "89cc94421192d23e37a230e654fa0e34fbb09f298f023ee301a36c76570a9bf8",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "31b40377ca88d9e10fc4f2c7f1e8ee4ed49083f9ebf56c559ef99762a7711c69",
+      "total_tokens": 1904,
+      "status": "returned",
+      "raw_response_not_yet_scored": "I cannot answer this question from the provided excerpts.\n\nThe excerpts from the target paper only supply the title [E1], citation [E2], abstract [E3], and a synthesis-methods passage describing how Sample-A/Sample-A-NW and Sample-O/Sample-O-NW differ from Sample-S/Sample-S-NW in the iron precursor used [E4]. None of them report any specific capacity values for Sample-S at 0.2C or at 20C in the 2–4 V window, so no absolute difference can be computed.\n\nThe only capacity figures in the retrieved material come from different papers and different materials — NTO-coated Na₀.₄₄MnO₂ (e.g., 100.3 mAh g⁻¹ at 1C between 2 and 4.3 V) [E5] and P2-type Na₀.₇₀Ni₀.₂₀Cu₀.₁₅Mn₀.₆₅O₂ (99 mAh/g at 0.1C, 74 mAh/g at 1C between 2.00 and 4.25 V) [E6] — and cannot be substituted for Sample-S measurements.\n\nTo answer, the rate-performance data (or corresponding figure/table) for Sample-S in the 2–4 V range at 0.2C and 20C from the Nanomaterials 2022, 12, 1290 paper would be needed."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "89cc94421192d23e37a230e654fa0e34fbb09f298f023ee301a36c76570a9bf8",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:0569be5e39724dcb87b09b9c9f2d1703775ec1a864272a9628ec6191bdb0a224",
+          "paper_id": "P092",
+          "page": 1,
+          "text_sha256": "4de85508db38f9937f120b2d25c99c3965056805a300c24e59d795b9cfa6f5e6",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:6cd1c67679336e8a35efdb54592ba08a2aeb516d7f38237178839e0878f7afb1",
+          "paper_id": "P092",
+          "page": 1,
+          "text_sha256": "9b7843690f0e0208066fd3cc8f01f040c5733742c56ca15063f23012b50700b3",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:3f6eca8499ee4d18a499eeeda48159e7adb10f2a77d9b383d30a8229071f28ab",
+          "paper_id": "P092",
+          "page": 1,
+          "text_sha256": "d6567f8ee8cf1d5ef919c3e12b1cb5b283533f07a375a366ef01539ad99f9819",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:76dd5570bdd73efdcd06d7a391b29599aa7f292ae288163c9d3fc2263c4bb71b",
+          "paper_id": "P092",
+          "page": 7,
+          "text_sha256": "be9354cf3608d887481867da2ae495c9e901cf4e7fb6c2015276265b5ccfbf6f",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:9985e5ba6d6abf1178709463c112efdc7b31e6cc8df4ca33ba846e76aaefc601",
+          "paper_id": "P1233",
+          "page": 5,
+          "text_sha256": "d4a8e1b005cd2f3fe0ee2a3ad25211f4e711614a78970796229a29ee7e1803f5",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:1426b3091af390127af1065ef85d60d0504200bfc9db4f500a80e42a7ef7da13",
+          "paper_id": "P1676",
+          "page": 6,
+          "text_sha256": "23ce2cadb9f5de33b86f3030db93e34ae19803abd06b0339ba2073aa5284af85",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "d01c9986df0f5f62c1cd12a231f19a1fe87d8dbf7caceb5e43f85ca06a297603",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 1904,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "I cannot answer this question from the provided excerpts.\n\nThe excerpts from the target paper only supply the title [E1], citation [E2], abstract [E3], and a synthesis-methods passage describing how Sample-A/Sample-A-NW and Sample-O/Sample-O-NW differ from Sample-S/Sample-S-NW in the iron precursor used [E4]. None of them report any specific capacity values for Sample-S at 0.2C or at 20C in the 2–4 V window, so no absolute difference can be computed.\n\nThe only capacity figures in the retrieved material come from different papers and different materials — NTO-coated Na₀.₄₄MnO₂ (e.g., 100.3 mAh g⁻¹ at 1C between 2 and 4.3 V) [E5] and P2-type Na₀.₇₀Ni₀.₂₀Cu₀.₁₅Mn₀.₆₅O₂ (99 mAh/g at 0.1C, 74 mAh/g at 1C between 2.00 and 4.25 V) [E6] — and cannot be substituted for Sample-S measurements.\n\nTo answer, the rate-performance data (or corresponding figure/table) for Sample-S in the 2–4 V range at 0.2C and 20C from the Nanomaterials 2022, 12, 1290 paper would be needed.",
+  "cited_papers": [
+    "P092",
+    "P1233",
+    "P1676"
+  ],
+  "elapsed_seconds": 6.607854000059888,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414630.6104152,
+      "messages_sha256": "9c397fef94b47d01bfb22f78d34c0e05abc834ef589f1063f0d101f63a5d52d8",
+      "input_tokens": 1545,
+      "output_tokens": 359,
+      "total_tokens": 1904,
+      "monetary_cost": null,
+      "output_text_chars": 972,
+      "finish_reason": "stop",
+      "reasoning_tokens": 34,
+      "error_chain_types": [],
+      "finished_unix": 1797414634.869453,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 1904,
+    "total_tokens": 1904,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

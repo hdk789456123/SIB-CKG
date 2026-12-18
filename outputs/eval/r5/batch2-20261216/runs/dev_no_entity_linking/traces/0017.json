@@ -1,0 +1,277 @@
+{
+  "question_sha256": "5982a7467cdc1d3e7439b3d2656aa3c32184da4dc3ad33691e9f38802f5782e4",
+  "status": "completed",
+  "raw_answer_not_yet_scored": "## Answer: No supporting value found — the queried formula is not in the corpus\n\n**Material check.** `Na3Au2(PO4)2F3` (gold-based fluorophosphate) does not appear in any retrieved record. The corpus contains the vanadium analogue **Na₃V₂(PO₄)₂F₃** (sodium vanadium fluorophosphate, NASICON/polyanionic family), which is almost certainly the intended compound — \"Au\" appears to be a substitution error for \"V\". No gold-based polyanionic cathode is documented in the retrieved evidence.\n\n**Requested data point (0.1C, 1.5–4.5 V): not retrievable.** Even for Na₃V₂(PO₄)₂F₃, the corpus does not report a capacity under that rate/window combination.\n\n### Closest available evidence (not a substitute for the requested value)\n\n| Family | Formula | Voltage window | Capacity / rate | Evidence trace |\n|---|---|---|---|---|\n| Fluorophosphate (polyanionic) | Na₃V₂(PO₄)₂F₃ | 0.5–4 V (avg. 2.7 V, symmetric full cell) | 53 mAh g⁻¹, 400 cycles at **10C** | \"Symmetric sodium-ion batteries — materials, mechanisms, and prospects\", p. 16, materials table [[paper:P1782]] |\n\nNote the two mismatches: the rate is **10C, not 0.1C**, and the window is **0.5–4 V in a symmetric cell**, not 1.5–4.5 V vs. Na. This value therefore cannot be transferred to the queried condition.\n\n### Why other retrieved tables do not fill the gap\n- Mn-based polyanionic table (p. 5) lists Na₃MnTi(PO₄)₃ at 170 mAh g⁻¹ (0.1C, 1.5–4.3 V) and Na₃MnZr(PO₄)₃ at 105 mAh g⁻¹ (0.1C, 2.5–4.3 V) — different compositions, no fluorophosphate [[paper:P068]].\n- The Na₃V₂(PO₄)₃ optimization table (p. 33) includes 1.5–4.5 V entries (e.g., Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃, 178.3 mAh g⁻¹ at 0.1C), but these are **phosphates, not (PO₄)₂F₃ fluorophosphates** [[paper:P2289]].\n- Remaining hits concern layered oxides or NVP/LFP benchmarking and contain no fluorophosphate 0.1C data [[paper:P0367]] [[paper:P2308]] [[paper:P1381]] [[paper:P072]] [[paper:P0229]].\n\n### Recommendation\nConfirm the intended formula (likely Na₃V₂(PO₄)₂F₃) and re-query the corpus for its half-cell rate-performance table; a 0.1C / 1.5–4.5 V figure would need to come from a primary Na₃V₂(PO₄)₂F₃ electrochemistry paper not present in the current retrieval set. No numeric capacity should be recorded for `Na3Au2(PO4)2F3` in SIB-CKG on this evidence.",
+  "answer_sha256": "036113f0fc84cadcc3394794debd8b4962c737cfabf872fc6645abb0576c3e40",
+  "cited_papers": [
+    "P0229",
+    "P0367",
+    "P068",
+    "P072",
+    "P1381",
+    "P1782",
+    "P2289",
+    "P2308"
+  ],
+  "available_papers": [
+    "P0229",
+    "P0367",
+    "P068",
+    "P072",
+    "P1381",
+    "P1782",
+    "P2289",
+    "P2308"
+  ],
+  "cited_graph_aggregates": [],
+  "available_graph_aggregates": [],
+  "workflow_traces": [
+    {
+      "name": "planner",
+      "detail": "task_type=fact_qa, focus=specific_capacity,rate_performance,voltage_window",
+      "status": "completed"
+    },
+    {
+      "name": "retrieve",
+      "detail": "mode=default, documents=8",
+      "status": "completed"
+    },
+    {
+      "name": "evidence_gate",
+      "detail": "mode=local_grounded, local=sufficient, external=skipped, run_mcp=False",
+      "status": "completed"
+    },
+    {
+      "name": "mcp",
+      "detail": "skipped=policy, focus=specific_capacity,rate_performance,voltage_window, evidence_policy_run=False",
+      "status": "completed"
+    },
+    {
+      "name": "answer",
+      "detail": "result_keys=answer,evidence_policy",
+      "status": "completed"
+    },
+    {
+      "name": "verify",
+      "detail": "phase=initial, judge_mode=llm_judge, confidence=1.0",
+      "status": "completed"
+    }
+  ],
+  "elapsed_seconds": 28.21792995801661,
+  "degradations": [],
+  "retrievals": [
+    {
+      "query_sha256": "5982a7467cdc1d3e7439b3d2656aa3c32184da4dc3ad33691e9f38802f5782e4",
+      "documents": [
+        {
+          "chunk_id": "retrieval:20ec2573a5ed42613e52067c56114b4e8440348f8cebf3ffb38e549dc5ae90d6",
+          "paper_id": "P068",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.5549
+        },
+        {
+          "chunk_id": "retrieval:a7dce0af14144e892b3d569484568f3e32537ded9b6420b13f0e2a98a2e3f72e",
+          "paper_id": "P1782",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.5459
+        },
+        {
+          "chunk_id": "retrieval:cd8228226cd8cd11364a515ee51908757119d1ed81f892909c70d52fb4e5532b",
+          "paper_id": "P2289",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.5226
+        },
+        {
+          "chunk_id": "retrieval:de3882c832535d1ce60ed8e2d264236bd100ee1852cf4c353081f2c02a86291a",
+          "paper_id": "P0367",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.5197
+        },
+        {
+          "chunk_id": "retrieval:253a81044a63c67ec9d3be736bdcfbefbcb76cfc536f31bad2acb7a664cc6bb8",
+          "paper_id": "P2308",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.4146
+        },
+        {
+          "chunk_id": "retrieval:9c5d6a510822295a89e02d83f73c0296f23b93e900b986e5a63c8aec04c5e207",
+          "paper_id": "P1381",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.338
+        },
+        {
+          "chunk_id": "retrieval:81c0715cef42bdc874f9eaf3f54b16b91144801f6836e53a3099134ea1aa001e",
+          "paper_id": "P072",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.0119
+        },
+        {
+          "chunk_id": "retrieval:af39f7ecf1316093e7d8953e91878a586606b8710acec1ce481539358e1c96a3",
+          "paper_id": "P0229",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.0006
+        }
+      ],
+      "graph_evidence": []
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "c36baef360b138977d558aee97e05b6813ccf2516da909c43abd4872d72a4556",
+      "allowed_papers": [
+        "P0229",
+        "P0367",
+        "P068",
+        "P072",
+        "P1381",
+        "P1782",
+        "P2289",
+        "P2308"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P068]]",
+          "source_name": "Manganese‐based polyanionic cathodes for sodium‐ion batteries",
+          "content_sha256": "958cccef3d1eae8456fdd048204aadd269a4a6eb026a687d25917e61135efa28"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P1782]]",
+          "source_name": "Symmetric sodium-ion batteries-materials, mechanisms, and prospects",
+          "content_sha256": "22613a30635f35803b74db3cba54b24b93a1d8676f185f2198d0d61ccd0f09f1"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P2289]]",
+          "source_name": "Optimization Strategies of Na3V2(PO4)3 Cathode Materials for Sodium-Ion Batteries",
+          "content_sha256": "34fe6d000c3ba91ab43848bde80818433d60db978ff996829856f961c5660122"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P0367]]",
+          "source_name": "Carbon additives for P2–layered sodium–manganese–cobalt oxide cathode for Na-ion batteries: percolation characteristics and electrochemical performance",
+          "content_sha256": "484429f3425737f60c4006d23532f7638f3d7a3164c15dbf34d198de66970efc"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P2308]]",
+          "source_name": "Progress in multi-electron sodium vanadium phosphate cathode for emerging sodium-ion batteries",
+          "content_sha256": "e57e9186bc28ebcdf8cc0a497ac0b0d1812def32b7707300ba5fc7e91ded108e"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P1381]]",
+          "source_name": "Phase engineering of Ni-Mn binary layered oxide cathodes for sodium-ion batteries",
+          "content_sha256": "01603d03a51f348ad28296fb07fded7436786a3ab75b2ff663d378026f01efbd"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P072]]",
+          "source_name": "Thermal Stability of NASICON-Type Na3V2(PO4)3 and Na4VMn(PO4)3 as Cathode Materials for Sodium-ion Batteries",
+          "content_sha256": "5b63f8ce60988502e4797ea51996f905eb3fa306cd4593ba826732f3f7e279f7"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 8,
+          "publication_marker": "[[paper:P0229]]",
+          "source_name": "Acid-Assisted Surface Modification of O3-type Sodium Layered Oxides for Long-Life and Safe Sodium-Ion Batteries",
+          "content_sha256": "bb8109de3252163e93e910c4c91fd8ad820cd975bf92fb8e9e8c7ec94b9aab3f"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797513618.4453151,
+      "messages_sha256": "a6324fb63fa0dd5e384b16975d12aa58505714cf4d0df3ad540ef29e0ccbab33",
+      "input_tokens": 314,
+      "output_tokens": 151,
+      "total_tokens": 465,
+      "monetary_cost": null,
+      "output_text_chars": 348,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797513620.116498,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797513634.5114381,
+      "messages_sha256": "a9ab1be9dbb3121d76eb96a487496264d185d8cc338e0e9d658663a738a6b646",
+      "input_tokens": 5036,
+      "output_tokens": 1046,
+      "total_tokens": 6082,
+      "monetary_cost": null,
+      "output_text_chars": 2274,
+      "finish_reason": "stop",
+      "reasoning_tokens": 232,
+      "error_chain_types": [],
+      "finished_unix": 1797513645.860044,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797513645.8755908,
+      "messages_sha256": "2943c110b0e0b6edc28ea82a68ddedd46f7d21cf97464f12c65c11eb3b45de93",
+      "input_tokens": 3749,
+      "output_tokens": 39,
+      "total_tokens": 3788,
+      "monetary_cost": null,
+      "output_text_chars": 90,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797513646.648143,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 3,
+    "blocked_before_invoke": 0,
+    "returned": 3,
+    "failed_or_pending": 0,
+    "known_usage_n": 3,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 10335,
+    "total_tokens": 10335,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": 10335,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

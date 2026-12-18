@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: No supporting record found — the queried formula is not in the corpus\n\n**Cathode family:** NASICON-type / polyanionic phosphate cathodes (Na₃M₂(PO₄)₃ framework).\n**Queried material:** Na₃Th₂(PO₄)₃ (thorium-based).\n\n**Finding:** None of the retrieved evidence contains Na₃Th₂(PO₄)₃, nor any Th-bearing NASICON composition. The parsed tables cover V-, Mn-, Ti-, Zr-, Cr-, Fe-, Mg-, Ni-, Y-, and high-entropy-substituted Na₃V₂(PO₄)₃ / Na₃M M′(PO₄)₃ systems only [[paper:P068]] [[paper:P2305]] [[paper:P2289]] [[paper:P1782]]. Therefore **no specific capacity at 0.1 C in 1.5–4.5 V can be reported for Na₃Th₂(PO₄)₃ from this corpus**, and no value should be inferred for it.\n\n### Closest evidenced entries (for reference only — not the queried compound)\n\n| Material | Redox couples | Window (V) | Capacity / rate | Evidence |\n|---|---|---|---|---|\n| Na₃MnTi(PO₄)₃ | Mn⁴⁺/³⁺/²⁺, Ti⁴⁺/³⁺ | 1.5–4.3 | 170 mAh g⁻¹ at 0.1 C (D_Na⁺ = 2.44×10⁻¹⁰ cm² s⁻¹, CV) | [[paper:P068]], p. 5, Mn-based polyanionic cathode summary table |\n| Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃ | Fe²⁺, Cr³⁺, Ti³⁺ | **1.5–4.5** | **178.3 mAh g⁻¹ at 0.1 C**; 69.48% retention after 5000 cycles at 5 C | [[paper:P2289]], p. 33, doped-NVP performance table |\n| Na₃Mn₀.₉₅V₀.₀₅Ti(PO₄)₃ | Mn⁴⁺/³⁺/²⁺, Ti⁴⁺/³⁺ | 1.5–4.3 | 133.6 mAh g⁻¹ at 0.1 C | [[paper:P068]], p. 5, same table |\n\nThe only entry matching the exact 1.5–4.5 V / 0.1 C condition is the high-entropy Fe–V–Cr–Ti composition (178.3 mAh g⁻¹) [[paper:P2289]]; it is chemically distinct from the queried Th compound and must not be substituted for it.\n\n### Evidence trace / caveat\n- Searched retrieved tables from four NASICON/polyanionic reviews plus one thermal-stability study [[paper:P072]]; zero hits for \"Th\" as a framework cation.\n- Thorium is radioactive and is not a reported SIB cathode redox center in this corpus; the formula may be a typo or an unsupported/hypothetical composition. If you intended **Na₃Ti₂(PO₄)₃**, **Na₃MnTi(PO₄)₃**, or **Na₃MnZr(PO₄)₃** (105 mAh g⁻¹ at 0.1 C, 2.5–4.3 V [[paper:P068]]), please confirm and I can extract the exact figure.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

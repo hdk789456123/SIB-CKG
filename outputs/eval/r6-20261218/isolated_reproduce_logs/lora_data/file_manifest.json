@@ -1,0 +1,72 @@
+{
+  "files": {
+    "data_summary.json": {
+      "row_count": null,
+      "sha256": "c2b58f0814f12af786014fc838dafab506ff3b2f6a1e496fee1a226f29b47ea0"
+    },
+    "dataset_info.json": {
+      "row_count": null,
+      "sha256": "20858749fac05cebe84de9d903fee611a1a35d2fb7a650121969d8affdd338ea"
+    },
+    "input_snapshot.jsonl": {
+      "row_count": 1934,
+      "sha256": "720c8d40ba9e4f07439e92b4545adbaaa4f616621915f532d027913d8b114b9a"
+    },
+    "split_manifest.json": {
+      "row_count": null,
+      "sha256": "69ca942e9c76c56a2bebf564835b660492a43a2e90ee5a6040c62be0b3eaec42"
+    },
+    "train.jsonl": {
+      "row_count": 2268,
+      "sha256": "24e88ee2d86be2ed416997a1d0f1b5e1ef05f7c2f11902068fcc88eb67d836b4"
+    },
+    "train.provenance.jsonl": {
+      "row_count": 2268,
+      "sha256": "652a9337871ef708a12184e8e51da34ba9337103800ce6e75c269486f1eb262f"
+    },
+    "val.jsonl": {
+      "row_count": 102,
+      "sha256": "3e56f42cd1c2af1be5ca364f391781db851f0450ac7fb367db3eaf22709934cd"
+    },
+    "val.provenance.jsonl": {
+      "row_count": 102,
+      "sha256": "3760504569eca228d8143b62f523e2ff29c739ab7e48e289c5e521a8e92a218f"
+    }
+  },
+  "schema_version": "r7_candidate_export_v1",
+  "source_config": {
+    "cache_path": "data/processed/llm_extraction/cache.sqlite3",
+    "global_batch_char_budget": 6000,
+    "global_modalities": [
+      "caption",
+      "table",
+      "text"
+    ],
+    "input_snapshot_sha256": "720c8d40ba9e4f07439e92b4545adbaaa4f616621915f532d027913d8b114b9a",
+    "model": "qwen3.7-plus",
+    "policy_version": "r7_source_candidate_v2",
+    "prompt_version": "extract_v2",
+    "replay_source": "input_snapshot",
+    "system_prompt_sha256": "9d6a2d299580ec5c8cc209db7e72d8555502aabea22d437500fd39eafdc080f2",
+    "val_fraction": 0.05
+  },
+  "source_config_sha256": "acb255bd66a78dfec2c1f93fa52b4d3c14f7cb2b29dfd5cefe35b5589f3b6e8b",
+  "source_inputs": {
+    "gold_papers": {
+      "path": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/data/gold/papers.csv",
+      "sha256": "875b9ff7f0e2ccd8123b2826316183fd69de5f8a9a98940ced08945e5a6d1914"
+    },
+    "input_snapshot": {
+      "path": "/Users/houdengke/Downloads/develop/sib_ckg/outputs/overnight/20261213-182815-249867-r6-ledger-isolated/lora_data/input_snapshot.jsonl",
+      "sha256": "720c8d40ba9e4f07439e92b4545adbaaa4f616621915f532d027913d8b114b9a"
+    },
+    "registry": {
+      "path": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/data/processed/corpus_registry.jsonl",
+      "sha256": "3caac40059ca21aaf3ffaf33a4635b89eb3adc25bf314ee7bbde676f66359041"
+    },
+    "system_prompt": {
+      "path": "/Users/houdengke/Downloads/develop/sib_ckg_r6-repro-20261218/backend/infrastructure/ingestion/llm_extraction/prompts/extract_v2.md",
+      "sha256": "9d6a2d299580ec5c8cc209db7e72d8555502aabea22d437500fd39eafdc080f2"
+    }
+  }
+}

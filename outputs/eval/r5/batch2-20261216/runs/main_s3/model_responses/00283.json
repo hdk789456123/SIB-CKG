@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer\n\n**Publication:** *Enhancing reversible Na-ion intercalation by introducing K-ions into layered vanadyl phosphate for sodium-ion battery cathodes* — paper_id **P079**, DOI 10.1088/2515-7655/ad3c27 [[paper:P079]]\n\n## Material / family\n- **Cathode family:** layered vanadyl phosphate (VOPO₄·nH₂O-type, alkali pre-intercalated)\n- **Materials:** KVOP (KVOPO₄) and NaVOP (NaVOPO₄), tested as sodium-ion battery cathodes in Na half-cells\n\n## Reported value and test conditions\n| Item | Value |\n|---|---|\n| Average (discharge) voltage | **3.5 V** for both KVOP and NaVOP |\n| Voltage window | **2.0–4.3 V vs. Na⁺/Na** |\n| Discharge plateau shape | sloping plateau between 3.3–3.9 V |\n| Cell / electrolyte (background) | Na half-cell, 1 M NaClO₄ in EC:PC (50:50 vol.) |\n| Cycle | initial-cycle GCD, figure 3(b) |\n\n## Supporting evidence\n1. **Value statement (p. 6, discussion of figure 3(b)):** \"The GCD profiles of KVOP and NaVOP are in good agreement with their respective CV curves (figure 3(b)). **Both exhibited a slope discharge plateau between 3.3–3.9 V with a high average voltage of 3.5 V**, which is in consistence with previous reports [13, 48].\" [[paper:P079]]\n2. **Voltage window / conditions (p. 6):** \"The electrochemical performance of Na half-cells was tested using 1 M NaClO₄ in EC:PC (50:50% vol.) as the electrolyte **in the voltage range of 2.0–4.3 V (vs. Na⁺/Na)**.\" [[paper:P079]]\n3. **Graph record (structured):** KVOP (KVOPO₄), `average_voltage = 3.5 V`, conditions `voltage_low_V = 2.0; voltage_high_V = 4.3`; source_line 5083; `evidence_id = Evidence:P079:c4b5782d023e9c64`; grounding_status = pass [[paper:P079]]\n\n## Context and caveat\n- Accompanying initial capacities in the same window: KVOP 163 mAh g⁻¹ charge / 120 mAh g⁻¹ discharge vs. NaVOP 147 / 89 mAh g⁻¹ [[paper:P079]].\n- Do **not** confuse this with the separate rate-capability record from the same paper: KVOP maintains an average discharge voltage of **3.2 V at 1000 mA g⁻¹** (same 2.0–4.3 V window; source_line 5094) — a different current-density condition, not the 3.5 V initial-cycle value [[paper:P079]].",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

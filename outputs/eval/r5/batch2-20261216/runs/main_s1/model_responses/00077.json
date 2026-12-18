@@ -1,0 +1,35 @@
+{
+  "generations": [
+    [
+      {
+        "text": "I cannot answer this question from the retrieved evidence. None of the excerpts report any data for a compound identified as Na₄NiTh(PO₄)₃, and none give a specific capacity value at 0.1C in a 1.5–4.5 V window for such a material.\n\nWhat the excerpts actually cover:\n- [E1] describes NMCMO-x layered materials with cycling at 0.1C between 1.5 and 4.5 V, but the caption gives no capacity value.\n- [E4] reports P2-NLCMO/P2-NCMO galvanostatic curves at 0.1C between 1.5 and 4.5 V, again without a stated numerical capacity.\n- [E2], [E5], [E6] concern other layered oxide cathodes and different voltage windows/rates; [E3] gives 202 mAh g⁻¹ but at a specific current of 17.3 mA g⁻¹ for a P2-type material, not for the compound asked about.\n\nSince no excerpt supports a capacity figure for Na₄NiTh(PO₄)₃ under the stated conditions, any number would be unsupported.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 343,
+      "prompt_tokens": 1335,
+      "total_tokens": 1678,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 79,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 1335
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen4-max",
+    "system_fingerprint": null,
+    "id": "chatcmpl-acbe393c-fe47-94bc-8bf4-55e44fb8daa7"
+  }
+}

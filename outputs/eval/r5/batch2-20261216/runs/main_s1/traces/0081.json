@@ -1,0 +1,116 @@
+{
+  "question_sha256": "3c7fdf2830a173a42bb520b4588b88702e352db4623ffaafb872ae900c8bd2da",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "db8ca83ef358f46f4fe3ad14fce19b0fbd49253072aa24d979ee9107d884dc84",
+      "total_tokens": 1511,
+      "status": "returned",
+      "raw_response_not_yet_scored": "**Publication:** \"A distinctive strategy of Sb doped quaternary oxide cathodes materials toward energy storage of electric equipment for sodium-ion batteries\" [E1].\n\n**Supporting evidence:** The excerpt discusses cycling of the NMTSb_x electrodes at 8 C over 200 cycles (Fig. S5), noting 66.7 % retention for NMTSb0.03 and 28.7 % for NMTSb0.07, and then states that for NMTSb0.01 and NMTSb0.02 the corresponding capacity retention of the 200 cycles \"could maintain 33.3%, 45.5% at 8C\" — i.e., 33.3 % for NMTSb0.01 [E1].\n\nNone of the other excerpts report this value or material [E2][E3][E4][E5][E6]."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "3c7fdf2830a173a42bb520b4588b88702e352db4623ffaafb872ae900c8bd2da",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:3804b1df825b2306fe145cc4f5ad49bf5251c5a4e6712a8d960b5139ac286ce4",
+          "paper_id": "P0171",
+          "page": 6,
+          "text_sha256": "595d6095245e56abc42c1aca99512beb676c4d1ced8ba9daf8b0d59dc28a4773",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:e79bda1c52490099d487273b9195b70ea336c458e307f082877b94cc8620a851",
+          "paper_id": "P0786",
+          "page": 6,
+          "text_sha256": "c662e30ac78ab15df39079007b6a9cd8ced614b8a2b7a9ecb32a03aef0331824",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:ae282722676ff5776a235cf2d5d34bce48652c775cbada747908f8e269224484",
+          "paper_id": "P1059",
+          "page": 7,
+          "text_sha256": "ad3feb10ba5125ad21d3917df12c25c56787f6c14ffe3e399747b9f996c0fdc7",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:5a578a7bf7c130ba478cc6d379b1405c7dcdaaea2c99e69ef184151133f9a2f7",
+          "paper_id": "P0492",
+          "page": 2,
+          "text_sha256": "0328c74e782abff1d3a1d3619dc3b6dc761e8bd99001978ac7112197b8d4577a",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:d0c96342b8197c76c678b608018e24cc43e6ac33c80b318b8245316441f52d70",
+          "paper_id": "P0813",
+          "page": 1,
+          "text_sha256": "00c2545670855da55acc2602a46bf62f2558bb6f3e31931b17d1791e11d66036",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:0679ccb4528cccde065ffc3942b498bdb764d04a4e8a5fd7fce1fc3b4ff1b57f",
+          "paper_id": "P0934",
+          "page": 1,
+          "text_sha256": "1a91918ec47617f4425c0d708fdd35fb8a63198bf4baae7166a1c8d6f6cf300b",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "44fc4666e71e2180c9e22f9c8a5d6b4e5f5b5434d24fe781b88dc1dd04816283",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 1511,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "**Publication:** \"A distinctive strategy of Sb doped quaternary oxide cathodes materials toward energy storage of electric equipment for sodium-ion batteries\" [E1].\n\n**Supporting evidence:** The excerpt discusses cycling of the NMTSb_x electrodes at 8 C over 200 cycles (Fig. S5), noting 66.7 % retention for NMTSb0.03 and 28.7 % for NMTSb0.07, and then states that for NMTSb0.01 and NMTSb0.02 the corresponding capacity retention of the 200 cycles \"could maintain 33.3%, 45.5% at 8C\" — i.e., 33.3 % for NMTSb0.01 [E1].\n\nNone of the other excerpts report this value or material [E2][E3][E4][E5][E6].",
+  "cited_papers": [
+    "P0171",
+    "P0786",
+    "P1059",
+    "P0492",
+    "P0813",
+    "P0934"
+  ],
+  "elapsed_seconds": 3.630642042029649,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414809.7407181,
+      "messages_sha256": "36cb61bc50344663d8c42c2e2e7999e2283aae3051c41eea0e9fba6162e9c10a",
+      "input_tokens": 1276,
+      "output_tokens": 235,
+      "total_tokens": 1511,
+      "monetary_cost": null,
+      "output_text_chars": 599,
+      "finish_reason": "stop",
+      "reasoning_tokens": 29,
+      "error_chain_types": [],
+      "finished_unix": 1797414812.5542002,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 1511,
+    "total_tokens": 1511,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

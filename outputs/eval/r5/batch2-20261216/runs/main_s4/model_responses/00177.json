@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer\n\n**Absolute difference ≈ 13.36 mAh g⁻¹** (120.99 − 107.63).\n\n### Material and family\n- **Cathode family:** O3-type layered transition-metal oxide (Na–Ni–Fe–Mn based), Ca/Ti dual-site reinforced.\n- **Material:** NNFM-CaTi, reported in \"Dual-site reinforcement unlocks high-energy O3-type layered cathodes for sodium-ion batteries\" (DOI: 10.1016/j.ensm.2026.105393) [[paper:P0131]].\n\n### The two reported measurements (same material, 2.0–4.2 V window)\n\n| Condition | Reported discharge specific capacity | Evidence |\n|---|---|---|\n| 5 C, 2.0–4.2 V | 120.99 mAh g⁻¹ | \"the discharge capacity of NNFM-CaTi is up to 120.99 mAh g⁻¹ at 5 C\" (p. 6; source line 409) [[paper:P0131]] |\n| 10 C, 2.0–4.2 V | 107.63 mAh g⁻¹ | \"NNFM-CaTi maintains a high discharge capacity of 107.63 mAh g⁻¹ upon increasing the rate to 10 C\" (source line 404) [[paper:P0131]] |\n\n**Computation:** |120.99 − 107.63| = **13.36 mAh g⁻¹** (≈11.0% of the 5 C value).\n\n### Comparison notes (descriptive, not causal)\n- Both figures are discharge capacities reported for the same NNFM-CaTi sample under the high-cut-off 2.0–4.2 V protocol; the 10 C figure is the lower of the two reported values. This is a comparison of two reported measurements only — no causal effect of rate is inferred here.\n- **Metadata caveat:** the 5 C record carries only `c_rate = 5.0` in the extracted conditions; its 2.0–4.2 V assignment comes from the surrounding page-6 text discussing the 2.0–4.2 V cycling/rate discussion (Fig. 3h, Fig. S15) [[paper:P0131]]. The 10 C record explicitly carries `voltage_low = 2.0 V, voltage_high = 4.2 V`.\n- **Do not confuse** with the separately reported 10 C value of **108.73 mAh g⁻¹ at 2.0–4.0 V** (source line 396), which belongs to the lower-voltage window and is not used in this difference [[paper:P0131]].\n\n### Evidence trace\n- Publication P0131; measurement rows 409 (5 C, 120.99 mAh g⁻¹; chunk 6df84ae4b911ee2a) and 404 (10 C, 2.0–4.2 V, 107.63 mAh g⁻¹; chunk b393647ff279b611); graph schema kg-source-measurements-v2.2; both records `grounding_status = pass`, `claim_support = not_assessed` [[paper:P0131]].\n- Values are text-reported numbers, not figure readings; no figure-derived estimates were used.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

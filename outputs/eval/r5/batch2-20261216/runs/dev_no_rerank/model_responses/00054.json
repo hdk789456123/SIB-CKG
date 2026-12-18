@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: not supported by the corpus\n\n**No specific capacity for Na₄RuCr(PO₄)₃ at 0.1 C in 1.5–4.5 V can be reported** — this composition does not appear anywhere in the retrieved evidence. None of the eight retrieved passages (NASICON chemical-map, high-entropy strategy, Na₃V₂(PO₄)₃ optimization, symmetric-cell, and thermal-stability sources) contains a Ru-bearing NASICON phase, let alone a 0.1 C / 1.5–4.5 V measurement for one. Reporting a number here would be fabrication.\n\n**Family context:** the queried formula belongs to the NASICON/polyanion phosphate family (Na₄MM′(PO₄)₃ type, i.e., Na-rich mixed-transition-metal phosphates analogous to Na₄VMn(PO₄)₃ and Na₄CrMn(PO₄)₃). Ru substitution is not documented in this corpus.\n\n### Closest documented analogues (different materials — not answers to the query)\n\n| Material (family) | Voltage window | Capacity / rate | Evidence trace |\n|---|---|---|---|\n| Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃ (high-entropy NASICON) | **1.5–4.5 V** | **178.3 mAh g⁻¹ at 0.1 C**; 69.48 % retention after 5000 cycles at 5 C | \"Optimization Strategies of Na₃V₂(PO₄)₃ Cathode Materials,\" p. 33, comparison table, ref. [126] [[paper:P2289]] |\n| Na₃VCr(PO₄)₃ (Cr-substituted NASICON) | (table window not shown in excerpt) | 81 mAh g⁻¹ at 0.1 C; 70 mAh g⁻¹ retained, 91.13 % after 1000 cycles at 10 C | \"Emerging high-entropy strategy,\" p. 17, table [[paper:P0659]] |\n| Na₄CrᴵᴵᴵMnᴵᴵ(PO₄)₃ (Na₄-type NASICON) | up to ~4.1 V vs Na/Na⁺ | 160 mAh g⁻¹ gravimetric / 566 Wh kg⁻¹ **theoretical**; only 40 mAh g⁻¹ reported below 1.6 V | \"A chemical map of NaSICON electrode materials,\" p. 2 [[paper:P2240]] |\n| Na₄VMn(PO₄)₃ (Na₄-type NASICON) | charged to 4.5 V (thermal-stability test) | no 0.1 C capacity given in retrieved snippet | \"Thermal Stability of NASICON-Type Na₃V₂(PO₄)₃ and Na₄VMn(PO₄)₃,\" p. 9, figure label \"Na4VMn(PO₄)3-4.5V\" [[paper:P072]] |\n\n### Caveats\n- The 178.3 mAh g⁻¹ / 0.1 C / 1.5–4.5 V entry matches the **test conditions** in your question exactly, but it is a V-based high-entropy NASICON, **not** Na₄RuCr(PO₄)₃; do not transfer the value.\n- If the intended formula was Na₄CrMn(PO₄)₃ or Na₃VCr(PO₄)₃, the corpus supports only the values listed above (theoretical/low-voltage-limited for the former). Please confirm the composition, or supply the Ru-NASICON primary paper, and the 0.1 C figure can be extracted directly.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

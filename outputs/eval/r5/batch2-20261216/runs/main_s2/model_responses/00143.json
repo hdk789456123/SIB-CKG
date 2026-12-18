@@ -1,0 +1,37 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"unsupported_claims\": [\n    {\n      \"claim\": \"Na2XeMn(CN)6 is not chemically viable because Xe is a noble gas and both PBA framework sites must be transition metals.\",\n      \"issue\": \"The supplied corpus does not provide a structural or chemical rule establishing this, and the query asks for evidence from the parsed literature corpus rather than external chemical reasoning.\",\n      \"action\": \"revise\"\n    },\n    {\n      \"claim\": \"The formula is almost certainly corrupted, likely intended to be Na2Mn[Mn(CN)6] or Na2Mn[Fe(CN)6].\",\n      \"issue\": \"This is a speculative correction that is not supported by any supplied source.\",\n      \"action\": \"revise\"\n    },\n    {\n      \"claim\": \"Na1.96Mn[Mn(CN)6]0.99·2H2O delivers 209 mA h g-1 at 40 mA g-1 with 2.8/3.6 V plateaus.\",\n      \"issue\": \"This row is not present in the supplied P087 evidence excerpt; the excerpt shows other Mn-based Prussian blue analogue entries but not this one.\",\n      \"action\": \"revise\"\n    },\n    {\n      \"claim\": \"PBA cells are typically cycled around 2.0–4.2 V vs Na+/Na.\",\n      \"issue\": \"No supplied source states this typical voltage range.\",\n      \"action\": \"revise\"\n    },\n    {\n      \"claim\": \"The corpus contains no material 'Na2XeMn(CN)6'.\",\n      \"issue\": \"The provided evidence shows no entry for this formula, but this is better phrased as no evidence in the supplied corpus rather than an absolute corpus-wide material claim.\",\n      \"action\": \"revise\"\n    },\n    {\n      \"claim\": \"No retrieved passage reports any capacity at 0.1C in a 1.5–4.5 V window for such a composition.\",\n      \"issue\": \"This should be limited to the supplied evidence; absence from the provided excerpts does not prove absence from all possible retrieved passages.\",\n      \"action\": \"revise\"\n    }\n  ],\n  \"revised_answer\": \"Using the provided evidence, no specific capacity can be reported for Na2XeMn(CN)6 at 0.1C between 1.5 and 4.5 V. The supplied corpus contains no entry for that formula and no source reporting such a measurement. The closest PBA table entries are Mn-based hexacyanometallates: Na1.72Mn[Fe(CN)6]0.99·2.0H2O with 134 mA h g-1 at 6 mA g-1 and plateaus at 3.27/3.57 V, and R-Na1.89Mn[Fe(CN)6]0.97 with 150 mA h g-1 at 15 mA g-1 and a 3.5 V plateau [[paper:P087]]; these are not stated as 0.1C or within 1.5–4.5 V. The only supplied 0.1C / 1.5–4.5 V capacity is for a layered oxide, P2-Na0.67Ni0.11Cu0.22Mn0.67O2 (NNCM), which delivers 157.8 mA h g-1 at 0.1C in that voltage window [[paper:P1064]], but it is a different chemistry and must not be attributed to Na2XeMn(CN)6.\"\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 4286,
+      "prompt_tokens": 3225,
+      "total_tokens": 7511,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 3524,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 761
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "image_tokens": 0,
+        "text_tokens": 3225
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "deepseek-v4.1-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-d46ce8c2-377e-9401-a84f-c67087674b86"
+  }
+}

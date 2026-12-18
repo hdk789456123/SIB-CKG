@@ -1,0 +1,232 @@
+{
+  "question_sha256": "5b1c6c742b6b49fa80919d0efbbe97bfb8d0c5dee7ea9f893cbdcff3f52618f8",
+  "status": "operational_error",
+  "raw_answer_not_yet_scored": "## Answer\n\n**Publication:** *Sodium Rich Vanadium Oxy‑Fluorophosphate – Na₃.₂Ni₀.₂V₁.₈(PO₄)₂F₂O – as Advanced Cathode for Sodium Ion Batteries* (Advanced Science; DOI: 10.1002/advs.202301091) [[paper:P064]].\n\n### Cathode family & material\n- **Family:** Na‑rich vanadium oxy‑fluorophosphate (NASICON‑type / multi‑electron vanadium phosphate cathode), Ni‑ and F‑modified, sol–gel derived.\n- **Formula:** Na₃.₂Ni₀.₂V₁.₈(PO₄)₂F₂O; redox centers V (with PO₄/F/O polyanion framework).\n\n### Key electrochemical properties (matching the query)\n| Property | Value | Conditions |\n|---|---|---|\n| Initial (1st‑cycle) reversible specific capacity | **117 mAh/g** | 1C, 2.5–4.5 V, room temperature (25 °C) |\n| Long‑term capacity | 107 mAh/g after 900 cycles (~85 % retention) | 1C |\n| Rate series (for context) | 117 / 117 / 116 / 113 / 110 / 105 mAh/g | C/10, C/5, C/3, 1C, 2C, 5C; 2.5–4.5 V |\n\nNote the distinction: the queried 117 mAh/g is the **initial 1C capacity**, not the 1C point of the rate‑capability sweep (113 mAh/g).\n\n### Supporting evidence\n1. **Primary source (direct quote):** “Na₃.₂Ni₀.₂V₁.₈(PO₄)₂F₂O delivers an initial reversible capacity of 117 mAh/g between 2.5 and 4.5 V under the 1C rate at room temperature.” — traceable graph evidence [1], `paper_id=P064`, `evidence_id=Evidence:P064:ecd9425200ee97b5`, `chunk_id=ecd9425200ee97b5`, source line 5005; measurement record `c_rate=1.0, voltage 2.5–4.5 V, cycle_number=1, temperature=25 °C` [[paper:P064]].\n2. **Cycling corroboration:** “a stable discharge capacity of 107 mAh/g after 900 cycles” — graph evidence [4], `Evidence:P064:d35d6cd4fef65df1`, source line 5012 [[paper:P064]].\n3. **Independent secondary tabulation:** review table, p. 48, entry for Na₃.₂Ni₀.₂V₁.₈(PO₄)₂F₂O (sol–gel; Ni, F doping; 2.5–4.5 V): “117 mAh/g @ 1C, 107 mAh/g after 900 cycles @ 1C; 85 % after 900 cycles @ 1C,” citing ref. [310] of that review — retrieved evidence [1], *Progress in multi-electron sodium vanadium phosphate cathode for emerging sodium-ion batteries* [[paper:P2308]].\n\n**Conclusion:** the 117 mAh/g (1C, 2.5–4.5 V, cycle 1) value originates from the Na₃.₂Ni₀.₂V₁.₈(PO₄)₂F₂O paper [[paper:P064]] and is reproduced in the multi‑electron vanadium phosphate review table [[paper:P2308]].",
+  "error_type": "SystemOperationalError",
+  "failure_code": "required_component_degraded",
+  "elapsed_seconds": 34.58540749992244,
+  "degradations": [
+    {
+      "component": "planner",
+      "code": "structured_planning_failed",
+      "error_type": "APIConnectionError"
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "5b1c6c742b6b49fa80919d0efbbe97bfb8d0c5dee7ea9f893cbdcff3f52618f8",
+      "documents": [
+        {
+          "chunk_id": "retrieval:eb1325415cf5fe2a93a7d4317072b5ba020e24a7cb6d38d20f42dab60ba165c0",
+          "paper_id": "P2308",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.9591
+        },
+        {
+          "chunk_id": "retrieval:b8ec73b8dcb5cd97332de3c4fda88945dbbedb92ad8841710419f6c59907c71e",
+          "paper_id": "P2271",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.4843
+        },
+        {
+          "chunk_id": "retrieval:71c7f1643d2884fcfb5f4c772741605428e94bb948ba3412fd32fba3f6db661a",
+          "paper_id": "P1492",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.2511
+        },
+        {
+          "chunk_id": "retrieval:a533ec75ef773f762741fa5156e4ded522fc7d96fe2a99fcd904c2fc5a4ce897",
+          "paper_id": "P1287",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.2165
+        },
+        {
+          "chunk_id": "retrieval:f04af8dd84a85268423c585d633ccc99da806d1fbbc04b582052bd9c19cd80dd",
+          "paper_id": "P0278",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.2122
+        }
+      ],
+      "graph_evidence": [
+        "Evidence:P064:ecd9425200ee97b5",
+        "Evidence:P064:d35d6cd4fef65df1",
+        "Evidence:P064:d35d6cd4fef65df1",
+        "Evidence:P064:d35d6cd4fef65df1",
+        "Evidence:P064:d35d6cd4fef65df1"
+      ]
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "518251cde7bd1e93615707883dbf6dde53998e497a0429d142ed5df5235d6926",
+      "allowed_papers": [
+        "P0278",
+        "P064",
+        "P1287",
+        "P1492",
+        "P2271",
+        "P2308"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P2308]]",
+          "source_name": "Progress in multi-electron sodium vanadium phosphate cathode for emerging sodium-ion batteries",
+          "content_sha256": "79fc10eaaa4f133be1da02a965c803125db6a8c9e3f3317db186640692a3b936"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P2271]]",
+          "source_name": "Preparation of Nb5+ Doped Na3V2(PO4)3 Cathode Material for Sodium Ion Batteries",
+          "content_sha256": "0d03f6f168a0c93d216744fbf5bd5d4afea28a0898b840523fdcd805d7ff9d17"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P1492]]",
+          "source_name": "Recent Progress and Prospects of NASICON Framework Electrodes for Na-ion Batteries",
+          "content_sha256": "fbae46c35eedd11c5a06926b374e151371ce3887c099f41cdbbb94979e284e3d"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P1287]]",
+          "source_name": "Ni-Fe-Mn ternary sodium-ion battery cathode materials: Research status, key challenges and industrialization prospects",
+          "content_sha256": "ca082ed9203218c9202866b94011ad813c754ae29eee6bc244b409636d0bd8cb"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P0278]]",
+          "source_name": "An overview of the modification strategies for P2-Na2/3Ni1/3Mn2/3O2 cathode for sodium ion batteries",
+          "content_sha256": "cfd37114b9fda174770bf242df4929d2317d09a8ff602c532bef09cfbdb4f717"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P064]]",
+          "source_name": "Sodium Rich Vanadium Oxy‐Fluorophosphate – Na3.2Ni0.2V1.8(PO4)2F2O – as Advanced Cathode for Sodium Ion Batteries",
+          "content_sha256": "02e84463c62bedd08985e36458493bfc0f965a86abaad3ec99cf029f67d97d41"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P064]]",
+          "source_name": "Sodium Rich Vanadium Oxy‐Fluorophosphate – Na3.2Ni0.2V1.8(PO4)2F2O – as Advanced Cathode for Sodium Ion Batteries",
+          "content_sha256": "8e481dad0e3dcfe0fe735113c1ddca2612b2c8807f663513cda7e2f5ed4d048d"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P064]]",
+          "source_name": "Sodium Rich Vanadium Oxy‐Fluorophosphate – Na3.2Ni0.2V1.8(PO4)2F2O – as Advanced Cathode for Sodium Ion Batteries",
+          "content_sha256": "68468f78d75892887247cd3952e76dbb309d5913058cf1597072cfcec9d9d366"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P064]]",
+          "source_name": "Sodium Rich Vanadium Oxy‐Fluorophosphate – Na3.2Ni0.2V1.8(PO4)2F2O – as Advanced Cathode for Sodium Ion Batteries",
+          "content_sha256": "b476d610452f6ad3153df0eb6c544be12a93736f52ec0a952b2989d04da7e2b2"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P064]]",
+          "source_name": "Sodium Rich Vanadium Oxy‐Fluorophosphate – Na3.2Ni0.2V1.8(PO4)2F2O – as Advanced Cathode for Sodium Ion Batteries",
+          "content_sha256": "a86d9ed3272ad063a011a053fc52ae33da77b357ecda45f181e1916244f705e1"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "failed",
+      "started_unix": 1797486453.427762,
+      "messages_sha256": "2f4d351a7805e81c2b617ee9116882f4ad1c96335b10c55f1b35a0ef2dcf0a12",
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "monetary_cost": null,
+      "output_text_chars": null,
+      "finish_reason": null,
+      "reasoning_tokens": null,
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "finished_unix": 1797486453.431935,
+      "error_type": "APIConnectionError"
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797486473.527905,
+      "messages_sha256": "d95c01eba62e979c451057d0a96c95e47415cba825bec8da589cc6875b3aeabe",
+      "input_tokens": 9845,
+      "output_tokens": 1137,
+      "total_tokens": 10982,
+      "monetary_cost": null,
+      "output_text_chars": 2243,
+      "finish_reason": "stop",
+      "reasoning_tokens": 253,
+      "error_chain_types": [],
+      "finished_unix": 1797486486.478355,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797486486.496216,
+      "messages_sha256": "5fff15c9276dae14974c66eb5193b19377b2922eec755b5eefba8e956828a5c1",
+      "input_tokens": 4418,
+      "output_tokens": 44,
+      "total_tokens": 4462,
+      "monetary_cost": null,
+      "output_text_chars": 96,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797486488.2177222,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 3,
+    "blocked_before_invoke": 0,
+    "returned": 2,
+    "failed_or_pending": 1,
+    "known_usage_n": 2,
+    "unknown_usage_n": 1,
+    "known_total_tokens": 15444,
+    "total_tokens": null,
+    "all_returned_usage_observed": false,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": null,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

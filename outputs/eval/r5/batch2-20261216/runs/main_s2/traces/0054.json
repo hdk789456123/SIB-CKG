@@ -1,0 +1,911 @@
+{
+  "question_sha256": "89cc94421192d23e37a230e654fa0e34fbb09f298f023ee301a36c76570a9bf8",
+  "status": "completed",
+  "provider_calls": [
+    {
+      "operation": "model",
+      "status": "completed",
+      "role": "fast",
+      "purpose": "fast",
+      "actual_messages_sha256": "36c458aecb32cf0a44b050a1636e99af6d44a1ddcf8564290611e01f31300552",
+      "total_tokens": 1888,
+      "invoke_attempted": true
+    },
+    {
+      "operation": "dense",
+      "status": "completed",
+      "query_sha256": "89cc94421192d23e37a230e654fa0e34fbb09f298f023ee301a36c76570a9bf8",
+      "chunks": [
+        "retrieval:0569be5e39724dcb87b09b9c9f2d1703775ec1a864272a9628ec6191bdb0a224",
+        "retrieval:6cd1c67679336e8a35efdb54592ba08a2aeb516d7f38237178839e0878f7afb1",
+        "retrieval:8ba43d3e98d57d78d664f23b88f71eede960aef50074027933232524f4d31ab9",
+        "retrieval:378e3859f3f0dc6d3b050ff91d575046731ae12638fca0d762c35a08bc10afea",
+        "retrieval:5c45c343b84f50a95fbc5c03cc16cd11df286f7beeac789abeb4add4da3bcdef",
+        "retrieval:63c1609d0a9b1f8a8703488974ae3858dd7dc95577c9cfbbf94d75daa59dae0d",
+        "retrieval:fb17d5289988d327885fc7773dc80b4180e26c0fd5a731eb2ac432196be2f115",
+        "retrieval:a49ca2c0d4d58fc4c6ac6c8d35425295ca23bbd37f4ee5524eec0b4a5db88712",
+        "retrieval:3f6eca8499ee4d18a499eeeda48159e7adb10f2a77d9b383d30a8229071f28ab",
+        "retrieval:b20e69eb703978f40e804fdf6dea3694a7cb440df1d02cf3c6f5cce5d5394c5f",
+        "retrieval:52cba00c632b86caf69c4c1156bda8e2680c1c789c090b8a7b8887f9fd352c2f",
+        "retrieval:800e1ad6bdf3e3c71a19e2de9dee3a2896f3f4c1584d76b55e241c42aa4c778a",
+        "retrieval:cefb6ba31257ceef7b15bab93f80b0e8fa57017083471c2fc35b3255937225fc",
+        "retrieval:392c1d94917d1a52b4c57158a281a74aad3fcba08ac029f12d39f28b65bfe803",
+        "retrieval:2ac9f1abe78094602bec2dd9af4ae481dab022843b099648f12d35607c0d6926",
+        "retrieval:9096620f4f4c77ab3f92031f402e4a48d1f1009e502bbd49a8441557dd68b520",
+        "retrieval:da0a2368ec1bd22f665f273f81c8e90a0d40ff6f99b3bc323bcde6166dc219ac",
+        "retrieval:19772b5411f4c89251feeb0500b01ecd2df7972586f76b534675bc6130b3be33",
+        "retrieval:92a6ca48d9ce13a452f491c03f4692954f344e650d622fdae2f867db7c7bbfb5",
+        "retrieval:05055d6c9ff7095d899d89b16ea1bd399d0e44e5f64f2b40272d7cda51e58087",
+        "retrieval:9e9797f11de2e726515742feefc13892ae68bd4d116382dd006b005ef5043656",
+        "retrieval:c980ab4322ec1aa0526d21edf9248eaf0813410b5d91b6ce51728b86ac7ba5e6",
+        "retrieval:a38ee0dd74c787094d268d7679b73f8a060735b63ffc4a1a143d3d46a5b1def7",
+        "retrieval:4dfd0321036444a2add19d23d2ce1fd23e21e4b594cbfd333b8ce625d1be0108"
+      ]
+    },
+    {
+      "operation": "dense",
+      "status": "completed",
+      "query_sha256": "89cc94421192d23e37a230e654fa0e34fbb09f298f023ee301a36c76570a9bf8",
+      "chunks": [
+        "retrieval:0569be5e39724dcb87b09b9c9f2d1703775ec1a864272a9628ec6191bdb0a224",
+        "retrieval:6cd1c67679336e8a35efdb54592ba08a2aeb516d7f38237178839e0878f7afb1",
+        "retrieval:8ba43d3e98d57d78d664f23b88f71eede960aef50074027933232524f4d31ab9",
+        "retrieval:378e3859f3f0dc6d3b050ff91d575046731ae12638fca0d762c35a08bc10afea",
+        "retrieval:5c45c343b84f50a95fbc5c03cc16cd11df286f7beeac789abeb4add4da3bcdef",
+        "retrieval:63c1609d0a9b1f8a8703488974ae3858dd7dc95577c9cfbbf94d75daa59dae0d",
+        "retrieval:fb17d5289988d327885fc7773dc80b4180e26c0fd5a731eb2ac432196be2f115",
+        "retrieval:a49ca2c0d4d58fc4c6ac6c8d35425295ca23bbd37f4ee5524eec0b4a5db88712",
+        "retrieval:3f6eca8499ee4d18a499eeeda48159e7adb10f2a77d9b383d30a8229071f28ab",
+        "retrieval:b20e69eb703978f40e804fdf6dea3694a7cb440df1d02cf3c6f5cce5d5394c5f",
+        "retrieval:52cba00c632b86caf69c4c1156bda8e2680c1c789c090b8a7b8887f9fd352c2f",
+        "retrieval:800e1ad6bdf3e3c71a19e2de9dee3a2896f3f4c1584d76b55e241c42aa4c778a",
+        "retrieval:cefb6ba31257ceef7b15bab93f80b0e8fa57017083471c2fc35b3255937225fc",
+        "retrieval:392c1d94917d1a52b4c57158a281a74aad3fcba08ac029f12d39f28b65bfe803",
+        "retrieval:2ac9f1abe78094602bec2dd9af4ae481dab022843b099648f12d35607c0d6926",
+        "retrieval:9096620f4f4c77ab3f92031f402e4a48d1f1009e502bbd49a8441557dd68b520",
+        "retrieval:da0a2368ec1bd22f665f273f81c8e90a0d40ff6f99b3bc323bcde6166dc219ac",
+        "retrieval:19772b5411f4c89251feeb0500b01ecd2df7972586f76b534675bc6130b3be33",
+        "retrieval:92a6ca48d9ce13a452f491c03f4692954f344e650d622fdae2f867db7c7bbfb5",
+        "retrieval:05055d6c9ff7095d899d89b16ea1bd399d0e44e5f64f2b40272d7cda51e58087"
+      ]
+    },
+    {
+      "operation": "dense",
+      "status": "completed",
+      "query_sha256": "89cc94421192d23e37a230e654fa0e34fbb09f298f023ee301a36c76570a9bf8",
+      "chunks": [
+        "retrieval:0569be5e39724dcb87b09b9c9f2d1703775ec1a864272a9628ec6191bdb0a224",
+        "retrieval:6cd1c67679336e8a35efdb54592ba08a2aeb516d7f38237178839e0878f7afb1",
+        "retrieval:8ba43d3e98d57d78d664f23b88f71eede960aef50074027933232524f4d31ab9",
+        "retrieval:378e3859f3f0dc6d3b050ff91d575046731ae12638fca0d762c35a08bc10afea",
+        "retrieval:5c45c343b84f50a95fbc5c03cc16cd11df286f7beeac789abeb4add4da3bcdef",
+        "retrieval:63c1609d0a9b1f8a8703488974ae3858dd7dc95577c9cfbbf94d75daa59dae0d",
+        "retrieval:fb17d5289988d327885fc7773dc80b4180e26c0fd5a731eb2ac432196be2f115",
+        "retrieval:a49ca2c0d4d58fc4c6ac6c8d35425295ca23bbd37f4ee5524eec0b4a5db88712",
+        "retrieval:3f6eca8499ee4d18a499eeeda48159e7adb10f2a77d9b383d30a8229071f28ab",
+        "retrieval:b20e69eb703978f40e804fdf6dea3694a7cb440df1d02cf3c6f5cce5d5394c5f",
+        "retrieval:52cba00c632b86caf69c4c1156bda8e2680c1c789c090b8a7b8887f9fd352c2f",
+        "retrieval:800e1ad6bdf3e3c71a19e2de9dee3a2896f3f4c1584d76b55e241c42aa4c778a",
+        "retrieval:cefb6ba31257ceef7b15bab93f80b0e8fa57017083471c2fc35b3255937225fc",
+        "retrieval:392c1d94917d1a52b4c57158a281a74aad3fcba08ac029f12d39f28b65bfe803",
+        "retrieval:2ac9f1abe78094602bec2dd9af4ae481dab022843b099648f12d35607c0d6926",
+        "retrieval:9096620f4f4c77ab3f92031f402e4a48d1f1009e502bbd49a8441557dd68b520"
+      ]
+    },
+    {
+      "operation": "dense",
+      "status": "completed",
+      "query_sha256": "89cc94421192d23e37a230e654fa0e34fbb09f298f023ee301a36c76570a9bf8",
+      "chunks": [
+        "retrieval:0569be5e39724dcb87b09b9c9f2d1703775ec1a864272a9628ec6191bdb0a224",
+        "retrieval:6cd1c67679336e8a35efdb54592ba08a2aeb516d7f38237178839e0878f7afb1",
+        "retrieval:8ba43d3e98d57d78d664f23b88f71eede960aef50074027933232524f4d31ab9",
+        "retrieval:378e3859f3f0dc6d3b050ff91d575046731ae12638fca0d762c35a08bc10afea",
+        "retrieval:5c45c343b84f50a95fbc5c03cc16cd11df286f7beeac789abeb4add4da3bcdef",
+        "retrieval:63c1609d0a9b1f8a8703488974ae3858dd7dc95577c9cfbbf94d75daa59dae0d",
+        "retrieval:fb17d5289988d327885fc7773dc80b4180e26c0fd5a731eb2ac432196be2f115",
+        "retrieval:a49ca2c0d4d58fc4c6ac6c8d35425295ca23bbd37f4ee5524eec0b4a5db88712",
+        "retrieval:3f6eca8499ee4d18a499eeeda48159e7adb10f2a77d9b383d30a8229071f28ab",
+        "retrieval:b20e69eb703978f40e804fdf6dea3694a7cb440df1d02cf3c6f5cce5d5394c5f",
+        "retrieval:52cba00c632b86caf69c4c1156bda8e2680c1c789c090b8a7b8887f9fd352c2f",
+        "retrieval:800e1ad6bdf3e3c71a19e2de9dee3a2896f3f4c1584d76b55e241c42aa4c778a",
+        "retrieval:cefb6ba31257ceef7b15bab93f80b0e8fa57017083471c2fc35b3255937225fc",
+        "retrieval:392c1d94917d1a52b4c57158a281a74aad3fcba08ac029f12d39f28b65bfe803",
+        "retrieval:2ac9f1abe78094602bec2dd9af4ae481dab022843b099648f12d35607c0d6926",
+        "retrieval:9096620f4f4c77ab3f92031f402e4a48d1f1009e502bbd49a8441557dd68b520"
+      ]
+    },
+    {
+      "operation": "rerank",
+      "status": "completed",
+      "pairs": 6
+    },
+    {
+      "operation": "model",
+      "status": "completed",
+      "role": "primary",
+      "purpose": "primary",
+      "actual_messages_sha256": "decbb4313277da42c1e68360e55d720850e6c15e60027f15d0f442bf7ddd7108",
+      "total_tokens": 6082,
+      "invoke_attempted": true
+    },
+    {
+      "operation": "dense",
+      "status": "completed",
+      "query_sha256": "89cc94421192d23e37a230e654fa0e34fbb09f298f023ee301a36c76570a9bf8",
+      "chunks": [
+        "retrieval:0569be5e39724dcb87b09b9c9f2d1703775ec1a864272a9628ec6191bdb0a224",
+        "retrieval:6cd1c67679336e8a35efdb54592ba08a2aeb516d7f38237178839e0878f7afb1",
+        "retrieval:8ba43d3e98d57d78d664f23b88f71eede960aef50074027933232524f4d31ab9",
+        "retrieval:378e3859f3f0dc6d3b050ff91d575046731ae12638fca0d762c35a08bc10afea",
+        "retrieval:5c45c343b84f50a95fbc5c03cc16cd11df286f7beeac789abeb4add4da3bcdef",
+        "retrieval:63c1609d0a9b1f8a8703488974ae3858dd7dc95577c9cfbbf94d75daa59dae0d",
+        "retrieval:fb17d5289988d327885fc7773dc80b4180e26c0fd5a731eb2ac432196be2f115",
+        "retrieval:a49ca2c0d4d58fc4c6ac6c8d35425295ca23bbd37f4ee5524eec0b4a5db88712",
+        "retrieval:3f6eca8499ee4d18a499eeeda48159e7adb10f2a77d9b383d30a8229071f28ab",
+        "retrieval:b20e69eb703978f40e804fdf6dea3694a7cb440df1d02cf3c6f5cce5d5394c5f",
+        "retrieval:52cba00c632b86caf69c4c1156bda8e2680c1c789c090b8a7b8887f9fd352c2f",
+        "retrieval:800e1ad6bdf3e3c71a19e2de9dee3a2896f3f4c1584d76b55e241c42aa4c778a",
+        "retrieval:cefb6ba31257ceef7b15bab93f80b0e8fa57017083471c2fc35b3255937225fc",
+        "retrieval:392c1d94917d1a52b4c57158a281a74aad3fcba08ac029f12d39f28b65bfe803",
+        "retrieval:2ac9f1abe78094602bec2dd9af4ae481dab022843b099648f12d35607c0d6926",
+        "retrieval:9096620f4f4c77ab3f92031f402e4a48d1f1009e502bbd49a8441557dd68b520",
+        "retrieval:da0a2368ec1bd22f665f273f81c8e90a0d40ff6f99b3bc323bcde6166dc219ac",
+        "retrieval:19772b5411f4c89251feeb0500b01ecd2df7972586f76b534675bc6130b3be33",
+        "retrieval:92a6ca48d9ce13a452f491c03f4692954f344e650d622fdae2f867db7c7bbfb5",
+        "retrieval:05055d6c9ff7095d899d89b16ea1bd399d0e44e5f64f2b40272d7cda51e58087",
+        "retrieval:9e9797f11de2e726515742feefc13892ae68bd4d116382dd006b005ef5043656",
+        "retrieval:c980ab4322ec1aa0526d21edf9248eaf0813410b5d91b6ce51728b86ac7ba5e6",
+        "retrieval:a38ee0dd74c787094d268d7679b73f8a060735b63ffc4a1a143d3d46a5b1def7",
+        "retrieval:4dfd0321036444a2add19d23d2ce1fd23e21e4b594cbfd333b8ce625d1be0108"
+      ]
+    },
+    {
+      "operation": "dense",
+      "status": "completed",
+      "query_sha256": "89cc94421192d23e37a230e654fa0e34fbb09f298f023ee301a36c76570a9bf8",
+      "chunks": [
+        "retrieval:0569be5e39724dcb87b09b9c9f2d1703775ec1a864272a9628ec6191bdb0a224",
+        "retrieval:6cd1c67679336e8a35efdb54592ba08a2aeb516d7f38237178839e0878f7afb1",
+        "retrieval:8ba43d3e98d57d78d664f23b88f71eede960aef50074027933232524f4d31ab9",
+        "retrieval:378e3859f3f0dc6d3b050ff91d575046731ae12638fca0d762c35a08bc10afea",
+        "retrieval:5c45c343b84f50a95fbc5c03cc16cd11df286f7beeac789abeb4add4da3bcdef",
+        "retrieval:63c1609d0a9b1f8a8703488974ae3858dd7dc95577c9cfbbf94d75daa59dae0d",
+        "retrieval:fb17d5289988d327885fc7773dc80b4180e26c0fd5a731eb2ac432196be2f115",
+        "retrieval:a49ca2c0d4d58fc4c6ac6c8d35425295ca23bbd37f4ee5524eec0b4a5db88712",
+        "retrieval:3f6eca8499ee4d18a499eeeda48159e7adb10f2a77d9b383d30a8229071f28ab",
+        "retrieval:b20e69eb703978f40e804fdf6dea3694a7cb440df1d02cf3c6f5cce5d5394c5f",
+        "retrieval:52cba00c632b86caf69c4c1156bda8e2680c1c789c090b8a7b8887f9fd352c2f",
+        "retrieval:800e1ad6bdf3e3c71a19e2de9dee3a2896f3f4c1584d76b55e241c42aa4c778a",
+        "retrieval:cefb6ba31257ceef7b15bab93f80b0e8fa57017083471c2fc35b3255937225fc",
+        "retrieval:392c1d94917d1a52b4c57158a281a74aad3fcba08ac029f12d39f28b65bfe803",
+        "retrieval:2ac9f1abe78094602bec2dd9af4ae481dab022843b099648f12d35607c0d6926",
+        "retrieval:9096620f4f4c77ab3f92031f402e4a48d1f1009e502bbd49a8441557dd68b520",
+        "retrieval:da0a2368ec1bd22f665f273f81c8e90a0d40ff6f99b3bc323bcde6166dc219ac",
+        "retrieval:19772b5411f4c89251feeb0500b01ecd2df7972586f76b534675bc6130b3be33",
+        "retrieval:92a6ca48d9ce13a452f491c03f4692954f344e650d622fdae2f867db7c7bbfb5",
+        "retrieval:05055d6c9ff7095d899d89b16ea1bd399d0e44e5f64f2b40272d7cda51e58087"
+      ]
+    },
+    {
+      "operation": "dense",
+      "status": "completed",
+      "query_sha256": "89cc94421192d23e37a230e654fa0e34fbb09f298f023ee301a36c76570a9bf8",
+      "chunks": [
+        "retrieval:0569be5e39724dcb87b09b9c9f2d1703775ec1a864272a9628ec6191bdb0a224",
+        "retrieval:6cd1c67679336e8a35efdb54592ba08a2aeb516d7f38237178839e0878f7afb1",
+        "retrieval:8ba43d3e98d57d78d664f23b88f71eede960aef50074027933232524f4d31ab9",
+        "retrieval:378e3859f3f0dc6d3b050ff91d575046731ae12638fca0d762c35a08bc10afea",
+        "retrieval:5c45c343b84f50a95fbc5c03cc16cd11df286f7beeac789abeb4add4da3bcdef",
+        "retrieval:63c1609d0a9b1f8a8703488974ae3858dd7dc95577c9cfbbf94d75daa59dae0d",
+        "retrieval:fb17d5289988d327885fc7773dc80b4180e26c0fd5a731eb2ac432196be2f115",
+        "retrieval:a49ca2c0d4d58fc4c6ac6c8d35425295ca23bbd37f4ee5524eec0b4a5db88712",
+        "retrieval:3f6eca8499ee4d18a499eeeda48159e7adb10f2a77d9b383d30a8229071f28ab",
+        "retrieval:b20e69eb703978f40e804fdf6dea3694a7cb440df1d02cf3c6f5cce5d5394c5f",
+        "retrieval:52cba00c632b86caf69c4c1156bda8e2680c1c789c090b8a7b8887f9fd352c2f",
+        "retrieval:800e1ad6bdf3e3c71a19e2de9dee3a2896f3f4c1584d76b55e241c42aa4c778a",
+        "retrieval:cefb6ba31257ceef7b15bab93f80b0e8fa57017083471c2fc35b3255937225fc",
+        "retrieval:392c1d94917d1a52b4c57158a281a74aad3fcba08ac029f12d39f28b65bfe803",
+        "retrieval:2ac9f1abe78094602bec2dd9af4ae481dab022843b099648f12d35607c0d6926",
+        "retrieval:9096620f4f4c77ab3f92031f402e4a48d1f1009e502bbd49a8441557dd68b520"
+      ]
+    },
+    {
+      "operation": "dense",
+      "status": "completed",
+      "query_sha256": "89cc94421192d23e37a230e654fa0e34fbb09f298f023ee301a36c76570a9bf8",
+      "chunks": [
+        "retrieval:0569be5e39724dcb87b09b9c9f2d1703775ec1a864272a9628ec6191bdb0a224",
+        "retrieval:6cd1c67679336e8a35efdb54592ba08a2aeb516d7f38237178839e0878f7afb1",
+        "retrieval:8ba43d3e98d57d78d664f23b88f71eede960aef50074027933232524f4d31ab9",
+        "retrieval:378e3859f3f0dc6d3b050ff91d575046731ae12638fca0d762c35a08bc10afea",
+        "retrieval:5c45c343b84f50a95fbc5c03cc16cd11df286f7beeac789abeb4add4da3bcdef",
+        "retrieval:63c1609d0a9b1f8a8703488974ae3858dd7dc95577c9cfbbf94d75daa59dae0d",
+        "retrieval:fb17d5289988d327885fc7773dc80b4180e26c0fd5a731eb2ac432196be2f115",
+        "retrieval:a49ca2c0d4d58fc4c6ac6c8d35425295ca23bbd37f4ee5524eec0b4a5db88712",
+        "retrieval:3f6eca8499ee4d18a499eeeda48159e7adb10f2a77d9b383d30a8229071f28ab",
+        "retrieval:b20e69eb703978f40e804fdf6dea3694a7cb440df1d02cf3c6f5cce5d5394c5f",
+        "retrieval:52cba00c632b86caf69c4c1156bda8e2680c1c789c090b8a7b8887f9fd352c2f",
+        "retrieval:800e1ad6bdf3e3c71a19e2de9dee3a2896f3f4c1584d76b55e241c42aa4c778a",
+        "retrieval:cefb6ba31257ceef7b15bab93f80b0e8fa57017083471c2fc35b3255937225fc",
+        "retrieval:392c1d94917d1a52b4c57158a281a74aad3fcba08ac029f12d39f28b65bfe803",
+        "retrieval:2ac9f1abe78094602bec2dd9af4ae481dab022843b099648f12d35607c0d6926",
+        "retrieval:9096620f4f4c77ab3f92031f402e4a48d1f1009e502bbd49a8441557dd68b520"
+      ]
+    },
+    {
+      "operation": "rerank",
+      "status": "completed",
+      "pairs": 6
+    },
+    {
+      "operation": "model",
+      "status": "completed",
+      "role": "judge",
+      "purpose": "judge",
+      "actual_messages_sha256": "b468a0d3a81497f5a41ae565b97e969d715de7484f55bf0233a2d9b655290764",
+      "total_tokens": 9826,
+      "invoke_attempted": true
+    },
+    {
+      "operation": "model",
+      "status": "completed",
+      "role": "judge",
+      "purpose": "reflection",
+      "actual_messages_sha256": "84f869b48573a5c1a3a244a3c102b20d7a1f0b0bfee90cafca491ae9947c4ffe",
+      "total_tokens": 6056,
+      "invoke_attempted": true
+    }
+  ],
+  "diagnostics": [],
+  "worker": {
+    "type": "answer",
+    "ok": true,
+    "text": "The absolute difference for Sample-S cannot be computed from the supplied evidence. The retrieved passages do not report Sample-S specific-capacity values at 0.2 C and 20 C in a 2–4 V window, nor do they provide a Sample-S rate-capability pair to compare [[paper:P092]]. The reported values in the supplied text include 145.3 mAh g⁻¹ at 0.2 C and 113.7 mAh g⁻¹ at 1 C for as-prepared Prussian blue, 113.7 mAh g⁻¹ at 1 C for Sample-A, and 111.9 mAh g⁻¹ at 1 C for Sample-O; no Sample-S 0.2 C vs 20 C comparison or 2–4 V confirmation is present [[paper:P092]]. Thus the requested absolute difference cannot be calculated from the available evidence.",
+    "allowed_papers": [
+      "P0101",
+      "P092"
+    ],
+    "diagnostics": [],
+    "origins": {
+      "backend": {
+        "relative_path": "backend/__init__.py",
+        "sha256": "b83449b4183c77489e93254de2d4e28a27c7859f0d5fbabdb945f3cbba6ab8d6"
+      },
+      "backend.application": {
+        "relative_path": "backend/application/__init__.py",
+        "sha256": "db87403d63c8b12d8af3c3726e31213fa361e5e0e0226ffb6473005da0e52345"
+      },
+      "backend.application.research_chat": {
+        "relative_path": "backend/application/research_chat/__init__.py",
+        "sha256": "09d193a7d7f35818e1a0bf4b33b59f55c754649e5c2f5cc8b704a0f49a948cfd"
+      },
+      "backend.domain": {
+        "relative_path": "backend/domain/__init__.py",
+        "sha256": "0fc2863926a6263701966965cc7ecdbe2cb737828cb166e0edf108496a131cbe"
+      },
+      "backend.domain.citation": {
+        "relative_path": "backend/domain/citation.py",
+        "sha256": "4a96543dd3d72910dde688073ba31d7810614b0c3694b0bd10c185ece4795c22"
+      },
+      "backend.domain.trust": {
+        "relative_path": "backend/domain/trust.py",
+        "sha256": "161eb6f8411287b701937acec77ba2c1dfb1d3431a6a91f92bfcb58a013700cf"
+      },
+      "backend.domain.chat": {
+        "relative_path": "backend/domain/chat.py",
+        "sha256": "1c97b9b6e873d7da81359c1aa3fd28ec199944ac67b0574a682c8fdbce5b92a6"
+      },
+      "backend.application.research_chat.dto": {
+        "relative_path": "backend/application/research_chat/dto.py",
+        "sha256": "e52d5cdd451ef767b3362475ec0e57488d402dd818fbab8221d11cdb72a9112b"
+      },
+      "backend.config": {
+        "relative_path": "backend/config/__init__.py",
+        "sha256": "08f60b292c391b186a69b407c6bc2f9cbe083fe96a476f85e7fb262e61e26c56"
+      },
+      "backend.config.settings": {
+        "relative_path": "backend/config/settings.py",
+        "sha256": "f3bd8ba24f6cb4523f388c4d9837339901c5819c1580363e7248af4ad232feb2"
+      },
+      "backend.infrastructure": {
+        "relative_path": "backend/infrastructure/__init__.py",
+        "sha256": "322187cde8ae4243ece3d5392111c516be424fae9498d3be5ab2adc762635459"
+      },
+      "backend.infrastructure.graph.loader": {
+        "relative_path": "backend/infrastructure/graph/loader.py",
+        "sha256": "f3333756efd188fe6bca2d96995a214df2757e1ed6f8565197be3d64452230d3"
+      },
+      "backend.infrastructure.graph.legacy_gateway": {
+        "relative_path": "backend/infrastructure/graph/legacy_gateway.py",
+        "sha256": "f49d7c040747b26bb0db2921b54f905297a75748e0fc30c8b870d961daa347b4"
+      },
+      "backend.infrastructure.graph": {
+        "relative_path": "backend/infrastructure/graph/__init__.py",
+        "sha256": "ec79d1a16b24a82ab09d9e21c350c64591f8785b4d98a6ed96f05ef6e8e36b03"
+      },
+      "backend.domain.cathode_taxonomy": {
+        "relative_path": "backend/domain/cathode_taxonomy.py",
+        "sha256": "da5f5da6ffe41fd1c8f72e8aa18c48d518ca16665235f7824e68808aba8e186d"
+      },
+      "backend.infrastructure.graph.builder": {
+        "relative_path": "backend/infrastructure/graph/builder.py",
+        "sha256": "c64c66b7523043034cd4f19a946c158b823339abd07b2b3cb2c7c310e4118237"
+      },
+      "backend.infrastructure.graph.retrieval": {
+        "relative_path": "backend/infrastructure/graph/retrieval.py",
+        "sha256": "3a85207f8b106f3258f70f557b32a03522a3e65b49df4b1817f13694ae3d072d"
+      },
+      "backend.infrastructure.ai": {
+        "relative_path": "backend/infrastructure/ai/__init__.py",
+        "sha256": "9f9e8b110c7b663fe8fe119828cab40f8d4ce7de37da2876d4386a4d04703216"
+      },
+      "backend.infrastructure.ai.chat_models": {
+        "relative_path": "backend/infrastructure/ai/chat_models.py",
+        "sha256": "cc575a133381d4ae84704515880bdc39be5ce463ea9d5500da0525bf8052769f"
+      },
+      "backend.infrastructure.ai.prompts": {
+        "relative_path": "backend/infrastructure/ai/prompts.py",
+        "sha256": "a298063cd42a63b47a9184067817847c2691d84fad68f477d3cb17c400577765"
+      },
+      "backend.infrastructure.research.planning": {
+        "relative_path": "backend/infrastructure/research/planning.py",
+        "sha256": "f2c0206a7e39921c11881e2fba69d398cbd4f213e1f4d9696c9cbfd8c60ebca3"
+      },
+      "backend.infrastructure.research": {
+        "relative_path": "backend/infrastructure/research/__init__.py",
+        "sha256": "d39681bb69c1b6a7df361e0292a43549181d464a86fcbbbe47e9a64f9c5cde85"
+      },
+      "backend.infrastructure.ai.embeddings": {
+        "relative_path": "backend/infrastructure/ai/embeddings.py",
+        "sha256": "22a2040c73946417573b8aa6b87c10cee0a3d2b1caaca61a6670b6b2febb4c54"
+      },
+      "backend.infrastructure.retrieval.runtime": {
+        "relative_path": "backend/infrastructure/retrieval/runtime.py",
+        "sha256": "605338639f91e50f13980b41e228b31f3b6aeda20dd481adddf0fc6db21ad1d1"
+      },
+      "backend.infrastructure.retrieval": {
+        "relative_path": "backend/infrastructure/retrieval/__init__.py",
+        "sha256": "734bc557a1e182fc3e07b04391c3215dadfc268e5846c29e5d8dc62bc6494bef"
+      },
+      "backend.infrastructure.retrieval.figures": {
+        "relative_path": "backend/infrastructure/retrieval/figures.py",
+        "sha256": "b6cff866384ffdb1a55374512c34c20a0dcc13cbd35c669028cdb3791a36dec8"
+      },
+      "backend.workflows": {
+        "relative_path": "backend/workflows/__init__.py",
+        "sha256": "c7fe27e39631bc36837cdd56594fab17b3c78f1bb553c720121634cd2a5bffab"
+      },
+      "backend.workflows.research": {
+        "relative_path": "backend/workflows/research/__init__.py",
+        "sha256": "2a6fc3ee7fa16377cb0ae2601144aaca04de1d2fc82deb19a2de7ce981504c99"
+      },
+      "backend.workflows.research.contracts": {
+        "relative_path": "backend/workflows/research/contracts.py",
+        "sha256": "09bc806ad8cb487a5c2b4fd4e16b4abeb20bcf6b579abd7d0aa50febc4b66906"
+      },
+      "backend.workflows.research.policies.retry": {
+        "relative_path": "backend/workflows/research/policies/retry.py",
+        "sha256": "adb42e21f99a0e2813b62886e3b6feb6a9f2af37399335c34a6a0bf5c4a1a90e"
+      },
+      "backend.workflows.research.policies.routing": {
+        "relative_path": "backend/workflows/research/policies/routing.py",
+        "sha256": "771575529edd49f7518e14fbec9a631c8320d2927d7926a1ea59c2d8509a97a3"
+      },
+      "backend.workflows.research.policies": {
+        "relative_path": "backend/workflows/research/policies/__init__.py",
+        "sha256": "6f0b66f3e45d4e0521941c9200cff3da9ab4b5d29fe05febf08841d16c8743e7"
+      },
+      "backend.workflows.research.policies.evidence": {
+        "relative_path": "backend/workflows/research/policies/evidence.py",
+        "sha256": "fefe942a46f04f070247cbd6855d0cf0f2d5c7a149e548cf21908ec58861748c"
+      },
+      "backend.infrastructure.research.answering": {
+        "relative_path": "backend/infrastructure/research/answering.py",
+        "sha256": "460f903421955de4f5d08089cf8a865d628520c8771da43df7f805c47c6dcf00"
+      },
+      "backend.infrastructure.retrieval.citations": {
+        "relative_path": "backend/infrastructure/retrieval/citations.py",
+        "sha256": "55b841a4e45154fd473356503a9877f5218dbd3b2a4e69266b1dc6bf83ea9bdd"
+      },
+      "backend.infrastructure.retrieval.metadata_extraction": {
+        "relative_path": "backend/infrastructure/retrieval/metadata_extraction.py",
+        "sha256": "3ae7e960fce2af3f0e95089f3e6e108b96dd366994ee724402962b2d10572fba"
+      },
+      "backend.infrastructure.retrieval.extract": {
+        "relative_path": "backend/infrastructure/retrieval/extract.py",
+        "sha256": "19479e9a07da350db98c51314f3ef3563170f8468c9099d9b00dc8a57037877c"
+      },
+      "backend.infrastructure.retrieval.filters": {
+        "relative_path": "backend/infrastructure/retrieval/filters.py",
+        "sha256": "028da2705218a5306d01a59723ac7408359ad9cb59d3810cac9446badfa6628a"
+      },
+      "backend.infrastructure.retrieval.graph_retrieval": {
+        "relative_path": "backend/infrastructure/retrieval/graph_retrieval.py",
+        "sha256": "7bb61d7f6dc574b339ce2e071d3251e590fc0bb46ddc24ba5e2065f8780cbb4f"
+      },
+      "backend.infrastructure.retrieval.multimodal": {
+        "relative_path": "backend/infrastructure/retrieval/multimodal.py",
+        "sha256": "941c4b3b95a2f3afe0e1d3e0839cab9ec3d83f0a0de034a523c2fe0bfec86b21"
+      },
+      "backend.infrastructure.retrieval.rerank": {
+        "relative_path": "backend/infrastructure/retrieval/rerank.py",
+        "sha256": "6de9eab1d364464e67375163946ba9ddf3300307bc7c367c28aead5937020aad"
+      },
+      "backend.infrastructure.retrieval.loader": {
+        "relative_path": "backend/infrastructure/retrieval/loader.py",
+        "sha256": "dae69109bb7a7f738cd4206d40a14a201a9613cc2f0e4ea36d5a09d0cab69b71"
+      },
+      "backend.infrastructure.retrieval.text_index": {
+        "relative_path": "backend/infrastructure/retrieval/text_index.py",
+        "sha256": "c2b1bfe6d5dfebbecd401c0f8444d06c41767fd73f5eee578865fa8620981923"
+      },
+      "backend.infrastructure.retrieval.bm25": {
+        "relative_path": "backend/infrastructure/retrieval/bm25.py",
+        "sha256": "57a96369d332d1381913d58d634482cf1259642007b2e9d9b90085bb01a3b49e"
+      },
+      "backend.infrastructure.retrieval.vectorstores": {
+        "relative_path": "backend/infrastructure/retrieval/vectorstores.py",
+        "sha256": "7e1e7b88dee1e8826bbfde8ec5a86f7142dfdd2cc7118b72d64e52872b93f04e"
+      },
+      "backend.infrastructure.retrieval.dense": {
+        "relative_path": "backend/infrastructure/retrieval/dense.py",
+        "sha256": "945d9070afa01f001bb7ecb05937c589ac85fcffbb1499aa3fed0b0b5485c263"
+      },
+      "backend.infrastructure.retrieval.hybrid": {
+        "relative_path": "backend/infrastructure/retrieval/hybrid.py",
+        "sha256": "5000ed0896636f631f6252e5456239e77613a89ea52fbad681113474a16e6e28"
+      },
+      "backend.infrastructure.retrieval.hyde": {
+        "relative_path": "backend/infrastructure/retrieval/hyde.py",
+        "sha256": "3cd3c7a5b2530ebbb9c9e188277f3f5717fcff7ef59734259bc890118c875ead"
+      },
+      "backend.infrastructure.retrieval.image_index": {
+        "relative_path": "backend/infrastructure/retrieval/image_index.py",
+        "sha256": "194876bcf13d0619819d9d1748311398f461fd809ebef9007e7532ed34b0fc44"
+      },
+      "backend.infrastructure.retrieval.search": {
+        "relative_path": "backend/infrastructure/retrieval/search.py",
+        "sha256": "1a38bd392fb24c9be4aad54c159c14d880574632a8dc4719890ac718e2257ed8"
+      },
+      "backend.infrastructure.research.retrieval": {
+        "relative_path": "backend/infrastructure/research/retrieval.py",
+        "sha256": "e309e2ae17437386728ebcf8b41bdde7bd77ca5e994ccec11cd59e6e792130eb"
+      },
+      "backend.infrastructure.verification.support": {
+        "relative_path": "backend/infrastructure/verification/support.py",
+        "sha256": "c9b3f84bcc6537e05d7ab85211035b0264fcca1ca1cc01cac4d658a9fa72faf5"
+      },
+      "backend.infrastructure.verification": {
+        "relative_path": "backend/infrastructure/verification/__init__.py",
+        "sha256": "7d701c6560aa2953911fb7b0eac2c30784987f6cf1e41991a50d310075bed7c4"
+      },
+      "backend.infrastructure.verification.crag": {
+        "relative_path": "backend/infrastructure/verification/crag.py",
+        "sha256": "040a6a0d4224fa6832ae1622a3e3eda22a7e1327b2ff996908b1e72a09dc3851"
+      },
+      "backend.infrastructure.verification.judge": {
+        "relative_path": "backend/infrastructure/verification/judge.py",
+        "sha256": "e253d3bc55c8d5f55de42c79188b65de17369f7b6fa08d0e4d41b7f3942983aa"
+      },
+      "backend.infrastructure.verification.runtime": {
+        "relative_path": "backend/infrastructure/verification/runtime.py",
+        "sha256": "5ac648a05510d62ae053794fe12f1b7557e982caf61bdd22a50ea002c0b0d881"
+      },
+      "backend.infrastructure.verification.self_reflection": {
+        "relative_path": "backend/infrastructure/verification/self_reflection.py",
+        "sha256": "940b3a72cc214286ad9d9e462f1b465894c1c85a446035fc4f4578e818004ac6"
+      },
+      "backend.infrastructure.research.verification": {
+        "relative_path": "backend/infrastructure/research/verification.py",
+        "sha256": "06cd5592000fe48bcee1bf543a8650d8991b9b24ed44e5e3b303d16d48370fb8"
+      },
+      "backend.infrastructure.ai.messages": {
+        "relative_path": "backend/infrastructure/ai/messages.py",
+        "sha256": "90db50f2c0ce47b9c823afa56c23fcdc01d1daba1fd039faa2ee1e1bef35f564"
+      },
+      "backend.workflows.research.nodes": {
+        "relative_path": "backend/workflows/research/nodes/__init__.py",
+        "sha256": "501a202d491a132148434174b2a001ff0f32f57d7ef9b59cb1db9f8dfe1d84f1"
+      },
+      "backend.workflows.research.state": {
+        "relative_path": "backend/workflows/research/state.py",
+        "sha256": "aa3f43a8145509fb184467f3c73bc8a3c7c40241fbc287944305e587b8b8df72"
+      },
+      "backend.workflows.research.nodes.answer": {
+        "relative_path": "backend/workflows/research/nodes/answer.py",
+        "sha256": "773ca25e10ac124b1959bdefa38806f933235eb858ba52e279f6d3294dcc1c88"
+      },
+      "backend.workflows.research.nodes.evidence_gate": {
+        "relative_path": "backend/workflows/research/nodes/evidence_gate.py",
+        "sha256": "ccf597099ef46cedeb1224dc5ce098d07e24219c248c4236502e6f602c64fabe"
+      },
+      "backend.workflows.research.nodes.finalize": {
+        "relative_path": "backend/workflows/research/nodes/finalize.py",
+        "sha256": "4ceedb613ffdc4cbd5c67f0c417de8b9921d5f06390b90a79ef09beea9f72d28"
+      },
+      "backend.workflows.research.nodes.mcp": {
+        "relative_path": "backend/workflows/research/nodes/mcp.py",
+        "sha256": "887006543e1a6ba8335ab77efb19e69651584e57a021ffdf0f794ee55190b071"
+      },
+      "backend.workflows.research.nodes.memory": {
+        "relative_path": "backend/workflows/research/nodes/memory.py",
+        "sha256": "aa317300319a6287a350283a446090837f62a40f9eef1d88aa21cd00a668fc5f"
+      },
+      "backend.workflows.research.nodes.planner": {
+        "relative_path": "backend/workflows/research/nodes/planner.py",
+        "sha256": "538b480544a70624de40add65b39d2e36cd5ebcd34b648d08e3928669891a2f9"
+      },
+      "backend.workflows.research.nodes.retrieve": {
+        "relative_path": "backend/workflows/research/nodes/retrieve.py",
+        "sha256": "fc75a426d31e463b898cc6b931b4e3f1608f39fa50bda27973d0e90a59d6f504"
+      },
+      "backend.workflows.research.nodes.verify": {
+        "relative_path": "backend/workflows/research/nodes/verify.py",
+        "sha256": "cad860982bf7f04b03e58a0d433c51515db0e55be861870925aecd1e03fcffd9"
+      },
+      "backend.workflows.research.graph": {
+        "relative_path": "backend/workflows/research/graph.py",
+        "sha256": "168eb9c54b829e510d76f11c5d469c49d04f4a04cf5367c1de0263ba1d6aa02a"
+      }
+    },
+    "retrievals": [
+      {
+        "query_sha256": "89cc94421192d23e37a230e654fa0e34fbb09f298f023ee301a36c76570a9bf8",
+        "papers": [
+          "P092",
+          "P092",
+          "P092",
+          "P092",
+          "P092",
+          "P092"
+        ],
+        "chunks": [
+          "retrieval:5c45c343b84f50a95fbc5c03cc16cd11df286f7beeac789abeb4add4da3bcdef",
+          "retrieval:8ba43d3e98d57d78d664f23b88f71eede960aef50074027933232524f4d31ab9",
+          "retrieval:0569be5e39724dcb87b09b9c9f2d1703775ec1a864272a9628ec6191bdb0a224",
+          "retrieval:3f6eca8499ee4d18a499eeeda48159e7adb10f2a77d9b383d30a8229071f28ab",
+          "retrieval:6cd1c67679336e8a35efdb54592ba08a2aeb516d7f38237178839e0878f7afb1",
+          "retrieval:378e3859f3f0dc6d3b050ff91d575046731ae12638fca0d762c35a08bc10afea"
+        ],
+        "graph_context_sha256": "a7025b24e75bb9969f25f074b2f8d8cf0daf6e52ed7508ac5a1e39dc4aac17fb"
+      },
+      {
+        "query_sha256": "89cc94421192d23e37a230e654fa0e34fbb09f298f023ee301a36c76570a9bf8",
+        "papers": [
+          "P092",
+          "P092",
+          "P092",
+          "P092",
+          "P092",
+          "P092"
+        ],
+        "chunks": [
+          "retrieval:5c45c343b84f50a95fbc5c03cc16cd11df286f7beeac789abeb4add4da3bcdef",
+          "retrieval:8ba43d3e98d57d78d664f23b88f71eede960aef50074027933232524f4d31ab9",
+          "retrieval:0569be5e39724dcb87b09b9c9f2d1703775ec1a864272a9628ec6191bdb0a224",
+          "retrieval:3f6eca8499ee4d18a499eeeda48159e7adb10f2a77d9b383d30a8229071f28ab",
+          "retrieval:6cd1c67679336e8a35efdb54592ba08a2aeb516d7f38237178839e0878f7afb1",
+          "retrieval:378e3859f3f0dc6d3b050ff91d575046731ae12638fca0d762c35a08bc10afea"
+        ],
+        "graph_context_sha256": "a7025b24e75bb9969f25f074b2f8d8cf0daf6e52ed7508ac5a1e39dc4aac17fb"
+      }
+    ],
+    "prompts": [
+      {
+        "purpose": "fast",
+        "actual_messages_sha256": "36c458aecb32cf0a44b050a1636e99af6d44a1ddcf8564290611e01f31300552",
+        "allowed_papers": []
+      },
+      {
+        "purpose": "primary",
+        "actual_messages_sha256": "decbb4313277da42c1e68360e55d720850e6c15e60027f15d0f442bf7ddd7108",
+        "allowed_papers": [
+          "P0101",
+          "P092"
+        ]
+      },
+      {
+        "purpose": "judge",
+        "actual_messages_sha256": "b468a0d3a81497f5a41ae565b97e969d715de7484f55bf0233a2d9b655290764",
+        "allowed_papers": []
+      },
+      {
+        "purpose": "reflection",
+        "actual_messages_sha256": "84f869b48573a5c1a3a244a3c102b20d7a1f0b0bfee90cafca491ae9947c4ffe",
+        "allowed_papers": [
+          "P0101",
+          "P092"
+        ]
+      }
+    ],
+    "native_traces": [
+      {
+        "name": "planner",
+        "detail": "task_type=comparison, focus=Acid-Assisted Ball Mill Synthesis of Carboxyl-Functional-Group-Modified Prussian Blue as Sodium-Ion Battery Cathode,Sample-S,specific capacity,0.2C,20C,2-4 V,rate performance table or figure,reported measurement values and units,source page, figure, or table for traceability",
+        "status": "completed"
+      },
+      {
+        "name": "retrieve",
+        "detail": "mode=default, documents=6",
+        "status": "completed"
+      },
+      {
+        "name": "evidence_gate",
+        "detail": "mode=local_grounded, local=sufficient, external=skipped, run_mcp=False",
+        "status": "completed"
+      },
+      {
+        "name": "mcp",
+        "detail": "skipped=policy, focus=Acid-Assisted Ball Mill Synthesis of Carboxyl-Functional-Group-Modified Prussian Blue as Sodium-Ion Battery Cathode,Sample-S,specific capacity,0.2C,20C,2-4 V,rate performance table or figure,reported measurement values and units,source page, figure, or table for traceability, evidence_policy_run=False",
+        "status": "completed"
+      },
+      {
+        "name": "answer",
+        "detail": "result_keys=comparison_points,evidence_policy,materials,summary",
+        "status": "completed"
+      },
+      {
+        "name": "verify",
+        "detail": "judge_mode=llm_judge, confidence=0.9",
+        "status": "completed"
+      }
+    ],
+    "native_trust_report": {
+      "answer_supported": true,
+      "evidence_overlap": 0.2838,
+      "unique_sources": 1,
+      "recommendation": "Answer appears grounded in retrieved evidence.",
+      "confidence": 0.9,
+      "judge_mode": "llm_judge",
+      "claim_verdicts": [
+        {
+          "claim": "Retrieved passages report rate-capability numbers for Sample-A.",
+          "verdict": "supported",
+          "evidence_ids": [
+            1,
+            2
+          ],
+          "reasoning": "Evidence [1] reports 145.3 mAh g-1 at 0.2 C and 113.7 mAh g-1 at 1 C; evidence [2] identifies Sample-A with 113.7 mAh g-1."
+        },
+        {
+          "claim": "Retrieved passages report cycling numbers for Sample-O.",
+          "verdict": "partially_supported",
+          "evidence_ids": [
+            2
+          ],
+          "reasoning": "Evidence [2] gives Sample-O capacity 111.9 mAh g-1, but the provided snippet does not show its cycling retention value."
+        },
+        {
+          "claim": "The retrieved evidence contains no specific-capacity values for Sample-S at 0.2 C or 20 C in the 2-4 V window.",
+          "verdict": "supported",
+          "evidence_ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "reasoning": "None of the provided snippets mention Sample-S or give Sample-S rate data."
+        },
+        {
+          "claim": "The absolute difference for Sample-S cannot be computed from the available evidence.",
+          "verdict": "supported",
+          "evidence_ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "reasoning": "No Sample-S capacity values are present in the provided evidence, so no Sample-S 0.2 C versus 20 C pair can be subtracted."
+        },
+        {
+          "claim": "Material context: carboxyl-functional-group-modified Prussian blue cathode made by acid-assisted ball milling from (CH3COO)2Fe, tested in a liquid-state Na-ion battery, with 1 C = 170 mA g-1.",
+          "verdict": "partially_supported",
+          "evidence_ids": [
+            1,
+            2,
+            4
+          ],
+          "reasoning": "Evidence [4] supports Prussian blue, acid-assisted ball milling, and (CH3COO)2Fe; [2] supports a liquid-state sodium-ion battery; [1] supports 1 C = 170 mA g-1. The half-cell versus Na metal detail is not in the provided snippets."
+        },
+        {
+          "claim": "Sample-A at 0.2 C delivers 145.3 mAh g-1.",
+          "verdict": "supported",
+          "evidence_ids": [
+            1
+          ],
+          "reasoning": "Evidence [1] explicitly states 145.3 mAh g-1 at 0.2 C."
+        },
+        {
+          "claim": "Sample-A at 20 C delivers 95.3 mAh g-1.",
+          "verdict": "not_supported",
+          "evidence_ids": [],
+          "reasoning": "No provided evidence snippet reports a 20 C value or 95.3 mAh g-1 for Sample-A."
+        },
+        {
+          "claim": "Sample-A at 1 C delivers 113.7 mAh g-1 and retains 54.5% after 1000 cycles.",
+          "verdict": "supported",
+          "evidence_ids": [
+            1,
+            2
+          ],
+          "reasoning": "Evidence [1] reports 113.7 mAh g-1 at 1 C and 54.5% retention after 1000 cycles; [2] identifies Sample-A with 113.7 mAh g-1 and 54.5% retention."
+        },
+        {
+          "claim": "Sample-O at 1 C delivers 111.9 mAh g-1 and retains 57.2% after 1000 cycles.",
+          "verdict": "partially_supported",
+          "evidence_ids": [
+            2
+          ],
+          "reasoning": "Evidence [2] supports the 111.9 mAh g-1 value for Sample-O, but the provided snippet does not show the 57.2% retention value."
+        },
+        {
+          "claim": "As-prepared Prussian blue solid-state cell at 0.2 C delivers 128.7 mAh g-1.",
+          "verdict": "not_supported",
+          "evidence_ids": [
+            1,
+            6
+          ],
+          "reasoning": "Evidence [1] and [6] mention a solid-state sodium-ion battery but do not provide a 0.2 C capacity of 128.7 mAh g-1."
+        },
+        {
+          "claim": "The 2-4 V voltage window is not confirmed in the retrieved text for these capacities.",
+          "verdict": "supported",
+          "evidence_ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "reasoning": "No provided snippet states a 2-4 V cutoff for the reported capacity values."
+        },
+        {
+          "claim": "|145.3 - 95.3| = 50.0 mAh g-1 between Sample-A 0.2 C and 20 C measurements.",
+          "verdict": "partially_supported",
+          "evidence_ids": [
+            1
+          ],
+          "reasoning": "The 145.3 mAh g-1 at 0.2 C is supported by [1], and the arithmetic is correct, but the 95.3 mAh g-1 at 20 C is not present in the provided evidence."
+        },
+        {
+          "claim": "Knowledge-graph community #84 groups Sample-S, Sample-O, Sample-A, and as-prepared Prussian blue with capacity values 109.2, 128.7, 111.9, and 95.3 mAh g-1.",
+          "verdict": "not_supported",
+          "evidence_ids": [],
+          "reasoning": "No provided evidence snippet contains knowledge-graph community #84 or the 109.2, 128.7, 111.9, and 95.3 mAh g-1 grouping."
+        },
+        {
+          "claim": "The 109.2 mAh g-1 entry is the only value plausibly tied to Sample-S but has no C-rate or voltage-window metadata and no second Sample-S rate point.",
+          "verdict": "not_supported",
+          "evidence_ids": [],
+          "reasoning": "No provided snippet mentions 109.2 mAh g-1 or ties any value to Sample-S."
+        },
+        {
+          "claim": "The paper citation is Luo et al., Nanomaterials 2022, 12, 1290, doi:10.3390/nano12081290.",
+          "verdict": "supported",
+          "evidence_ids": [
+            5
+          ],
+          "reasoning": "Evidence [5] gives the full citation and DOI."
+        }
+      ]
+    },
+    "native_self_rag": [
+      {
+        "claim": "Sample-A delivered 145.3 mAh g⁻¹ at 0.2 C.",
+        "is_supported": false,
+        "reasoning": "The supplied evidence attributes 145.3 mAh g⁻¹ at 0.2 C to 'as-prepared Prussian blue'; it does not explicitly identify that value as Sample-A.",
+        "action": "revise"
+      },
+      {
+        "claim": "Sample-A delivered 95.3 mAh g⁻¹ at 20 C.",
+        "is_supported": false,
+        "reasoning": "No supplied passage reports 95.3 mAh g⁻¹ or a 20 C Sample-A value.",
+        "action": "revise"
+      }
+    ]
+  },
+  "cited_papers": [
+    "P092"
+  ],
+  "total_tokens": 23852,
+  "elapsed_seconds": 125.3683955000015,
+  "monetary_cost": null,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "historical_fast",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797420166.8741279,
+      "messages_sha256": "72ca168ae624161d6383cbf23eea1deab72ba60991f0ce46d839306f96868a74",
+      "input_tokens": 472,
+      "output_tokens": 1416,
+      "total_tokens": 1888,
+      "monetary_cost": null,
+      "output_text_chars": 1264,
+      "finish_reason": "stop",
+      "reasoning_tokens": 1058,
+      "error_chain_types": [],
+      "finished_unix": 1797420180.014615,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "historical_primary",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797420195.401025,
+      "messages_sha256": "bfed4b1cbe1b8d9c45774942313fb1de0ea9c784b256cd30548ed4f1c5fd2648",
+      "input_tokens": 4712,
+      "output_tokens": 1370,
+      "total_tokens": 6082,
+      "monetary_cost": null,
+      "output_text_chars": 2485,
+      "finish_reason": "stop",
+      "reasoning_tokens": 528,
+      "error_chain_types": [],
+      "finished_unix": 1797420209.6159081,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "historical_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797420220.417293,
+      "messages_sha256": "fe4adab343f267666bda088e55ff7cdd9daafb3b6f8448cfcc8646576dff76f6",
+      "input_tokens": 1720,
+      "output_tokens": 8106,
+      "total_tokens": 9826,
+      "monetary_cost": null,
+      "output_text_chars": 4835,
+      "finish_reason": "stop",
+      "reasoning_tokens": 6632,
+      "error_chain_types": [],
+      "finished_unix": 1797420270.769244,
+      "error_type": null
+    },
+    {
+      "position": 4,
+      "component": "historical_reflection",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797420270.786465,
+      "messages_sha256": "b25a6ddc2e77957de6fc7eaa46ee82dc87319de511e9454a6b282a3b7cc28df6",
+      "input_tokens": 2384,
+      "output_tokens": 3672,
+      "total_tokens": 6056,
+      "monetary_cost": null,
+      "output_text_chars": 2467,
+      "finish_reason": "stop",
+      "reasoning_tokens": 2956,
+      "error_chain_types": [],
+      "finished_unix": 1797420292.17819,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 4,
+    "blocked_before_invoke": 0,
+    "returned": 4,
+    "failed_or_pending": 0,
+    "known_usage_n": 4,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 23852,
+    "total_tokens": 23852,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

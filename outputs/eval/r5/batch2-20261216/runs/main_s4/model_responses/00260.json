@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: No supporting evidence found — the queried material does not appear in the retrieved corpus\n\n**Material queried:** Na₀.₇OsO₂ (an osmium-based layered oxide, nominally a P2/O3-type NaₓMO₂ family member).\n\n**Finding:** None of the seven retrieved evidence passages contain any Os-bearing composition. The retrieved tables and text cover Mn-, Fe-, Ni-, Co-, Cu-, Mg-, Li-substituted layered oxides and phosphate cathodes only. Therefore **no specific capacity value at 0.1 C in 1.5–4.5 V can be grounded for Na₀.₇OsO₂**, and I will not supply a number.\n\n### What the corpus does contain at the exact test conditions (1.5–4.5 V, 0.1 C)\nThese are *different materials* and must not be substituted for the queried formula:\n\n| Family | Formula | Window | Capacity | Rate | Evidence |\n|---|---|---|---|---|---|\n| O3 layered oxide | NaFe₀.₅Mn₀.₅O₂ | 1.5–4.5 V | 160.4 mAh g⁻¹ | 0.1 C | [[paper:P1014]] p.27, comparison table |\n| P2 layered oxide | Na₀.₆₇Mg₀.₁Mn₀.₈Fe₀.₁O₂ | 1.5–4.5 V | 174.7 mAh g⁻¹ | 20 mA g⁻¹ (not C-rate) | [[paper:P2087]] p.8, comparison table |\n| O3/P2 layered oxide | NaNi₀.₃₃Fe₀.₃₃Mn₀.₃₃O₂ | 1.5–4.5 V | 123 mAh g⁻¹ (first) | 100 mA g⁻¹ | [[paper:P1395]] p.5, Table 1 |\n\nOther retrieved records use different windows (e.g., Na₀.₇₈Ni₀.₂₃Mn₀.₆₉O₂: 138 mAh g⁻¹ at 0.1 C but 2.0–4.5 V [[paper:P1729]] p.4), so they also do not match the query.\n\n### Evidence trace / gap\n- Searched composition space in retrieved tables: [[paper:P1014]] (p.27), [[paper:P2087]] (p.8), [[paper:P1729]] (p.4), [[paper:P1258]] (p.20), [[paper:P1395]] (p.5, Table 1) — all Mn-based layered-oxide summaries; no Os entries.\n- [[paper:P0636]] (p.7) and [[paper:P2312]] (p.2) are text passages on O3 anionic redox and phosphate cathodes respectively; neither mentions Os.\n\n### Suggested next step\nConfirm the intended formula. If \"Os\" is an OCR/transcription artifact, plausible intended candidates in this corpus space are Na₀.₇CoO₂, Na₀.₇MnO₂, or a Na₀.₇[Li/Mg/Mn]O₂ variant (e.g., Na₀.₇Mg₀.₁₅Li₀.₁Mn₀.₇₅O₂, 266 mAh g⁻¹ at 10 mA g⁻¹ but over 1.5–4.6 V [[paper:P1258]] p.20). A re-query with the corrected formula, or a targeted retrieval on Os-containing NaₓMO₂, is needed before any capacity figure can be reported.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

@@ -1,0 +1,321 @@
+{
+  "question_sha256": "a02436773d9a81cd66b6c6007895421804430534c41f3cb6c3956031e598192e",
+  "status": "operational_error",
+  "raw_answer_not_yet_scored": "## Bottom line\n\n**No value can be reported: Na₄RuCr(PO₄)₃ does not appear anywhere in the retrieved corpus.** None of the eight retrieved passages (NASICON composition tables, high‑entropy doping tables, NaSICON chemical map) list a Ru‑containing NASICON phase, so a 0.1 C capacity in the 1.5–4.5 V window for this formula is unsupported. Reporting a number would require fabricating it.\n\n## Closest grounded records (NASICON / Na₃₊ₓM₂(PO₄)₃ family)\n\n| Material (as written in source) | Voltage window | Capacity / rate | Evidence trace |\n|---|---|---|---|\n| Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃ (high‑entropy, Fe²⁺/Cr³⁺/Ti³⁺) | **1.5–4.5 V** | **178.3 mAh g⁻¹ at 0.1 C**; 69.48 % after 5000 cycles at 5 C | [[paper:P2289]] p. 33, optimization table (ref. [126] therein) |\n| Na₃.₂MnTi₀.₈V₀.₂(PO₄)₃ | 1.5–4.4 V | 172.5 mAh g⁻¹ at 50 mA g⁻¹ | [[paper:P2289]] p. 33, same table |\n| Na₃VCr(PO₄)₃ | (high‑entropy comparison table) | 81 mAh g⁻¹ at 0.1 C | [[paper:P0659]] p. 17, table |\n| Na₄CrᴵᴵᴵMnᴵᴵ(PO₄)₃ | multi‑electron, ~2.4/3.2/3.4/4.1 V | 160 mAh g⁻¹ theoretical (566 Wh kg⁻¹); only 40 mAh g⁻¹ reported below 1.6 V | [[paper:P2240]] p. 2, text |\n\nThe only entry matching **both** stated conditions (0.1 C, 1.5–4.5 V) is the high‑entropy **Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃ → 178.3 mAh g⁻¹** [[paper:P2289]]. This is a Cr‑containing but V/Fe/Ti‑based, Na₃.₅ NASICON — **not** a Na₄RuCr phase, and it must not be substituted as the answer.\n\n## Likely premise issue\n\nThe queried formula resembles known Na₄MM′(PO₄)₃ NASICONs in the corpus — Na₄CrMn(PO₄)₃ [[paper:P2240]] and Na₄VMn(PO₄)₃ [[paper:P072]] — where the transition‑metal pair is Cr/Mn or V/Mn, not Ru/Cr. If the intended material is one of these, or the high‑entropy Cr‑bearing phase above, please confirm the formula and I can extract the exact 0.1 C figure with its voltage window.\n\n**Scope note:** all cited entries are cathode‑side NASICON polyanion materials; no anode or electrolyte data were used.",
+  "error_type": "SystemOperationalError",
+  "failure_code": "required_component_degraded",
+  "elapsed_seconds": 35.55519983405247,
+  "degradations": [
+    {
+      "component": "hyde",
+      "code": "empty_generation",
+      "error_type": null
+    },
+    {
+      "component": "hyde",
+      "code": "empty_generation",
+      "error_type": null
+    },
+    {
+      "component": "hyde",
+      "code": "empty_generation",
+      "error_type": null
+    },
+    {
+      "component": "hyde",
+      "code": "empty_generation",
+      "error_type": null
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "a02436773d9a81cd66b6c6007895421804430534c41f3cb6c3956031e598192e",
+      "documents": [
+        {
+          "chunk_id": "retrieval:97ed05edf8c3efd2eefe866ce42e624084c182c5be24e652482d4d570aed76fa",
+          "paper_id": "P0659",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.7175
+        },
+        {
+          "chunk_id": "retrieval:cd8228226cd8cd11364a515ee51908757119d1ed81f892909c70d52fb4e5532b",
+          "paper_id": "P2289",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.5782
+        },
+        {
+          "chunk_id": "retrieval:708e28178e2c60dc8e71ca4802567164be8a364f471977423558d726e5567667",
+          "paper_id": "P0828",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.4829
+        },
+        {
+          "chunk_id": "retrieval:195000b485fb166107e8330c1ccd53cd6067bf4218de96d05154f655cc285197",
+          "paper_id": "P0477",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.4183
+        },
+        {
+          "chunk_id": "retrieval:a7dce0af14144e892b3d569484568f3e32537ded9b6420b13f0e2a98a2e3f72e",
+          "paper_id": "P1782",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.3789
+        },
+        {
+          "chunk_id": "retrieval:7566579308b424b477f5ab6894b1b2d128ef49ee86b20814ee07dd9abfd81a5a",
+          "paper_id": "P1176",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.1117
+        },
+        {
+          "chunk_id": "retrieval:d2fb65ff35e6a9c3d9f9a6d4f33b3917db9d22323a080e86f055d7c7033abe94",
+          "paper_id": "P072",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.0502
+        },
+        {
+          "chunk_id": "retrieval:06ac5b2af583c9b0df29300f95f73371e265050dc6b68322716c4c2c911419ff",
+          "paper_id": "P2240",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.0071
+        }
+      ],
+      "graph_evidence": []
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "12f70960bdba9f4a743878f08f3d97781f876f85200b1caedb8b58bbe46e5894",
+      "allowed_papers": [
+        "P0477",
+        "P0659",
+        "P072",
+        "P0828",
+        "P1176",
+        "P1782",
+        "P2240",
+        "P2289"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P0659]]",
+          "source_name": "Emerging high-entropy strategy: A booster to the development of",
+          "content_sha256": "fed1ceb021bbfc2309d6428aad889705da25b333d6d566cd4c5effd67456f57c"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P2289]]",
+          "source_name": "Optimization Strategies of Na3V2(PO4)3 Cathode Materials for Sodium-Ion Batteries",
+          "content_sha256": "34fe6d000c3ba91ab43848bde80818433d60db978ff996829856f961c5660122"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P0828]]",
+          "source_name": "Fundamentals and key components of sodium-ion batteries: Challenges and future perspectives",
+          "content_sha256": "d2aefa0f7c9235f5a92d30ce2cce9570d5385044181c3e3860c8be66c63065d8"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P0477]]",
+          "source_name": "Critical review on cathode electrolyte interphase towards stabilization for sodium-ion batteries",
+          "content_sha256": "3dcdde98c9a4a1224e22a4de4d0c051962e58b137484868be5d22a48823c79b6"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P1782]]",
+          "source_name": "Symmetric sodium-ion batteries-materials, mechanisms, and prospects",
+          "content_sha256": "22613a30635f35803b74db3cba54b24b93a1d8676f185f2198d0d61ccd0f09f1"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P1176]]",
+          "source_name": "Mg/Ti doping co-promoted high-performance P2-Na0.67Ni0.28Mg0.05Mn0.62Ti0.05O2 for sodium-ion batteries",
+          "content_sha256": "9a051d1fd27c0c536ae721637e36ef36a4bd9dd83c3fa26fbdce2474c2026dde"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P072]]",
+          "source_name": "Thermal Stability of NASICON-Type Na3V2(PO4)3 and Na4VMn(PO4)3 as Cathode Materials for Sodium-ion Batteries",
+          "content_sha256": "38a0de56305a977b472e881325c06279f8f93298813e3b193eaf1c5c05a4323e"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 8,
+          "publication_marker": "[[paper:P2240]]",
+          "source_name": "A chemical map of NaSICON electrode materials for sodium-ion batteries",
+          "content_sha256": "66e2f4cd569016ee4b7b7316755094387244b3ba74d29bafd16ae4fe5a165cc4"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797516005.9575198,
+      "messages_sha256": "fc3ec93a96cd6d436528db37b48718071fa7c2bb732cf1776b12d9960d32b572",
+      "input_tokens": 312,
+      "output_tokens": 155,
+      "total_tokens": 467,
+      "monetary_cost": null,
+      "output_text_chars": 375,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797516007.760662,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "hyde",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797516007.769438,
+      "messages_sha256": "77543f6989867393469cbb233ca2c25c78765fa7dd05d9b904ea76104dcccfc6",
+      "input_tokens": 131,
+      "output_tokens": 120,
+      "total_tokens": 251,
+      "monetary_cost": null,
+      "output_text_chars": 0,
+      "finish_reason": "length",
+      "reasoning_tokens": 120,
+      "error_chain_types": [],
+      "finished_unix": 1797516009.8338099,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "hyde",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797516013.280075,
+      "messages_sha256": "77543f6989867393469cbb233ca2c25c78765fa7dd05d9b904ea76104dcccfc6",
+      "input_tokens": 131,
+      "output_tokens": 120,
+      "total_tokens": 251,
+      "monetary_cost": null,
+      "output_text_chars": 0,
+      "finish_reason": "length",
+      "reasoning_tokens": 120,
+      "error_chain_types": [],
+      "finished_unix": 1797516014.7953851,
+      "error_type": null
+    },
+    {
+      "position": 4,
+      "component": "hyde",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797516015.457244,
+      "messages_sha256": "77543f6989867393469cbb233ca2c25c78765fa7dd05d9b904ea76104dcccfc6",
+      "input_tokens": 131,
+      "output_tokens": 120,
+      "total_tokens": 251,
+      "monetary_cost": null,
+      "output_text_chars": 0,
+      "finish_reason": "length",
+      "reasoning_tokens": 120,
+      "error_chain_types": [],
+      "finished_unix": 1797516017.1795561,
+      "error_type": null
+    },
+    {
+      "position": 5,
+      "component": "hyde",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797516020.268209,
+      "messages_sha256": "77543f6989867393469cbb233ca2c25c78765fa7dd05d9b904ea76104dcccfc6",
+      "input_tokens": 131,
+      "output_tokens": 120,
+      "total_tokens": 251,
+      "monetary_cost": null,
+      "output_text_chars": 0,
+      "finish_reason": "length",
+      "reasoning_tokens": 120,
+      "error_chain_types": [],
+      "finished_unix": 1797516022.217868,
+      "error_type": null
+    },
+    {
+      "position": 6,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797516028.81276,
+      "messages_sha256": "7f767aaae9c73a089bdfd2b9f43eadbe9c1c470b397a7d180f8b594133c2c2c4",
+      "input_tokens": 5361,
+      "output_tokens": 1162,
+      "total_tokens": 6523,
+      "monetary_cost": null,
+      "output_text_chars": 1955,
+      "finish_reason": "stop",
+      "reasoning_tokens": 347,
+      "error_chain_types": [],
+      "finished_unix": 1797516040.6432471,
+      "error_type": null
+    },
+    {
+      "position": 7,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797516040.660189,
+      "messages_sha256": "fe003024c84d9d303a4ae03977046459607bba141041f83c8127a59b260e6a1f",
+      "input_tokens": 3795,
+      "output_tokens": 37,
+      "total_tokens": 3832,
+      "monetary_cost": null,
+      "output_text_chars": 89,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797516041.494804,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 7,
+    "blocked_before_invoke": 0,
+    "returned": 7,
+    "failed_or_pending": 0,
+    "known_usage_n": 7,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 11826,
+    "total_tokens": 11826,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": 11826,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

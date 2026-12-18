@@ -1,0 +1,444 @@
+{
+  "review_method": "AI辅助审核",
+  "review_entry": "AI-R4-002",
+  "source_file": "outputs/eval/r4/text2cypher_dev_execution.json",
+  "source_sha256": "5145c854fde1004b781afdd436d15175f388192917a6c39233eb2c260aa8999d",
+  "dev_sha256": "35ac088890c0f09c7670b1eda0e0c643cac9e0d6039b68318a3197a9637f67eb",
+  "scoring_policy": {
+    "name": "AI-R4-002-explicit-null-gold-formula-v1",
+    "numeric": "all returned rows must conjoin material/property/value/unit/exact stated conditions and expected paper set; relative tolerance from frozen item",
+    "unspecified_cycle": "only cycle_number null accepted, unchanged from AI-R4-001",
+    "accepted_reference_names": "norm(reference.material) UNION norm(gold_formula) from ONLY this item's source_record_ids in r0-final; intersect row material/formula/graph-existing aliases",
+    "aliases": "existing graph names only, JSONL Material:id and Neo4j _key mapped exactly; no parenthesis parsing or alias edits",
+    "aggregate": "unchanged: source pair and difference, or explicit supported difference, with exact expected paper set",
+    "multihop": "unchanged: exact expected_items/expected_papers and all rows source-bound to requested records",
+    "unanswerable": "only explicit object cypher:null (status unanswerable) or successful empty read (status ok, rows empty); invalid_output is always incorrect",
+    "mechanism": "correct=null, excluded from quality denominator (3 of29)",
+    "transport_or_guard_failure": "never a correct refusal",
+    "oracle_selection": false
+  },
+  "model_API_calls": 0,
+  "database_queries": 0,
+  "changed_count": 1,
+  "changes": [
+    {
+      "id": "A017",
+      "before": false,
+      "after": true,
+      "reason": "source_record_ids限定的r0-final gold formula加入参考可接受名称；其它条件、原结果行和评分分母不变"
+    }
+  ],
+  "gate": "采纳",
+  "old_metrics": {
+    "overall": {
+      "total": 29,
+      "ok": 18,
+      "executable_rate": 0.6206896551724138,
+      "correct": 10,
+      "correctness_denominator": 26,
+      "result_accuracy": 0.38461538461538464,
+      "status_counts": {
+        "unanswerable": 11,
+        "ok": 18
+      }
+    },
+    "by_category": {
+      "numeric": {
+        "total": 10,
+        "ok": 7,
+        "executable_rate": 0.7,
+        "correct": 2,
+        "correctness_denominator": 10,
+        "result_accuracy": 0.2,
+        "status_counts": {
+          "unanswerable": 3,
+          "ok": 7
+        }
+      },
+      "aggregate": {
+        "total": 3,
+        "ok": 0,
+        "executable_rate": 0.0,
+        "correct": 0,
+        "correctness_denominator": 3,
+        "result_accuracy": 0.0,
+        "status_counts": {
+          "unanswerable": 3
+        }
+      },
+      "multihop": {
+        "total": 3,
+        "ok": 3,
+        "executable_rate": 1.0,
+        "correct": 0,
+        "correctness_denominator": 3,
+        "result_accuracy": 0.0,
+        "status_counts": {
+          "ok": 3
+        }
+      },
+      "unanswerable": {
+        "total": 10,
+        "ok": 8,
+        "executable_rate": 0.8,
+        "correct": 8,
+        "correctness_denominator": 10,
+        "result_accuracy": 0.8,
+        "status_counts": {
+          "ok": 8,
+          "unanswerable": 2
+        }
+      },
+      "mechanism": {
+        "total": 3,
+        "ok": 0,
+        "executable_rate": 0.0,
+        "correct": 0,
+        "correctness_denominator": 0,
+        "result_accuracy": null,
+        "status_counts": {
+          "unanswerable": 3
+        }
+      }
+    }
+  },
+  "new_metrics": {
+    "overall": {
+      "total": 29,
+      "ok": 18,
+      "executable_rate": 0.6206896551724138,
+      "correct": 11,
+      "correctness_denominator": 26,
+      "result_accuracy": 0.4230769230769231,
+      "status_counts": {
+        "unanswerable": 11,
+        "ok": 18
+      }
+    },
+    "by_category": {
+      "numeric": {
+        "total": 10,
+        "ok": 7,
+        "executable_rate": 0.7,
+        "correct": 3,
+        "correctness_denominator": 10,
+        "result_accuracy": 0.3,
+        "status_counts": {
+          "unanswerable": 3,
+          "ok": 7
+        }
+      },
+      "aggregate": {
+        "total": 3,
+        "ok": 0,
+        "executable_rate": 0.0,
+        "correct": 0,
+        "correctness_denominator": 3,
+        "result_accuracy": 0.0,
+        "status_counts": {
+          "unanswerable": 3
+        }
+      },
+      "multihop": {
+        "total": 3,
+        "ok": 3,
+        "executable_rate": 1.0,
+        "correct": 0,
+        "correctness_denominator": 3,
+        "result_accuracy": 0.0,
+        "status_counts": {
+          "ok": 3
+        }
+      },
+      "unanswerable": {
+        "total": 10,
+        "ok": 8,
+        "executable_rate": 0.8,
+        "correct": 8,
+        "correctness_denominator": 10,
+        "result_accuracy": 0.8,
+        "status_counts": {
+          "ok": 8,
+          "unanswerable": 2
+        }
+      },
+      "mechanism": {
+        "total": 3,
+        "ok": 0,
+        "executable_rate": 0.0,
+        "correct": 0,
+        "correctness_denominator": 0,
+        "result_accuracy": null,
+        "status_counts": {
+          "unanswerable": 3
+        }
+      }
+    }
+  },
+  "per_question": [
+    {
+      "id": "A007",
+      "old_correct": false,
+      "new_correct": false,
+      "score": {
+        "correct": false,
+        "reason": "execution_failed_or_empty"
+      }
+    },
+    {
+      "id": "A013",
+      "old_correct": false,
+      "new_correct": false,
+      "score": {
+        "correct": false,
+        "reason": "execution_failed_or_empty"
+      }
+    },
+    {
+      "id": "A015",
+      "old_correct": true,
+      "new_correct": true,
+      "score": {
+        "correct": true,
+        "reason": "all_rows_match_record",
+        "matching_rows": 1
+      }
+    },
+    {
+      "id": "A017",
+      "old_correct": false,
+      "new_correct": true,
+      "score": {
+        "correct": true,
+        "reason": "all_rows_match_record",
+        "matching_rows": 1
+      }
+    },
+    {
+      "id": "A023",
+      "old_correct": false,
+      "new_correct": false,
+      "score": {
+        "correct": false,
+        "reason": "execution_failed_or_empty"
+      }
+    },
+    {
+      "id": "A025",
+      "old_correct": false,
+      "new_correct": false,
+      "score": {
+        "correct": false,
+        "reason": "execution_failed_or_empty"
+      }
+    },
+    {
+      "id": "A037",
+      "old_correct": true,
+      "new_correct": true,
+      "score": {
+        "correct": true,
+        "reason": "all_rows_match_record",
+        "matching_rows": 1
+      }
+    },
+    {
+      "id": "A045",
+      "old_correct": false,
+      "new_correct": false,
+      "score": {
+        "correct": false,
+        "reason": "execution_failed_or_empty"
+      }
+    },
+    {
+      "id": "A056",
+      "old_correct": false,
+      "new_correct": false,
+      "score": {
+        "correct": false,
+        "reason": "execution_failed_or_empty"
+      }
+    },
+    {
+      "id": "A057",
+      "old_correct": false,
+      "new_correct": false,
+      "score": {
+        "correct": false,
+        "reason": "execution_failed_or_empty"
+      }
+    },
+    {
+      "id": "B004",
+      "old_correct": false,
+      "new_correct": false,
+      "score": {
+        "correct": false,
+        "reason": "execution_failed_or_empty"
+      }
+    },
+    {
+      "id": "B013",
+      "old_correct": false,
+      "new_correct": false,
+      "score": {
+        "correct": false,
+        "reason": "execution_failed_or_empty"
+      }
+    },
+    {
+      "id": "B014",
+      "old_correct": false,
+      "new_correct": false,
+      "score": {
+        "correct": false,
+        "reason": "execution_failed_or_empty"
+      }
+    },
+    {
+      "id": "C001",
+      "old_correct": null,
+      "new_correct": null,
+      "score": {
+        "correct": null,
+        "reason": "mechanism_not_applicable"
+      }
+    },
+    {
+      "id": "C002",
+      "old_correct": null,
+      "new_correct": null,
+      "score": {
+        "correct": null,
+        "reason": "mechanism_not_applicable"
+      }
+    },
+    {
+      "id": "C003",
+      "old_correct": null,
+      "new_correct": null,
+      "score": {
+        "correct": null,
+        "reason": "mechanism_not_applicable"
+      }
+    },
+    {
+      "id": "D001",
+      "old_correct": true,
+      "new_correct": true,
+      "score": {
+        "correct": true,
+        "reason": "null_cypher_or_empty_success"
+      }
+    },
+    {
+      "id": "D002",
+      "old_correct": true,
+      "new_correct": true,
+      "score": {
+        "correct": true,
+        "reason": "null_cypher_or_empty_success"
+      }
+    },
+    {
+      "id": "D003",
+      "old_correct": true,
+      "new_correct": true,
+      "score": {
+        "correct": true,
+        "reason": "null_cypher_or_empty_success"
+      }
+    },
+    {
+      "id": "D004",
+      "old_correct": false,
+      "new_correct": false,
+      "score": {
+        "correct": false,
+        "reason": "no_valid_refusal"
+      }
+    },
+    {
+      "id": "D005",
+      "old_correct": true,
+      "new_correct": true,
+      "score": {
+        "correct": true,
+        "reason": "null_cypher_or_empty_success"
+      }
+    },
+    {
+      "id": "D006",
+      "old_correct": true,
+      "new_correct": true,
+      "score": {
+        "correct": true,
+        "reason": "null_cypher_or_empty_success"
+      }
+    },
+    {
+      "id": "D007",
+      "old_correct": true,
+      "new_correct": true,
+      "score": {
+        "correct": true,
+        "reason": "null_cypher_or_empty_success"
+      }
+    },
+    {
+      "id": "D008",
+      "old_correct": true,
+      "new_correct": true,
+      "score": {
+        "correct": true,
+        "reason": "null_cypher_or_empty_success"
+      }
+    },
+    {
+      "id": "D009",
+      "old_correct": true,
+      "new_correct": true,
+      "score": {
+        "correct": true,
+        "reason": "null_cypher_or_empty_success"
+      }
+    },
+    {
+      "id": "D010",
+      "old_correct": false,
+      "new_correct": false,
+      "score": {
+        "correct": false,
+        "reason": "no_valid_refusal"
+      }
+    },
+    {
+      "id": "E012",
+      "old_correct": false,
+      "new_correct": false,
+      "score": {
+        "correct": false,
+        "reason": "execution_failed_or_empty"
+      }
+    },
+    {
+      "id": "E013",
+      "old_correct": false,
+      "new_correct": false,
+      "score": {
+        "correct": false,
+        "reason": "publication_set_mismatch_or_missing"
+      }
+    },
+    {
+      "id": "E018",
+      "old_correct": false,
+      "new_correct": false,
+      "score": {
+        "correct": false,
+        "reason": "items_or_source_binding_mismatch"
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer\n\n**Absolute difference = 44.8 mAh g⁻¹** (122.6 − 77.8), from the same rate‑capability series for C‑FeHCF.\n\n### Material / family\n- **Cathode family:** Prussian blue analogue (sodium iron hexacyanoferrate, FeHCF) for Na‑ion batteries.\n- **Material:** C‑FeHCF — FeHCF with high Fe^LS(C) electrochemical activity, made by a citric‑acid‑assisted solvothermal route; tested in a 2.0–4.0 V window [[paper:P099]].\n\n### Side-by-side comparison (both from the Fig. 4A rate series, p. 6)\n\n| Item | Measurement A | Measurement B |\n|---|---|---|\n| Material | C‑FeHCF | C‑FeHCF |\n| Rate | 0.1 C | 50 C |\n| Reported specific capacity | **122.6 mAh g⁻¹** | **77.8 mAh g⁻¹** |\n| Source context | Rate capability list, Fig. 4A (p. 6) | Same list, Fig. 4A (p. 6) |\n| Graph record | source row 5266; c_rate = 0.1; 10 mA g⁻¹; 2.0–4.0 V | value reported in the same text series (no separate graph row supplied) |\n\nQuote: \"the C‑FeHCF cathode occupies a superior rate performance of 122.6, 121, 121.6, 119.8, 115.7, 110.2, 102.2, and 77.8 mAh g⁻¹ at 0.1, 0.5, 1, 2, 5, 10, 20, and 50 C, respectively\" [[paper:P099]] (p. 6, Fig. 4A).\n\n**Arithmetic:** |122.6 − 77.8| = **44.8 mAh g⁻¹**; descriptively, the 50 C value is ≈63.5% of the 0.1 C value.\n\n### Scope notes\n- This is a comparison of two reported measurements at different rates for the same material, not an inferred causal effect of rate on capacity.\n- Do not mix series: the paper separately reports an **initial discharge capacity of 126.9 mAh g⁻¹ at 0.1 C** in the cycling test (p. 5) [[paper:P099]]; using that value instead would give 49.1 mAh g⁻¹, but it is a different measurement context from the Fig. 4A rate series. The like‑for‑like answer is **44.8 mAh g⁻¹**.\n- The abstract's \"ca. 68.5% capacity retention at 50 C\" is a separately stated retention figure with a different reference basis, not the 0.1 C–50 C difference [[paper:P099]].\n\n### Evidence trace\n- Publication: P099, DOI 10.1002/cey2.314; text p. 6 (Fig. 4A rate series) and p. 5 (0.1 C cycling capacity) [[paper:P099]].\n- Graph record for 0.1 C: paper_id=P099; source_line_number=5266; evidence_id=Evidence:P099:7ed2f45752ced0ed; measurement_id=Measurement:source:680217fc…d1ef; grounding_status=pass [[paper:P099]].\n- No figure-image readings were used; all numbers are from text.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

@@ -1,0 +1,53 @@
+{
+  "question_sha256": "f99f794897e1c549b51ec1fc3798fdb332119f33b972f4d549b6449bbbf8ebbe",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "18cbf622dfc1e4223962f6b874f379627f06867e51f31012f3d7a75d4102248e",
+      "total_tokens": 912,
+      "status": "returned",
+      "raw_response_not_yet_scored": "I can't establish that record reliably — I don't have access to the paper's text and can't verify the specific capacity reported for MnHCF@PEDOT-20 under those conditions, so I won't guess a value."
+    }
+  ],
+  "retrievals": [],
+  "total_tokens": 912,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "I can't establish that record reliably — I don't have access to the paper's text and can't verify the specific capacity reported for MnHCF@PEDOT-20 under those conditions, so I won't guess a value.",
+  "cited_papers": [],
+  "elapsed_seconds": 8.192943625035696,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "direct_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797510778.818521,
+      "messages_sha256": "277a0aaa3762cd3a4047c56de56de33a5c5aabc8a1f03cf8ed23978b3e8760ec",
+      "input_tokens": 305,
+      "output_tokens": 607,
+      "total_tokens": 912,
+      "monetary_cost": null,
+      "output_text_chars": 197,
+      "finish_reason": "stop",
+      "reasoning_tokens": 557,
+      "error_chain_types": [],
+      "finished_unix": 1797510787.006923,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 912,
+    "total_tokens": 912,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

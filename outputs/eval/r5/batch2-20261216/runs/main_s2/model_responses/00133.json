@@ -1,0 +1,35 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: No supporting value found in the parsed corpus\n\n**The corpus contains no record of Na₀.₆₇Tl₀.₅MnO₂ (or any Tl‑substituted layered sodium manganese oxide), so no specific capacity at 0.1 C / 1.5–4.5 V can be reported.** I will not supply a number, because none of the retrieved passages or tables reports this composition.\n\n### What the retrieved evidence actually covers\nAll hits are P2/layered‑oxide **cathode** comparison tables and text; none lists thallium as a substituent:\n\n| Source (page / modality) | Compositions listed | Tl present? |\n|---|---|---|\n| Comparison table, p. 4 [[paper:P1729]] | Na₀.₆₇[Li₀.₁(Mn₀.₇Ni₀.₂Co₀.₁)₀.₉]O₂, Na₂/₃Ni₁/₃Mn₂/₃O₂, Na₀.₇₈Ni₀.₂₃Mn₀.₆₉O₂, NaₓCo₀.₁Mn₀.₉O₂, Na₀.₆Li₀.₂Mn₀.₈O₂ | No |\n| Comparison table, p. 5 [[paper:P1395]] | Na₀.₆₇Ni₀.₂₃Fe₀.₁Mn₀.₆₇O₂ and Fe/Mn‑based P2 references | No |\n| Layered‑oxide performance table, p. 20 [[paper:P1258]] | Li/Mg/Cu/Zn‑substituted and coated NaₓMnO₂ variants | No |\n| CEI review table, p. 10 [[paper:P0477]] | Fe/Mn, Li–Mg–Ni–Mn–Ti, Li–Ni–Mn–Cu cathodes (electrolyte/CEI focus, background only) | No |\n\n### Nearest reported conditions (not the queried material)\n- **0.1 C, 2.0–4.5 V:** Na₀.₇₈Ni₀.₂₃Mn₀.₆₉O₂ — 138 mAh g⁻¹ practical capacity; ~120 mAh g⁻¹ at the 20th cycle (86.9% retention) — comparison table, p. 4 [[paper:P1729]].\n- **1.5–4.5 V window:** NaNi₀.₃₃Fe₀.₃₃Mn₀.₃₃O₂ — 123 mAh g⁻¹ first capacity at 100 mA g⁻¹, 43% retention after 150 cycles — Table 1, p. 5 [[paper:P1395]].\n\nThese are adjacent benchmarks only; neither can be substituted for the requested Tl composition.\n\n### Caveats on the queried formula\n- **Charge balance:** Na₀.₆₇Tl₀.₅MnO₂ with a single Mn per formula unit cannot be charge‑balanced for either Tl⁺ (requires Mn²·⁸³⁺) or Tl³⁺ (requires Mn¹·⁸³⁺), suggesting the string is a transcription/OCR artifact (e.g., a Ti‑ or Zn/Mg‑substituted P2 phase such as Na₀.₆₇Zn₀.₂₈Mn₀.₇₂O₂, which appears in the corpus only in an **anode‑side** symmetric‑cell table, 0–2.8 V, 65 mAh g⁻¹ at 50 mA g⁻¹/0.1 C [[paper:P1782]] — background, not a cathode answer).\n- Tl is toxic and not a reported substituent in any retrieved sodium‑ion cathode record.\n\n### Recommended next step\nConfirm the intended formula (Ti vs. Tl; TM stoichiometry) or supply the source document ID. With a corrected composition I can re‑query the corpus for an explicit 0.1 C, 1.5–4.5 V capacity entry, including cycle number and figure/table trace.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 1925,
+      "prompt_tokens": 6869,
+      "total_tokens": 8794,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 965,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 6869
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen4-max",
+    "system_fingerprint": null,
+    "id": "chatcmpl-04be2e01-0f9e-93b5-bae2-ad5cda6fe22e"
+  }
+}

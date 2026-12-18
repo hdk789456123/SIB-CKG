@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: Not supported by the retrieved corpus\n\n**No value can be reported.** None of the six retrieved passages mention Na₂PtCo(CN)₆ or any hexacyanometallate/Prussian‑blue‑analogue (PBA) cathode. The evidence set is entirely layered‑oxide cathodes, so the requested figure (specific capacity at 0.1C, 1.5–4.5 V) is **not retrievable** from the current evidence.\n\n### Material sought vs. evidence available\n\n| Item | Query target | Retrieved corpus |\n|---|---|---|\n| Cathode family | Prussian blue analogue / hexacyanometallate (Na₂M–M′(CN)₆ framework) | P2, O3, P2/O3 layered transition‑metal oxides |\n| Formula | Na₂PtCo(CN)₆ | Na₀.₆₇Ni₀.₁₁Cu₀.₂₂Mn₀.₆₇O₂; Na‑Mn‑O (K‑pillared/CeO₂‑coated); NaFeMn‑based O3; high‑entropy Na‑oxide; graded P2 NaNCMO; NMCF‑x |\n| 0.1C, 1.5–4.5 V data | absent | present only for layered oxides |\n\n### Closest matching test conditions (different material — not a substitute)\n\n- **P2‑Na₀.₆₇Ni₀.₁₁Cu₀.₂₂Mn₀.₆₇O₂ (NNCM)** is the only retrieved source using the exact 1.5–4.5 V window at 0.1C, delivering **157.8 mAh g⁻¹** (rate series 0.1→10C: 157.8, 150.5, 128.8, 110.8, 91.1, 56.3, 22.2 mAh g⁻¹; Fig. 2f / Fig. S8, p. 3) [[paper:P1064]]. This is a Ni/Cu/Mn layered oxide, **not** Na₂PtCo(CN)₆, and must not be transferred to the queried compound.\n- Other 0.1C values in the corpus are at different voltage windows or compositions, e.g. NMO/NMO‑K/NMO‑Ce/NMO‑KCe at 184.0/189.9/168.3/176.7 mAh g⁻¹ but cycled **1.5–4.0 V** (Fig. 3a,b, p. 4) [[paper:P1251]], and NFM@P5 at 131.2 mAh g⁻¹ (Fig. 3d, p. 6) [[paper:P0985]].\n\n### Evidence trace / next step\n\n- Channels checked: dense + hybrid text retrieval, 6 passages; no figure/panel summaries or graph aggregates supplied.\n- Gap: PBA/hexacyanometallate records appear absent from this retrieval slice. To answer, re‑query the corpus with framework‑specific terms (\"Prussian blue analogue\", \"hexacyanoplatinate\", \"Na₂M(CN)₆\", \"Pt–CN–Co\", \"C‑coordinated N / N‑coordinated Co\") rather than oxide‑oriented capacity/rate phrasing, which biased retrieval toward layered oxides.\n- Caveat: a Pt‑containing PBA would have a high formula weight, so any capacity claim should be checked against the theoretical two‑Na limit before acceptance — but no such number is asserted here, since it is ungrounded in the supplied evidence.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: not determinable from the retrieved evidence\n\nThe requested calculation (|capacity at the return-to-0.1C point − capacity at 2C| for the NCMT//hard carbon full cell) **cannot be computed**, because the target paper — *\"A water-stable high-voltage P3-type cathode for sodium-ion batteries\"* — is not among the retrieved sources, and no retrieved passage reports NCMT//hard-carbon rate data at either 0.1C (return point) or 2C.\n\n### What the retrieved evidence actually contains (near-misses, not substitutes)\n\n| Evidence | Cathode family / material | Reported full-cell or rate data | Why it does not answer the query |\n|---|---|---|---|\n| [8] [[paper:P1783]] | **P2-type** layered oxide, P2-NLCMT vs. NCMT; hard carbon anode (background), 1.9–4.4 V, anode:cathode mass ratio 1:1.2 | NCMT//HC initial discharge **85.2 mAh g⁻¹ at 0.1C**; NLCMT//HC 152.1 mAh g⁻¹ at 0.1C | Different publication and different phase (P2, not water-stable P3); value is an *initial* 0.1C capacity, not the post-rate return-to-0.1C point; no 2C value given |\n| [3] [[paper:P0301]] | **O3-type** NCMTZn₀.₀₂ vs. NCMT (half-cell rate test) | NCMTZn₀.₀₂: 96.8 mAh g⁻¹ at 5C; **149.2 mAh g⁻¹ on return to 0.1C** (94.1% of initial); NCMT <55 mAh g⁻¹ at 5C | O3-type Sn-modified system, half-cell not NCMT//hard carbon full cell; no 2C point reported |\n| [1] [[paper:P0545]], [7] [[paper:P0764]], [4] [[paper:P0492]] | Other layered oxides (NNMC-2%Ti, P2-Na₀.₆₇Co-doped MnO₂, P2/O3 NMNC) paired with hard carbon | e.g., 114.34 / 93.75 mAh g⁻¹ at 0.1C [[paper:P0545]]; 103 mAh g⁻¹ retained at 0.5C after 200 cycles [[paper:P0764]] | Different materials; no NCMT//HC 0.1C-return or 2C pair |\n\nFigure-index hits [5] [[paper:P2221]] and [6] [[paper:P0716]] are unrelated systems (NASICON symmetric cell; Al₂O₃-coated P2-Na₂/₃Fe₁/₂Mn₁/₂O₂) and are low-confidence machine readings that are explicitly not usable as numeric measurements.\n\n### Evidence trace / what is needed\n- Searched local evidence for: NCMT//hard carbon full-cell rate capability, 0.1C recovery point, 2C discharge capacity.\n- To close the query, retrieve from the P3-type water-stable paper: (i) the full-cell rate-capability panel (typically the NCMT//HC rate figure) giving the discharge capacity at the **final 0.1C block after the rate ladder**, and (ii) the discharge capacity in the **2C block**. The absolute difference is then |C₀.₁C,return − C₂C| in mAh g⁻¹.\n\nI have deliberately not substituted the 85.2 mAh g⁻¹ (P2 NCMT//HC, 0.1C initial) [[paper:P1783]] or 149.2 mAh g⁻¹ (O3 half-cell, 0.1C return) [[paper:P0301]] values, since neither belongs to the requested P3 full-cell dataset and mixing them would produce an unsupported number.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

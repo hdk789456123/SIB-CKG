@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Identify publication for ZnFeHCF-0 capacity 132.4 mAh/g\",\n    \"Locate specific figure or table with electrochemical data\",\n    \"Extract citation details and evidence location\"\n  ],\n  \"retrieval_focus\": [\n    \"ZnFeHCF-0 material characterization\",\n    \"Specific capacity 132.4 mAh/g at 15 mA/g\",\n    \"Voltage range 2-4.2 V first cycle data\",\n    \"Source traceability (page/figure/table)\"\n  ],\n  \"expected_output_format\": \"citation_with_evidence\",\n  \"entities\": [\n    \"ZnFeHCF-0\",\n    \"Prussian blue analogs\",\n    \"specific capacity\",\n    \"132.4 mAh/g\",\n    \"publication\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 208,
+      "prompt_tokens": 325,
+      "total_tokens": 533,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 208
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 325
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-a21db8cd-45c9-9405-aef1-ea047ec50407"
+  }
+}

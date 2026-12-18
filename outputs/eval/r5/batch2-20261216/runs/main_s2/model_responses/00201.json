@@ -1,0 +1,35 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: not confirmed by the retrieved evidence\n\n**No retrieved passage reports 133.3 mAh g⁻¹ for NFMZ under the stated conditions (0.1 C, 2–4 V, cycle 1, 25 °C).** I cannot attribute that exact value to a publication on the current evidence; below are the two candidate sources that use the \"NFMZ\" label, with what they actually report.\n\n### Cathode family / material\nO3-type layered oxide NaNi₁/₃Fe₁/₃Mn₁/₃O₂ (NFM) and its Zn-substituted derivative labelled **NFMZ** (Na–Ni–Fe–Mn–Zn–O), used as a doped comparator or as the uncoated baseline in coating studies.\n\n### Candidate 1 — Zn-doped comparator in a Mo/Zn co-doping study\n- **Publication:** *Coupling heterovalent complementary doping with surface tailoring for stable O3-type layered oxide cathodes* [[paper:P0466]]\n- **Evidence trace:** p. 15, rate-performance discussion of **Figure 4d** (0.1–10 C): \"At 0.1 C, NFMMZ delivers 142.2 mAh g⁻¹ (vs. 133.9 mAh g⁻¹ for NFM)\"; at 10 C, NFMZ = 82.4 mAh g⁻¹ [[paper:P0466]]. Long-term cycling at 1 C (Fig. 4e): NFMZ initial capacity 121.8 mAh g⁻¹ [[paper:P0466]].\n- **Gap:** the 0.1 C first-cycle value for **NFMZ** is not quoted in the retrieved text (only NFMMZ and NFM are); 133.3 mAh g⁻¹ would have to be read from Fig. 4d / Table S8. Voltage window and temperature are not stated in the retrieved snippets.\n\n### Candidate 2 — NFMZ as the uncoated baseline in an NZO-coating study\n- **Publication:** *An integrated in-situ coordination strategy enabling high-performance layered cathodes for sodium-ion batteries* [[paper:P0271]]\n- **Evidence trace:** p. 5, Fig. 3i / S15: at a **4.2 V** cut-off, NFMZ@NZO-1.0 gives 178.9 mAh g⁻¹ vs. 172.0 mAh g⁻¹ for the \"primitive\" (NFMZ) sample [[paper:P0271]].\n- **Gap:** the retrieved text covers only the 4.2 V window; a 2–4 V, 0.1 C first-cycle value of 133.3 mAh g⁻¹ is not present.\n\n### Excluded sources\n- P/O-NFMZ0.1 and O-NFMZ0.1 (83.4 mAh g⁻¹ at 1 C) are P2/O3 biphasic systems, different naming and rate [[paper:P1147]].\n- Ce-doped NFMC1 (112.19 mAh g⁻¹, 1 C, 2.0–4.1 V) [[paper:P1309]], P2 high-entropy MCAZ (132.09 mAh g⁻¹, 0.1 C) [[paper:P0733]], and aqueous P2-Na₀.₆₇Fe₀.₅Mn₀.₅O₂ Cu/Cr series [[paper:P1848]] do not concern NFMZ.\n\n### Recommended verification step\nRetrieve **Figure 4d and Table S8 of [[paper:P0466]]** (NFMZ 0.1 C first-cycle discharge capacity) and the **2–4 V, 0.1 C first-cycle curve in Fig. 3 of [[paper:P0271]]**, plus the experimental sections specifying the voltage window and 25 °C test temperature. Until one of these shows 133.3 mAh g⁻¹ explicitly, the attribution should remain open.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 1809,
+      "prompt_tokens": 5302,
+      "total_tokens": 7111,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 881,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 5302
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen4-max",
+    "system_fingerprint": null,
+    "id": "chatcmpl-06456a9c-ed2b-9ae2-804c-2559a1e804e1"
+  }
+}

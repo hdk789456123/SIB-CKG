@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: not supported by the retrieved corpus\n\n**No value can be reported.** None of the eight retrieved passages contains Na₀.₆₇IrO₂ (or any Ir‑bearing layered oxide), so the specific capacity at 0.1 C in the 1.5–4.5 V window is **not verifiable from the current evidence**. Reporting a number here would be unsupported.\n\n### What was checked (evidence trace)\n\n| Evidence | Location | Content checked | Ir phase present? |\n|---|---|---|---|\n| [[paper:P1729]] | p. 4, comparison table | Practical capacity / rate table for Na₀.₆₇[Li₀.₁(Mn,Ni,Co)₀.₉]O₂, Na₂/₃Ni₁/₃Mn₂/₃O₂, Na₀.₇₈Ni₀.₂₃Mn₀.₆₉O₂, NaₓCo₀.₁Mn₀.₉O₂, Na₀.₆Li₀.₂Mn₀.₈O₂ | No |\n| [[paper:P1014]] | p. 27, cathode summary table | P2/O3 Mn‑based entries incl. 1.5–4.5 V rows (e.g. O3‑NaFe₀.₅Mn₀.₅O₂, 160.4 mAh g⁻¹ at 0.1 C) | No |\n| [[paper:P1258]] | p. 20, performance table | Li/Mg‑substituted and coated P2 phases, voltage windows 1.5–4.6 V | No |\n| [[paper:P1395]] | p. 5, Table 1 | P2 Ni–Fe–Mn cathodes, incl. 1.5–4.5 V entry (NaNi₁/₃Fe₁/₃Mn₁/₃O₂, 123 mAh g⁻¹ at 100 mA g⁻¹) | No |\n| [[paper:P0477]], [[paper:P1450]], [[paper:P0753]], [[paper:P2312]] | pp. 10, 7, 11, 2 | CEI, high‑Na P2 design, entropy‑mediated oxides, phosphate cathodes | No |\n\n### Scope note\n- **Cathode family in question:** Na‑deficient layered transition‑metal oxide (NaₓTMO₂, P2‑type at x ≈ 0.67); Na₀.₆₇IrO₂ would be a 4d/5d noble‑metal variant used mainly as a model system for anionic (oxygen) redox, not a practical SIB cathode.\n- **Requested metrics:** first/specific discharge capacity (mAh g⁻¹), rate = 0.1 C, window = 1.5–4.5 V vs Na⁺/Na — all three fields are absent for this formula in the retrieved tables.\n\n### Suggested next step\nRe‑query the corpus with the exact formula string (`Na0.67IrO2`, `Na₂/₃IrO₂`, `iridate`, `Ir-based layered`) and target primary studies on oxygen redox in Na–Ir–O phases; the current retrieval returned only Mn/Ni/Fe‑based P2/O3 comparison tables, which cannot substitute for the Ir data point.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

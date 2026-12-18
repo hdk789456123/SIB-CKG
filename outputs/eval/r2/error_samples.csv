@@ -1,0 +1,101 @@
+category,kind,paper_id,property,value,material_mention,c_rate,cycle_number,evidence_quote
+missed,FN,P0131,average_voltage,3.16,NNFM||HC,,,"the assembled NNFM-CaTi||HC full cell delivers an initial reversible capacity of 162.72 mAh/g at 0.1 C, with a slightly higher average discharge voltage of 3.21 V than that of NNFM| HC full cell (an average discharge voltage of 3.16 V"
+spurious,FP,P0114,specific_capacity,60.8,NMMO,5.0,,undoped NMMO counterpart (... 60.8 mA 1g-1 at... 5... C)
+value_off,FP,P0114,specific_capacity,109.3,NMMCO,,,retains more capacity (109.3 mAh/g) within the high-voltage plateau region (>4.1 V)
+wrong_material,FP,P0107,specific_capacity,94.8,NFM,1.0,,"Increasing the charge/discharge rates to 0.2, 0.5, 1, and 2 C resulted in specific capacities of 109.1, 102.8, 94.8, and 77.9 mAh/g , respectively."
+wrong_property,FP,P053,capacity_retention,63.8,NMCP/rGO,,200,"The capacity retention of as-synthesized NMCP/rGO composite is 63.8%, and average coulombic efficiency maintains over 98.7% for 200 cycles."
+missed,FN,P0141,diffusion_coefficient,4.61e-10,LCT-667,,,"The Na+ difusion coeficients of the oxidation and reduction peaks of LCT-667 were 4.61~× 1e-10 and 3.40e-10cm2/s, and the Na+ difusion coeficients of the oxidation and reduction peaks of LT were 2.51e-10 and 2.30e-10cm2/s"
+spurious,FP,P0171,specific_capacity,103.5,NMTSb,1.0,200,retaining 103.5 mAh g<sup>-</sup> <sup>1</sup> over 200 cycles at 1C
+value_off,FP,P0131,capacity_retention,74.02,NNFM-Ti,10.0,,"with corresponding normalized retention of 74.63% and 74.02% , respectively"
+wrong_material,FN,P0131,energy_density,145.0,NNFM-CaTi||HC pouch,,,achieving a high energy density of nearly 145 Wh/kg based on the whole weight
+wrong_property,FP,P054,capacity_retention,82.3,niobiummodified Na4(Mn0.5Fe0.5)2.94Nb0.06(PO4)2P2O7,,1000,increasing the capacity retention after 1000 cycles from 57.5% to 82.3%
+missed,FN,P0162,specific_capacity,220.0,Com-NaNMT||HC full cell,0.5,,"It could deliver a reversible capacity of \~220 mAh/g at 0.5 C with a high average operating voltage of ~ 3.6 V. Importantly, it also exhibited good cycling stability, with a capacity retention of 77% after 200 cycles"
+spurious,FP,P0217,specific_capacity,43.96,NLCR-Ar,,1,"for the NLCR-Ar without O vacancy, the O redox contributed ≈43.96 mAh/g capacity during the first discharge."
+value_off,FP,P0141,capacity_retention,79.21,Na0.73Ni0.21Mn0.6Li0.06Cu0.06Ti0.07O2,,500,delivers an excellent capacity retention of 79.21% after 500 cycles
+wrong_material,FN,P0162,diffusion_coefficient,1.22158e-12,O3-NaNFM,,,"the apparent chemical diffusion coefficients derived from Randles-Sevcik equation was up to 1.30624e-11 cm2/s , roughly one order of magnitude higher than that of O3-NaNMT (1.22158e-12 cm2/s ) and 5 times that of P2-NaNMT (2.43754e-12 cm2/s )"
+wrong_property,FP,P069,specific_capacity,87.2,NVP/NSC,100.0,,NVP/NSC achieves a high capability ... at an extremely high rate of 100C for 10 000 cycles (87.2 mAh/g
+missed,FN,P0171,capacity_retention,45.5,NMTSb0.02,8.0,200,"It could maintain 33.3%, 45.5% at 8C (1C=240mAg-1) severally, which are both inferior to NMTSb cathode"
+spurious,FP,P053,initial_coulombic_efficiency,98.7,NMCP/rGO,,,"at the higher current density of 0.1 A/g, as-synthesized NMCP/rGO still delivered a specific capacity of 41.0 mAh/g, even after 200 cycles, and the average columbic efficiency was 98.7% ."
+value_off,FP,P0162,energy_density,514.0,Com-NaNMT,,,the energy density of the Com-NaNMT electrode is calculated as roughly 514 Wh/kg
+wrong_material,FN,P069,capacity_retention,92.1,NVP/NSC-75||HC full cell,5.0,800,75‖HC full cell in ether-based electrolyte shows a high speci<sup></sup>c capacity of 115.3 mAh/g with a high initial coulombic e<sup>fi</sup>- ciency (ICE) of 97.9% and a capacity retention rate of 92.1% a
+wrong_property,FP,P073,specific_capacity,84.7,Na4Fe3(PO4)2(P2O7),0.2,,(84.7 mAh/g at 0.2 C) at - -20°C
+missed,FN,P0180,diffusion_coefficient,1e-09,P2-MNI2,,,The DNa+ value is determined to be approximately 1e-9 via GITT
+spurious,FP,P061,initial_coulombic_efficiency,100.0,NMCP,0.05,1,"the overall discharge capacity reaches 157 mAh/g , with a Coulombic efficiency of ≈100%"
+value_off,FP,P0171,specific_capacity,147.8,NMTSb,,,exhibiting a reversible capacity of 147.8 mAh g<sup>-</sup> <sup>1</sup>
+wrong_material,FN,P083,capacity_retention,59.2,CoHCF,5.0,,"As a comparison, CoHCF only exhibits about 110 mAh/g and maintains 61.9% and 59.2% of its capacity at the same temperature and current density, respectively"
+wrong_property,FP,P069,specific_capacity,89.3,NVP/NSC,20.0,10000,The high speciﬁc discharge capacity of 89.3 mAh/g is achieved aer 10 000 cycles at 20C.
+missed,FN,P0209,diffusion_coefficient,3.58e-10,NFM,,,"During charging, the average DNa+ values for NFM and NFMLZ are 3.58×1e-10cm2s-1 and 4.34×1e-10cm2s-1 , and during discharging, they are 3.94e-10~cm2~s-1~and~4.78×1e-10~cm2~s-1"
+spurious,FP,P073,initial_coulombic_efficiency,100.0,NFPP-C,,1,the initial Coulombic ef<sup>fi</sup>ciency (ICE) was nearly 100% for both samples
+value_off,FN,P0180,specific_capacity,99.0,MNI2/hard carbon,,1,The first charge-discharge capacity of MNI2/hard carbon full cell are 108.2 and 99 mAh/g
+wrong_material,FN,P084,specific_capacity,177.0,composite 1 (PB/MoS2),,,this new material displays unprecedented discharge capacity values up to 177 mAh/g at current density of 1 A/g
+missed,FN,P069,diffusion_coefficient,2.492e-09,NVP/NSC-75,,,"It is shown that NVP/ NSC-75 has the highest di<sup>f</sup>usion coe<sup>fi</sup>cient of Na+ (charging process: 2.492e-9 cm2/s , discharging process: 1.191e-9 cm2/s)"
+spurious,FP,P096,capacity_retention,98.3,NFCN,,1000,"high-capacity retention rate of 98.3%, highlighting the great potential"
+value_off,FP,P0209,specific_capacity,100.3,NFMLZ,10.0,,"Even at 10 C, NFMLZ still maintains a reversible capacity of 100.3 mAh/g"
+wrong_material,FN,P093,specific_capacity,130.0,S2 (PEDOT:PSS/CMC binder),,,"For discharge current density of 70 mA/g , the average specific capacities found for S2 electrodes with a conductive binder were 130 ± 3 mAh/g and 108±3 mAh/g for S1 electrodes with PVDF binder"
+missed,FN,P079,specific_capacity,30.0,NaVOP,,,"Moreover, <30 mAh/g was remained at higher current densities (750mAg-1)"
+spurious,FP,P099,specific_capacity,33.62,C-FeHCF,50.0,,"For the C-FeHCF electrode, the capacity of FeLS(C) is 50.81, 52.44, 52.49, 51.49, 49.33, 47.67, 45.51, and 33.62 mAh/g , corresponding to the contribution of 41.35%, 43.34%, 43.17%, 42.98%, 42.64%, 43.68%, 44.53%, and 43.21% at 0.1, 0.5, 1, 2, 5, 10, 20, and 50 C, respectively."
+value_off,FP,P0217,capacity_retention,75.2,NLCR-Ar,10.0,500,"When the current density went to 10C, NLCR-Ar displayed a capacity retention of 75.2% after 500 cycles"
+wrong_material,FN,P0107,specific_capacity,109.1,freestanding composite cathode,0.2,,"Increasing the charge/discharge rates to 0.2, 0.5, 1, and 2 C resulted in specific capacities of 109.1, 102.8, 94.8, and 77.9 mAh/g , respectively"
+missed,FN,P082,diffusion_coefficient,1.774e-10,ZnFeHCF-2,,,CV with different scan rates also shows that ZnFeHCF-2 has the higher sodium difusion coeficient (1.774e-10cm2s-1) than other two samples (ZnFeHCF-0;~9.03~×~1e-11 cm<sup>2</sup> s-1· ; ZnFeHCF-1: 1.420×10-10cm2s-1)
+spurious,FP,P0217,specific_capacity,30.6,NLCR-Air,,1,"that is, 30.6 mAh/g for the initial discharge process."
+value_off,FP,P050,initial_coulombic_efficiency,96.0,Na4MnV(PO4)3/C,,1,a high initial coulombic efficiency (approximately 96 %)
+wrong_material,FP,P0131,capacity_retention,77.79,Ah-level pouch cell,1.0,500,achieves 77.79% capacity retention even after 500 cycles at 1 C
+missed,FN,P084,initial_coulombic_efficiency,98.3,composite 1 (PB/MoS2),,1,the calculated round-trip efficiency is 98.3% at the first cycle and 91.3% at cycle 10 000
+spurious,FP,P053,capacity_retention,54.0,NMCP,,,"At 0.01 A/g, it showed 54.0% retention compared to the initial discharge capacity of 57.9 mAh/g"
+value_off,FP,P053,specific_capacity,37.5,NMCP/rGO,,,the composition-optimized NMCP/rGO sample expressed a rate capacity of 37.5 mAh/g at a high current density of 1 A/g
+wrong_material,FN,P0162,specific_capacity,79.8,O3-NaNFM,10.0,,"Even at an ultrahigh rate of 10 C (2100 mA/g ), the Com-NaNMT electrode still supply an acceptable reversible capacity of 92 mAh/g , corresponding to 63.2% of its initial capacity, significantly higher than that of the P2-NaNMT and O3-NaNMT electrodes (78.8 and 79.8 mAh/g )"
+missed,FN,P096,specific_capacity,120.0,"NFCN-1, NFCN-2, NFCN-3, NFCN-4",,1,the discharge capacities for four various electrodes are around 120 mAh/g
+spurious,FP,P061,average_voltage,3.59,NMCP,,,achieving for the first time reversible 2.35Na (de)intercalation at the highest average voltage (3.59 V)
+value_off,FN,P054,specific_capacity,81.7,NMFPPNb-2,1.0,300,"NMFPPNb-2 maintained a reversible capacity of 81.7 mAh/g , coupled with a higher capacity retention of 90.3% under the same cycling condition"
+wrong_material,FP,P069,specific_capacity,115.3,NVP NSC‖HC full cell,5.0,,a superior performance at 5C (115.3 mAh/g.
+missed,FN,P0131,average_voltage,3.21,NNFM-CaTi||HC,,,"the assembled NNFM-CaTi||HC full cell delivers an initial reversible capacity of 162.72 mAh/g at 0.1 C, with a slightly higher average discharge voltage of 3.21 V than that of NNFM| HC full cell (an average discharge voltage of 3.16 V"
+spurious,FP,P073,diffusion_coefficient,1e-13,NFPP-E,,,The sodium diffusion coef<sup>fi</sup>cients were in the range from 1e-13 to 1e-10cm2s-1 within the voltage window of 2.7-4.1V
+value_off,FN,P061,specific_capacity,112.0,NMCP 70:20:10 (AM:C:PTFE),,,the discharge capacity first remains relatively constant from 131 to 130 mAh/g and finally drops to 112 mAh/g
+wrong_material,FP,P083,capacity_retention,59.2,CoHCF,5.0,,"and 59.2% of its capacity at the same temperature and current density, respectively."
+missed,FN,P0171,capacity_retention,33.3,NMTSb0.01,8.0,200,"It could maintain 33.3%, 45.5% at 8C (1C=240mAg-1) severally, which are both inferior to NMTSb cathode"
+spurious,FP,P096,capacity_retention,98.3,Fe-HCF,,1000,"high-capacity retention rate of 98.3% over 1,000 cycles"
+value_off,FP,P064,capacity_retention,85.0,Na3.2Ni0.2V1.8(PO4)2F2O,,100,The cycling stability is further improved when the material is cycled at 50 within 2.8-4.3 V for 100 cycles.
+wrong_material,FN,P084,specific_capacity,105.0,composite 1 (PB/MoS2),,,discharge capacity value at 1 A/g of 105 mAh/g
+missed,FN,P0180,energy_density,151.5,MNI2/hard carbon,,,The calculated energy density is 151.5 Wh/kg
+spurious,FP,P099,specific_capacity,49.33,C-FeHCF,5.0,,"For the C-FeHCF electrode, the capacity of FeLS(C) is 50.81, 52.44, 52.49, 51.49, 49.33, 47.67, 45.51, and 33.62 mAh/g , corresponding to the contribution of 41.35%, 43.34%, 43.17%, 42.98%, 42.64%, 43.68%, 44.53%, and 43.21% at 0.1, 0.5, 1, 2, 5, 10, 20, and 50 C, respectively."
+value_off,FP,P069,capacity_retention,72.2,NVP/NSC-75,100.0,10000,corresponding to capacity retention of 72.2%
+wrong_material,FP,P093,specific_capacity,108.0,S1,,,"For discharge current density of 70 mA/g , the average specific capacities found for S2 electrodes with a conductive binder were 130 ± 3 mAh/g and 108±3 mAh/g for S1 electrodes with PVDF binder."
+missed,FN,P0209,diffusion_coefficient,3.94e-10,NFM,,,"During charging, the average DNa+ values for NFM and NFMLZ are 3.58×1e-10cm2s-1 and 4.34×1e-10cm2s-1 , and during discharging, they are 3.94e-10~cm2~s-1~and~4.78×1e-10~cm2~s-1"
+spurious,FP,P0217,specific_capacity,110.0,NLCR-Ar,20.0,,"For 20 C tests, both NLCR-Ar and NLCR-Air showed ≈110 mAh/g capacity."
+value_off,FP,P073,specific_capacity,80.3,Na4Fe3(PO4)2(P2O7),20.0,,"excellent rate performances of 113.0 and 80.3 mAh/g at 0.05 C and 20 C, respectively"
+wrong_material,FN,P0107,specific_capacity,114.2,freestanding composite cathode,0.1,,The specific capacity reached 114.2 mAh/g at a 0.1 C rate
+missed,FN,P069,initial_coulombic_efficiency,97.9,NVP/NSC-75||HC full cell,5.0,1,75‖HC full cell in ether-based electrolyte shows a high speci<sup></sup>c capacity of 115.3 mAh/g with a high initial coulombic e<sup>fi</sup>- ciency (ICE) of 97.9% and a capacity retention rate of 92.1% a
+spurious,FP,P053,initial_coulombic_efficiency,97.3,NMCP,,,Pristine NMCP at the high rate 0.1 A/g and after 200 cycles only obtained a specific capacity of 6.6 mAh/g and a columbic efficiency of only 97.3 %.
+value_off,FN,P079,specific_capacity,71.0,NaVOP,,,"In contrast, NaVOP showed significant capacity fading from 71 to 41 mAh/g when the current density increased from 25 to 200 mA/g"
+wrong_material,FP,P0131,energy_density,145.0,Ah-level pouch cell,,,The Ah-level pouch cell with a high energy density of 145 Wh kg-1
+missed,FN,P079,specific_capacity,41.0,NaVOP,,,"In contrast, NaVOP showed significant capacity fading from 71 to 41 mAh/g when the current density increased from 25 to 200 mA/g"
+spurious,FP,P061,initial_coulombic_efficiency,91.5,NMCP,,1,higher Coulombic efficiency (≈91.5%) compared with NMVP
+value_off,FN,P082,capacity_retention,55.9,ZnFeHCF-2,,,"the ZnFeHCF-2 could even deliver a reversible 57.3 mAh/g: , corresponding to 55.9% of its specific capacity at the low current density of 15 mA/g"
+wrong_material,FP,P0162,specific_capacity,79.8,O3-NaNMT,10.0,,significantly higher than that of the P2-NaNMT and O3-NaNMT electrodes (78.8 and 79.8 mAh/g )
+missed,FN,P082,diffusion_coefficient,1e-11,as-prepared samples,,,The calculated Na-ion difusion coeficients of the as-prepared samples based on GITT are all higher than 1e-11cm2s-1
+spurious,FP,P073,initial_coulombic_efficiency,100.0,NFPP-E,,1,the initial Coulombic ef<sup>fi</sup>ciency (ICE) was nearly 100% for both samples
+value_off,FP,P083,capacity_retention,80.0,Co0.7Ni0.3HCF,,500,achieves high capacity retention of more than 80% after 500 cycles at room temperature
+wrong_material,FP,P069,capacity_retention,92.1,NVP NSC‖HC full cell,5.0,800,92.1% capacity retention after 800 cycles
+missed,FN,P084,specific_capacity,215.0,composite 1 (PB/MoS2),,,the values achieved by the discharge curves are considerably higher than those using Na+ (Figure 5b): 215 mAh/g at 1 A/g
+spurious,FP,P099,initial_coulombic_efficiency,98.41,H-FeHCF,,1,"the maintained capacity and Coulombic efficiency are only 55.0mAhg-1 and 98.41%, respectively"
+value_off,FP,P084,specific_capacity,177.0,1,,,"After pre-activation, discharge capacity values up to 177 mAh/g were obtained at current density of ~l~A~g~-1"
+wrong_material,FP,P083,capacity_retention,57.2,CoHCF,5.0,500,a lower capacity retention of 57.2% under similar charge and discharge conditions.
+missed,FN,P0180,specific_capacity,73.5,MNI2/hard carbon,0.5,20,The cycle performance of the full cell at 0.5 C presents a capacity retention of 73.5 mAh/g after 20 cycles
+spurious,FP,P0217,specific_capacity,110.0,NLCR-Air,20.0,,"For 20 C tests, both NLCR-Ar and NLCR-Air showed ≈110 mAh/g capacity."
+value_off,FP,P092,specific_capacity,113.7,as-prepared Prussian blue,1.0,,and 113.7 mAh/g at 1 C
+wrong_material,FP,P084,capacity_retention,98.0,1,,10000,capacity remains steady with an outstanding capacity retention of ≈98% after 10 000 charge/discharge cycles at a current density of 10Ag-1
+missed,FN,P0209,diffusion_coefficient,4.34e-10,NFMLZ,,,"During charging, the average DNa+ values for NFM and NFMLZ are 3.58×1e-10cm2s-1 and 4.34×1e-10cm2s-1 , and during discharging, they are 3.94e-10~cm2~s-1~and~4.78×1e-10~cm2~s-1"
+spurious,FP,P053,capacity_retention,88.1,NMCP/rGO,,,"At 0.01 A/g, the sample exhibited 88.1% retention compared to the initial discharge capacity of 80.6 mAh/g"
+value_off,FP,P093,specific_capacity,108.0,NaMnHCF with PVDF,,1,The initial specific capacity values of NaMnHCF material with PVDF was found as 108mAhg-1
+wrong_material,FN,P093,specific_capacity,104.0,S1 (PVDF binder),,30,"After 30 charge-discharge cycles, the specific capacity of electrodes with a conductive binder dropped from 130 to 96 mAh/g ; while the performance of PVDF-bound electrodes was more stable, the capacity decreased from 108 to 104 mAh/g"
+missed,FN,P069,energy_density,330.0,NVP/NSC-75||HC full cell,,,with an energy density of up to 330 Wh/kg
+spurious,FP,P061,initial_coulombic_efficiency,74.0,NMVP,,1,This structural irreversibility results in a low Coulombic efficiency of ≈74%
+value_off,FP,P096,specific_capacity,99.3,Fe-HCF,5.0,,the cathode delivered a reversible capacity of 99.3 mAh/g at 5~C~(1~C~=100mAg-Y)
+wrong_material,FN,P0107,specific_capacity,77.9,freestanding composite cathode,2.0,,"Increasing the charge/discharge rates to 0.2, 0.5, 1, and 2 C resulted in specific capacities of 109.1, 102.8, 94.8, and 77.9 mAh/g , respectively"
+missed,FN,P084,initial_coulombic_efficiency,95.9,composite 1 (PB/MoS2),,1,the calculated round-trip efficiency is 95.9% at the first cycle and 90.0% at cycle 10 000
+spurious,FP,P073,initial_coulombic_efficiency,100.0,Na4Fe3(PO4)2(P2O7),,1,with almost 100% ICE achieved
+value_off,FP,P099,specific_capacity,51.49,C-FeHCF,2.0,,"For the C-FeHCF electrode, the capacity of FeLS(C) is 50.81, 52.44, 52.49, 51.49, 49.33, 47.67, 45.51, and 33.62 mAh/g , corresponding to the contribution of 41.35%, 43.34%, 43.17%, 42.98%, 42.64%, 43.68%, 44.53%, and 43.21% at 0.1, 0.5, 1, 2, 5, 10, 20, and 50 C, respectively."
+wrong_material,FN,P0131,capacity_retention,77.79,NNFM-CaTi||HC pouch,1.0,500,with 77.79% capacity retention after 500 cycles
+missed,FN,P0209,diffusion_coefficient,4.78e-10,NFMLZ,,,"During charging, the average DNa+ values for NFM and NFMLZ are 3.58×1e-10cm2s-1 and 4.34×1e-10cm2s-1 , and during discharging, they are 3.94e-10~cm2~s-1~and~4.78×1e-10~cm2~s-1"
+spurious,FP,P099,specific_capacity,45.51,C-FeHCF,20.0,,"For the C-FeHCF electrode, the capacity of FeLS(C) is 50.81, 52.44, 52.49, 51.49, 49.33, 47.67, 45.51, and 33.62 mAh/g , corresponding to the contribution of 41.35%, 43.34%, 43.17%, 42.98%, 42.64%, 43.68%, 44.53%, and 43.21% at 0.1, 0.5, 1, 2, 5, 10, 20, and 50 C, respectively."
+value_off,FP,P0114,specific_capacity,163.1,NMMCO,,,The optimized Cu-doped NMMCO cathode delivered a superior reversible capacity of 163.1 mAh/g

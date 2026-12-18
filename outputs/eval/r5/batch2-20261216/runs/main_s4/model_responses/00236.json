@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: not retrievable from the current evidence\n\n**No value for this material at 0.1 C / 1.5–4.5 V is present in the retrieved corpus passages.** None of the eight retrieved evidence items mention a Na₄Fe–(PO₄)₂P₂O₇ phase, so any specific capacity figure I gave would be unsupported.\n\n### Material identification (with caveat)\n- **Cathode family:** mixed-polyanion **phosphate–pyrophosphate**, i.e. the Na₄M₃(PO₄)₂(P₂O₇) family (layered/orthorhombic mixed-anion framework, distinct from NASICON and from simple Na₂MP₂O₇ pyrophosphates).\n- **Formula as queried:** \"Na₄FeOs(PO₄)₂P₂O₇\" is not a charge-balanced, recognizable composition; the \"Os\" token is most likely an OCR/parsing corruption of a transition-metal subscript (e.g. Na₄Fe₃(PO₄)₂P₂O₇). I cannot confirm the intended stoichiometry from the retrieved text, and I have not substituted a value from a similarly named compound.\n\n### Evidence trace (what was actually checked)\n| Evidence | Content relevant to query | Contains target phase? |\n|---|---|---|\n| Polyanion cathode summary table, p. 19 [[paper:P059]] | NaFePO₄ (olivine/maricite), Na₃Fe₂(PO₄)₃, Na₃MnZr(PO₄)₃, Na₄MnCr(PO₄)₃ — potentials, theoretical/practical capacities, retention | No |\n| Cathode review table, p. 17 [[paper:P0255]] | Orthophosphate and NASICON rows (NaFePO₄, NaMnFePO₄, NaNi–MnFePO₄, Na₃V₂(PO₄)₃, Na₂VSn(PO₄)₃) with voltage windows and 0.1 C capacities | No |\n| NASICON Na₄MnCr(PO₄)₃ paper, p. 1 [[paper:P063]] | Background only: Na₂MP₂O₇ (M = Fe, Co, Mn) pyrophosphates limited by one-electron reaction | No (family context only) |\n| Other items [[paper:P0367]] [[paper:P0477]] [[paper:P1395]] [[paper:P2113]] [[paper:P047]] | P2/P3 layered oxides, CEI tables, NaFe₂(PO₄)(SO₄)₂ sulfate–phosphates | No |\n\nNote: the 1.5–4.5 V window appears in the corpus only for a layered oxide (NaNi₀.₃₃Fe₀.₃₃Mn₀.₃₃O₂, 123 mAh g⁻¹ at 100 mA g⁻¹) [[paper:P1395]] — **not** applicable to the queried polyanion.\n\n### To resolve\nRe-query with the corrected formula (e.g. `Na4Fe3(PO4)2P2O7` or `Na4Fe3-xMnx(PO4)2P2O7`) and target the mixed phosphate–pyrophosphate sections/tables of the polyanion reviews [[paper:P059]] [[paper:P0255]], or retrieve the primary synthesis paper for that phase; the 0.1 C discharge capacity and 1.5–4.5 V window should be read directly from its galvanostatic charge–discharge figure rather than inferred from analogous compounds.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

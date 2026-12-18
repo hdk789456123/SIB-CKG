@@ -1,0 +1,109 @@
+{
+  "question_sha256": "bc9ee6c8c6e9c628b56b95610f65a148068bc786b56b4db363e14f9a784752b7",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "d46b2c56db4d4fc2ee7c56a1374bae9bf90ccde51a0d2f5fd5b9b3efc358a42f",
+      "total_tokens": 2328,
+      "status": "returned",
+      "raw_response_not_yet_scored": "I cannot answer this question. None of the retrieved excerpts are from the paper “A synergistic Li/Zr co-doping: An effective lattice modulation strategy for stable O3-type sodium-ion battery cathodes,” and none report a specific capacity for a sample labeled NFMZ at 0.1C between 2 and 4 V after 1 cycle at 25 °C. The available excerpts concern different materials (P2-type Na0.7Co0.1Fe0.1Mn0.8O2, Zn-substituted P2-type oxides, Ca/Nb dual-site pinned O3-type NaNFM/NaCaNFMN, NFAMT, and single-crystal P2-type cathodes), so the requested record cannot be established without inventing unsupported data."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "bc9ee6c8c6e9c628b56b95610f65a148068bc786b56b4db363e14f9a784752b7",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:12bddb66f3bebf1f1ac49fd2eeb9eb05b01a539b39e6a63bfa1cecd8e125b02e",
+          "paper_id": "P0918",
+          "page": 6,
+          "text_sha256": "a5ed1d3ecc58d6453f882df2088d97b6f46070bb58ab7327205ecf9711de849d",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:6314f17e45d8f1e89e9e778625ae03da93403bc77cbd19550718e3a81f33ba47",
+          "paper_id": "P2030",
+          "page": 1,
+          "text_sha256": "3794866cf24b5fb03103155fa85171366760485627e23f186cbc464146d859db",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:1894f770e635c9540edf7ce2fa4544985e5e0479b301a48c14f58a7512a43e28",
+          "paper_id": "P0593",
+          "page": 6,
+          "text_sha256": "2ec450d322e1e00b0ad55b7454523c8fbe0d5002e8b8ccbefbcfe725ab4d06d4",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:e88f60a37d3dafe4fe49e23e688649e2e00f1fb803b01eb5940fba138c051bdb",
+          "paper_id": "P1659",
+          "page": 8,
+          "text_sha256": "b49be8b1209e9b13354490f68ede18a93a06994f8fb87c79b8f1befaf3de8c21",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:b23106729ba5cae2ce43aef452f9a977b177ff2053544fa499c07fa3def5c2a6",
+          "paper_id": "P0593",
+          "page": 6,
+          "text_sha256": "90480ee8e523a8adc4b0349724bd6e54dd790957859736faf6a8e5a7922f07c3",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:8ad35ca6a3e74eb63161aa08332c8469f83cdec981ff3e2f82b3d693704893e3",
+          "paper_id": "P1582",
+          "page": 7,
+          "text_sha256": "e72c011695fa7ce968a24fffa345ab9bc0c404743cb7c10527ccdd2356471717",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "bbe721a3b0662e48893a91b4a40c764ea7c5991c65461cafb3722e27a6f9c726",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 2328,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "I cannot answer this question. None of the retrieved excerpts are from the paper “A synergistic Li/Zr co-doping: An effective lattice modulation strategy for stable O3-type sodium-ion battery cathodes,” and none report a specific capacity for a sample labeled NFMZ at 0.1C between 2 and 4 V after 1 cycle at 25 °C. The available excerpts concern different materials (P2-type Na0.7Co0.1Fe0.1Mn0.8O2, Zn-substituted P2-type oxides, Ca/Nb dual-site pinned O3-type NaNFM/NaCaNFMN, NFAMT, and single-crystal P2-type cathodes), so the requested record cannot be established without inventing unsupported data.",
+  "cited_papers": [],
+  "elapsed_seconds": 5.5326364589855075,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414346.796489,
+      "messages_sha256": "3a20b4d6c0fe5a504287d23a37bfb3ddf69ea884ae24f1dccbdcdfbc3ee98c3a",
+      "input_tokens": 2139,
+      "output_tokens": 189,
+      "total_tokens": 2328,
+      "monetary_cost": null,
+      "output_text_chars": 603,
+      "finish_reason": "stop",
+      "reasoning_tokens": 23,
+      "error_chain_types": [],
+      "finished_unix": 1797414349.56709,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 2328,
+    "total_tokens": 2328,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

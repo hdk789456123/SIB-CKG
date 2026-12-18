@@ -1,0 +1,35 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: No such value is supported by the retrieved corpus\n\n**Query target:** Na₄CoIr(PO₄)₃ — a Na‑rich NASICON (Na₄MM′(PO₄)₃) type cathode, i.e., the 3‑electron Na₄M²⁺M³⁺(PO₄)₃ family.\n\n**Finding:** None of the retrieved passages report Na₄CoIr(PO₄)₃, and none report a specific capacity for it at 0.1 C in the 1.5–4.5 V window. I therefore cannot give a numeric mAh g⁻¹ value grounded in this evidence.\n\n### What the corpus does contain (nearest relevant evidence)\n\n| Evidence | Content | Marker |\n|---|---|---|\n| \"A chemical map of NaSICON electrode materials for sodium‑ion batteries\", p. 2 (text) | Discusses the Na₄M^III M^II(PO₄)₃ family (e.g., Na₄Cr^III Mn^II(PO₄)₃): up to three‑electron reactions, average voltages ~2.4/3.2/3.4/4.1 V vs Na/Na⁺; theoretical 160 mAh g⁻¹ / 566 Wh kg⁻¹, but only **40 mAh g⁻¹** experimentally reported below 1.6 V. No Co–Ir member appears in the retrieved excerpt. | [[paper:P2240]] |\n| \"Manganese‑based polyanionic cathodes for sodium‑ion batteries\", p. 5 (table) | Analogue Na₃MnTi(PO₄)₃: **170 mAh g⁻¹ at 0.1 C, 1.5–4.3 V** (Mn⁴⁺/³⁺/²⁺ + Ti⁴⁺/³⁺). | [[paper:P068]] |\n| \"Optimization Strategies of Na₃V₂(PO₄)₃ Cathode Materials\", p. 33 (table) | Analogue Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃: **178.3 mAh g⁻¹ at 0.1 C, 1.5–4.5 V** (exact voltage window match, different composition). | [[paper:P2289]] |\n\nThese two 0.1 C values are **analogues only** and must not be attributed to Na₄CoIr(PO₄)₃.\n\n### Interpretation / caveat\n- The Na₄MM′(PO₄)₃ \"chemical map\" work is largely a compositional/voltage screening framework [[paper:P2240]]; an Ir‑containing member such as Na₄CoIr(PO₄)₃ would most plausibly appear there as a **computed/theoretical** entry (voltage, energy density), not as a measured 0.1 C cycling capacity. The retrieved excerpt does not confirm its presence either way.\n- Practical note: Ir is cost‑prohibitive and electrochemically unusual for SIB cathodes, so an experimental 0.1 C, 1.5–4.5 V capacity for this formula should be treated as unverified until a primary source is located.\n\n### Suggested next retrieval step\nSearch the full text/tables of the NaSICON chemical‑map paper [[paper:P2240]] for \"CoIr\" / \"Ir\" to determine whether the compound is listed and whether the reported quantity is a theoretical gravimetric capacity (mAh g⁻¹) rather than a 0.1 C measured capacity; if only theoretical, the question's premise (0.1 C, 1.5–4.5 V) is likely mis‑specified.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 1306,
+      "prompt_tokens": 6717,
+      "total_tokens": 8023,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 437,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 6717
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen4-max",
+    "system_fingerprint": null,
+    "id": "chatcmpl-ec31a369-6cd6-9acb-b011-6ae413cf3614"
+  }
+}

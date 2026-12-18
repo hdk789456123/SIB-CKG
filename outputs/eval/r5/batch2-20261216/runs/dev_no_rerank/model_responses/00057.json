@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: not supported by the retrieved corpus\n\n**No value can be reported.** None of the retrieved passages contains the formula **Na₃Au₂(PO₄)₂F₃**, and none reports a Na₃V₂(PO₄)₂F₃ measurement at **0.1 C in a 1.5–4.5 V window**.\n\n### Formula caveat\n\"Au\" (gold) is not a known redox center in this NASICON-type fluorophosphate framework; the query almost certainly refers to **Na₃V₂(PO₄)₂F₃ (NVPF)**, a vanadium fluorophosphate in the **polyanionic / NASICON-derived fluorophosphate cathode family**. This should be confirmed before any number is recorded in SIB-CKG.\n\n### Closest evidence found (conditions do not match)\n\n| Material | Family | Window / avg. V | Reported capacity & rate | Evidence trace |\n|---|---|---|---|---|\n| Na₃V₂(PO₄)₂F₃ | Fluorophosphate (polyanionic) | 0.5–4 V / 2.7 V (symmetric full cell) | 53 mAh g⁻¹; 400 cycles at 10 C | \"Symmetric sodium-ion batteries – materials, mechanisms, and prospects\", p. 16, summary table, ref. [202] [[paper:P1782]] |\n| Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃ | High-entropy NASICON phosphate (**not** NVPF) | 1.5–4.5 V | 178.3 mAh g⁻¹ at 0.1 C; 69.48 % after 5000 cycles at 5 C | \"Optimization Strategies of Na₃V₂(PO₄)₃ Cathode Materials\", p. 33, doping summary table, ref. [126] [[paper:P2289]] |\n\nThe second row matches the *requested test conditions* (0.1 C, 1.5–4.5 V) but is a **different compound**; it must not be attributed to Na₃V₂(PO₄)₂F₃.\n\n### Evidence gaps / next retrieval step\n- The NVPF entry available is a **symmetric-cell** metric (0.5–4 V, 10 C), not a half-cell 0.1 C discharge capacity, so it cannot substitute for the requested figure [[paper:P1782]].\n- Remaining retrieved sources cover Mn-based polyanionic cathodes [[paper:P068]], Na₃V₂(PO₄)₃ thermal stability [[paper:P072]], multi-electron vanadium phosphates [[paper:P2308]], and layered oxides [[paper:P0229]] [[paper:P1381]] [[paper:P0367]] — none supply the requested NVPF data point.\n- Recommend a targeted re-query on \"Na₃V₂(PO₄)₂F₃\" + \"0.1 C\" + \"1.5–4.5 V\" (half-cell vs. Na) before populating the capacity field; leave the value as **unverified** rather than inferring the commonly cited ~100–130 mAh g⁻¹ range, which is not evidenced here.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

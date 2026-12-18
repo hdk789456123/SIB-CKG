@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: No supporting record for Na₄RuCr(PO₄)₃\n\n**Cathode family:** NASICON-type polyanionic phosphates, NaₓM M′(PO₄)₃.\n\n**Finding:** The parsed corpus contains **no entry for Na₄RuCr(PO₄)₃** — no Ru-containing NASICON composition appears in any retrieved table or text, and therefore **no 0.1C specific capacity in the 1.5–4.5 V window can be reported for this formula**. The formula appears to be mis-specified (Ru vs. Mn/V); it should be verified against the primary source before any value is entered into SIB-CKG.\n\n### Closest grounded analogues in the corpus\n\n| Material (as written in source) | Voltage window | Capacity / rate | Evidence trace |\n|---|---|---|---|\n| Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃ (high-entropy Cr-substituted NVP) | **1.5–4.5 V** | **178.3 mAh g⁻¹ at 0.1 C**; 69.48% after 5000 cycles at 5 C | [[paper:P2289]] p. 33, doping/performance table (ref. [126] therein) |\n| Na₄Cr<sup>III</sup>Mn<sup>II</sup>(PO₄)₃ (Na₄MM′ NASICON, closest stoichiometry) | multi-electron, ~2.4/3.2/3.4/4.1 V vs Na/Na⁺ | 160 mAh g⁻¹ theoretical (566 Wh kg⁻¹); only **40 mAh g⁻¹** reported below 1.6 V | [[paper:P2240]] p. 2, text |\n| Na₃VCr(PO₄)₃ | window not given in the extracted row | 81 mAh g⁻¹ at 0.1 C; 91.13% (10 C, 1000th) | [[paper:P0659]] p. 17, high-entropy comparison table |\n\n### Notes on the query constraints\n- The **1.5–4.5 V + 0.1 C** condition is matched exactly only by Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃ (178.3 mAh g⁻¹) [[paper:P2240]] — see correction: this row is from [[paper:P2289]], p. 33. It is **not** evidence for Na₄RuCr(PO₄)₃.\n- Na₄VMn(PO₄)₃ appears only as a 4.5 V figure label in a thermal-stability study, with no capacity value in the retrieved snippet [[paper:P072]] p. 9.\n\n**Recommended action:** confirm the intended composition (e.g., Na₄CrMn(PO₄)₃ or a Cr/Ti high-entropy NVP) and re-query; do not attribute the 178.3 mAh g⁻¹ figure to Na₄RuCr(PO₄)₃.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

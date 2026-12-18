@@ -1,0 +1,303 @@
+{
+  "question_sha256": "d1c50e2d30a7f51a563005f1416e4f7c2b608d7c7d1668af5db558aa8f7f6ab8",
+  "status": "completed",
+  "raw_answer_not_yet_scored": "## Answer\n\n**Publication:** *\"Cathode material for sodium-ion batteries based on manganese hexacyanoferrate: the role of the binder component\"* [[paper:P093]]\n\n### Material / cathode family\n- **Family:** Prussian blue analogue (PBA) — sodium manganese hexacyanoferrate (**NaMnHCF**, Na–Mn–[Fe(CN)₆] framework).\n- **Sample label:** **S1** = NaMnHCF electrode with conventional **PVDF** binder; **S2** = same active material with conductive **PEDOT:PSS/CMC** binder [[paper:P093]] (p. 8).\n\n### Key electrochemical evidence for 108 mAh/g\n| Claim element | Supporting evidence |\n|---|---|\n| 108 mAh/g for S1 (PVDF) at **70 mA/g** | \"For discharge current density of 70 mA g⁻¹, the average specific capacities found for S2 electrodes with a conductive binder were 130 ± 3 mAh g⁻¹ and **108 ± 3 mAh g⁻¹ for S1 electrodes with PVDF binder**.\" — p. 5 [[paper:P093]] |\n| Initial capacity confirmation | \"The initial specific capacity values of NaMnHCF material with PVDF was found as **108 mAh g⁻¹**, whereas for NaMnHCF with conductive binder, it was 130 mAh g⁻¹.\" — p. 8 [[paper:P093]] |\n| Cycling context (different rate) | At 120 mA g⁻¹, PVDF-bound S1 capacity decreased \"from **108 to 104 mAh g⁻¹**\" over 30 cycles (Fig. 8), vs. 130 → 96 mAh g⁻¹ for the conductive binder — p. 7 [[paper:P093]] |\n\n### Caveat on the stated conditions\nThe retrieved passages explicitly confirm the **108 mAh/g value, the S1/PVDF assignment, and the 70 mA/g discharge current density**. The **2.8–3.8 V window and 20 °C** test temperature are **not contained in the retrieved excerpts**; they would need verification against the paper's experimental section (not supplied here).\n\n### Disambiguation (why not the other candidates)\n- [[paper:P0105]] also uses the label \"S1\", but for **O3-type NaNi₀.₃₃Fe₀.₁₇Mn₀.₅O₂** tested at **2.0–4.0 V**, with rate-series capacities 130/118/107/86/70/45/103 mAh/g — no 108 mAh/g point and no PVDF-binder comparison (evidence rows 80–84, chunk c930daa3d2c2c8a3).\n- [[paper:P1248]] (binder review) lists **108.9 mAh/g for NVP/Super P/SFPDA** at 1180 mA/g (Table, p. 11) — a different material, binder, and rate; its PVDF entries are 65.9 and ~60 mAh/g.",
+  "answer_sha256": "b5432182552b3028acbdb1af958e1f5cad53735749354e8ebaf9ad4b2acbbde8",
+  "cited_papers": [
+    "P0105",
+    "P093",
+    "P1248"
+  ],
+  "available_papers": [
+    "P0105",
+    "P093",
+    "P1248"
+  ],
+  "cited_graph_aggregates": [],
+  "available_graph_aggregates": [],
+  "workflow_traces": [
+    {
+      "name": "planner",
+      "detail": "task_type=fact_qa, focus=S1 cathode material,PVDF binder performance,Specific capacity 108 mAh/g,Electrochemical testing conditions",
+      "status": "completed"
+    },
+    {
+      "name": "retrieve",
+      "detail": "mode=default, documents=8",
+      "status": "completed"
+    },
+    {
+      "name": "evidence_gate",
+      "detail": "mode=local_grounded, local=sufficient, external=skipped, run_mcp=False",
+      "status": "completed"
+    },
+    {
+      "name": "mcp",
+      "detail": "skipped=policy, focus=S1 cathode material,PVDF binder performance,Specific capacity 108 mAh/g,Electrochemical testing conditions, evidence_policy_run=False",
+      "status": "completed"
+    },
+    {
+      "name": "answer",
+      "detail": "result_keys=answer,evidence_policy",
+      "status": "completed"
+    },
+    {
+      "name": "verify",
+      "detail": "phase=initial, judge_mode=llm_judge, confidence=1.0",
+      "status": "completed"
+    }
+  ],
+  "elapsed_seconds": 34.131307790987194,
+  "degradations": [],
+  "retrievals": [
+    {
+      "query_sha256": "d1c50e2d30a7f51a563005f1416e4f7c2b608d7c7d1668af5db558aa8f7f6ab8",
+      "documents": [
+        {
+          "chunk_id": "retrieval:40609310b431c53286e282b1ee4789ea8805878f30472436ad52de504c5198c5",
+          "paper_id": "P093",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.6294
+        },
+        {
+          "chunk_id": "retrieval:e2d72fd3253e804beafcf776e7c42c7439d66b275c509fe1bbec499aa41204b5",
+          "paper_id": "P1248",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.442
+        },
+        {
+          "chunk_id": "retrieval:05eadcf3fbc84ce5272a1147b45a9b1d4e8a8d734812cefc926bf86b82724675",
+          "paper_id": "P093",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.3288
+        },
+        {
+          "chunk_id": "retrieval:355fd4fbbffeb4ac2e0d2efab062791e21468cae58788b08dee4d5dc29e03575",
+          "paper_id": "P1248",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.1965
+        },
+        {
+          "chunk_id": "retrieval:8ca75ebbe7ed9724c90e58d5d8ca53c361d3ebd3f8b0c7600b63a74521bd2ec2",
+          "paper_id": "P1248",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.1442
+        },
+        {
+          "chunk_id": "retrieval:eba06cdb714f39e0c924a68e22c1fd2ab3beb66b2c8387d1b1b9be1d8e919a54",
+          "paper_id": "P1248",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.1229
+        },
+        {
+          "chunk_id": "retrieval:8196b64c8d81b4e3f0222747e8fc4618b9f8a42366b203c33499213b35fae295",
+          "paper_id": "P1248",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.1083
+        },
+        {
+          "chunk_id": "retrieval:265d3cbad9c15d9257c20c16b7d8618f9a80cbd1c544789d7431af460f3a3d26",
+          "paper_id": "P093",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.1076
+        }
+      ],
+      "graph_evidence": [
+        "Evidence:P0105:c930daa3d2c2c8a3",
+        "Evidence:P0105:c930daa3d2c2c8a3",
+        "Evidence:P0105:c930daa3d2c2c8a3",
+        "Evidence:P0105:c930daa3d2c2c8a3",
+        "Evidence:P0105:c930daa3d2c2c8a3"
+      ]
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "5b8c3a4ee973759ad111acc9eddd49b0dee8bfb8c4ec2f762e364aea2c3f1817",
+      "allowed_papers": [
+        "P0105",
+        "P093",
+        "P1248"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P093]]",
+          "source_name": "Cathode material for sodium-ion batteries based on manganese hexacyanoferrate: the role of the binder component",
+          "content_sha256": "99e48688cafa378de48120b18473588e62ea6379af6db923f8bdc23dfe00395b"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P1248]]",
+          "source_name": "Multifunctional binders for sustainable sodium-ion batteries: From interfacial engineering to life-cycle solutions",
+          "content_sha256": "79ba9a80ea640885bbe01975f0350ee8435eaadddb6895391a01b222468cf81d"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P093]]",
+          "source_name": "Cathode material for sodium-ion batteries based on manganese hexacyanoferrate: the role of the binder component",
+          "content_sha256": "6729dea868898ab6c289194d6af48bf4ca32fdc8b913ef8fbc4c0008259d0c8d"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P1248]]",
+          "source_name": "Multifunctional binders for sustainable sodium-ion batteries: From interfacial engineering to life-cycle solutions",
+          "content_sha256": "2c48076b0c52bd13cde743e7898bce9984086ae869bbe4dc9674a444e3f7d10e"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P1248]]",
+          "source_name": "Multifunctional binders for sustainable sodium-ion batteries: From interfacial engineering to life-cycle solutions",
+          "content_sha256": "b336e95e5f6b39a2ee8e9e7639e889ba2b1562d32b865964c0f056216b5b7e48"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P1248]]",
+          "source_name": "Multifunctional binders for sustainable sodium-ion batteries: From interfacial engineering to life-cycle solutions",
+          "content_sha256": "4ef654433759e3db1b1078a085aed3a76bd1da1287738469f23b8a370933e0f6"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P1248]]",
+          "source_name": "Multifunctional binders for sustainable sodium-ion batteries: From interfacial engineering to life-cycle solutions",
+          "content_sha256": "6b714a730a4cc4551d031611411a97fff8d0583d6873c830fc01ba0232f60f85"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 8,
+          "publication_marker": "[[paper:P093]]",
+          "source_name": "Cathode material for sodium-ion batteries based on manganese hexacyanoferrate: the role of the binder component",
+          "content_sha256": "c863dae1ee13025a4232660e9861458c60818c5fbe862516ccbb6cfdad92348a"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P0105]]",
+          "source_name": "Optimization of synthesis parameters for O3-type NaNi0.33Fe0.17Mn0.5O2 Na-ion battery cathode materials",
+          "content_sha256": "6bb47f5b713345555410c0958b66db2be80429587ce5b85f013a454a89af4436"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P0105]]",
+          "source_name": "Optimization of synthesis parameters for O3-type NaNi0.33Fe0.17Mn0.5O2 Na-ion battery cathode materials",
+          "content_sha256": "68ca31202cffe9803f56172c16ef134fb3ae312ebf44f0f02e40c08797f7362c"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P0105]]",
+          "source_name": "Optimization of synthesis parameters for O3-type NaNi0.33Fe0.17Mn0.5O2 Na-ion battery cathode materials",
+          "content_sha256": "b98f8b1c20a69200284f61b5ae7f6f9e5d93cf532c9e74b84d3f4a0de5184ab7"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P0105]]",
+          "source_name": "Optimization of synthesis parameters for O3-type NaNi0.33Fe0.17Mn0.5O2 Na-ion battery cathode materials",
+          "content_sha256": "350ff51f9946289ab6c6e7a00c38f7546842596b84d79f35d61f72dabb6105db"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P0105]]",
+          "source_name": "Optimization of synthesis parameters for O3-type NaNi0.33Fe0.17Mn0.5O2 Na-ion battery cathode materials",
+          "content_sha256": "70a23a2db489090051cfec917e4a7d4cd9bc4c2cba59cb44f26766e3f7fe6d90"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797430211.662574,
+      "messages_sha256": "af9c7e6c162eb7d76e2a5b49b44340dd0b14a5a834d598d6a4eaf23b13980755",
+      "input_tokens": 328,
+      "output_tokens": 195,
+      "total_tokens": 523,
+      "monetary_cost": null,
+      "output_text_chars": 517,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797430213.841713,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797430230.740663,
+      "messages_sha256": "b12b8585ed4a156bd7900bc60bfff030fbc34509d8b744d95e992b431c2237d5",
+      "input_tokens": 8911,
+      "output_tokens": 1008,
+      "total_tokens": 9919,
+      "monetary_cost": null,
+      "output_text_chars": 2162,
+      "finish_reason": "stop",
+      "reasoning_tokens": 257,
+      "error_chain_types": [],
+      "finished_unix": 1797430244.744916,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797430244.759732,
+      "messages_sha256": "0971df0c1731cd27f54200102a7de521cecda30535ba7f435b31e5ea6f183d89",
+      "input_tokens": 2800,
+      "output_tokens": 47,
+      "total_tokens": 2847,
+      "monetary_cost": null,
+      "output_text_chars": 105,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797430246.097762,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 3,
+    "blocked_before_invoke": 0,
+    "returned": 3,
+    "failed_or_pending": 0,
+    "known_usage_n": 3,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 13289,
+    "total_tokens": 13289,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": 13289,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

@@ -1,0 +1,35 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer\n\n**Publication:** *\"A High‐Energy NASICON‐Type Cathode Material for Na‐Ion Batteries\"* [[paper:P061]]\n\n| Field | Value |\n|---|---|\n| Cathode family | NASICON‑type polyanion (phosphate) |\n| Material | NMCP (Na₄MnCr(PO₄)₃‑type; paper defines 1C = 110 mAh g⁻¹ for 2Na, theoretical 166 mAh g⁻¹ for 3Na) |\n| Specific capacity | **130 mAh g⁻¹ (1st discharge)**; 141 mAh g⁻¹ first charge |\n| Voltage window | 1.5–4.5 V vs. Na⁺/Na |\n| Rate / cycle | C/20, cycle 1 (Na half‑cell) |\n\n## Supporting evidence\n\n- **Text, p. 3:** \"Figure 3a presents the voltage versus capacity curve of NMCP for the first two cycles between 1.5 and 4.5 V at C/20 (1C = 110 mAh g⁻¹). NMCP delivers a large first charge capacity of 141 mAh g⁻¹ and **discharge capacity of 130 mAh g⁻¹**, corresponding to 2.6Na extraction and 2.35Na reinsertion.\" [[paper:P061]]\n- **Figure 3 caption, p. 4:** \"Electrochemical charge and discharge of an NMCP|Na metal half‑cell cycled **a) between 1.5 and 4.5 V** … at C/20 (1C = 110 mAh g⁻¹)\" — i.e., the 130 mAh g⁻¹ value is read from the first discharge branch of **Figure 3a**. [[paper:P061]]\n- **Consistency check (p. 3):** the same 1.5–4.5 V window fades to 90 mAh g⁻¹ after 20 cycles (initial Coulombic efficiency ~91%), confirming the 130 mAh g⁻¹ figure is the **cycle‑1** value, not a later cycle. [[paper:P061]]\n\n## Why not the other NMCP records\n\n- NMCP/rGO (Hummers‑method Na₃MnPO₄CO₃): 155.1 / 180.9 mAh g⁻¹, 73 mAh g⁻¹ after 5 cycles — different composition and values. [[paper:P059]]\n- Na₄MnCr(PO₄)₃/rGO: pristine NMCP only 49.4 mAh g⁻¹ at 0.01 A g⁻¹. [[paper:P053]]\n- NMCP/C@KB dual‑network paper: NMCP/C 57.25 mAh g⁻¹; NMCP/C@KB‑10 initial 88.0 mAh g⁻¹ at 1C. [[paper:P2140]]\n\n**Note:** the 130 mAh g⁻¹ is specifically the *discharge* capacity; if the query intends charge capacity in the same window, that value is 141 mAh g⁻¹. [[paper:P061]] Author list, journal/year and DOI are not contained in the retrieved evidence and are therefore not asserted here.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 1134,
+      "prompt_tokens": 6164,
+      "total_tokens": 7298,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 367,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 6164
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen4-max",
+    "system_fingerprint": null,
+    "id": "chatcmpl-ddfbb766-ce9b-9668-b0b4-7bd9c9c222ef"
+  }
+}

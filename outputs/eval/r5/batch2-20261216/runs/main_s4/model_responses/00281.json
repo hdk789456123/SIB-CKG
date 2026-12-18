@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer\n\n**Publication:** *\"A High‐Energy NASICON‐Type Cathode Material for Na‐Ion Batteries\"* [[paper:P061]] — page 3, main text describing **Figure 3a**.\n\n### Material / cathode family\n- **Cathode family:** NASICON‑type polyanion phosphate (Na‑superionic conductor framework), tested as positive electrode vs. Na metal half‑cell.\n- **Material:** abbreviated **NMCP** in the paper (Na–Mn–Cr–phosphate, i.e. Na₄MnCr(PO₄)₃‑type); the paper's own capacity normalization is consistent with a 3‑Na formula weight: \"1C = 110 mAh g⁻¹ (2Na) but not the theoretical capacity 166 mAh g⁻¹ (3Na)\" [[paper:P061]] (Fig. 3 caption, p. 4).\n\n### Key electrochemical evidence (matches all three query conditions)\n> \"Figure 3a presents the voltage versus capacity curve of NMCP for the first two cycles **between 1.5 and 4.5 V at C/20** (1C = 110 mAh g⁻¹). NMCP delivers a large first charge capacity of 141 mAh g⁻¹ and **discharge capacity of 130 mAh g⁻¹**, corresponding to 2.6 Na extraction and 2.35 Na reinsertion.\" — [[paper:P061]], p. 3\n\n| Item | Value | Evidence |\n|---|---|---|\n| 1st discharge specific capacity | **130 mAh/g** | [[paper:P061]] p. 3 (Fig. 3a text) |\n| Voltage window | **1.5–4.5 V** | same passage; Fig. 3a caption \"cycled a) between 1.5 and 4.5 V … at C/20\" [[paper:P061]] p. 4 |\n| Cycle number | **1st cycle** (first charge/discharge) | [[paper:P061]] p. 3 |\n| Rate | C/20 (1C = 110 mAh/g) | [[paper:P061]] p. 3–4 |\n| 1st charge capacity / Coulombic efficiency | 141 mAh/g; ~91% initially | [[paper:P061]] p. 3 |\n| Voltage plateaus (charge/discharge) | 3.6/3.5, 4.2/4.1, 4.4/4.35 V | [[paper:P061]] p. 3 |\n| Context: fading in same window | 90 mAh/g after 20 cycles, CE 91→97% | [[paper:P061]] p. 3 (Fig. 3c) |\n\n### Why other NMCP records do not match\n- **Na₃MnPO₄CO₃ (NMCP/rGO)** reports 155.1 mAh/g and 180.9 mAh/g at 0.01C (1C = 191 mAh/g), and 73 mAh/g after 5 cycles — different composition, rate definition and values [[paper:P059]] (p. 17).\n- **Na₄MnCr(PO₄)₃/rGO study:** pristine NMCP gives only 49.4–3.8 mAh/g over 0.01–1 A/g in a 1.4–4.3 V window, not 130 mAh/g at 1.5–4.5 V [[paper:P053]] (p. 8; graph records rows 4896–4900, evidence_id `Evidence:P053:011d9662678afbc6`).\n\n**Conclusion:** the 130 mAh/g first‑cycle discharge capacity of NMCP between 1.5 and 4.5 V is reported in [[paper:P061]] (p. 3, Figure 3a), at C/20 in a Na half‑cell.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

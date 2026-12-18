@@ -1,0 +1,54 @@
+{
+  "retrieved_date": "2026-12-15",
+  "currency": "CNY",
+  "unit": "per million tokens",
+  "billing_scope": "Beijing/global real-time public list rates; not invoice; no free quota, cache or promotional discount assumed",
+  "models": {
+    "qwen4-max": {
+      "input": 10,
+      "output": 30,
+      "source": "https://help.aliyun.com/zh/model-studio/qwen4-max"
+    },
+    "qwen3.8-flash": {
+      "input": 0.8,
+      "output": 2.7,
+      "source": "https://help.aliyun.com/zh/model-studio/qwen3-8-flash"
+    },
+    "deepseek-v4.1-flash": {
+      "busy_input": 2,
+      "busy_output": 8,
+      "idle_input": 1,
+      "idle_output": 4,
+      "idle_hours_Asia_Shanghai": "22:00-08:00 at response completion",
+      "source": "https://help.aliyun.com/zh/model-studio/deepseek-v4-1-flash"
+    },
+    "qwen-plus": {
+      "source": "https://help.aliyun.com/zh/model-studio/qwen-plus",
+      "retrieved_date": "2026-12-16",
+      "context_ceiling": 1000000,
+      "tiers": [
+        {
+          "input_max": 128000,
+          "input": 0.8,
+          "output_lower": 2,
+          "output_upper": 8
+        },
+        {
+          "input_max": 256000,
+          "input": 2.4,
+          "output_lower": 20,
+          "output_upper": 24
+        },
+        {
+          "input_max": 1000000,
+          "input": 4.8,
+          "output_lower": 48,
+          "output_upper": 64
+        }
+      ],
+      "budget_uses": "higher thinking output rate when request mode is unspecified; not invoice"
+    }
+  },
+  "historical_vendor_billed_total": null,
+  "unknown_invoice_not_zero": true
+}

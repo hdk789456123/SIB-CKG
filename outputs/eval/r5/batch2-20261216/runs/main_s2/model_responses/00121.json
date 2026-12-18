@@ -1,0 +1,35 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: No supporting value found in the corpus\n\n**Material queried:** Na₃Ir₂(PO₄)₃ — nominally a NASICON‑type (Na₃M₂(PO₄)₃) polyanionic phosphate cathode, with Ir³⁺ on the M site for charge balance.\n\n**Result:** The parsed corpus contains **no record of Na₃Ir₂(PO₄)₃**, and therefore no specific capacity at 0.1 C in a 1.5–4.5 V window can be reported for it. No numeric value should be attributed to this formula.\n\n### Evidence check (what was actually retrieved)\n| Source | Coverage | Ir‑containing phase? |\n|---|---|---|\n| Mn‑based polyanionic cathodes review, p. 5 performance table [[paper:P068]] | Na₃V₂₋ₓMnₓ(PO₄)₃, Na₃MnZr(PO₄)₃, Na₃MnTi(PO₄)₃, Na₃Mn₀.₉₅V₀.₀₅Ti(PO₄)₃, Na₃Mn₀.₉₀Cr₀.₁₀Ti(PO₄)₃ | No |\n| Na₃V₂(PO₄)₃ optimization review, p. 33 table [[paper:P2289]] | High‑entropy / multi‑doped NVP variants | No |\n| NASICON‑NVP advances review, p. 13 table [[paper:P2305]] | Mg‑, K‑, Ni‑substituted NVP | No |\n| Symmetric SIB review, p. 16 table [[paper:P1782]]; NASICON characterization review, p. 17 table [[paper:P052]]; thermal‑stability study, p. 9 [[paper:P072]] | Na₃TiV(PO₄)₃, Na₃V₁.₅Cr₀.₅(PO₄)₃, Na₃V₂(PO₄)₂F₃, Na₄VMn(PO₄)₃, etc. | No |\n\nThe M‑site chemistries documented are V, Mn, Fe, Cr, Ti, Zr, Mg, Ni, Al/In/Ga — **no platinum‑group (Ir) NASICON cathode appears anywhere in the retrieved tables or text**.\n\n### Closest documented analogues (for reference only — not the queried compound)\n- **Na₃MnTi(PO₄)₃** (NASICON, Mn⁴⁺/³⁺/²⁺ + Ti⁴⁺/³⁺): **170 mAh g⁻¹ at 0.1 C, 1.5–4.3 V**; D_Na ≈ 2.44×10⁻¹⁰ cm² s⁻¹ (CV) — Mn‑based polyanionic cathode review, p. 5 performance table [[paper:P068]].\n- **Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃** (high‑entropy NASICON): **178.3 mAh g⁻¹ at 0.1 C, 1.5–4.5 V**; 69.48 % retention after 5000 cycles at 5 C — NVP optimization review, p. 33 table [[paper:P2289]]. This is the only retrieved entry matching the exact 0.1 C / 1.5–4.5 V condition, but its composition is Fe/V/Cr/Ti, not Ir.\n\n### Assessment and next step\nThe queried formula is most likely a transcription error or an unsupported composition (Ir³⁺ NASICON phosphates are not reported as SIB cathodes in this corpus; cost and Ir³⁺/⁴⁺ redox practicality make such a report unusual — this is an inference, not corpus evidence). Please confirm the intended formula (e.g., Na₃Fe₂(PO₄)₃, Na₃Cr₂(PO₄)₃, Na₃V₂(PO₄)₃, or Na₃MnTi(PO₄)₃); with a corrected formula the 0.1 C / 1.5–4.5 V capacity can be re‑queried against the same performance tables.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 1425,
+      "prompt_tokens": 6475,
+      "total_tokens": 7900,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 409,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 6475
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen4-max",
+    "system_fingerprint": null,
+    "id": "chatcmpl-5fd13821-4576-95db-9574-2833df712ae1"
+  }
+}

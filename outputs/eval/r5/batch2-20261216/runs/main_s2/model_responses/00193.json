@@ -1,0 +1,35 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: no verified match in the retrieved evidence\n\n**None of the retrieved sources reports 135.9 mAh g⁻¹ for NFML at 0.1 C, 2.0–4.0 V, cycle 1, 25 °C.** I cannot attribute that exact value/condition set to a publication on the current evidence, and I will not assign a marker to an unverified number.\n\n### What the evidence actually reports for \"NFML\"\n\n| Publication | NFML meaning | Reported capacity / conditions | Match? |\n|---|---|---|---|\n| Charge Tuning and Anchor Effect Achieving Stable High-Voltage Layered Metal Oxides for Sodium-Ion Battery [[paper:P0388]] | La-substituted NFM (O3-layered) | **173.4 mAh g⁻¹ at 0.1 C, 2.0–4.2 V** (p. 6, rate performance, Fig. 2e); 128.01 mAh g⁻¹ at 3 C (Fig. 3e, Table S7); 111.9 mAh g⁻¹ after 500 cycles, 2.0–4.2 V (Fig. 3f, Fig. S13) | No — value and upper cutoff (4.2 V) differ |\n| Same publication, high-T test [[paper:P0388]] | La-substituted NFM | 140 → 122.5 mAh g⁻¹ over 100 cycles at **55 °C**, 87.5% retention (p. 5, Fig. 3c, Fig. S10) | No — 55 °C, not 25 °C |\n| A synergistic Li/Zr co-doping: An effective lattice modulation strategy for stable O3-type sodium-ion battery cathodes [[paper:P0209]] | **Li-doped** NFM (vs. NFMZ = Zr, NFMLZ = Li/Zr) | Rate series 0.1–10 C (Fig. 3e, p. 19); only the 10 C value is quoted in the retrieved text: **NFML 91.7 mAh g⁻¹**; NFMLZ 100.4, NFM 78.5, NFMZ 85.5 mAh g⁻¹ | Unresolved — 0.1 C first-cycle value not in retrieved text |\n\nOther retrieved NFML-adjacent records are different materials/conditions and do not support the query: Ce⁴⁺-doped NaNi₁/₃Fe₁/₃Mn₁/₃O₂ (NFMC1, 2.0–4.1 V) [[paper:P1309]], Cu/Cr-substituted **P2**-Na₀.₆₇Fe₀.₅Mn₀.₅O₂ (aqueous, mA g⁻¹ basis) [[paper:P1848]], high-Na **P2** N0.8LFNMO (2.5–4.3/4.5 V) [[paper:P1450]], Cu-substituted Ni/Mn system (2–4.5 V) [[paper:P0445]], and a 0.2 C / 2.0–4.0 V NM–NNCCMM figure [[paper:P1618]].\n\n### Key caveat: \"NFML\" is an ambiguous alias\nThe planned resolution to Na₀.₆₇Fe₀.₅Mn₀.₄Li₀.₁O₂ (P2) is **not supported** by the retrieved text. In the two papers that actually use the label, NFML is an **O3-type layered Na–(Ni)–Fe–Mn–O cathode** with either **La** substitution [[paper:P0388]] or **Li** doping [[paper:P0209]]. Any capacity lookup must therefore be pinned to a specific paper's composition, not to the alias.\n\n### Most probable target and how to confirm\n- **Best candidate: [[paper:P0209]]** — it is the only retrieved O3-type study using NFML as a Li-doped variant with a 0.1 C rate point; a ~136 mAh g⁻¹ first-cycle discharge in a 2–4 V window is plausible for a restricted-cutoff O3 cell, but the retrieved excerpt (p. 19) quotes only the 10 C point.\n- **Verification needed:** the 0.1 C first-cycle charge/discharge curve and the rate-performance table/figure (Fig. 3e and its supporting table) in [[paper:P0209]], plus the stated cutoff (2.0–4.0 V vs. 2.0–4.2 V) and test temperature. For [[paper:P0388]], Table S7 / Fig. 2e would be the place to check whether a 2.0–4.0 V, 25 °C dataset exists separately from the 173.4 mAh g⁻¹ (2.0–4.2 V) result.\n\n**Bottom line:** the specific 135.9 mAh g⁻¹ / 0.1 C / 2–4 V / cycle 1 / 25 °C record is currently unattributed; the closest documented NFML 0.1 C value in the retrieved corpus is 173.4 mAh g⁻¹ at 2.0–4.2 V [[paper:P0388]], which does not satisfy the query conditions.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 1957,
+      "prompt_tokens": 5895,
+      "total_tokens": 7852,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 707,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 5895
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen4-max",
+    "system_fingerprint": null,
+    "id": "chatcmpl-40f19796-eef5-997c-a698-b93374943aff"
+  }
+}

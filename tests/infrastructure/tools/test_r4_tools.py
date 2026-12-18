@@ -116,6 +116,102 @@ def test_text2cypher_unanswerable_and_exhausted() -> None:
     assert result.status == "rejected" and len(result.errors) == 2
 
 
+class _RawBackend:
+    def __init__(self, replies: list[str]) -> None:
+        self.replies = list(replies)
+        self.messages: list[list[dict[str, str]]] = []
+
+    async def complete(self, messages):
+        self.messages.append(messages)
+        return self.replies.pop(0), {}
+
+
+@pytest.mark.parametrize("reply", [
+    '[{"value": 95}]', 'not JSON', '{}', '{"value": 95}', '{"cypher": ""}',
+    '{"cypher": "  "}', '{"cypher": false}', '{"cypher": 42}', '{"cypher": []}',
+])
+def test_text2cypher_invalid_output_is_not_refusal_and_returns_after_one_attempt(reply):
+    # C1 restores call_json's internal object retries; valid objects are not retried.
+    object_reply = reply.strip().startswith("{")
+    expected_calls = 1 if object_reply else 3
+    backend, reader = _RawBackend([reply] * expected_calls), _Reader()
+    result = asyncio.run(Text2Cypher(backend, reader).run("capacity?"))
+    assert result.status == "invalid_output" and result.attempts == 1
+    assert len(backend.messages) == expected_calls and reader.queries == []
+    assert len(result.errors) == 1 and "invalid_output" in result.errors[0]
+    if expected_calls == 3:
+        assert backend.messages[-1][-1]["content"] == "Return one valid JSON object only."
+
+
+def test_text2cypher_repairs_array_on_second_api_within_first_logical_attempt():
+    backend, reader = _RawBackend(['[{"value": 95}]', json.dumps({"cypher": GOOD})]), _Reader()
+    result = asyncio.run(Text2Cypher(backend, reader).run("capacity?"))
+    assert result.status == "ok" and result.attempts == 1
+    assert len(backend.messages) == 2 and len(reader.queries) == 1
+    assert result.errors == []
+    assert backend.messages[-1][-1]["content"] == "Return one valid JSON object only."
+
+
+def test_text2cypher_explicit_null_is_one_attempt_without_db_read():
+    backend, reader = _RawBackend(['{"cypher": null}']), _Reader()
+    result = asyncio.run(Text2Cypher(backend, reader).run("unanswerable?"))
+    assert result.status == "unanswerable" and result.attempts == 1
+    assert result.errors == [] and result.cypher is None and reader.queries == []
+
+
+def test_text2cypher_c1_prompt_and_schema_restore_original_hash():
+    import hashlib
+
+    from backend.infrastructure.graph.ontology import schema_description
+    from backend.infrastructure.tools.text2cypher import FEW_SHOT, SYSTEM_PROMPT
+
+    assert "mentions (list of strings)" not in schema_description()
+    assert "any(t IN coalesce(m.mentions" not in FEW_SHOT
+    assert "Never pass m.mentions" not in SYSTEM_PROMPT
+    assert "Do not execute queries or return data rows or arrays" not in SYSTEM_PROMPT
+    assert hashlib.sha256(SYSTEM_PROMPT.encode()).hexdigest() == (
+        "339b69ea300d34fd3d90e2d478b15c43603aecd483e2410283f32c944f312f28"
+    )
+
+
+def test_graph_tool_reports_invalid_output_degradation_without_changing_fallback():
+    from backend.infrastructure.diagnostics import capture_degradations
+    from backend.infrastructure.tools.graph_tool import GraphQueryTool
+
+    reader = _Reader()
+    component = Text2Cypher(_RawBackend(['[]', '[]', '[]']), reader)
+    with capture_degradations() as events:
+        GraphQueryTool(component, reader).query("Which materials have the highest capacity?")
+    assert {"component": "text2cypher", "code": "invalid_output", "error_type": None} in events
+
+
+def test_call_json_defaults_and_custom_feedback_are_preserved():
+    from backend.infrastructure.ingestion.llm_extraction.client import call_json
+
+    for kwargs, feedback in [({}, "Return one valid JSON object only."),
+                             ({"retry_feedback": "Return only the allowed object."}, "Return only the allowed object.")]:
+        backend = _RawBackend(['[]', '{"ok": true}'])
+        result, _, _ = asyncio.run(call_json(backend, "system", "question", **kwargs))
+        assert result == {"ok": True}
+        assert backend.messages[-1][-1]["content"] == feedback
+
+
+def test_call_json_zero_retries_does_not_hide_transport_invocations():
+    from backend.infrastructure.ingestion.llm_extraction.client import call_json
+
+    class Broken:
+        calls = 0
+
+        async def complete(self, _messages):
+            self.calls += 1
+            raise OSError("connection unavailable")
+
+    backend = Broken()
+    with pytest.raises(OSError):
+        asyncio.run(call_json(backend, "system", "question", max_retries=0))
+    assert backend.calls == 1
+
+
 # ── tokenizer ─────────────────────────────────────────────────────────────────
 
 

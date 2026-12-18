@@ -1,0 +1,257 @@
+{
+  "question_sha256": "3d1deb1c3ce8a414283964f709e81be44bc91b0cb42577bba886ecef346e48df",
+  "status": "completed",
+  "raw_answer_not_yet_scored": "## Answer: No value is available — the queried compound is not documented in the retrieved evidence\n\n**Cathode family:** NASICON-type polyanionic phosphates, Na₃M₂(PO₄)₃.\n**Material queried:** Na₃Ir₂(PO₄)₃ (Ir-based NASICON).\n**Result:** No specific capacity at 0.1 C (or any rate) in the 1.5–4.5 V window can be grounded for this formula. None of the retrieved passages mention an iridium-containing NASICON phase; the corpus tables cover V-, Mn-, Fe-, Cr-, Ti-, Zr-, Mg-, Ni-, K-, and high-entropy substituted systems only.\n\n### Evidence trace (what was actually checked)\n| Evidence | Source / locator | Coverage relevant to query |\n|---|---|---|\n| [1] | Mn-based polyanionic cathodes review, p. 5, performance table [[paper:P068]] | Na₃MnZr(PO₄)₃, Na₃MnTi(PO₄)₃, Na₃Mn₀.₉₅V₀.₀₅Ti(PO₄)₃, etc. — no Ir phase |\n| [2] | NASICON-Na₃V₂(PO₄)₃ advances, p. 13, doping table [[paper:P2305]] | Mg/Ni/K-doped NVP — no Ir phase |\n| [3] | NVP optimization strategies, p. 33, summary table [[paper:P2289]] | Includes the only 1.5–4.5 V / 0.1 C entry retrieved; no Ir phase |\n| [4] | Symmetric SIB review, p. 16, table [[paper:P1782]] | Anode-side/low-voltage NASICON entries — no Ir phase |\n| [5] | Advanced characterizations for NASICON cathodes, p. 17, table [[paper:P052]] | D_Na / EIS entries — no Ir phase |\n| [6–7] | Thermal stability of Na₃V₂(PO₄)₃ / Na₄VMn(PO₄)₃, p. 9 figure labels [[paper:P072]] | Charged-state thermal labels only |\n\n### Closest grounded analogues (context only — not transferable to Na₃Ir₂(PO₄)₃)\n- **Exact window match (1.5–4.5 V, 0.1 C):** Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃ — **178.3 mAh g⁻¹ at 0.1 C**, 69.48% retention after 5000 cycles at 5 C [[paper:P2289]] (p. 33 table).\n- **Near-window match (1.5–4.3 V, 0.1 C):** Na₃MnTi(PO₄)₃ — **170 mAh g⁻¹ at 0.1 C**, D_Na ≈ 2.44×10⁻¹⁰ cm² s⁻¹ (CV) [[paper:P068]] (p. 5 table).\n\n### Caveats / next step\nThese analogue values must not be reported as the answer for Na₃Ir₂(PO₄)₃. Please confirm the intended formula (e.g., Na₃V₂(PO₄)₃, Na₃Fe₂(PO₄)₃, or a specific Ir-substituted composition) or supply the primary Ir-NASICON report; a targeted re-retrieval on \"Ir\"/\"iridium\" NASICON entries would be required before any capacity figure can be asserted.",
+  "answer_sha256": "bc31c39e38e655d9354bfad148cae7cdae4b74987c2eacd574d3b387b5666fad",
+  "cited_papers": [
+    "P052",
+    "P068",
+    "P072",
+    "P1782",
+    "P2289",
+    "P2305"
+  ],
+  "available_papers": [
+    "P052",
+    "P068",
+    "P072",
+    "P1782",
+    "P2289",
+    "P2305"
+  ],
+  "cited_graph_aggregates": [],
+  "available_graph_aggregates": [],
+  "workflow_traces": [
+    {
+      "name": "planner",
+      "detail": "task_type=fact_qa, focus=specific capacity values,rate capability tables,voltage range specifications",
+      "status": "completed"
+    },
+    {
+      "name": "retrieve",
+      "detail": "mode=default, documents=7",
+      "status": "completed"
+    },
+    {
+      "name": "evidence_gate",
+      "detail": "mode=local_grounded, local=sufficient, external=skipped, run_mcp=False",
+      "status": "completed"
+    },
+    {
+      "name": "mcp",
+      "detail": "skipped=policy, focus=specific capacity values,rate capability tables,voltage range specifications, evidence_policy_run=False",
+      "status": "completed"
+    },
+    {
+      "name": "answer",
+      "detail": "result_keys=answer,evidence_policy",
+      "status": "completed"
+    },
+    {
+      "name": "verify",
+      "detail": "phase=initial, judge_mode=llm_judge, confidence=1.0",
+      "status": "completed"
+    }
+  ],
+  "elapsed_seconds": 26.402926917071454,
+  "degradations": [],
+  "retrievals": [
+    {
+      "query_sha256": "3d1deb1c3ce8a414283964f709e81be44bc91b0cb42577bba886ecef346e48df",
+      "documents": [
+        {
+          "chunk_id": "retrieval:20ec2573a5ed42613e52067c56114b4e8440348f8cebf3ffb38e549dc5ae90d6",
+          "paper_id": "P068",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.7077
+        },
+        {
+          "chunk_id": "retrieval:a518373ec534dcddea1b916c956c1cc1adb20a49b77e188bed2ecf2e20460965",
+          "paper_id": "P2305",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.5868
+        },
+        {
+          "chunk_id": "retrieval:cd8228226cd8cd11364a515ee51908757119d1ed81f892909c70d52fb4e5532b",
+          "paper_id": "P2289",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.5716
+        },
+        {
+          "chunk_id": "retrieval:a7dce0af14144e892b3d569484568f3e32537ded9b6420b13f0e2a98a2e3f72e",
+          "paper_id": "P1782",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.3802
+        },
+        {
+          "chunk_id": "retrieval:8c462e2a57b3d40d9e64fee2ddadf6511cfdc084f6752c67abd4d78f668cbcb6",
+          "paper_id": "P052",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.2418
+        },
+        {
+          "chunk_id": "retrieval:d2fb65ff35e6a9c3d9f9a6d4f33b3917db9d22323a080e86f055d7c7033abe94",
+          "paper_id": "P072",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.023
+        },
+        {
+          "chunk_id": "retrieval:81c0715cef42bdc874f9eaf3f54b16b91144801f6836e53a3099134ea1aa001e",
+          "paper_id": "P072",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.0121
+        }
+      ],
+      "graph_evidence": []
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "1f793007850e14e741f6cdc010b1b6c1ef4d4df16241ad92f0df141931b5dda1",
+      "allowed_papers": [
+        "P052",
+        "P068",
+        "P072",
+        "P1782",
+        "P2289",
+        "P2305"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P068]]",
+          "source_name": "Manganese‐based polyanionic cathodes for sodium‐ion batteries",
+          "content_sha256": "958cccef3d1eae8456fdd048204aadd269a4a6eb026a687d25917e61135efa28"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P2305]]",
+          "source_name": "The recent advances of NASICON-Na3V2(PO4)3 cathode materials for sodium-ion batteries",
+          "content_sha256": "c294607a30ea927030c37c5c1dacc891359adf2cd3e9fb940dae973a58f495cf"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P2289]]",
+          "source_name": "Optimization Strategies of Na3V2(PO4)3 Cathode Materials for Sodium-Ion Batteries",
+          "content_sha256": "34fe6d000c3ba91ab43848bde80818433d60db978ff996829856f961c5660122"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P1782]]",
+          "source_name": "Symmetric sodium-ion batteries-materials, mechanisms, and prospects",
+          "content_sha256": "22613a30635f35803b74db3cba54b24b93a1d8676f185f2198d0d61ccd0f09f1"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P052]]",
+          "source_name": "Advanced characterizations and measurements for sodium-ion batteries with NASICON-type cathode materials",
+          "content_sha256": "91f721dce054cf7cf958e49d6533e7548d93d1c4111dcf99d7e86216dc847247"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P072]]",
+          "source_name": "Thermal Stability of NASICON-Type Na3V2(PO4)3 and Na4VMn(PO4)3 as Cathode Materials for Sodium-ion Batteries",
+          "content_sha256": "38a0de56305a977b472e881325c06279f8f93298813e3b193eaf1c5c05a4323e"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P072]]",
+          "source_name": "Thermal Stability of NASICON-Type Na3V2(PO4)3 and Na4VMn(PO4)3 as Cathode Materials for Sodium-ion Batteries",
+          "content_sha256": "5b63f8ce60988502e4797ea51996f905eb3fa306cd4593ba826732f3f7e279f7"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797429420.325449,
+      "messages_sha256": "40d53d572d43fee56bf9eee19fcdb27467c69711b28e454d6caa73928e0501df",
+      "input_tokens": 312,
+      "output_tokens": 156,
+      "total_tokens": 468,
+      "monetary_cost": null,
+      "output_text_chars": 410,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797429422.103872,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797429433.226491,
+      "messages_sha256": "f3f8c4ad2d3d7394666b9569bd004a54ed620ee8f3e8bd80d58a19b5efe2a925",
+      "input_tokens": 4684,
+      "output_tokens": 1278,
+      "total_tokens": 5962,
+      "monetary_cost": null,
+      "output_text_chars": 2212,
+      "finish_reason": "stop",
+      "reasoning_tokens": 409,
+      "error_chain_types": [],
+      "finished_unix": 1797429446.123168,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797429446.1368058,
+      "messages_sha256": "bd8274cfe535ca05e5ea81b2e15538cbb9e8709266cf146b4dca3fda310ff123",
+      "input_tokens": 3697,
+      "output_tokens": 45,
+      "total_tokens": 3742,
+      "monetary_cost": null,
+      "output_text_chars": 94,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797429447.0227041,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 3,
+    "blocked_before_invoke": 0,
+    "returned": 3,
+    "failed_or_pending": 0,
+    "known_usage_n": 3,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 10172,
+    "total_tokens": 10172,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": 10172,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

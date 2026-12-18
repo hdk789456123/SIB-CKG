@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: Not found in the parsed corpus\n\n**No specific capacity value for Na₂PtMn(CN)₆ at 0.1 C (1.5–4.5 V) can be retrieved from the available evidence.** None of the eight retrieved passages mentions a Pt-containing hexacyanometallate, so the requested figure cannot be reported or verified.\n\n### Evidence trace\n\n| Check | Result |\n|---|---|\n| Formula Na₂PtMn(CN)₆ present? | Not in any retrieved text/table |\n| Prussian-blue-analogue (PBA) coverage | Only the review table on p. 7 of the PBA cathode review, listing Na₁.₃₂Mn[Fe(CN)₆]₀.₈₃·3.5H₂O (109 mAh g⁻¹ at 50 mA g⁻¹), Na₁.₇₂Mn[Fe(CN)₆]₀.₉₉·2.0H₂O (134 mAh g⁻¹), R-Na₁.₈₉Mn[Fe(CN)₆]₀.₉₇ (150 mAh g⁻¹ at 15 mA g⁻¹), Na₁.₉₆Mn[Mn(CN)₆]₀.₉₉·2H₂O (209 mAh g⁻¹ at 40 mA g⁻¹, 156 mAh g⁻¹ at 5 C) — all Fe/Mn/Co-based, no Pt [[paper:P087]] |\n| 1.5–4.5 V @ 0.1 C window verified? | Yes, but only for **layered oxides**, not PBAs: 0.5%PMAA-AN@NLNM 182.4 mAh g⁻¹ at 0.1 C (Fig. 4b, p. 5) [[paper:P1192]]; P2-Na₀.₆₇Ni₀.₁₁Cu₀.₂₂Mn₀.₆₇O₂ 157.8 mAh g⁻¹ at 0.1 C (Fig. 2f, p. 3) [[paper:P1064]]; O3-NaFe₀.₅Mn₀.₅O₂ 160.4 mAh g⁻¹ at 0.1 C, 1.5–4.5 V (summary table, p. 27) [[paper:P1014]] |\n\n### Caveats on the query premise\n- **Cathode family mismatch:** Na₂PtMn(CN)₆ would belong to the Prussian blue analogue / hexacyanometallate family (NaₓM[M′(CN)₆]₁₋ᵧ·nH₂O), whereas the 1.5–4.5 V vs Na⁺/Na window at 0.1 C in this corpus is characteristic of layered oxide testing protocols [[paper:P1192]] [[paper:P1064]] [[paper:P1014]]. PBA entries in the corpus are reported against specific currents (mA g⁻¹) or C-rates with narrower windows and plateau voltages of ~2.8–3.6 V [[paper:P087]].\n- **Composition plausibility:** Pt as the C-coordinated M′ site is not represented anywhere in the retrieved PBA table, which covers Fe, Mn, and Co hexacyanometallates [[paper:P087]]. The formula may be a transcription error (e.g., for Na₂Mn[Fe(CN)₆] or Na₂Mn[Mn(CN)₆]); the closest Mn–Mn analogue documented is Na₁.₉₆Mn[Mn(CN)₆]₀.₉₉·2H₂O at 209 mAh g⁻¹ (40 mA g⁻¹) [[paper:P087]] — **not** an answer to the question as posed.\n\n### Recommended next step\nConfirm the intended formula and voltage window, or supply the source publication reporting Pt-based PBAs; the current corpus supports no numeric claim for Na₂PtMn(CN)₆.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

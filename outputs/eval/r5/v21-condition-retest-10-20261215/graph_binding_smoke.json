@@ -1,0 +1,4710 @@
+{
+  "graph": "data/kg/v2.1-condition-backfill",
+  "model_calls": 0,
+  "checks": [
+    {
+      "id": "A007",
+      "trace": {
+        "question_sha256": "b71dc2d0b727144d367c1ebe557cda7e06c6616688452ba65338b21e20fa0730",
+        "status": "verified",
+        "query_status": "ok",
+        "graph_hit": true,
+        "method": "template:source_record_lookup",
+        "measurement_ids": [
+          "443128a64c85ba07"
+        ],
+        "rows": 1,
+        "unique_measurements": 1,
+        "all_returned_rows_bound": true,
+        "source_semantics_certified": false
+      },
+      "rows": [
+        {
+          "material": "Na4MnV(PO4)3",
+          "formula": "Na4MnV(PO4)3",
+          "family": "polyanion",
+          "material_id": "mat:MnNa4O12P3V",
+          "measurement_id": "443128a64c85ba07",
+          "property": "specific_capacity",
+          "value": 45.0,
+          "unit": "mAh/g",
+          "value_raw": "45 mAh/g",
+          "current_density_mA_g": null,
+          "c_rate": 1.0,
+          "voltage_low_V": 2.75,
+          "voltage_high_V": 4.2,
+          "cycle_number": 50,
+          "temperature_C": null,
+          "paper_id": "P058",
+          "publication_id": "P058",
+          "paper_title": "Structural and Electrochemical Sodium (De)intercalation Properties of Carbon‐Coated NASICON‐Na3+yV2−yMny(PO4)3 Cathodes for Na‐Ion Batteries",
+          "doi": "10.1002/aesr.202200081",
+          "year": 2022,
+          "grounding_status": "pass",
+          "confidence": 1.0,
+          "claim_support": null,
+          "data_origin": null,
+          "training_eligible": null,
+          "measurement_identity": null,
+          "material_mention": null,
+          "sample_key": null,
+          "source_record_json": null,
+          "source_input_sha256": null,
+          "source_line_number": null,
+          "source_record_sha256": null,
+          "extraction_run_id": "20261212-191048_r2_full_corpus_cached_integrity",
+          "graph_version": "v2.0",
+          "ontology": "kg-v2.0",
+          "evidence": "capacities of γ=0.75 and 1 cathodes rapidly decay from 90 to 75 and 45 mAh/g at 1C rate at the end of 50 cycles",
+          "evidence_id": "P058:ef3a79a1598eb466",
+          "chunk_id": "ef3a79a1598eb466",
+          "evidence_modality": "text",
+          "page": null,
+          "section": null,
+          "table_id": null,
+          "figure_id": null
+        }
+      ],
+      "target_value_found": false
+    },
+    {
+      "id": "A013",
+      "trace": {
+        "question_sha256": "9ca8981f90a2bcb4c9a92e0b9fa23d074916c38d54ea6250e0b0c7276b6ddeed",
+        "status": "empty",
+        "query_status": "empty",
+        "graph_hit": false,
+        "method": "template:source_record_lookup",
+        "measurement_ids": [],
+        "rows": 0,
+        "unique_measurements": 0,
+        "all_returned_rows_bound": true,
+        "source_semantics_certified": false
+      },
+      "rows": [],
+      "target_value_found": false
+    },
+    {
+      "id": "B004",
+      "trace": {
+        "question_sha256": "254af9d21923d7ee14a86b37cd0b2a8259bd6b8de5bab584f1e10873e7e839f4",
+        "status": "unsupported",
+        "query_status": "unsupported",
+        "graph_hit": false,
+        "method": "template:unsupported",
+        "measurement_ids": [],
+        "rows": 0,
+        "unique_measurements": 0,
+        "all_returned_rows_bound": true,
+        "source_semantics_certified": false
+      },
+      "rows": [],
+      "target_value_found": false
+    },
+    {
+      "id": "B013",
+      "trace": {
+        "question_sha256": "6a6c2cff1144b37e3f0fb67215488b41eb382afa8a46018fdda29f23812b0c15",
+        "status": "empty",
+        "query_status": "empty",
+        "graph_hit": false,
+        "method": "template:source_record_lookup",
+        "measurement_ids": [],
+        "rows": 0,
+        "unique_measurements": 0,
+        "all_returned_rows_bound": true,
+        "source_semantics_certified": false
+      },
+      "rows": [],
+      "target_value_found": false
+    }
+  ],
+  "aggregate_validation": {
+    "rows": 6,
+    "unique_measurements": 881,
+    "all_returned_rows_bound": true,
+    "all_aggregate_members_complete": true,
+    "source_semantics_certified": false,
+    "aggregates": [
+      {
+        "aggregate_schema": "graph_family_statistics_v1",
+        "aggregate_snapshot_sha256": "41e145330f633053313072a410b9783dde90f98cb9414a4a8182bb627c1712ea",
+        "aggregate_members_sha256": "4b970ac96e2a61f4d6fd514a755d7562247e219d07ece031ba8ca7d2424af3c9",
+        "family": "layered_oxide",
+        "property": "average_voltage",
+        "unit": "V",
+        "n": 681,
+        "mean": 3.097085315712188,
+        "min": 0.52,
+        "max": 4.094,
+        "paper_count": 286,
+        "members": [
+          {
+            "measurement_id": "00a6607ff7f99acc",
+            "paper_id": "P1035",
+            "row_sha256": "ea5b200eef90630aeef4ae787173046141255333e14e3629d0276138a933715b"
+          },
+          {
+            "measurement_id": "0148bc0e1328c620",
+            "paper_id": "P1740",
+            "row_sha256": "26e5d0555acf57ffa5bec9809f32a133ab6337d5b8cc2603de54c2ae4e1111a1"
+          },
+          {
+            "measurement_id": "018db01a751cf1c3",
+            "paper_id": "P1969",
+            "row_sha256": "a14dc8526cda11ade8218bfc3ccc944ad30f3bd92fe2d2853c036f10a1cbe718"
+          },
+          {
+            "measurement_id": "01ca45dc90a4dd84",
+            "paper_id": "P1255",
+            "row_sha256": "59249f99d8ff1c590512677b467d4fbf081592633d9e3c49b72b6640d3620255"
+          },
+          {
+            "measurement_id": "0269e56e9fbc162b",
+            "paper_id": "P1032",
+            "row_sha256": "75761395744a82c972c3529812fcb3a1d277b21a7e6a19c958fe40378b403e5b"
+          },
+          {
+            "measurement_id": "0278acd320622b3e",
+            "paper_id": "P0145",
+            "row_sha256": "efc171131a38f73ade8a49334674bb67a8420894eaa8021358ec8dab4a8524ed"
+          },
+          {
+            "measurement_id": "027c83d503a20f9c",
+            "paper_id": "P0732",
+            "row_sha256": "d122d374850ade23e91cbb1d9280c48c41603d4dbd619f0bf5ff2d1249b38ae7"
+          },
+          {
+            "measurement_id": "02c885f9d79758f7",
+            "paper_id": "P1229",
+            "row_sha256": "28c6574ebeb4eb85f1bf6cb62bfd59177d01f7724fc3d82ad8c7254902c93309"
+          },
+          {
+            "measurement_id": "02daf4c315830e00",
+            "paper_id": "P1295",
+            "row_sha256": "f161e77adb7379cec8809bde92bda72de65030d36c5967b771b8dc1fd2db326c"
+          },
+          {
+            "measurement_id": "036f72292363fa41",
+            "paper_id": "P2020",
+            "row_sha256": "26da36b9acc2104874cf6bfe14850bad9b422b2e9fb633f281557a25bc10889d"
+          },
+          {
+            "measurement_id": "03cad5561370364b",
+            "paper_id": "P2088",
+            "row_sha256": "0f9a632884d42a1b5a518ecc8d612a5d70b81433536e5fc4d607872b6af7d180"
+          },
+          {
+            "measurement_id": "04682ed82f58c469",
+            "paper_id": "P0866",
+            "row_sha256": "58d1f3404fc68537741ee8f47a57ca89809b2565873d18fa5d1d0911e828f1d5"
+          },
+          {
+            "measurement_id": "04cd007bf4e2abdd",
+            "paper_id": "P1319",
+            "row_sha256": "0903c6ef5c881986f0fce6ba80ce9da01948dae9f5fc930ca84c00ea01823e3b"
+          },
+          {
+            "measurement_id": "050bbcde49629888",
+            "paper_id": "P1737",
+            "row_sha256": "32361450e862fa4b68cbdc57ebfe156b7e1e18a1e830798fd88d65a07fe30ab1"
+          },
+          {
+            "measurement_id": "0542d6faad63091c",
+            "paper_id": "P0832",
+            "row_sha256": "30f92ea700f831eec15af1ba6dd1de12eb6943560e412494ae7f2d64a0af8e91"
+          },
+          {
+            "measurement_id": "08279fe080623080",
+            "paper_id": "P1219",
+            "row_sha256": "496fd932c2f95d7d6af6fda3039e4dd89f4127c39d151126d3551a24ed819b9d"
+          },
+          {
+            "measurement_id": "0838c02c04e5780a",
+            "paper_id": "P1827",
+            "row_sha256": "23d56959148daf22263bafaf38f5a3fd2e714589ea6e899ebc405e356b3f3dd6"
+          },
+          {
+            "measurement_id": "083a5153c594673f",
+            "paper_id": "P1739",
+            "row_sha256": "c3eb6d4f90203a05d3bcaf36708547efb8059f9fb2b529ef58dd6f2a28f8e8f6"
+          },
+          {
+            "measurement_id": "091d306883547e2a",
+            "paper_id": "P1268",
+            "row_sha256": "d33b294b206672e775721c1ac2255cba4416df8e3994db7a944f16fec10fa277"
+          },
+          {
+            "measurement_id": "0931e08d6aca67b6",
+            "paper_id": "P1887",
+            "row_sha256": "90b9a8e27752c13d7aefc178e24e39e4c774837044cab4881cfb86c69f8b02a8"
+          },
+          {
+            "measurement_id": "0947922cfd3858ef",
+            "paper_id": "P0816",
+            "row_sha256": "5322497432e3fb7d92db257852ae9f06cbf4943cf67e80ac29cc33624679e724"
+          },
+          {
+            "measurement_id": "095d92dc90d6f01a",
+            "paper_id": "P1975",
+            "row_sha256": "2a3e6dd5412d318f1b12912db20de013f9e76d9e056700b5a306c0f60d902ad5"
+          },
+          {
+            "measurement_id": "0980e5ef07cd49a2",
+            "paper_id": "P1995",
+            "row_sha256": "1c1ef3a221d9c505f8c31ac73b89033083388dafb9fed61ad16941d74821832a"
+          },
+          {
+            "measurement_id": "09a1c70f09140d7c",
+            "paper_id": "P0702",
+            "row_sha256": "b2bfe5bda45aa186ebe10b15af224ed0c4e3e60b87511eea674419ccfbe91570"
+          },
+          {
+            "measurement_id": "09ab2727dcde16d6",
+            "paper_id": "P1784",
+            "row_sha256": "3556258db74fd07b16b24a83a27bbaf0130a5e657c7f56e624b4b12adaea1b69"
+          },
+          {
+            "measurement_id": "09fb3b5303a61bc6",
+            "paper_id": "P1229",
+            "row_sha256": "e99d4690fbf6fc9b21e94ee775288bc4246faf52e0fea050193ec77257ad0e60"
+          },
+          {
+            "measurement_id": "0ae265d82e1d57e2",
+            "paper_id": "P0935",
+            "row_sha256": "c373a7cb2d0d0dd7407d72275a8c6573cf6722fa64a556153a6f73aa7e63d864"
+          },
+          {
+            "measurement_id": "0b89e6ac4b66daf1",
+            "paper_id": "P0644",
+            "row_sha256": "a6fa4228c2f80a76b3225ae5bd80ee63f79bd2ed44b0952bfa9431b33a1d5df2"
+          },
+          {
+            "measurement_id": "0c8ecd637363b6d8",
+            "paper_id": "P0866",
+            "row_sha256": "d6c9c035192368707bb1743571b6056e29d95cf5c4b32463eaa57d596f7d3abc"
+          },
+          {
+            "measurement_id": "0cde3ebdd76f6638",
+            "paper_id": "P1216",
+            "row_sha256": "46e12c9fbd1ea87992e2bcc020484faad57a4ef1199e7a792492fd2b5c83522b"
+          },
+          {
+            "measurement_id": "0d1f9bdaa4601d9b",
+            "paper_id": "P1827",
+            "row_sha256": "490d9a8a8b1a41209d9558ef88cfea5287fa782dec6c845c95b4cc4b544e25a1"
+          },
+          {
+            "measurement_id": "0d429baf61bd457d",
+            "paper_id": "P1633",
+            "row_sha256": "587d360e783494b952d18f9f8e049dcc5b345a355ed8ac31ae72a9f2545b010f"
+          },
+          {
+            "measurement_id": "0d5315461101660f",
+            "paper_id": "P1180",
+            "row_sha256": "dc421283f6202493112dd1b890fc3224c035ee973579311f34d758b67499aa4c"
+          },
+          {
+            "measurement_id": "0ddbfa5b093d0dff",
+            "paper_id": "P0211",
+            "row_sha256": "d21cbf9ef9961d1c35b8c77f74984cb03e52f8f8654fe54f24592143d524a854"
+          },
+          {
+            "measurement_id": "0dece80fcf37244d",
+            "paper_id": "P0463",
+            "row_sha256": "09694c14494ae095fce95b951ce9c11ddc247db6ea4566ad0c3333222d5c1d5e"
+          },
+          {
+            "measurement_id": "0dfe9f1ed90a66b2",
+            "paper_id": "P1171",
+            "row_sha256": "50d29a3edc848671b458decb486d06aa001b87aa2cfcd308b855418ecd2a2858"
+          },
+          {
+            "measurement_id": "0ea726c9da526637",
+            "paper_id": "P1268",
+            "row_sha256": "7764032162560fa07fb4ddae5acd4d977deb6c62b7f1a3903f2601eaf60241c5"
+          },
+          {
+            "measurement_id": "0f0d5a21674d54cf",
+            "paper_id": "P0820",
+            "row_sha256": "8a4249de17f241537dbf3fb52ec1e866e7c78d770dea140692c62685949bd8d4"
+          },
+          {
+            "measurement_id": "0f1b805319d1f843",
+            "paper_id": "P1733",
+            "row_sha256": "4aeb88390c42b02c9797aa8a919fc2bf311e6a0ac3ede4d4426b57e79f8cccc9"
+          },
+          {
+            "measurement_id": "10bddde70d2460fb",
+            "paper_id": "P0949",
+            "row_sha256": "6b8336c06a1238319b9fe739c717fe1ed73458866facbe6e3d77dc70c88ace1f"
+          },
+          {
+            "measurement_id": "10cde2b024d20a04",
+            "paper_id": "P1268",
+            "row_sha256": "eea70ad81eef8460b97cce491d38c74d37fcefebfc8ba513b638ea518cdd8517"
+          },
+          {
+            "measurement_id": "1133b9c28dfd8e99",
+            "paper_id": "P0961",
+            "row_sha256": "06cd0069af1e231d05d743d7369275fc9ebe702dab5b4ca5f257e0ccbc917c6e"
+          },
+          {
+            "measurement_id": "119ae8f7f1a31d83",
+            "paper_id": "P0362",
+            "row_sha256": "a392ef603ed6b1a5588158f12bdb04f97c193bd5a30747644b1aeb50093de0d1"
+          },
+          {
+            "measurement_id": "11b3ee2cb2ce9276",
+            "paper_id": "P0918",
+            "row_sha256": "6515cf376102822d78f17ef04c083b08e0bbed5b0c092abb01c53ceb82e4667b"
+          },
+          {
+            "measurement_id": "12653e11a9496363",
+            "paper_id": "P0228",
+            "row_sha256": "5fa17ed5e4863210ff7ea7b6a3ac921ebd27a73fb37ac43d5367608aa2250392"
+          },
+          {
+            "measurement_id": "13414270bd6836b3",
+            "paper_id": "P0396",
+            "row_sha256": "16eb8b2ac576830ef25dfae07892e17de9081c63a0f69a5799ab6ce91a200e51"
+          },
+          {
+            "measurement_id": "13532ed66e44b9b3",
+            "paper_id": "P0270",
+            "row_sha256": "c1157bd52784ecd71e374e09498089ac38104101455c993d14d58059f8760ece"
+          },
+          {
+            "measurement_id": "13de6574245beaaa",
+            "paper_id": "P1214",
+            "row_sha256": "aa71696613b511d258043b5c7cd63ac1a2d37908083e26cc6464ae36e5bb6fbc"
+          },
+          {
+            "measurement_id": "143152b108e8047a",
+            "paper_id": "P0985",
+            "row_sha256": "fc4bb358640e1c1d41f526dc7f28edc793a9aa6aad781ff0a7e70bf7cc5fa212"
+          },
+          {
+            "measurement_id": "14f424cf69fd37ac",
+            "paper_id": "P1822",
+            "row_sha256": "c09293f02a45b09a8e169bd7fcaf2476d58211f3796007f3a6d15c191aaa768e"
+          },
+          {
+            "measurement_id": "1533c7ca977ddd9f",
+            "paper_id": "P0962",
+            "row_sha256": "8301b542dc8c61c7506ba20cd4e16718695d9b6b8c5b3336b0775fe3e5e7aa6d"
+          },
+          {
+            "measurement_id": "155cc0eb5f9ac973",
+            "paper_id": "P0786",
+            "row_sha256": "9eff8519c207c774c327102760cdbc411c76a60bca6035abbbc0314ca7a6987c"
+          },
+          {
+            "measurement_id": "155d7cdc1af9df3e",
+            "paper_id": "P0833",
+            "row_sha256": "d346ede0e734c1d1a4d9a55261cf6a48cd901e7b0d525c26d41fbbd7c412fe98"
+          },
+          {
+            "measurement_id": "15e9d28ba4c9c718",
+            "paper_id": "P0513",
+            "row_sha256": "dc1688c8a5982a0c21f6c0b140572f6127946573d36a4e5442c0b565bd6ff5b7"
+          },
+          {
+            "measurement_id": "15eaa83fd913a9f0",
+            "paper_id": "P0169",
+            "row_sha256": "083d1d187e5f7c3d3e3fc5ad8e342c02d8e9f6a13949408d548a17a69b727413"
+          },
+          {
+            "measurement_id": "16a00e3093dfac14",
+            "paper_id": "P0218",
+            "row_sha256": "478e4fb5ff0cbe6b61d89d41fe6c0a253be85660b49de97547814acb800b4159"
+          },
+          {
+            "measurement_id": "16d29eba41881864",
+            "paper_id": "P0985",
+            "row_sha256": "df0b12c31d28bb3a05161d914979f3c810328d3cc1647c0e3416069e490863ab"
+          },
+          {
+            "measurement_id": "17302409be71294f",
+            "paper_id": "P1214",
+            "row_sha256": "9baaf8ed67a19ff5811762ee5463580102f3dcd0d8dffe1a2e60b4775d2e480c"
+          },
+          {
+            "measurement_id": "174a1aac193651a5",
+            "paper_id": "P1370",
+            "row_sha256": "3e1bf4e57cd490558d2ec1aac612b561102917591ce7e7f3c9ffa78aa350165a"
+          },
+          {
+            "measurement_id": "179bb17f207406c8",
+            "paper_id": "P0102",
+            "row_sha256": "5d34e5eea699f2648dbfc94bb771f6f34bf2a4f7832a0c3af62ddefe454e4f2d"
+          },
+          {
+            "measurement_id": "17c4cebc99f814d1",
+            "paper_id": "P1461",
+            "row_sha256": "13d94cb49ce8e8f868f9fab912460df2558a5d988cc11281912f6c67b3e32b87"
+          },
+          {
+            "measurement_id": "18353268443383cd",
+            "paper_id": "P1286",
+            "row_sha256": "eed02908b85fea782c414b4d94e791a31b570c6245559df193bfb2f6c36f1516"
+          },
+          {
+            "measurement_id": "18d4440409bcdb8a",
+            "paper_id": "P1441",
+            "row_sha256": "edea9ca15a78363e8fc7128d8fe77495458bcc8fedfc9737c91dd51cfb722ec8"
+          },
+          {
+            "measurement_id": "18f4933d74713e0c",
+            "paper_id": "P0924",
+            "row_sha256": "179bc7e3177af252eceb9ca30af223c4e061e82403a9b69795b5f8f798734f0b"
+          },
+          {
+            "measurement_id": "1931f118c1170950",
+            "paper_id": "P0885",
+            "row_sha256": "c81d7d52969ecd9ea60ffa7b209bb6efd8ee8e8f07152ea42bf9e50ef4f6071f"
+          },
+          {
+            "measurement_id": "1a5179581d8f9cdc",
+            "paper_id": "P0969",
+            "row_sha256": "612b0ccf90b91f7aec62755f06eeb0861231d9bdbc660b8a77b7b364a5262c5e"
+          },
+          {
+            "measurement_id": "1a78f50784c2e374",
+            "paper_id": "P1845",
+            "row_sha256": "aeea00fc85579db82407bb8c8b6d3ad5d8afb50525dfd3326303c16ecf4ee1e7"
+          },
+          {
+            "measurement_id": "1a86005c54f75890",
+            "paper_id": "P1319",
+            "row_sha256": "b88442d6ac35d0443cde372e22c04789c687187e5433a6989ba8b754f563de50"
+          },
+          {
+            "measurement_id": "1adfea67364d725e",
+            "paper_id": "P1878",
+            "row_sha256": "97085fff3c14f4fa2745fa1371e832c26f913c7ec8395531ce456e04e9e77e7a"
+          },
+          {
+            "measurement_id": "1b5a72aa35cf2f22",
+            "paper_id": "P1961",
+            "row_sha256": "3cbfcb6d3acdee5f689914ae2b062be411921b076468974f6debaccde21f7e39"
+          },
+          {
+            "measurement_id": "1b94263ff342c331",
+            "paper_id": "P0487",
+            "row_sha256": "edbe6f1e7505db3fc18c70b17a65aecfa57b72437b31217abb11914f1b7cc685"
+          },
+          {
+            "measurement_id": "1ba1858661423a04",
+            "paper_id": "P2060",
+            "row_sha256": "81103ab8f9257ccc5fe79a0de1d5b6f62eaf79e72feb732caf6910030fc1729d"
+          },
+          {
+            "measurement_id": "1ddc9d632b85c592",
+            "paper_id": "P0140",
+            "row_sha256": "ce2d5091979ffffb420b7afa273f8eccc4a6ce039d2560caab09d56385c2a640"
+          },
+          {
+            "measurement_id": "1e09b917ab1376ae",
+            "paper_id": "P0291",
+            "row_sha256": "9cd4ce5468cd34879dcfb6fa2c124ac91c75bef52920546c1ff6ca09dd154c1c"
+          },
+          {
+            "measurement_id": "1e818c3c5734b230",
+            "paper_id": "P1581",
+            "row_sha256": "d25d4d55b2d3914e4bc094aa95baf182388716df67f70a81f46d3afedff32393"
+          },
+          {
+            "measurement_id": "1eac4e3004f785c2",
+            "paper_id": "P1087",
+            "row_sha256": "ed3bfba87efa75a218a7963c359db51c3dafa0134d433867cbbacffda23a854e"
+          },
+          {
+            "measurement_id": "1eb46ce7cb14a278",
+            "paper_id": "P0732",
+            "row_sha256": "6f35cb39ba5992d88a692df83b378271d8c56e2a7251ef0e94e11e2be8e384ff"
+          },
+          {
+            "measurement_id": "1ee1aca9c5712fa1",
+            "paper_id": "P0644",
+            "row_sha256": "8ff9a326cfc2a0a6e66305e4f64c79955eb2eed3ef3ccf34f0d69b4302ae4c32"
+          },
+          {
+            "measurement_id": "1f15d4c4ae67d70c",
+            "paper_id": "P1391",
+            "row_sha256": "5fdd4aadf884ff263087db59ef78955bf1498c2274f6bfec73670cff557790f1"
+          },
+          {
+            "measurement_id": "1f20be5d97351280",
+            "paper_id": "P0493",
+            "row_sha256": "0d56d46ec31478bf2b86df16c8d26bddae320f86ecd23de0584d9667d235f3f8"
+          },
+          {
+            "measurement_id": "1f8515736faa8b16",
+            "paper_id": "P1878",
+            "row_sha256": "12ac0ebe40b2bef1f33b7236fdf713debc82433fbe479241ed31ae941506d8a7"
+          },
+          {
+            "measurement_id": "1fa657879c91cf4b",
+            "paper_id": "P0711",
+            "row_sha256": "a5a33edacf4ec4662aeef9df464f4c5f89ecf6421b3775f0cb158e8d78a6fcce"
+          },
+          {
+            "measurement_id": "1fb3b3b9c3945903",
+            "paper_id": "P0169",
+            "row_sha256": "0ea807f3cce8ffb4c4cf6845722feb32fed6e32ae3822258574f267ca74a3b58"
+          },
+          {
+            "measurement_id": "1ff4c596366dc9ce",
+            "paper_id": "P0885",
+            "row_sha256": "07a4e2c9d657dc848e54aa90b35cf20a53b060ce3f84e3035ea6c74aa3c1a38b"
+          },
+          {
+            "measurement_id": "20062ded24ba742f",
+            "paper_id": "P1960",
+            "row_sha256": "522f5cf263b0702d0dc2547461530dffe6fb0c846248969d85b7fd659e274329"
+          },
+          {
+            "measurement_id": "21698e06490f1b7e",
+            "paper_id": "P1235",
+            "row_sha256": "da03945d28ef7c1fc1aa6e6f89b7f20f7e045bde64ec57cb72bedeee2a1417c2"
+          },
+          {
+            "measurement_id": "2209ffb2adcc610c",
+            "paper_id": "P1473",
+            "row_sha256": "16442442037fba07e42a8270215d94eb0b67d83ab75011a32868e49e329a72d6"
+          },
+          {
+            "measurement_id": "22838dcb55855b39",
+            "paper_id": "P0816",
+            "row_sha256": "ae0829f7f818de1e6c5f9561a905fe36e8249bc05bd0989fa5f3d16a004c2983"
+          },
+          {
+            "measurement_id": "22efdc13d1b3d2af",
+            "paper_id": "P1093",
+            "row_sha256": "fbd5a561170a3ef5dd217002d624daaffa549e8564cc073c60b19567ed245753"
+          },
+          {
+            "measurement_id": "234bf1b27e758557",
+            "paper_id": "P1807",
+            "row_sha256": "29a062954668c59cfc285b80d4c3600ddd4c4546ab8dfc544840d8cca9f0663f"
+          },
+          {
+            "measurement_id": "23b5c45a999e749f",
+            "paper_id": "P2089",
+            "row_sha256": "b814c9a4473fa4d1e808818ba0e7641eecf9ba00b06f9d33993bc42ee151bf8c"
+          },
+          {
+            "measurement_id": "2452ac3d755e4bba",
+            "paper_id": "P0537",
+            "row_sha256": "0f21b07e6da97e4d57275f355fe362bd14d27b38957e305155cabea43bb78aff"
+          },
+          {
+            "measurement_id": "24c7e66358cee337",
+            "paper_id": "P0420",
+            "row_sha256": "ba99e8c31a7564dc622b266cbf2e9f490db9bdf2ab2b6c3a0f49cc5e09a814be"
+          },
+          {
+            "measurement_id": "24df19b291a27d22",
+            "paper_id": "P2089",
+            "row_sha256": "b7aa007793715b5e72a04741fec35a3ba1c7f23b7b57dfd602b1a0ead21ae74c"
+          },
+          {
+            "measurement_id": "254c330a54b5e341",
+            "paper_id": "P1887",
+            "row_sha256": "8afae6e856cb0474074f9a7d7d712aa16f68218d36cab8d690b865dbc40afdda"
+          },
+          {
+            "measurement_id": "25552496054348a2",
+            "paper_id": "P2037",
+            "row_sha256": "0bbfd6bd2979abd57eb1814ad9c6fc2848dda1f6e563287348ff844d8d63d6af"
+          },
+          {
+            "measurement_id": "2562bef3f070cfd8",
+            "paper_id": "P0362",
+            "row_sha256": "fca3e3a1b36746e454c190ff9f238a2428c18025b0ffc5d7add9c972cee5eeca"
+          },
+          {
+            "measurement_id": "25a58d95e2ad10cb",
+            "paper_id": "P0471",
+            "row_sha256": "64ef460f120eb0921952041f43c161ff01dc8e7585ae3f025a4a18cff7bb4012"
+          },
+          {
+            "measurement_id": "264b1e598c1bbe59",
+            "paper_id": "P1221",
+            "row_sha256": "129ac258c7cf7c4430b0cf5a4fad92770ab294867f6030cb590b10f8a83b9299"
+          },
+          {
+            "measurement_id": "269609043cd8d9fc",
+            "paper_id": "P1705",
+            "row_sha256": "d647f728392842dd04959bc1c825907e1c6d1d14baf59d9852e9eb6f79a9c84b"
+          },
+          {
+            "measurement_id": "26cae5bda16fb52d",
+            "paper_id": "P1633",
+            "row_sha256": "01f91ce06a2fa3bfa9e70d5f2d5727b4aa6b176ed695176ef3003e219aad941d"
+          },
+          {
+            "measurement_id": "27b0373e2c3ea40f",
+            "paper_id": "P1627",
+            "row_sha256": "e601efd92c6a31be632eb0ac0698c063e9637fd721b15c1c711334b5003ea951"
+          },
+          {
+            "measurement_id": "27d0707f5073e3f7",
+            "paper_id": "P0892",
+            "row_sha256": "5d2747584c46f2c28bed8b61fe970f416f52ca04d93d787282b322318bb6fa87"
+          },
+          {
+            "measurement_id": "27fead5ffdf6c7bd",
+            "paper_id": "P1480",
+            "row_sha256": "13d701949d5cd590ec965116464f79b08cae3bb07615bdad396b3e2f00fe70c4"
+          },
+          {
+            "measurement_id": "284744e4f78a59a5",
+            "paper_id": "P1441",
+            "row_sha256": "440dde3ce16a16ec59f1d1a1e202cf1e26455ff250284dd2d53127b4092301d1"
+          },
+          {
+            "measurement_id": "28959408255623a0",
+            "paper_id": "P0720",
+            "row_sha256": "8ff32e9ee27a1f181c995637bea573a71e653c32bef72770982bf6b0f27fb2fa"
+          },
+          {
+            "measurement_id": "2990ef2880694059",
+            "paper_id": "P1071",
+            "row_sha256": "e105dd4dd5013e9e0814f8230cea6271830392ece0a5d1156479dd1f221dc473"
+          },
+          {
+            "measurement_id": "299448fa9cbcc1a4",
+            "paper_id": "P1221",
+            "row_sha256": "d5e7f7476f24dca6c48d5972a005cc53ae53ed0e205c25cd71ca518f9e9efa6c"
+          },
+          {
+            "measurement_id": "29a493ce68f83666",
+            "paper_id": "P1455",
+            "row_sha256": "95c068dabbe543c81309ccb26dd2f2f6e202a6910e45ec046f0156ad86f3a874"
+          },
+          {
+            "measurement_id": "2a3c955fd9597b98",
+            "paper_id": "P1093",
+            "row_sha256": "c469020e074d925b0e76bbcc629941091a263ffe11dd67476ef3dc93065f9a61"
+          },
+          {
+            "measurement_id": "2abf1d44c6af834d",
+            "paper_id": "P1473",
+            "row_sha256": "bf16bcf18d1eb8b9260ef0ec042f2038175461169c2cd060b3231a806c11617a"
+          },
+          {
+            "measurement_id": "2b6a4f039429d8c5",
+            "paper_id": "P1951",
+            "row_sha256": "a0aea9a69b8e83deea86c5533667d68c3ac1f2954ad945c8d8d9042c94b7644e"
+          },
+          {
+            "measurement_id": "2bf30d003a82a05e",
+            "paper_id": "P0420",
+            "row_sha256": "3505ca784d5640214e68b60ff3dcfcc27e9132d032d0b9e0f64c8b33671e64bd"
+          },
+          {
+            "measurement_id": "2c7505707166fcc7",
+            "paper_id": "P1653",
+            "row_sha256": "1bda5adf47575ed25487753c1a9ec87c9fdadaaea9a7ecf1b182f8c7af0fb391"
+          },
+          {
+            "measurement_id": "2c857ac3661e0876",
+            "paper_id": "P0770",
+            "row_sha256": "e96ac131bff8b4d8bc8fbef6f85df2574aefc149a17b062ef4d4e7724be5f15e"
+          },
+          {
+            "measurement_id": "2ca23a8076734ed1",
+            "paper_id": "P1725",
+            "row_sha256": "a9e5722bbb0e408b364c85b5243122db3b0f4cea0e15d3042c873594dcd0aa6b"
+          },
+          {
+            "measurement_id": "2cd498bc74e3ed1f",
+            "paper_id": "P1268",
+            "row_sha256": "7a02bafe5052042ea72b0ec24ba95bfced12937352da7c065025e79cec81bf53"
+          },
+          {
+            "measurement_id": "2de5bf6499a2bad3",
+            "paper_id": "P1674",
+            "row_sha256": "ccb40f30a89d733a00ff0f7c4eab80ae2f482c926d56737548439d06ea5c7663"
+          },
+          {
+            "measurement_id": "2eab55ecd404ff8d",
+            "paper_id": "P1602",
+            "row_sha256": "0b1aa8ee9534f3e4e5e8f6d9d411dd6039853badf798d4105354e9b138d56dc1"
+          },
+          {
+            "measurement_id": "2f5f1b0171de9cc0",
+            "paper_id": "P1268",
+            "row_sha256": "b28a10b0ed322d33667d1f2ce92d9202026dfc666aa9e691073b2a6147361006"
+          },
+          {
+            "measurement_id": "2f79304d0e274703",
+            "paper_id": "P1995",
+            "row_sha256": "98d1637070b8b185e5ee36fe8c0586a9f170d0dc3832ae2e37eacb8e8408ba6e"
+          },
+          {
+            "measurement_id": "2fff7c2d9183809c",
+            "paper_id": "P1221",
+            "row_sha256": "f9d64ac04e01e627a48eb9c9849cc0d2f30c8acadf2fc301a5e9ff129947a997"
+          },
+          {
+            "measurement_id": "30e1da64e519001e",
+            "paper_id": "P0712",
+            "row_sha256": "42e46ac81ba3bfc9c77b6927f095c21b0185b8de7e72a4ff46ef750ddc8d3331"
+          },
+          {
+            "measurement_id": "327914dff5a6ff90",
+            "paper_id": "P0660",
+            "row_sha256": "2a5d3c764097df619ad762fa1bb3827ed4fa357f5f17a4e1128f0a3385900d83"
+          },
+          {
+            "measurement_id": "32be6c8e5807e713",
+            "paper_id": "P1268",
+            "row_sha256": "5925e80a85165aeabaa25722b2caca0f666bbea495b69015be90c1b58e20f00d"
+          },
+          {
+            "measurement_id": "332c09ed9b7e0a1d",
+            "paper_id": "P0784",
+            "row_sha256": "1fd54e778ee7b06b4c81ceaaf8c883f6b6a01d20bda1ec00fe3123d8a32d8964"
+          },
+          {
+            "measurement_id": "333701ccf5860048",
+            "paper_id": "P1795",
+            "row_sha256": "0b66552f50805a326c244afd799dfe8028948685442cc04574b57756f8822fa7"
+          },
+          {
+            "measurement_id": "334ac6d9453aac88",
+            "paper_id": "P0129",
+            "row_sha256": "0ad3e4f3c13a694e03d9ad14419c1ad39cae5a219736969ffeecb143f262482b"
+          },
+          {
+            "measurement_id": "336e37305996713f",
+            "paper_id": "P1419",
+            "row_sha256": "e7c2443cdbaeba2f5a3d308acac9181c7d717117bec7bee2f845595f1c4b51b6"
+          },
+          {
+            "measurement_id": "3379b193776080d7",
+            "paper_id": "P1797",
+            "row_sha256": "76ab33fcbbd05cfed74e1b2e67aa152d43b7cc8d4392e4782afd2a1fdbef3497"
+          },
+          {
+            "measurement_id": "338221551802023b",
+            "paper_id": "P1500",
+            "row_sha256": "5921d18d39e561474fe4502d8d617284fffd59f2ca01ddf5eb6db999393c11e5"
+          },
+          {
+            "measurement_id": "33bf46be4c055365",
+            "paper_id": "P0332",
+            "row_sha256": "c7707aba9b8e9631165eeb8ffe2d44fd150fe8b25a1408adb0163068ea326f4c"
+          },
+          {
+            "measurement_id": "33e215ed480630be",
+            "paper_id": "P1736",
+            "row_sha256": "9fcd08feb599d7ef49064722dce6a33a654782ef8840bcfe8cde6d7393dc67e9"
+          },
+          {
+            "measurement_id": "340ecb045be9ba51",
+            "paper_id": "P0537",
+            "row_sha256": "0ebf12852f1c92428e9f859a89786b65b8861f641752a414dce5cfb6113c2827"
+          },
+          {
+            "measurement_id": "344d58043f1544ea",
+            "paper_id": "P0656",
+            "row_sha256": "d44054832be6ec902c968afacf424572944db897fcefcc48fe5d2280462ee231"
+          },
+          {
+            "measurement_id": "34fdc1648adc2055",
+            "paper_id": "P0145",
+            "row_sha256": "8b2c3026af52df5d1826e56f95a1c455669f69e37f1653676be17dada8d9a9e2"
+          },
+          {
+            "measurement_id": "366e6a0e6f041689",
+            "paper_id": "P2020",
+            "row_sha256": "57ef6eea8b45366e2512b3cc0dcb47bf6cde489a848c0162821e8d20836a2ead"
+          },
+          {
+            "measurement_id": "368d8bd510125815",
+            "paper_id": "P1321",
+            "row_sha256": "3cbe3cfa0042401c5588e98ec4fe1108e73939206d21a3e020d8091572a48e7a"
+          },
+          {
+            "measurement_id": "368fd51d581c3226",
+            "paper_id": "P2030",
+            "row_sha256": "68a79c49ceb10a523cd0e399374d9ca6e639d0b95986248e71747a7914def9ec"
+          },
+          {
+            "measurement_id": "36ad0cfa3f9cc509",
+            "paper_id": "P1845",
+            "row_sha256": "0f129bb04b839e586ebc4741b16f772535cbbea6c6164619bcc7fe6952c9cd97"
+          },
+          {
+            "measurement_id": "3719811a2dd609bf",
+            "paper_id": "P0428",
+            "row_sha256": "448fb33bdc46bb89dbf05e8981c0fb47e38afe1a6b2aa1f2e0476371dd276b8a"
+          },
+          {
+            "measurement_id": "3734eed43b2f5a26",
+            "paper_id": "P1292",
+            "row_sha256": "47b1f17642d04af18e461d44e5d0c28b9e00de455e394174939ea909ff272293"
+          },
+          {
+            "measurement_id": "380e2f0ca2c79636",
+            "paper_id": "P0189",
+            "row_sha256": "9d17943ccc72d971c11a08377408868b2f4b2c944bd47d3b414c55138fbe2664"
+          },
+          {
+            "measurement_id": "3813843984c0e865",
+            "paper_id": "P0885",
+            "row_sha256": "04cb821ce01ab3237a78183192bc1405ba006d9692896c2fefc2cbb9c84f2b53"
+          },
+          {
+            "measurement_id": "38e48f438358e6c7",
+            "paper_id": "P1930",
+            "row_sha256": "601cd84c162b267f829bb20db1eee8afedc9a90ba0f6fc7848a261a7d18907c5"
+          },
+          {
+            "measurement_id": "397464c04361aa2b",
+            "paper_id": "P0945",
+            "row_sha256": "3b1c5c26ba4ee992dec8313a100f738d780c8148665da87c1474ca82bc6ccd2b"
+          },
+          {
+            "measurement_id": "39f2d654e9bb5008",
+            "paper_id": "P1473",
+            "row_sha256": "a4d89d43d9a39d7f80cced04cc80eee4fd0eda75d184c79a0ad3900c380ba4c8"
+          },
+          {
+            "measurement_id": "3ad8f34c0bf34a13",
+            "paper_id": "P1804",
+            "row_sha256": "245a276f0a5885a2b5cd981fe6a2714bba09df275452792cf2562848d6deeb43"
+          },
+          {
+            "measurement_id": "3ba895f4d6d15500",
+            "paper_id": "P1119",
+            "row_sha256": "d3f1332375f80936cbb927114fb13c464c4877091ae0dee29e7536369330a07e"
+          },
+          {
+            "measurement_id": "3be52f386fc03638",
+            "paper_id": "P1737",
+            "row_sha256": "feedf8d31882ce78f89f796bf870215401945b5c4e185813315a4389da3c8ec1"
+          },
+          {
+            "measurement_id": "3bef2225b21252a7",
+            "paper_id": "P1640",
+            "row_sha256": "928c1754db8d289bbff6d9e39d816231fe9c7f6177cb4d4071e9c35cbc6a1b8c"
+          },
+          {
+            "measurement_id": "3bf0a2702944bf24",
+            "paper_id": "P0169",
+            "row_sha256": "ce44befe156aa3b05edda38e0183388cf91f3d890a4d902baa07fd614d74213c"
+          },
+          {
+            "measurement_id": "3c6f2008debcc441",
+            "paper_id": "P1071",
+            "row_sha256": "17dfaf51911096a75b328a79165fc326742234c98d89df41c6180116b2946ddd"
+          },
+          {
+            "measurement_id": "3c9848f8c5b52d70",
+            "paper_id": "P0712",
+            "row_sha256": "2ac0b8a30e17c51da7f2c8ec9070eb3a5dae8db3ab6114b8a06dd95fdc842e8e"
+          },
+          {
+            "measurement_id": "3c9b1849e5482144",
+            "paper_id": "P0431",
+            "row_sha256": "1e8b308261dead6d11d22283ca52de77b386cfe01b3510646a1d807d11d4e6db"
+          },
+          {
+            "measurement_id": "3ca683a847e48e95",
+            "paper_id": "P0362",
+            "row_sha256": "ee7d9597d1e9a1ceac7bdecadbb75fdcd26a3c1f75349bb803c7cfd7e114d7bf"
+          },
+          {
+            "measurement_id": "3da4e796e9351af5",
+            "paper_id": "P0655",
+            "row_sha256": "66935a483cf1233fa422366afe142c27d4e499217b44ad72301bcf935a99e054"
+          },
+          {
+            "measurement_id": "3e034a0956975af4",
+            "paper_id": "P1200",
+            "row_sha256": "94355e89d17efc2c7fbc3ad471bf32d1e061de89497b68630e387945c023b7e9"
+          },
+          {
+            "measurement_id": "3e1efeb1f609e40c",
+            "paper_id": "P1214",
+            "row_sha256": "3a2189be8fb1e386bcbf314d1f3fc541a401e66ab35329e23b349714fb08e3d8"
+          },
+          {
+            "measurement_id": "3e724e8d2d28ffd6",
+            "paper_id": "P1883",
+            "row_sha256": "c3d6d7aac4896ecf9b294bb9219c8d1636546ab24503dfb8c4b1c4f5a1757a80"
+          },
+          {
+            "measurement_id": "3eb59eede7f5e137",
+            "paper_id": "P1268",
+            "row_sha256": "a9965c47fc5adb790243542688383fc8727dee549df1dde7034327fea7ed0478"
+          },
+          {
+            "measurement_id": "3ee9ad99dc5e2b16",
+            "paper_id": "P0887",
+            "row_sha256": "9e920937c4b7637cc1978faea433cedb71323b9b00cdf56cc06cf5f5b3c051bf"
+          },
+          {
+            "measurement_id": "3f0c18463f398d62",
+            "paper_id": "P1490",
+            "row_sha256": "601df94d4b5974af72922d600eb5e483c515fce656cf108205017bc88f610da9"
+          },
+          {
+            "measurement_id": "3fb630dac97f24f9",
+            "paper_id": "P1268",
+            "row_sha256": "d2063b4e65729c99340dab4871118d2be9030bff72d4037648355a3c74cfe4c6"
+          },
+          {
+            "measurement_id": "3fcad5eac8a6df97",
+            "paper_id": "P0214",
+            "row_sha256": "a282bfdc6a60433929fe057958bc479072a64a01afe62ab462cbd143fd37d034"
+          },
+          {
+            "measurement_id": "40df7feca2a4ac61",
+            "paper_id": "P0321",
+            "row_sha256": "b2343430ff77ceb32eb7894df963a27e7eba86a62b8133b17de1187d79bb0e4d"
+          },
+          {
+            "measurement_id": "41f124ef56f76c89",
+            "paper_id": "P0169",
+            "row_sha256": "33b519018028151757c5848590786e764568ec1ef56b2996ca652544babdee33"
+          },
+          {
+            "measurement_id": "4227f0e949505d49",
+            "paper_id": "P1085",
+            "row_sha256": "ef2c35044f4aba16d8c81ef72e03bc1add1adfecc366540146b35bafc338c511"
+          },
+          {
+            "measurement_id": "424e24ff28ec48cc",
+            "paper_id": "P1268",
+            "row_sha256": "21ca448da999834147bf961c48bab2426bc9facb536953ca820eaf453100d6a1"
+          },
+          {
+            "measurement_id": "432c406d83516a79",
+            "paper_id": "P0885",
+            "row_sha256": "7c98c2112739c3b3fad6538cdadb83e2678fe012159e38f146f4f5bb607c24b3"
+          },
+          {
+            "measurement_id": "438eaf18bdc840de",
+            "paper_id": "P1642",
+            "row_sha256": "87ed321bee23ea2ffe581d619352ecd789c547f60a53c8e012332a80044ebeaf"
+          },
+          {
+            "measurement_id": "440100c610d1bc39",
+            "paper_id": "P0354",
+            "row_sha256": "94a686aecfa09521c48cf4206e4c53cd21108d0a1589afea2f5d27cad982cd59"
+          },
+          {
+            "measurement_id": "441e7b5b9ba065c0",
+            "paper_id": "P1717",
+            "row_sha256": "990931630c36af615ae08f6c1a05720b5f4b2606849bdb7cc8d11908e96ab58d"
+          },
+          {
+            "measurement_id": "4519ef0f07959311",
+            "paper_id": "P1241",
+            "row_sha256": "27cff86fa496e8b32c85bc3dbc3dc4a9d3476d8f6d6343180b8059a517fe11e2"
+          },
+          {
+            "measurement_id": "452417708bc7dcee",
+            "paper_id": "P0264",
+            "row_sha256": "8d214251bfa57172c834e5144fc6f4e269a34d8090032d9b8e067555a42982ee"
+          },
+          {
+            "measurement_id": "457bc8f3bcfac272",
+            "paper_id": "P1822",
+            "row_sha256": "779e86d98b1b08092e25b4e8d27ffb8c2947b6709ab9e37f8177e40803cf62f6"
+          },
+          {
+            "measurement_id": "45bd0a7814298def",
+            "paper_id": "P1268",
+            "row_sha256": "5e3c9e9858726d2b36e41684c6ae0917c7af67f85d044134ff9ae19a505843fc"
+          },
+          {
+            "measurement_id": "45c35843a4bd62c0",
+            "paper_id": "P1969",
+            "row_sha256": "bb2e7c5fe6f721a2c982c1e3f3a13fb0fddf46388965a14b8b53851498fbd7a9"
+          },
+          {
+            "measurement_id": "4662e33567ce311a",
+            "paper_id": "P1490",
+            "row_sha256": "a86cf2d1ed370441ce1a85ec6df622356d67cd6a5f14f8f531d6a2d8da2d2f16"
+          },
+          {
+            "measurement_id": "46fa1c9147d61c10",
+            "paper_id": "P0241",
+            "row_sha256": "dc5cbc25110ca23546140e5c4e6153b8b0d8b51772c769853d2747281063c624"
+          },
+          {
+            "measurement_id": "470f6b170c45e999",
+            "paper_id": "P1087",
+            "row_sha256": "ec127739852a5bc959fca0e8111e35f7afed2c09c1a6d3309997ca27dcfd6e35"
+          },
+          {
+            "measurement_id": "4717b5d40accd8a6",
+            "paper_id": "P1071",
+            "row_sha256": "ad410b423dce136b5de706e14c32a36761e4ccf105a484594476a05654757b22"
+          },
+          {
+            "measurement_id": "4848b87a573b2ce5",
+            "paper_id": "P0384",
+            "row_sha256": "9810b575d994cfbde938acb597d042fe595e08ffbcc6b744a0fbe47ebb494cba"
+          },
+          {
+            "measurement_id": "48b75af72ab8a617",
+            "paper_id": "P0969",
+            "row_sha256": "1ab2fd4d26d1b30aaa29716a7af7c594fb31a5ff60371563553862c8c3edf82e"
+          },
+          {
+            "measurement_id": "48c50a997ce639ce",
+            "paper_id": "P1633",
+            "row_sha256": "73d755a1a72a1f3138e345e1ed244b86a3ebce9d23ef32f0be3d836a512848db"
+          },
+          {
+            "measurement_id": "493be34243982e4a",
+            "paper_id": "P0169",
+            "row_sha256": "23a1089be09b1e58e81fddcd3f059ccea45c36aebc402c118f5dcda2804f7ba3"
+          },
+          {
+            "measurement_id": "49a5eeda7475cfa3",
+            "paper_id": "P1119",
+            "row_sha256": "a51cdb1c2c4c981cc4d60043f17a18469e78b7f1d9dcf7f6cfdca07436988831"
+          },
+          {
+            "measurement_id": "4a0444b9349522c1",
+            "paper_id": "P2018",
+            "row_sha256": "0c02a321fe877764fb664e53ad4aa2328c1742872e7a37fdd9243a457688aafd"
+          },
+          {
+            "measurement_id": "4b01de24db8f29c1",
+            "paper_id": "P1648",
+            "row_sha256": "2e2c2bcb5a619712af1b610277a9e5a1102bb1326357458f0e79003138d41f81"
+          },
+          {
+            "measurement_id": "4b078bf51eefbc97",
+            "paper_id": "P1998",
+            "row_sha256": "371806922804269ddeadfe77206f4b8429748e2d79fce64ca70e1ce847e5880d"
+          },
+          {
+            "measurement_id": "4b8f955cc576af74",
+            "paper_id": "P1033",
+            "row_sha256": "82fd46aa0af49461791d3ea7198c2d9a65d0aa60f84a0131bb2c6598477ea4ad"
+          },
+          {
+            "measurement_id": "4b9707d7826fa86d",
+            "paper_id": "P1094",
+            "row_sha256": "8cb480c29fc0c25b8acfb5e1e3d8a4eadc2e27c0a6df2161c9aec11235cffb32"
+          },
+          {
+            "measurement_id": "4bb7c396e81717fb",
+            "paper_id": "P0428",
+            "row_sha256": "94ab03497be1ce4a0eecee3ecd103a3bd3ab2022e3c976ed4eaf6684c7aab1d3"
+          },
+          {
+            "measurement_id": "4c19d35cf37558e5",
+            "paper_id": "P1269",
+            "row_sha256": "5401dddd18e97ada5cc1d1214195914a4830d229149de25073201bda91c5b02c"
+          },
+          {
+            "measurement_id": "4c938aaf0a4e3c6a",
+            "paper_id": "P0120",
+            "row_sha256": "f4397ec0f1ead93723732eeb0874e1c34fad3393823ef1d2a3739131992580a9"
+          },
+          {
+            "measurement_id": "4c9e5054097a542c",
+            "paper_id": "P1441",
+            "row_sha256": "56be41924460bc37e41820e60ebfc649c9b95e2e342c030c37e787e4e402ea4f"
+          },
+          {
+            "measurement_id": "4d570a8f62363f4f",
+            "paper_id": "P0566",
+            "row_sha256": "b51f43aa9d66e7cedbad204efe5f9ef8b79819652eb37d01c0b731b1daed7a96"
+          },
+          {
+            "measurement_id": "4d665739a39a5911",
+            "paper_id": "P1887",
+            "row_sha256": "4f4fda2e12cc3f8b459b9f3609bdf438c4d9fc0d345759cd9969151d82eb0121"
+          },
+          {
+            "measurement_id": "4d769e73544930f8",
+            "paper_id": "P0611",
+            "row_sha256": "1f6dd686fa1bba5b8f1e58d70a9e76cfa5a254d262b3a702b2439b7658007eda"
+          },
+          {
+            "measurement_id": "4dc9e2d20c146d2b",
+            "paper_id": "P0381",
+            "row_sha256": "6cce905a278c0b3b0c0c18e863d3008dba109a10c3dec762bcb0d91d1200d344"
+          },
+          {
+            "measurement_id": "4dfda646cf60194c",
+            "paper_id": "P1717",
+            "row_sha256": "f9e61bdfe35658b569bc5241aa5fe59c3364670590d0e647e85bdfda5391d034"
+          },
+          {
+            "measurement_id": "4e04bc5baedba579",
+            "paper_id": "P0886",
+            "row_sha256": "c230755d99948b2f4b5f4fc480bbeb81d0740f388c53e829c5fcdc22a5716d74"
+          },
+          {
+            "measurement_id": "4e2e1d1afc723147",
+            "paper_id": "P0702",
+            "row_sha256": "f40a5fae0028b85c706277a59b8598fc148936ccec339bedd33263a77f3e2a26"
+          },
+          {
+            "measurement_id": "4e6b1e60637b7791",
+            "paper_id": "P1032",
+            "row_sha256": "520759d3ed741670eb48ccb01b87d37dcc0bac64cad8936f411407f9576c8190"
+          },
+          {
+            "measurement_id": "4f3bcf1632532073",
+            "paper_id": "P1739",
+            "row_sha256": "c80edebb50545573f027bcef3b207901490c1eca434d776e4ede816cb6bd61c6"
+          },
+          {
+            "measurement_id": "4f47da03b20e8710",
+            "paper_id": "P0847",
+            "row_sha256": "e89509a38cf9b9046581a6f47ee19ad613596a671864a58529bdc477b9f77708"
+          },
+          {
+            "measurement_id": "4f9b2fa9acd3a1ca",
+            "paper_id": "P0885",
+            "row_sha256": "13f72af0f8d6b849364a362da8d443dc2e54b71dd27b118f2758d8bc25338d2e"
+          },
+          {
+            "measurement_id": "4fe54bbb8d445418",
+            "paper_id": "P0386",
+            "row_sha256": "e80778e9f4843af92652d231f23ff7288e2dd0fb3628ffc77006b76a0427ee78"
+          },
+          {
+            "measurement_id": "50ca5ea48177266f",
+            "paper_id": "P1610",
+            "row_sha256": "5a896c2758453a7a15b3a0439e435128053e2727567abb0df39ab7fad6adcd2f"
+          },
+          {
+            "measurement_id": "515c7f51d87fd6d8",
+            "paper_id": "P1633",
+            "row_sha256": "8bfd158df9425a4f7cad2fa495cf28a988f946e86a888aa91a10327dfdde418d"
+          },
+          {
+            "measurement_id": "5182204ad43c591a",
+            "paper_id": "P1626",
+            "row_sha256": "769349bd6c6ef346afb5c67c783e92df10f4023a77f3bd0b8ff5525ac700c662"
+          },
+          {
+            "measurement_id": "5212a2ba02f41767",
+            "paper_id": "P0160",
+            "row_sha256": "69225a0da078b08c937cf523c4de6f2abd08cb1a712be233828738d09ab55007"
+          },
+          {
+            "measurement_id": "52455ea544308bf7",
+            "paper_id": "P1596",
+            "row_sha256": "602a31e5895635be81cd656270355b4164f6f9c42713bfaef960d7a738ceac8f"
+          },
+          {
+            "measurement_id": "5301fa776e5c1ad4",
+            "paper_id": "P1634",
+            "row_sha256": "3596121b56bda3b1d2339b19d53ec3c36558d36aec8214317c0e5fedf9dee84d"
+          },
+          {
+            "measurement_id": "533cae8413414408",
+            "paper_id": "P1032",
+            "row_sha256": "bb09148238216b960a7d5e1ef523dfd2d7c48bddf4f0df0683d1d6651e383aa6"
+          },
+          {
+            "measurement_id": "5353e55790470487",
+            "paper_id": "P1085",
+            "row_sha256": "7aa7672518380b07a034b4c9ce7d6bd173155593830f7cdfef651be9488609d7"
+          },
+          {
+            "measurement_id": "5361213b8424b897",
+            "paper_id": "P1990",
+            "row_sha256": "8cb980facbf71a53b55602c24abcfbb07ab06c29e43892f96b4b93a8507e0d84"
+          },
+          {
+            "measurement_id": "538e46cccf3b29cf",
+            "paper_id": "P1954",
+            "row_sha256": "41e3c3b503ae6ee1844c6c9e54735ebfb82f5e11ceaab58dc477be47c9ced47e"
+          },
+          {
+            "measurement_id": "541b0f83f6b327d1",
+            "paper_id": "P0656",
+            "row_sha256": "e24de3de4257a6934dee639f14caa328b51b712c24b5f1d72e47d7289c0067e4"
+          },
+          {
+            "measurement_id": "54a57a30dfcaa5e8",
+            "paper_id": "P1735",
+            "row_sha256": "23dbbfd667670fff4c6efa7a483b1f1ade245f4fa10c9e3c501896cdab217936"
+          },
+          {
+            "measurement_id": "54c6bf8560f46316",
+            "paper_id": "P1373",
+            "row_sha256": "557773aad3d8a122edabf6b71dbafdc9043a61c0d29e18d906121324cc413c08"
+          },
+          {
+            "measurement_id": "54d83a6f1e972437",
+            "paper_id": "P1985",
+            "row_sha256": "6ed4ad31a965609b3a74175d306a1b83b62030bd2e1e2b66e5f251bf72d171bc"
+          },
+          {
+            "measurement_id": "54e9a5a867e4de64",
+            "paper_id": "P1235",
+            "row_sha256": "107cc27f479c06d54ccfe8a51c6284a8396e48f7f3882e4e5787da2520375656"
+          },
+          {
+            "measurement_id": "54ff456874b03b34",
+            "paper_id": "P0176",
+            "row_sha256": "82e3e561f01762b10abc85e49411ada6d3c4bb39676fb186a0681f67f4391207"
+          },
+          {
+            "measurement_id": "5558055d3322c47c",
+            "paper_id": "P1134",
+            "row_sha256": "02149d533dfb18d9466ec8b0860185d10a2dcbff25853d54d08713ce9a878ef8"
+          },
+          {
+            "measurement_id": "560b83f2d7cc3dee",
+            "paper_id": "P1321",
+            "row_sha256": "7c0d72bc154a8a45ff6a35e5d7d50e0ad50d1f5deaaf0d94ff4e43f92edc3edf"
+          },
+          {
+            "measurement_id": "56de023e9159eda5",
+            "paper_id": "P0204",
+            "row_sha256": "3cab835bedc9f34c53b23b1365d0affb8c35b86bc3776d10c76345d7c5062f1d"
+          },
+          {
+            "measurement_id": "5752c2e4b8e9a2b5",
+            "paper_id": "P1835",
+            "row_sha256": "aac1950079c9943aa7bd48062c2652a0d9e1aee07a090af70973d488c6b73b2a"
+          },
+          {
+            "measurement_id": "578c8c0e33aaf55e",
+            "paper_id": "P1977",
+            "row_sha256": "0fb661aa4f05c8101f8362393ccb9fa4b9cb47d46a440c2024d92736710e56c9"
+          },
+          {
+            "measurement_id": "5907a5de52f6270a",
+            "paper_id": "P0386",
+            "row_sha256": "dfc3d4306c7040a643d2f825c1b26018dcf3663124a0e5d3d78f1b9c149f4ae3"
+          },
+          {
+            "measurement_id": "592b3865554eac0a",
+            "paper_id": "P1733",
+            "row_sha256": "95c74328ba4f429aea46afd8282fc722be3dc2e95168fc8f91373a7028cdcbbe"
+          },
+          {
+            "measurement_id": "593882beb19bd157",
+            "paper_id": "P0166",
+            "row_sha256": "546e88deddd8246ea342326cdac016661e452746f893f2e54689416b886e33b8"
+          },
+          {
+            "measurement_id": "5974afe2492b3831",
+            "paper_id": "P1268",
+            "row_sha256": "ba28cc8d427c21f0ed7b20441869a67130d60a29a87bdbf0e446d7721caf84f7"
+          },
+          {
+            "measurement_id": "5a1ca6949e1ba8a4",
+            "paper_id": "P1003",
+            "row_sha256": "649a85c0b56f07bb4d29b69311e8a4a328ee8153b70069eef30c81745fbda1ac"
+          },
+          {
+            "measurement_id": "5a3c44b062ef3a63",
+            "paper_id": "P1093",
+            "row_sha256": "54c35a375d8725f16b639b4449b4748152e9db4db52e950b7b503fe4b3406bf4"
+          },
+          {
+            "measurement_id": "5a5692bce9eef3c6",
+            "paper_id": "P1108",
+            "row_sha256": "c90ce3ae08a865e481651f5b9b75ead3db87a0caf4ea502f7f5c393edc4f66d5"
+          },
+          {
+            "measurement_id": "5bf7d2f18688c935",
+            "paper_id": "P1048",
+            "row_sha256": "4577f0acb715ba5989d9cf003ea0b7adbd9be91f4feca9d4d2ea6da944c09cf1"
+          },
+          {
+            "measurement_id": "5c44acbe32495fc2",
+            "paper_id": "P1473",
+            "row_sha256": "183809dd7c48f16929cb787f31eab7ff04d18e2a4ffac22e4387f2323f25a4bf"
+          },
+          {
+            "measurement_id": "5c602566f8aaf668",
+            "paper_id": "P0969",
+            "row_sha256": "a214a75158a538e4a1b080a05dd418b98881a645e8d92a6e5667891e6175a464"
+          },
+          {
+            "measurement_id": "5c7b07a12e748531",
+            "paper_id": "P1500",
+            "row_sha256": "594e21ca95c375a5627c10ca8197b85dd37adca1921458fe4df3026f097bebb0"
+          },
+          {
+            "measurement_id": "5c82a1a920840ab5",
+            "paper_id": "P1786",
+            "row_sha256": "ef03d834845fc0ddf8af44fa16ac5ccc1f3fb87aa89633457e52b69e378f1da7"
+          },
+          {
+            "measurement_id": "5c9efd0e8cefde11",
+            "paper_id": "P1878",
+            "row_sha256": "3b0224d042b2206341e6c1f8fb35ce8ea5b9fe9eef327417eb2a33614c50cd80"
+          },
+          {
+            "measurement_id": "5d447749bd86a96f",
+            "paper_id": "P1725",
+            "row_sha256": "52149e15e1da4bbf9e6373a6a3b148937cfd88cd4ed6babfef2d2d2802583285"
+          },
+          {
+            "measurement_id": "5dd1dec18e2cb7e2",
+            "paper_id": "P1169",
+            "row_sha256": "ecbf2a1bf135ce2cdc4acd019ce29201b4036c40fc157b47437fb4cbaf7dd24c"
+          },
+          {
+            "measurement_id": "5e1f292b235449d9",
+            "paper_id": "P0160",
+            "row_sha256": "0c8d85a631ece0a0eaaee7203df2f32331632fc0896a544a9af2067ad6cdcf4e"
+          },
+          {
+            "measurement_id": "5e8495172b6263ab",
+            "paper_id": "P0566",
+            "row_sha256": "e83809c70c182c6442cc12294032e9d2fdd2e1cb7e03d6fe4bf72bde203a143e"
+          },
+          {
+            "measurement_id": "5ea141c38333c4f6",
+            "paper_id": "P1578",
+            "row_sha256": "c35be99ae5cc7b9fca5ec22eb95b3f17d53e4236d062e6a33c4c7afb36a3a3ec"
+          },
+          {
+            "measurement_id": "5f3dc9653ff7fa89",
+            "paper_id": "P1913",
+            "row_sha256": "f5e6ebda7bc268463e2fac335e61e8aacf04b9185f192633b5a1eda71854749b"
+          },
+          {
+            "measurement_id": "5fc525cef780d003",
+            "paper_id": "P1582",
+            "row_sha256": "e872851c276d57f81bd72814b95f16d7d27d84106a64d787ae2cf58baaad16ed"
+          },
+          {
+            "measurement_id": "60961734c6457575",
+            "paper_id": "P1827",
+            "row_sha256": "b62a6e5d58ea716042d777a4644488b18955be614003ca5597ad48bfb20c4740"
+          },
+          {
+            "measurement_id": "60b557660fb3fbb3",
+            "paper_id": "P1473",
+            "row_sha256": "356a32d5bdce0b493984a40fa04ec1f0dcffa2e1989f779b26c96a536537a9ad"
+          },
+          {
+            "measurement_id": "6110163839a3fb15",
+            "paper_id": "P1384",
+            "row_sha256": "7ea5558dbd17e39c894b7416f8ecab9ce21a1f3b3412e5ee08bae51838fd69cf"
+          },
+          {
+            "measurement_id": "61a5f883deb23379",
+            "paper_id": "P0755",
+            "row_sha256": "e6d527064a0ec6b9f959956b46562cb00203a8027f56f13893b293dd5a5a5a9c"
+          },
+          {
+            "measurement_id": "61c941c563100470",
+            "paper_id": "P2065",
+            "row_sha256": "55377141998c82d9df4cd81fc08b95ccdc4a48e456c91ddd433e7eed7ec9a40c"
+          },
+          {
+            "measurement_id": "6224f08bed8b9c2e",
+            "paper_id": "P1052",
+            "row_sha256": "8a3ad558a60815fc32cab9f1ba1efa525cfcd074b89314f9e4c40552edc99860"
+          },
+          {
+            "measurement_id": "624ec26f1397de22",
+            "paper_id": "P1473",
+            "row_sha256": "ae8aa56309bbf1619eacf2fbb22d2d06f6862bd3203c37c14b73c224ea61a6a3"
+          },
+          {
+            "measurement_id": "627ec1f2cd4afb5c",
+            "paper_id": "P0226",
+            "row_sha256": "d977ca6adbb1e5c4c8a8cdd9c3130a365097b7ea764eb25d1bc606cb2e714454"
+          },
+          {
+            "measurement_id": "62b4c3660e107b6b",
+            "paper_id": "P1384",
+            "row_sha256": "146e516114e96c6c71e2c7f9d8ae37eb29be40bf7758fd3189681878858e2ce8"
+          },
+          {
+            "measurement_id": "62ee476e9ac91ff2",
+            "paper_id": "P0362",
+            "row_sha256": "f6e9dd218961f0f96b34965a01da3a07b5d02f6ea55666dd97466666d9ee3404"
+          },
+          {
+            "measurement_id": "632736b365a78070",
+            "paper_id": "P1739",
+            "row_sha256": "a238bf0924270a4330a0943d6f242057dfead4ca81e35a5dbbfdfef5a822f21a"
+          },
+          {
+            "measurement_id": "6383298feb6b09d2",
+            "paper_id": "P1080",
+            "row_sha256": "1a0294ccabb8063fedc53034c641b9f1311a9e05be1dee2dc9012c69de1756c7"
+          },
+          {
+            "measurement_id": "63e21f5baf63623b",
+            "paper_id": "P1827",
+            "row_sha256": "514e1dd5b22d7387abde5e69e6e875d04692dd206457acf741a7de38cb27871a"
+          },
+          {
+            "measurement_id": "63ead77124e5c6b2",
+            "paper_id": "P0326",
+            "row_sha256": "89894688ef4feab51cffb26e3de94fe2b8301c3fb5e90b3df35b43a818f1e88b"
+          },
+          {
+            "measurement_id": "6444ae823ee43210",
+            "paper_id": "P0199",
+            "row_sha256": "71ce8476ddb310ec0ea0047dfe0b82174361e3c66148e769c4a26d095e569877"
+          },
+          {
+            "measurement_id": "64ab1fcde1915704",
+            "paper_id": "P0985",
+            "row_sha256": "edc80caed973508d65be7d8366d0866d0e7b66b8399e00ebb8582c8ad9da44dd"
+          },
+          {
+            "measurement_id": "6587e950a2843342",
+            "paper_id": "P0523",
+            "row_sha256": "c8f2ddb1f02c99e5a1ee37922271b0fbae871143a883a7131e0f890884147f4c"
+          },
+          {
+            "measurement_id": "65986e12878831ff",
+            "paper_id": "P1735",
+            "row_sha256": "5690d37dd717c208dcfe32b868373a6f9faddb12dc805e9a75ae2fe59c89fa95"
+          },
+          {
+            "measurement_id": "660ae9f0b91de25c",
+            "paper_id": "P0289",
+            "row_sha256": "3d25355d182e76f6a479818f06b66b54489781ccfad05e21c748f7259e9e0d7d"
+          },
+          {
+            "measurement_id": "662e52c0806d1d63",
+            "paper_id": "P1052",
+            "row_sha256": "fb4278d2eba5681f60c6e494df8241bfc655f00024156df27a3d169a46e52bfc"
+          },
+          {
+            "measurement_id": "66ca7fa05b2e1f13",
+            "paper_id": "P1797",
+            "row_sha256": "bcfa45bedef38c688d538378787b2e6b39e8ab3c499de5522e715c801961e15e"
+          },
+          {
+            "measurement_id": "66d685104d16ba54",
+            "paper_id": "P0660",
+            "row_sha256": "35fdc277d4be4c89e4d794ca239baef269cca5ba1b3e9b819059d432955ad591"
+          },
+          {
+            "measurement_id": "6728bf4526b80c32",
+            "paper_id": "P1797",
+            "row_sha256": "3aceb9004ae620736effc62bb4540f3c2c09b3329f69f626a90878f855b7992d"
+          },
+          {
+            "measurement_id": "67321379191075a6",
+            "paper_id": "P1384",
+            "row_sha256": "d0eaaa392d7099b8cfb527ecb3d2dd4bcd5ed650ff01c2dfa62a88062e2ed747"
+          },
+          {
+            "measurement_id": "67dc24a4cfd4c0ef",
+            "paper_id": "P1268",
+            "row_sha256": "3940b4ac9935555381ee08b6b5c820c9062ea629494d73263c54db4e85845607"
+          },
+          {
+            "measurement_id": "681208f4c06f5102",
+            "paper_id": "P1451",
+            "row_sha256": "f644635c14625038dc7345767546b215ad09cbd728f65fa10f78b9cbdbff62f8"
+          },
+          {
+            "measurement_id": "683b458f4aac4df4",
+            "paper_id": "P1268",
+            "row_sha256": "3ea881bb4172d662e15550b588a33a8b655736f44d66c61e2ba217e0775805de"
+          },
+          {
+            "measurement_id": "69438e843394f709",
+            "paper_id": "P1401",
+            "row_sha256": "4981c3accabffbe65f2654886b5235a0743e1d971209495eb52f6aad7a346a43"
+          },
+          {
+            "measurement_id": "694c70d0bbc4a154",
+            "paper_id": "P1981",
+            "row_sha256": "dbefdf89c830b1ee1eb87af62a440c3825053b5b7783a493b04c1b2605bd902d"
+          },
+          {
+            "measurement_id": "69561223386f2fff",
+            "paper_id": "P0972",
+            "row_sha256": "5c9238f851a73c4239168fb1ab888ec72c42503072df117a7c9a5cd37b05d545"
+          },
+          {
+            "measurement_id": "698be6b99acf92ec",
+            "paper_id": "P0644",
+            "row_sha256": "86f8545ed65114b80a779741f04bfdbd2f9feff9673dfdfd9a3850e527261d0b"
+          },
+          {
+            "measurement_id": "6a8f95b1a98d8747",
+            "paper_id": "P0463",
+            "row_sha256": "57f3507461f5ac342a490543e9fa00a62c02647805ff24abe2fbb1a4daf7230b"
+          },
+          {
+            "measurement_id": "6b259d51d6f49b17",
+            "paper_id": "P0860",
+            "row_sha256": "92257ddb1b76497791e691cbb09d70f8a6850faefbd108f8cf088e3b7cce11a0"
+          },
+          {
+            "measurement_id": "6b596190795c8f2c",
+            "paper_id": "P1268",
+            "row_sha256": "12a1c5f2571db4c90bbcd4611197c0083c4ad3b8747c25088a0b2bed33ee1469"
+          },
+          {
+            "measurement_id": "6bc0bbbb3bc97fad",
+            "paper_id": "P2032",
+            "row_sha256": "fad288f03fa9bdc035c72f8858bafc979bdf8b0a7444ab410d69634eeaf4c81e"
+          },
+          {
+            "measurement_id": "6c6082a0a06df576",
+            "paper_id": "P0388",
+            "row_sha256": "09512d846a10de9dddca0416cb0b3886b66f85334d07236fc0a350cdc459b9ed"
+          },
+          {
+            "measurement_id": "6ccae07bd8ec9481",
+            "paper_id": "P1086",
+            "row_sha256": "ae4f2675b700634e8db712c547408a54540b59c90baa96aa6297bbde2c6de912"
+          },
+          {
+            "measurement_id": "6cf5dfe29337844f",
+            "paper_id": "P0573",
+            "row_sha256": "b7689132ec6f0fb6602de8561b6681f7ca1a49ddf401077db640a0bf33165bc4"
+          },
+          {
+            "measurement_id": "6d0bf180d0830a13",
+            "paper_id": "P0924",
+            "row_sha256": "fbc06f47fa4dac73d43135767277daec68c6f61dacb00f540c7f55f9b508c7d2"
+          },
+          {
+            "measurement_id": "6d5ecbfe5c7b3f06",
+            "paper_id": "P0162",
+            "row_sha256": "53b75cd8cf538b25e7b9a7ae171cd4dbc039e8c036e369d25c9f5e581f75daef"
+          },
+          {
+            "measurement_id": "6d89d3947b9776c3",
+            "paper_id": "P1633",
+            "row_sha256": "195ca36e5c83eafe2fbadad369c7fb3cea3e7ffed55465b4a8a18cfd90b7a5db"
+          },
+          {
+            "measurement_id": "6ebbbc991905a5dc",
+            "paper_id": "P1674",
+            "row_sha256": "3ebf1ab07278db2eadf7ca4e676d73eaaf630f26a235337825a0a6df7be403ee"
+          },
+          {
+            "measurement_id": "6f938d499cdaa8fd",
+            "paper_id": "P1268",
+            "row_sha256": "e26dbcc0711a682e981daab52cb1f5dcffe13c6d555eb39c552a44a2aa795cbc"
+          },
+          {
+            "measurement_id": "6fac2bc348157e1e",
+            "paper_id": "P0732",
+            "row_sha256": "2b148c72a11ae90462ae883b464f6b4e3dae8baee1fcda80acb98678975821a5"
+          },
+          {
+            "measurement_id": "720fce43aa4e4608",
+            "paper_id": "P0894",
+            "row_sha256": "d9abfdb6044071af3de2ff48d5d8dd7d817a870dde0d22a655099ba0d9a5722d"
+          },
+          {
+            "measurement_id": "72675c78ffaae16f",
+            "paper_id": "P1835",
+            "row_sha256": "bf959a57ddc5ab593f5a477ad24fecfb184bd4207516ca5124a59ecefa16b234"
+          },
+          {
+            "measurement_id": "72ae115c3981c7b3",
+            "paper_id": "P0830",
+            "row_sha256": "64309609b68ca6857fbf54aa0304e2eb4fba96d4389b40d168a9dc7b78ddf05f"
+          },
+          {
+            "measurement_id": "72ae9015cc89fcbe",
+            "paper_id": "P1152",
+            "row_sha256": "cb219a476971d8375a904a0ca3544fa622fb85b0f283d89a38491b54e41b8b40"
+          },
+          {
+            "measurement_id": "72b72fce2bfdaad3",
+            "paper_id": "P1739",
+            "row_sha256": "1dc2db91902a59b825c5fdac6d01f73318ce341dc76d061b00f25bd47519aa79"
+          },
+          {
+            "measurement_id": "731aa57767b487ef",
+            "paper_id": "P1717",
+            "row_sha256": "ef111711388787303fa6720fec4c440ecffb0406bbb40ac10485b7bac8572bfa"
+          },
+          {
+            "measurement_id": "732ee0fb20cf5fc9",
+            "paper_id": "P1653",
+            "row_sha256": "8b8dd54b1c69d6e8d06f9fb271a86730683dbb5f983870c3c0e1a58a14745f38"
+          },
+          {
+            "measurement_id": "743d9378ea5ef2d7",
+            "paper_id": "P1597",
+            "row_sha256": "1675d265600a93905f8e7d9949a69d66b01734ca5a149702c041501c5e23f6b5"
+          },
+          {
+            "measurement_id": "7463abe2926d940e",
+            "paper_id": "P0663",
+            "row_sha256": "c4a62d7b532a2920947eb9aee45d8c411052fa3966b978b55e6f181ef4e37cf0"
+          },
+          {
+            "measurement_id": "74a9dcf339423c5c",
+            "paper_id": "P1127",
+            "row_sha256": "fe5554023eeb38cd60b63c5eda6c6969cefbcfd8394a4cc4e01357d9332fad56"
+          },
+          {
+            "measurement_id": "74ecb03c0a557ae7",
+            "paper_id": "P0934",
+            "row_sha256": "be0acfa8bc1c7651fca8542f794b91646f50a27725651f265b9564315729e4eb"
+          },
+          {
+            "measurement_id": "75175b40652e690e",
+            "paper_id": "P0962",
+            "row_sha256": "748845be2c0208456c6d24443dfbd813c7e21f65253b99baa3ab441c3ca94d15"
+          },
+          {
+            "measurement_id": "7609d5065c1b8e47",
+            "paper_id": "P0736",
+            "row_sha256": "ed5bc74e48d66c6f480b5aeb235efa45b74572e5797662b1bce307fe08f3312f"
+          },
+          {
+            "measurement_id": "76acc8b8310a814b",
+            "paper_id": "P2045",
+            "row_sha256": "76bdfadfaf1a6080aed8243aed530f4ae8072ea81646508f46a26df0a6f628c9"
+          },
+          {
+            "measurement_id": "76afbffcf21c3970",
+            "paper_id": "P0383",
+            "row_sha256": "75d45d375e46ce29fdabbc316f121cc20e1b70869e41894f1be926b64d6cc7e3"
+          },
+          {
+            "measurement_id": "771825378890db93",
+            "paper_id": "P0314",
+            "row_sha256": "eb20e2ad1a1c6e6766663f8557250ebfae6ca4fa96829bc8e70656b3b9f0fdf2"
+          },
+          {
+            "measurement_id": "7718e289e35832a8",
+            "paper_id": "P1916",
+            "row_sha256": "02660d6cd74ca3b50c74a9e5eefc29358e84560dab9b85d80c2b57430341bec9"
+          },
+          {
+            "measurement_id": "77e46891d6c93480",
+            "paper_id": "P2032",
+            "row_sha256": "70e935eac6cd38f64aa10ba197a19e94666a29831eee824f240746d6de5655de"
+          },
+          {
+            "measurement_id": "78fff15f8074017c",
+            "paper_id": "P1657",
+            "row_sha256": "46d527e4edb8233a3197e54d2bf87bc7ccdf65e56d8207398108dc71c955f784"
+          },
+          {
+            "measurement_id": "7995f22687ffc47c",
+            "paper_id": "P1827",
+            "row_sha256": "b6b5a0acfa2c19fc9c47981aeaefcee72a6942dfd22a1281aa7751da5e15d687"
+          },
+          {
+            "measurement_id": "79ab4f99f92587c7",
+            "paper_id": "P1887",
+            "row_sha256": "bb4e15b72f8338dcbbe7f184fc939c8d145ff1981438abc1a776db57ff545a38"
+          },
+          {
+            "measurement_id": "79b09b7222f7d108",
+            "paper_id": "P0160",
+            "row_sha256": "1b6428d0c2a0542491183b417eb192faedbb29ba349a760e04dc4098656b054f"
+          },
+          {
+            "measurement_id": "7bdf25c5cf997759",
+            "paper_id": "P1992",
+            "row_sha256": "0513d3fc1d864bb550537c9b8baca0c4f9b5b1dd265c41c4e349e5668446cf13"
+          },
+          {
+            "measurement_id": "7c4af8c58b360e22",
+            "paper_id": "P1461",
+            "row_sha256": "dc07d21aae1260697ce7937391b30aa97e2dd3955fa4602fefa63442b9ede0df"
+          },
+          {
+            "measurement_id": "7c8cdfd6a937f4b5",
+            "paper_id": "P1169",
+            "row_sha256": "2f22d52354fe4b5e47c42dab5d81a83705873148bb4bf98d20b527fa61776101"
+          },
+          {
+            "measurement_id": "7ca7958b0b1ded20",
+            "paper_id": "P0362",
+            "row_sha256": "9ddd7f818d22aade98862739af6b362b43f6b5e784700641c3788d540227a6e2"
+          },
+          {
+            "measurement_id": "7d4fdc6c49c8540e",
+            "paper_id": "P1180",
+            "row_sha256": "8e651212cb23415d3b2c521385f7ca8a722e7b0feb5390247e405c27d9da4ac5"
+          },
+          {
+            "measurement_id": "7d5b15ac115c2ece",
+            "paper_id": "P1453",
+            "row_sha256": "21e15b09d721edf3f6a69b7fce7930b3de6e28498ab134815d8ad9881a544b6f"
+          },
+          {
+            "measurement_id": "7dd33c790f745b59",
+            "paper_id": "P0450",
+            "row_sha256": "d9bbbf37014af77eb8763c6568e534ac2bd8367c5e7c75166372dddefabe41f3"
+          },
+          {
+            "measurement_id": "7ec555e037ce7332",
+            "paper_id": "P0885",
+            "row_sha256": "675887102285252d4912a78deef0290ca2f0b9fafca956d3bcb0fffe553ed6f4"
+          },
+          {
+            "measurement_id": "7edb57753ae1f269",
+            "paper_id": "P1873",
+            "row_sha256": "3941526c53d4be85e4cf9197d1a63bd7a041b23370f7fee3cfb3ab306d05b572"
+          },
+          {
+            "measurement_id": "7f2db5fdfe9b3990",
+            "paper_id": "P0655",
+            "row_sha256": "b99e504696c7d8c2915452603dc093f8593b39072d87d88dbc8adb11e96ab5e3"
+          },
+          {
+            "measurement_id": "7f74bd130aff1249",
+            "paper_id": "P1069",
+            "row_sha256": "2995653c788b3bfd6b4bc47e2ed8fa7141fe92be485f57cd261f0b4704076308"
+          },
+          {
+            "measurement_id": "7f98011a513c3bc3",
+            "paper_id": "P0381",
+            "row_sha256": "520495c42255ae52780a5e7c1c332c4dc137ff6cb7f83e70a6a8a1812058b7c5"
+          },
+          {
+            "measurement_id": "8083032210ce90bf",
+            "paper_id": "P1671",
+            "row_sha256": "ff710b92854c4fd6b2f2fe64a57e18fe1637a0d1b8626926352718478eb539b8"
+          },
+          {
+            "measurement_id": "81285f5ad470be6e",
+            "paper_id": "P1640",
+            "row_sha256": "546c55da34bf2309d3cd49cba7263b3fab176db12903502f1fcd1f09727862a0"
+          },
+          {
+            "measurement_id": "8146bed1fa729cd3",
+            "paper_id": "P0384",
+            "row_sha256": "4dc6b8dfdd944e4e75237656bf1ca6efdcc2e1992a870e337316b978bdf72d73"
+          },
+          {
+            "measurement_id": "814b620c7225b56c",
+            "paper_id": "P1633",
+            "row_sha256": "128c06403e4e279a5401cc0c4f2d4eb5dc8d0a0c3487ca3bc8e53c2b7e887562"
+          },
+          {
+            "measurement_id": "82e1ca1c7137e10c",
+            "paper_id": "P1644",
+            "row_sha256": "f36425808be090a0386170fcabcd660aae14b33219afd061c1e53832940a1175"
+          },
+          {
+            "measurement_id": "82f37bc9ea1bc113",
+            "paper_id": "P1739",
+            "row_sha256": "6c6e69fdaca178994ec3197957156562bcaf2901189e58b02fc8bc335bbfe694"
+          },
+          {
+            "measurement_id": "838aea7a1a429d2c",
+            "paper_id": "P1739",
+            "row_sha256": "683cd9ae496f0d6f94447f9a34d6f80ce2caa1560031c2749ebf7d8f68314190"
+          },
+          {
+            "measurement_id": "839e03a1ccc4a03c",
+            "paper_id": "P0566",
+            "row_sha256": "cd074199a74fd9455e7d023e6d80c5f41a871555b59036a0b8ed717805e4e3dd"
+          },
+          {
+            "measurement_id": "83c2189aa88638f8",
+            "paper_id": "P1219",
+            "row_sha256": "939cb87d3587e36a93d200d2ed065cb243afc4901f5ccbafb7bbbef4798556d6"
+          },
+          {
+            "measurement_id": "8410c266eb28543f",
+            "paper_id": "P1048",
+            "row_sha256": "bf94ee8d02513cb576ffccc2c209df3d9e825999cde2b1a0c409114d821f60e6"
+          },
+          {
+            "measurement_id": "84e08faae41d5757",
+            "paper_id": "P0917",
+            "row_sha256": "00031f56c7b0ca3e9d540a79000f9ca98bd1d67c0dd6bacc32039007ab074902"
+          },
+          {
+            "measurement_id": "84f3bd463a7680c5",
+            "paper_id": "P1603",
+            "row_sha256": "14c0d6324e16a5c84bf6493cd755cd1c2b0c7b3a2da84095754cece08924f009"
+          },
+          {
+            "measurement_id": "853c44d9507b8abf",
+            "paper_id": "P1636",
+            "row_sha256": "d31eb665d791e223b10878cea99d070b988a1e5cecc95881049203b916bd9b49"
+          },
+          {
+            "measurement_id": "8680c74c93a2c971",
+            "paper_id": "P1878",
+            "row_sha256": "bf632b4733a9abf1d9711047aa775ea64ce0604ec90c922c2cc930485e681ee4"
+          },
+          {
+            "measurement_id": "86e8ebb250102df4",
+            "paper_id": "P0961",
+            "row_sha256": "914728e5b5775c13aed2e43de4e3149368136ee8bee69d5e003762bffdbe5597"
+          },
+          {
+            "measurement_id": "8782107a2a357e72",
+            "paper_id": "P2025",
+            "row_sha256": "7952b4636a5ccfadb5033251dea05d6439a6ac3e4350ee56529f6a8c8bea2e49"
+          },
+          {
+            "measurement_id": "880a29ffaefd41fa",
+            "paper_id": "P1853",
+            "row_sha256": "c7b727c497335ed37f4a0d1c5be58aac32ac60ffc9983767af9da155d5896572"
+          },
+          {
+            "measurement_id": "8824ca4f6ca3a10c",
+            "paper_id": "P0145",
+            "row_sha256": "c9cd8484fcafb4319fb6373bab338b8cac942cefaa194e9912d2f5314693b60e"
+          },
+          {
+            "measurement_id": "88495d425bce6fdb",
+            "paper_id": "P1268",
+            "row_sha256": "837d20400c0b73945399eaa34e79748acd20fa348220e2cdc68e762901e153cb"
+          },
+          {
+            "measurement_id": "886519dfa95f6305",
+            "paper_id": "P1219",
+            "row_sha256": "8fdd462faa6a18ea55497dea142fb04ee55af4e66335dc5c8fed85fddaa0f50a"
+          },
+          {
+            "measurement_id": "890c477cfcf545f5",
+            "paper_id": "P1268",
+            "row_sha256": "df68b7d68637785fc71a3f1af89b7382f98dc1a413a400ace435b42bcf21dd97"
+          },
+          {
+            "measurement_id": "892186b3942d2537",
+            "paper_id": "P1032",
+            "row_sha256": "7d66cafe938c38c8b64ea847205148cff8d93aa157b96391f2778dc481e96094"
+          },
+          {
+            "measurement_id": "899c0214c4839846",
+            "paper_id": "P0732",
+            "row_sha256": "4cef4f7533653dabf0486b5e6afb1edf874053a5e36f04853bb5610752fe7f15"
+          },
+          {
+            "measurement_id": "8a1a1326d9b0a477",
+            "paper_id": "P1217",
+            "row_sha256": "e955255f0dc5bea5dd1d085471f110b9c9e412d0c7f0d7842e532ab583899f12"
+          },
+          {
+            "measurement_id": "8aa832a40441bc33",
+            "paper_id": "P1453",
+            "row_sha256": "51d269f01d7c86a712ebb69f1685443a709c948b9ea961cca0299d018c85d72e"
+          },
+          {
+            "measurement_id": "8ade2e388bb4a489",
+            "paper_id": "P1657",
+            "row_sha256": "eaa669ee51330d943d9a883f900a6e6d8c1286d4b6a71f49500ba311e14f8c2a"
+          },
+          {
+            "measurement_id": "8afeb74a8281ed13",
+            "paper_id": "P0611",
+            "row_sha256": "6d45f267abeb728b76d2bb1670687aff7f90220f7bfd980255f4dce96dbd36ed"
+          },
+          {
+            "measurement_id": "8b0c9a68f46454bd",
+            "paper_id": "P0566",
+            "row_sha256": "6fea2226e0b8c78565bf9fe60a6f6b339d149330560580aaa17a1ae8c80402e8"
+          },
+          {
+            "measurement_id": "8c2d25d7bd2106d7",
+            "paper_id": "P1221",
+            "row_sha256": "cffe79d01fcc0d47bbef633fc2b91519dd6e62487bb41534d2366240b1d6d806"
+          },
+          {
+            "measurement_id": "8cac8dbeb7d12afc",
+            "paper_id": "P1219",
+            "row_sha256": "2c83f069a50913b19c47f2aea8366b5cbdf6289dfc11cb070d2bdc61c996cb8f"
+          },
+          {
+            "measurement_id": "8cdd1dc5fa2c67ae",
+            "paper_id": "P1809",
+            "row_sha256": "daa297b19a43ea1a53fd8d5b64a4871ee04863f90ec84a06f7f4c38778e29d95"
+          },
+          {
+            "measurement_id": "8d03970fb977e0d2",
+            "paper_id": "P1995",
+            "row_sha256": "f03caf6ee8c782fd2cb2bc30bdbb4d72aa9c5574f27c60687fbc0e97bc2ed782"
+          },
+          {
+            "measurement_id": "8d5e7be32d222ac2",
+            "paper_id": "P2032",
+            "row_sha256": "d428802ee5a9ac482f0a63952ea9c485619af84871a89a2cd1524be931a2144c"
+          },
+          {
+            "measurement_id": "8d605ece29f51e63",
+            "paper_id": "P0833",
+            "row_sha256": "3f4b1e14a5ef28d0f1e7c6f81b1448ba04a4712969c01f792773065224232bda"
+          },
+          {
+            "measurement_id": "8d84cd6efc82fbf5",
+            "paper_id": "P0895",
+            "row_sha256": "ac0eb237ee7c8a8fccc5c35f135e1181764b38a327ee36be87ff690ce2d0f580"
+          },
+          {
+            "measurement_id": "8daf58009405d62e",
+            "paper_id": "P1797",
+            "row_sha256": "0344aac06d3536b747063d82345ed4d8a942887194df5b91b8c203a735d79278"
+          },
+          {
+            "measurement_id": "8dc3e7db1176d237",
+            "paper_id": "P0566",
+            "row_sha256": "217e804efd2121bff4f9092c2dc679e58a6ade1d49bca2ab2d65b751447a9255"
+          },
+          {
+            "measurement_id": "8df71ba047e1f9a0",
+            "paper_id": "P1094",
+            "row_sha256": "f07c7d01b6cb2adb0896fa9b368ce63d82538bff81f1837b6693fcc6c4d94694"
+          },
+          {
+            "measurement_id": "8e167dd4427de511",
+            "paper_id": "P1356",
+            "row_sha256": "ddbd11b12697d08561f3ced6ec59738bc87305fa1a589286f302e82eddbe51f0"
+          },
+          {
+            "measurement_id": "8e18de0548fb8553",
+            "paper_id": "P1441",
+            "row_sha256": "57b15e81b09694ac8b1a940ef0ec7178ed6a0a679c9bdede668a40ee6398b70a"
+          },
+          {
+            "measurement_id": "8e4a1e0c79d18d5d",
+            "paper_id": "P0537",
+            "row_sha256": "9d9b4b1a34e2631bb7c169d5a9c6af9756f625da802211ec2836c7731ee77b7b"
+          },
+          {
+            "measurement_id": "8ed8471061108fdc",
+            "paper_id": "P0866",
+            "row_sha256": "aac3fd254ba984c85d3268e1e9df89f53ec94b8548bec2f9fb8e9e0cfb9e0828"
+          },
+          {
+            "measurement_id": "8f669c6f6c7d17a4",
+            "paper_id": "P0789",
+            "row_sha256": "ef88778597b0d8234e26fb96b0ca17380d36bc09714683ae03bde0beaad398fe"
+          },
+          {
+            "measurement_id": "8ff3dd969d2f1d65",
+            "paper_id": "P1180",
+            "row_sha256": "5c6d0c6d500ff56d2ff0660495e50aede4013a95c8f874381509217eaf2b39bc"
+          },
+          {
+            "measurement_id": "8ff8a7dda81ae8a2",
+            "paper_id": "P1082",
+            "row_sha256": "bc07658884e82ad0482658345282dbf4fa49ec0f35e606e2bfd9871a0c26339a"
+          },
+          {
+            "measurement_id": "902e150903b478fb",
+            "paper_id": "P1827",
+            "row_sha256": "1e8ea15d312e65710d49147f501d0033c397dc2f718cf1254f28e452cf034d2e"
+          },
+          {
+            "measurement_id": "9065bef763ffe987",
+            "paper_id": "P0237",
+            "row_sha256": "1da95001d1de170da3a24395827194217864683c4e4e0c284a8d57d9a8b97863"
+          },
+          {
+            "measurement_id": "90a8ad4a737d4862",
+            "paper_id": "P1822",
+            "row_sha256": "59bf79a47a6da51c550111c5d9305f0d068f23ba00c6586b80652cbe37f17f16"
+          },
+          {
+            "measurement_id": "90def572a18a4c7b",
+            "paper_id": "P0561",
+            "row_sha256": "2009463175e98a60a0d2109275964207fb7d90141e51c30250400c5b7f224fd0"
+          },
+          {
+            "measurement_id": "90f8b7dcf47af752",
+            "paper_id": "P2089",
+            "row_sha256": "1b040d213207ac4603860a3fcb53504970e9b4a8716768087f6efc7306a47560"
+          },
+          {
+            "measurement_id": "9121969c66ca035a",
+            "paper_id": "P0383",
+            "row_sha256": "58cdb807634fd21df4b0729e955f5f4994e5f1603312df5e2c860cda56fe8135"
+          },
+          {
+            "measurement_id": "91afa2ef86764438",
+            "paper_id": "P1674",
+            "row_sha256": "a68596161b49a01504035bdae387e38cfa29a263b594664f85a0d18bc55a7ee5"
+          },
+          {
+            "measurement_id": "91bb66f90efab13c",
+            "paper_id": "P0471",
+            "row_sha256": "86112d1242f85a1fdc1765f3b7d283edf24fe4be2704e324199577cf3255a7ba"
+          },
+          {
+            "measurement_id": "923e44bbe5e00a4a",
+            "paper_id": "P1052",
+            "row_sha256": "7bcb0f142949581110675f5ca9c9ebb755bb8cc05c629cf4f57c78663ed2941e"
+          },
+          {
+            "measurement_id": "92ce818c609873b0",
+            "paper_id": "P1807",
+            "row_sha256": "64ee497d68ddd969efb83a6a6c7d80cdaf6cf3fabf384ed9f791df541290ad7d"
+          },
+          {
+            "measurement_id": "92e50a106c4de03b",
+            "paper_id": "P1581",
+            "row_sha256": "ff68dd5a9646ffc89c3f4de5cfb52381798c70725c9f74b80bb47cff7814578e"
+          },
+          {
+            "measurement_id": "9306fd3e94ad8e2d",
+            "paper_id": "P0790",
+            "row_sha256": "41197cbc78b877719c2972fe00f8a8c51d6f2b4884bf088f9489170c3f595a80"
+          },
+          {
+            "measurement_id": "93559a0c9bcc60fa",
+            "paper_id": "P1048",
+            "row_sha256": "ed008cc48171aca5b86a3557cd5a31bb2e0366a785d1d182cfe5d34bd0ca7312"
+          },
+          {
+            "measurement_id": "9376cd1381c58b42",
+            "paper_id": "P1671",
+            "row_sha256": "4b1f8c8fdf708e8d57b6f0c58e1a894668ab350758fc6a5567f53e13e25c2c70"
+          },
+          {
+            "measurement_id": "93a3e67c0da922d3",
+            "paper_id": "P1504",
+            "row_sha256": "4c4f11facac1cccb5da5c3fd37ca152328098a49a5b2c901945b666ec387f04c"
+          },
+          {
+            "measurement_id": "94107f71940a32f3",
+            "paper_id": "P0566",
+            "row_sha256": "49c1cc0d4a1e0e8344414ce58d9d1fbef5e8bfca074ce244bcef46fce1785a8f"
+          },
+          {
+            "measurement_id": "944ea1cdedfcd7f7",
+            "paper_id": "P0381",
+            "row_sha256": "645b35f9689e70e407c4435bc50f73db47f3f94b2d9b971d69d50fede68354ee"
+          },
+          {
+            "measurement_id": "94761d5f77896104",
+            "paper_id": "P1737",
+            "row_sha256": "21b80c4e31967b7ccfcc6e54d17f4b99af9078ac64371823f3aaef1ee17d8e62"
+          },
+          {
+            "measurement_id": "94ae00e207d6305a",
+            "paper_id": "P1705",
+            "row_sha256": "86c39fe60bc03f89c4068717cab13d33ce65073ce26a7adf131d015da0bfd502"
+          },
+          {
+            "measurement_id": "95735cd27979bce7",
+            "paper_id": "P0584",
+            "row_sha256": "9fa5e35810329816a0bcbfdf31a2f58e998e18eab03e46192b3f00a24c562a96"
+          },
+          {
+            "measurement_id": "958ec2cfe5a24309",
+            "paper_id": "P0656",
+            "row_sha256": "6952c623d695e1f8e82487296b98af48a1f538d48448a7344d65abf2623d1f24"
+          },
+          {
+            "measurement_id": "9592731c118f75ad",
+            "paper_id": "P1292",
+            "row_sha256": "21795b3c2518670ad946a94f3bde5140654c99f650107983a406b88d40423d94"
+          },
+          {
+            "measurement_id": "96092bfdce1a8fe5",
+            "paper_id": "P0736",
+            "row_sha256": "a794c0f09755deda22695c568cb1cfa6efc7d3c52f0586145f0fe7279a212e7a"
+          },
+          {
+            "measurement_id": "96236c728b62f288",
+            "paper_id": "P0736",
+            "row_sha256": "63f83ea3ecdfbfbca8cb13fd230b9b7f8ad35253d7cee94dd025f56b992d2046"
+          },
+          {
+            "measurement_id": "96abb8368cd8aa70",
+            "paper_id": "P1441",
+            "row_sha256": "a378a6c8a313c8fe2da704509a1cecfc17c4f827ab853c28e91028c23257a634"
+          },
+          {
+            "measurement_id": "96df036727534d84",
+            "paper_id": "P1180",
+            "row_sha256": "150e499691623791c118679bb6337a33c9022cde3bc5767cc322e785556cf220"
+          },
+          {
+            "measurement_id": "970732d733e0815f",
+            "paper_id": "P0160",
+            "row_sha256": "7a48947c527b9ca53974b80a77198baf9f26285f59ee06d87db3cece26c4db5e"
+          },
+          {
+            "measurement_id": "9754bdc4ce644062",
+            "paper_id": "P1319",
+            "row_sha256": "5b57de566f8b7bae0d90e6519c0f590560f810e1cadec626f746306c7dbde5d3"
+          },
+          {
+            "measurement_id": "977abe2c42969c19",
+            "paper_id": "P1229",
+            "row_sha256": "ce44a547c7a228f52528c6fe542d5c609c6918b7f44f076713cf7ed70e8cd073"
+          },
+          {
+            "measurement_id": "97a68f3bba3d74ae",
+            "paper_id": "P0160",
+            "row_sha256": "84e87b691ce1bf7d6adf42322825790c37773ccc6134aa3eb03f1e7c10f01a04"
+          },
+          {
+            "measurement_id": "97d2b09370957368",
+            "paper_id": "P1085",
+            "row_sha256": "55c8b2fe0717dff93f76ac2125d1a77ddab0412ea9f15e10ea9aa0935364da63"
+          },
+          {
+            "measurement_id": "9867881b8f02bf77",
+            "paper_id": "P0386",
+            "row_sha256": "229bc8c1f001ea607037f74b970b7ad07569da57df447af15d6559a62dd3d302"
+          },
+          {
+            "measurement_id": "98ab495c0c4332fd",
+            "paper_id": "P0943",
+            "row_sha256": "e0f8cfed011a0701507641b1f84f1ebce42f20138d798eeb3c67f3c56cffe2fc"
+          },
+          {
+            "measurement_id": "98d884ae13233468",
+            "paper_id": "P1705",
+            "row_sha256": "b8d62f7c9cb5766c9b72234866cb314ef20cf7e9a414d7f338eb5da8f2816e40"
+          },
+          {
+            "measurement_id": "98ee4c13193d4dd9",
+            "paper_id": "P0561",
+            "row_sha256": "0aa50add979e6959d7df280a47645ded5af7ecc44967bf163e69e4a7783f0b1d"
+          },
+          {
+            "measurement_id": "998f2e1743162b3d",
+            "paper_id": "P0969",
+            "row_sha256": "6101bcd6038b5d184bedb364fc19fe741d898aa64ab6ca45a230c92f14005333"
+          },
+          {
+            "measurement_id": "99aa3b8c9c895d10",
+            "paper_id": "P1653",
+            "row_sha256": "4ebdefab42f14b9bd0f573e143a19b31a8911482a011532784b82c951611e0fd"
+          },
+          {
+            "measurement_id": "99de97cf90732040",
+            "paper_id": "P1071",
+            "row_sha256": "16a8018374b1af786453bc28ca9a7ecf52083551caaab1341c76998effc84e8a"
+          },
+          {
+            "measurement_id": "99ece814f67621ce",
+            "paper_id": "P1868",
+            "row_sha256": "1e953df65c7b3eb9e180a943eeb2a1ae08df540c2ec0ebd2e3838f2c8a04c0be"
+          },
+          {
+            "measurement_id": "9a26f1ba6b708b9e",
+            "paper_id": "P0458",
+            "row_sha256": "b938e534c97ffce9b01ddb3cde3b58bd5259b24e7e4ccb2e92f64ac13e796f2a"
+          },
+          {
+            "measurement_id": "9aa09e19b14052a4",
+            "paper_id": "P1119",
+            "row_sha256": "b35c94b8d69ba07cff57abeb703b098d331dc28a4af8c804576943a99f8a9ba6"
+          },
+          {
+            "measurement_id": "9af9a30fa194a9fb",
+            "paper_id": "P0886",
+            "row_sha256": "700974e4ceb1b45826f3c15fc53ae7e5aa3e2028cae23731228aa4bf294dc2d2"
+          },
+          {
+            "measurement_id": "9b4634ba1a26126a",
+            "paper_id": "P0448",
+            "row_sha256": "69ab2beafcfdc1ef9406a364a15f26e5e5e5deb8f590c38f43c4cda2b56ba3bb"
+          },
+          {
+            "measurement_id": "9c21b6d5f6897e4c",
+            "paper_id": "P1887",
+            "row_sha256": "e99658cd081307a139c323bf0dca6f5e87f15da93a6a8a934c209652281308ca"
+          },
+          {
+            "measurement_id": "9c4d2b236928c692",
+            "paper_id": "P0279",
+            "row_sha256": "369e9821626886d75c149cb0720434e4f2846676d6803791edb02e70a551e02b"
+          },
+          {
+            "measurement_id": "9ce49eb8f8fb2602",
+            "paper_id": "P1878",
+            "row_sha256": "0433ea1ee20472991a926c9c3831b64b6736111fdc78478cbbfbdc62c9e83d70"
+          },
+          {
+            "measurement_id": "9d073e97609c613d",
+            "paper_id": "P1381",
+            "row_sha256": "3de0c47ee9b9bc6813cc5d21f1093e39b71de861b93e8723d855aeba38983dea"
+          },
+          {
+            "measurement_id": "9d78e40433530517",
+            "paper_id": "P1717",
+            "row_sha256": "6c93efb5837f2b45953c4548788e1ce86c9583cae85a0ccfb11a9116f391c78f"
+          },
+          {
+            "measurement_id": "9dbc6592fb915c68",
+            "paper_id": "P1241",
+            "row_sha256": "e5566b92560d204b60e1018f67a7577de5fa83ff8b994c9e3856fd50e2324ed5"
+          },
+          {
+            "measurement_id": "9e729c941013dc83",
+            "paper_id": "P0702",
+            "row_sha256": "a4aaee4524f180968ad2c95c47bb28d509b7d535f64a15a67fd81874738b513c"
+          },
+          {
+            "measurement_id": "9edabd191a3fc6ca",
+            "paper_id": "P0956",
+            "row_sha256": "9de36a93e499c5761fcb6332167f9411ea619cef4ba43ce30886bc057384ed89"
+          },
+          {
+            "measurement_id": "9ede1c9d7b4dc7ef",
+            "paper_id": "P1951",
+            "row_sha256": "060e300c097e96c375051273908fdc8c90dd83d69e949615cafd85d04bce4acf"
+          },
+          {
+            "measurement_id": "9f098dff52c5512e",
+            "paper_id": "P1268",
+            "row_sha256": "3ad552d54e0dba2e62a23e99c1c59f3e14e3c1a20db58910c59e18dc8224a168"
+          },
+          {
+            "measurement_id": "9f1de768b6aa8ce7",
+            "paper_id": "P2032",
+            "row_sha256": "c4ca5de9a74f4cbd80d8d69bfe77aa63c04203e35a28976ac59e4a29c5c4d963"
+          },
+          {
+            "measurement_id": "9fec731a83c3bdd4",
+            "paper_id": "P2072",
+            "row_sha256": "8be534515c91e23ab8799e9ac0564616aee36b8873dfbff807a6c153afcb701c"
+          },
+          {
+            "measurement_id": "a04b1f61c4ea06a3",
+            "paper_id": "P1548",
+            "row_sha256": "4c2269431fb930e8b787aa4406fc70f8ac1c01065759096508d563a64427acb6"
+          },
+          {
+            "measurement_id": "a0678f28b7992710",
+            "paper_id": "P1052",
+            "row_sha256": "312ce3df63dec86b8711174bd2f923594bf0c6338618c61651afb4f122bf9b22"
+          },
+          {
+            "measurement_id": "a0b42db55477d017",
+            "paper_id": "P1603",
+            "row_sha256": "770a7e91cc5ac959eca6cb637ab779640c0de7aac3f80bfbbf8bf7bcca8054d3"
+          },
+          {
+            "measurement_id": "a0f1095582fb7b06",
+            "paper_id": "P0956",
+            "row_sha256": "f8c939a40a10a3f0cbe8bcce905427dcf3dc8aec24fec3df093ec9b296500337"
+          },
+          {
+            "measurement_id": "a1868a9fea3e6f1f",
+            "paper_id": "P0989",
+            "row_sha256": "ae47aa4539c6602a817b2dce70ea5711aa4d90a4bc8ca7c4b230362b9452361c"
+          },
+          {
+            "measurement_id": "a1f86de1ea894202",
+            "paper_id": "P1633",
+            "row_sha256": "a655f3d1f2c42ce116b1ea989b59db0e60ad8a51d6b3fc3915968bc32ab64213"
+          },
+          {
+            "measurement_id": "a28db2ecd58c369a",
+            "paper_id": "P1995",
+            "row_sha256": "591f32cac2e7aca8b06b5eb9d5df83a002d1ba9df0b0399f29837cb88d83bea6"
+          },
+          {
+            "measurement_id": "a2eb72c416c3726e",
+            "paper_id": "P0362",
+            "row_sha256": "12d95bfb681f17b80f764d692ee1e24f894d604c3f410228664bd4bd08a667a4"
+          },
+          {
+            "measurement_id": "a349afd7c60c81cc",
+            "paper_id": "P0523",
+            "row_sha256": "ba0eb0d089a75f62bcd505b71d5f204e030b23f51c6652a407448acede00577d"
+          },
+          {
+            "measurement_id": "a35332222d2961de",
+            "paper_id": "P2065",
+            "row_sha256": "b7ba82fba7d661fa7b18aed50f4b3cfe49566b9406b7a6912976da329fd904ed"
+          },
+          {
+            "measurement_id": "a3aef929ca461f1c",
+            "paper_id": "P1082",
+            "row_sha256": "ea6bfc6da58621ad38283d5079e3ee9d6b2423606961255daf00f190fc51f557"
+          },
+          {
+            "measurement_id": "a3db726eb24f7e23",
+            "paper_id": "P1878",
+            "row_sha256": "35ca2c9b4dc9d0b04f62854f2421c1287077a127424f29e651532307ff468c5a"
+          },
+          {
+            "measurement_id": "a3ecf2ecd4c1e5be",
+            "paper_id": "P1674",
+            "row_sha256": "35f1b3220a5dc8a5eefd710571251129c9d9354929847df76db9ce063a9ee6d6"
+          },
+          {
+            "measurement_id": "a45c20adc11151ea",
+            "paper_id": "P0886",
+            "row_sha256": "36f7dc122b0f5441c8427287d4e1852b0105d4aa4a8d53590966bffffd0ce2f4"
+          },
+          {
+            "measurement_id": "a49957f3acebbe7d",
+            "paper_id": "P0985",
+            "row_sha256": "a05fb76db813cc56dd8fb4a4d3ffbb53c4ea3f7c07afcbd05a8ec370c97086b1"
+          },
+          {
+            "measurement_id": "a53009bb7b4db616",
+            "paper_id": "P1097",
+            "row_sha256": "7abd31bd9a2cfec2260bea5bcbfc63edbfb97b188867ce34f562176234638206"
+          },
+          {
+            "measurement_id": "a6f43dd1fb3c9799",
+            "paper_id": "P2032",
+            "row_sha256": "e7fe0a0d3d2ee21a013b824e3a860834285096ff65e387642dc967c13084d794"
+          },
+          {
+            "measurement_id": "a737e2f5ae515720",
+            "paper_id": "P1578",
+            "row_sha256": "bc4814ef3d0a216ec11178fe50c39083851f2aede751abd90aac3c153a1002c0"
+          },
+          {
+            "measurement_id": "a75d4ff47354d94c",
+            "paper_id": "P1633",
+            "row_sha256": "6e1ebbe4f42ae008c42442b16789041c42f405d28c5a0e2241973e1458d4fa9c"
+          },
+          {
+            "measurement_id": "a778b26bc4f59863",
+            "paper_id": "P2089",
+            "row_sha256": "500537ce616b66519c63e9e1f6fd7156067404271f855391e2633577c0a31dc1"
+          },
+          {
+            "measurement_id": "a82ddf2dbedda95e",
+            "paper_id": "P1705",
+            "row_sha256": "77edb923499939909b59f02ef9065cff0d2199c6a056ff21fad707e41c26b3a7"
+          },
+          {
+            "measurement_id": "a9b3e174e4e712c0",
+            "paper_id": "P0924",
+            "row_sha256": "0369748b984494a9c43c9f7660d0b28f02f36c881908bd40d752607cc71655e4"
+          },
+          {
+            "measurement_id": "aa1f5d95fadc8705",
+            "paper_id": "P2025",
+            "row_sha256": "0467002ab2c482efd92cd4f1dd90a9cfe344a9659828f398c56b2994a1d5ad97"
+          },
+          {
+            "measurement_id": "aa683d459c38bf3f",
+            "paper_id": "P0832",
+            "row_sha256": "1167a4312f095c415a3be0cd23e33215185d071434730006349ecb44e56e0932"
+          },
+          {
+            "measurement_id": "aaa1c0f9604f1b70",
+            "paper_id": "P1657",
+            "row_sha256": "094f46eecb41aa7ded590eeb42b2c742d5a892224534493086432be2558667d5"
+          },
+          {
+            "measurement_id": "aab9807f0b386fed",
+            "paper_id": "P1740",
+            "row_sha256": "1532d707a3fd58e1623d559e1e0145336ff15f02694ecb64cdedd0a69ca7fa30"
+          },
+          {
+            "measurement_id": "ab1ba95d74c33ed8",
+            "paper_id": "P1583",
+            "row_sha256": "408cb5d631e0f5f9d0b0e07952996d35bf5fd883fac2da8b0594486065f1d682"
+          },
+          {
+            "measurement_id": "abd9ffb0b81d67f5",
+            "paper_id": "P1845",
+            "row_sha256": "03a423139bd4241ee62b05414aaba931b9ea4b7e3ce84aae98e607cab4d511db"
+          },
+          {
+            "measurement_id": "abf01fd58dfb0937",
+            "paper_id": "P0962",
+            "row_sha256": "b0be07109dea6a674d85150e4f04a3f959dba7d15bd83edf392defac3389ef4c"
+          },
+          {
+            "measurement_id": "ac42ef24b22b6bbc",
+            "paper_id": "P1951",
+            "row_sha256": "9482cbd56b5e3c7af3370cc9b45d9ccef4c13689275319528328cdbc2bf952e2"
+          },
+          {
+            "measurement_id": "aca359348d4d9938",
+            "paper_id": "P0885",
+            "row_sha256": "1efff26d4c352d6217d8d5b95b4ceda11dce26ba63cb3fa06a43c415cc995489"
+          },
+          {
+            "measurement_id": "ad15d59f9d1f939f",
+            "paper_id": "P1268",
+            "row_sha256": "f155ac814db429ac616b657728138debe1331cd74172b0cffc6f53996bf99a01"
+          },
+          {
+            "measurement_id": "ae4a2b486f2961d0",
+            "paper_id": "P0381",
+            "row_sha256": "2fd02912cf0d88b0c0e3ceb9634cb76d051f633b2386f7c51a923e9e0a7720ed"
+          },
+          {
+            "measurement_id": "ae5a9959e015c611",
+            "paper_id": "P1809",
+            "row_sha256": "69293bb6640b7ce3a9f4075d6601de16c4637f740c9b4ed562f64ac33f73d3e6"
+          },
+          {
+            "measurement_id": "af065568d0a5012b",
+            "paper_id": "P1268",
+            "row_sha256": "a627251ece5eb78c7e6ba23d4ad134113d1f70fcbb5a6153557c4c3a4e665c19"
+          },
+          {
+            "measurement_id": "b12154172f84d72b",
+            "paper_id": "P1003",
+            "row_sha256": "fb0d952144683b463c4c12534622dee0a43f3e073d27f7b800844df86edb99d2"
+          },
+          {
+            "measurement_id": "b1337de98a4c12ac",
+            "paper_id": "P0160",
+            "row_sha256": "b0a2c7e898d47b704179eff3aead3ab1970fb6b5ffd21d4b9ede4c9f46cda0b5"
+          },
+          {
+            "measurement_id": "b17aa99236d99d47",
+            "paper_id": "P1784",
+            "row_sha256": "cde30d6158dfc9d21240d25133f7a63d1fe3bf9d025ae5bb83f9ab350114ed03"
+          },
+          {
+            "measurement_id": "b1e40321d09a1aa1",
+            "paper_id": "P0160",
+            "row_sha256": "b9a5698e31caf7a870bd1437cc46bef8ca476b1d60520f2cf327353e86f3d046"
+          },
+          {
+            "measurement_id": "b228616c0f6ab4b0",
+            "paper_id": "P0860",
+            "row_sha256": "da2a0db8eb3a349abfc3a101184f6bea856c3028924d5f214a682134244ffca7"
+          },
+          {
+            "measurement_id": "b2411deeef94233c",
+            "paper_id": "P1809",
+            "row_sha256": "c2e82d6ae74cfa1fb304603da75614b50462a9e03a6a1c9d4ac1b15d652475d0"
+          },
+          {
+            "measurement_id": "b25b1952ad4c8fc2",
+            "paper_id": "P1401",
+            "row_sha256": "373f4f7578249c684076f6769f0f8fcc4ade984e1df120feddfa530af7fe6a09"
+          },
+          {
+            "measurement_id": "b2b91b43ba83b44c",
+            "paper_id": "P0245",
+            "row_sha256": "d6d9c79325067bb8a1c46fb3441e63230a81b51892e2b54652427e14ea4600a3"
+          },
+          {
+            "measurement_id": "b3dad738a539f294",
+            "paper_id": "P0381",
+            "row_sha256": "7f50868d8653ed9165103ac8589c6d239778ddd5c04f2bfe650d8171ea94fe45"
+          },
+          {
+            "measurement_id": "b3defd8dd3158d4e",
+            "paper_id": "P1705",
+            "row_sha256": "9457b2369fba22544243da5055091f78a9d276932c963291d98a4e005690bea8"
+          },
+          {
+            "measurement_id": "b44e15d743d575d1",
+            "paper_id": "P0876",
+            "row_sha256": "5e9c05258d20a2ef04cc0430b9a0ceb5e8f2ce842c75dfe4ec9321b78765ca2b"
+          },
+          {
+            "measurement_id": "b46673499d646a8c",
+            "paper_id": "P1596",
+            "row_sha256": "354107e78da306b9b93d39404be243a43d314f9020fb6241aa71ed711f6a8544"
+          },
+          {
+            "measurement_id": "b4704407dc942d4e",
+            "paper_id": "P1951",
+            "row_sha256": "24cbc8d09f21e335439eed379f07883e854f7c3afd1cb6c88ee485f1e117e6af"
+          },
+          {
+            "measurement_id": "b506a1b4a76458be",
+            "paper_id": "P1071",
+            "row_sha256": "0b5b8de42235354925c3bfd8b783abd53540cc7c1447cbf20f38e2f748eee58d"
+          },
+          {
+            "measurement_id": "b5365289f1ed3029",
+            "paper_id": "P0930",
+            "row_sha256": "5dca9607a1d64be0335dac5810761c96c29c9511d58190bf5a9a82f45aaaf2e5"
+          },
+          {
+            "measurement_id": "b59c89dcae90902b",
+            "paper_id": "P1407",
+            "row_sha256": "934db9852210a4222ffcc271ef992cd6197a7dd1c859956dbda9ab9a23d0fc0e"
+          },
+          {
+            "measurement_id": "b5b5b89abec66f7d",
+            "paper_id": "P1332",
+            "row_sha256": "f03db6cf7b5e9e86e7b4cab9c3efa0bf20df47ec2f2d9cdfb6f841e922eb1265"
+          },
+          {
+            "measurement_id": "b5bab8d441e99835",
+            "paper_id": "P0388",
+            "row_sha256": "0376a9bdc48f3519a5677e59787ec7329ba602aa6f3a9949390e90b28663e539"
+          },
+          {
+            "measurement_id": "b61c31f99e571152",
+            "paper_id": "P1268",
+            "row_sha256": "e5b064e2b722c286aa69d8ccf6dbf687faf65bcd3f3ee6b18b7b5d3486ac6ac7"
+          },
+          {
+            "measurement_id": "b665e6adcbd7cb49",
+            "paper_id": "P0166",
+            "row_sha256": "5060bddb9fe01d46cbd9e96891ba684cfe96f863ef325223d0c9203948a141c0"
+          },
+          {
+            "measurement_id": "b689f67d7a3a59ea",
+            "paper_id": "P1660",
+            "row_sha256": "5843241cd461b6a40289b076a589ba91b5447acde3decd7b1602450a4fefafda"
+          },
+          {
+            "measurement_id": "b6de5e2f1ba1b51a",
+            "paper_id": "P0763",
+            "row_sha256": "fb1ca9f70d0eb229c342f310c16bbfe7432d12e50ed7d19849dca345ed39cd85"
+          },
+          {
+            "measurement_id": "b71dca86a54b7b4b",
+            "paper_id": "P1797",
+            "row_sha256": "8095c6cf2710e608277c491d3d302bdb5546e5427b2c7f3b5b355a01b1653d3d"
+          },
+          {
+            "measurement_id": "b74a5d4e38df5fd7",
+            "paper_id": "P1868",
+            "row_sha256": "2ef56897dddaeb9c23cb9f3cd2da58abb2a18ba359024a13044c60ab29bad2b8"
+          },
+          {
+            "measurement_id": "b75479f1aaa4bba8",
+            "paper_id": "P1284",
+            "row_sha256": "819494a705c576f65a1cdcc76c38af9e6ac1d29155b9eef4fd6bff642d5de6d3"
+          },
+          {
+            "measurement_id": "b785a92ab37185e4",
+            "paper_id": "P1099",
+            "row_sha256": "dad8dc5ed5b7bc12fc1147920fe17487dc12d82754fa660787d55e291d01e68a"
+          },
+          {
+            "measurement_id": "b8b3d6fca1c33f54",
+            "paper_id": "P1071",
+            "row_sha256": "34efaafabb913df06f095627e15bbb2c4cca9b5d85dbec44ff92b8e1c573c821"
+          },
+          {
+            "measurement_id": "b8b7126ac3a2ef09",
+            "paper_id": "P0656",
+            "row_sha256": "bae5d2b862063b03840d2bcc79b3bb5a31ce98eaed892c126eb931c7b4c98b50"
+          },
+          {
+            "measurement_id": "b8e287eb64054246",
+            "paper_id": "P1441",
+            "row_sha256": "bbd807cac3dc82c753eb56ed74ed202d420180493e8caa80948faac975673409"
+          },
+          {
+            "measurement_id": "ba58df416d19bd88",
+            "paper_id": "P1284",
+            "row_sha256": "69d425b50f0688cea87cf1aef7b7d48601f2273fe6f85f3b13e1c1c4ef427d44"
+          },
+          {
+            "measurement_id": "baac67d8a652ad36",
+            "paper_id": "P0652",
+            "row_sha256": "3ba3f0def081b3c29b3a86a8d458eb6642c7146e9052c5a61127921a462b9356"
+          },
+          {
+            "measurement_id": "bb19a1a8e5400662",
+            "paper_id": "P1268",
+            "row_sha256": "407b9a69dc11fb86fd855f0e7a6ac2645fa137ace6d2d8c09955935ba80d97a0"
+          },
+          {
+            "measurement_id": "bba078d64c7ecb8f",
+            "paper_id": "P1094",
+            "row_sha256": "cc488bbe51e412fa72d1691805957bb71824ae0d48e6c4c8892178e26235fa5e"
+          },
+          {
+            "measurement_id": "bbb6f7f2d58275df",
+            "paper_id": "P1633",
+            "row_sha256": "e757b009e342e5e134fbfbf39b6d290f04ced309d7165e1ad213e25aa39709db"
+          },
+          {
+            "measurement_id": "bbe2b5545ab2c638",
+            "paper_id": "P1591",
+            "row_sha256": "8c8a6e7385afa845d69f32cfd11e91cc5e4d963497f0d82df6210ba7382129cc"
+          },
+          {
+            "measurement_id": "bbeb5b04d866733f",
+            "paper_id": "P1321",
+            "row_sha256": "0c84df632df97049ab57981f86bb774cab9ea821554cd151703f5af8f29f8966"
+          },
+          {
+            "measurement_id": "bbf8f69ffe11965e",
+            "paper_id": "P1310",
+            "row_sha256": "a9d5f742741f0929b188be2e7771d2f63f93cd91efb52abd7e7af730d8eecfe8"
+          },
+          {
+            "measurement_id": "bc0f7736777eb8cd",
+            "paper_id": "P1032",
+            "row_sha256": "5d09414955513ffe5b102d31f55fcc6f506b1ba0d0de23ed226d758fa6b085c1"
+          },
+          {
+            "measurement_id": "bc46ac90d309b3e8",
+            "paper_id": "P0211",
+            "row_sha256": "d6f70f8601b1eb18429e15ac039ad3fb9eddabf0c03ed251fa39f57f64c7f4a7"
+          },
+          {
+            "measurement_id": "bc63d990df416894",
+            "paper_id": "P1332",
+            "row_sha256": "cb7748aac2ded222049436098c25fd3388eab2bab0fc1e4c8c3470d440af83c3"
+          },
+          {
+            "measurement_id": "bca406883b14e3d6",
+            "paper_id": "P1809",
+            "row_sha256": "4ca557c469fd9f00353f7a6ca3bdd0dffbf2530a7d623b66648bf1fca11a9cab"
+          },
+          {
+            "measurement_id": "bcbcb90274c32404",
+            "paper_id": "P1930",
+            "row_sha256": "c71f0fe9367493b0c8680cc49151e36f2eeaaf99be16aa89b38986fdae23e3aa"
+          },
+          {
+            "measurement_id": "bd702f0ac83b6841",
+            "paper_id": "P1633",
+            "row_sha256": "82184c5d251dcfe62ca3c697230cb3c1fbcdcd023efb1f7504cb235249ac4baa"
+          },
+          {
+            "measurement_id": "bdfaaf708da2bfd0",
+            "paper_id": "P1268",
+            "row_sha256": "acd737a946c8e05b350399caf76143f0c937ec3163b1e56a68fc3d9f6190190b"
+          },
+          {
+            "measurement_id": "be262f3cdcdf4a71",
+            "paper_id": "P1671",
+            "row_sha256": "948e3dffd2c5aa2daef7a7f6bc0ba983d75a391d3f83d5be259469d36e83a258"
+          },
+          {
+            "measurement_id": "be3d110da86c4736",
+            "paper_id": "P0886",
+            "row_sha256": "53f4021b4baa22df4c6129c2c8bf0753e356dccd541bed7d756eefaf623344e6"
+          },
+          {
+            "measurement_id": "be400bc6c9990eea",
+            "paper_id": "P1873",
+            "row_sha256": "6ec7b223834972d15abc3e065c18ad6be3f6a244b4a24742c968ae067cd41126"
+          },
+          {
+            "measurement_id": "beba0c29b1c28f8a",
+            "paper_id": "P1355",
+            "row_sha256": "45564e9a2970fcfe9f4882c76abfe1afb9fd8dda07c9b442b61019c6342a7e4a"
+          },
+          {
+            "measurement_id": "bef4dd953c27b8c5",
+            "paper_id": "P0161",
+            "row_sha256": "73c95630d275b1ba3fc2a45936aa917d1062631dd50c884b703e8b0e42701502"
+          },
+          {
+            "measurement_id": "bf213fd7e21827eb",
+            "paper_id": "P1660",
+            "row_sha256": "574dbd4545879c71be99acd0761a3ce209a7bced5e809fe5cc55a3627f8fecff"
+          },
+          {
+            "measurement_id": "bfaa12570dc9ec08",
+            "paper_id": "P1094",
+            "row_sha256": "e1134ef64d5bdb710b0a4709fc5c76b0a139b429e1e969e227dcace81877978b"
+          },
+          {
+            "measurement_id": "c0ddcc82e6e81259",
+            "paper_id": "P2088",
+            "row_sha256": "8724cdd7f922efc961b98447ce8088db863121905f4302893ceae013169042ad"
+          },
+          {
+            "measurement_id": "c13e9f050bda7ea8",
+            "paper_id": "P0101",
+            "row_sha256": "efe2e99d33ec86422b72d77017622ef1bf1c28cb3c16273cffb2f3a580b3d818"
+          },
+          {
+            "measurement_id": "c160928f9b825942",
+            "paper_id": "P0876",
+            "row_sha256": "7c37a8bae2e54b5ffad46eacc0e9e0441c075f1278fbf54dd4ba1eb3a598d92e"
+          },
+          {
+            "measurement_id": "c16323f07d8775d6",
+            "paper_id": "P0176",
+            "row_sha256": "fc465f228123936ce0e36526a6891979b0ad78458f34b6bd40b91533a8404787"
+          },
+          {
+            "measurement_id": "c16d444a0a26a2e6",
+            "paper_id": "P0644",
+            "row_sha256": "9e0ba88826bd6c0f5b326ed31058835be9047d74f6320a88064da1bddf1d4da6"
+          },
+          {
+            "measurement_id": "c17bcf1951621998",
+            "paper_id": "P0732",
+            "row_sha256": "504dae9f794ffb5a65339ae87f33b639870fef1a82bce2d29230d3e54fbe3ec4"
+          },
+          {
+            "measurement_id": "c19061572890833b",
+            "paper_id": "P0274",
+            "row_sha256": "517a7a9f799c5705dfd493bbdd311360a3402db556dd3c9a358eb729e0331b47"
+          },
+          {
+            "measurement_id": "c2220afc6f4b182d",
+            "paper_id": "P1125",
+            "row_sha256": "ada41ea526c7c5d057302dceaabb087387a96f4861d535e2cab8a3aa8f47e0ec"
+          },
+          {
+            "measurement_id": "c28845875267a684",
+            "paper_id": "P0776",
+            "row_sha256": "0e007030f26e99a8c5fc947833c834a15f27ea3be26ce2af04459041ba893bc5"
+          },
+          {
+            "measurement_id": "c2b65fac406b5494",
+            "paper_id": "P0101",
+            "row_sha256": "1f401f0bf7f40a0076ba7a258b2524c60ae95684d4158c8589f02110d5d3044b"
+          },
+          {
+            "measurement_id": "c2b846d758a7cf88",
+            "paper_id": "P1733",
+            "row_sha256": "89b163096d4c559fa92a6f92ac368762508e9bce0c32dca281f1f1dd9b27d98c"
+          },
+          {
+            "measurement_id": "c406d61265f580c8",
+            "paper_id": "P1671",
+            "row_sha256": "b070a6ba20e0a63be8df5836f3cedc63ac2830bbbaf859e18cdba5b45fe8e78e"
+          },
+          {
+            "measurement_id": "c43aeee9142b16ed",
+            "paper_id": "P1633",
+            "row_sha256": "7d36409ceac4216b24d5c234fbafa63cb8ba168a4bc0d7da44d8c97ccecd3b5f"
+          },
+          {
+            "measurement_id": "c4941b7dac495acc",
+            "paper_id": "P0860",
+            "row_sha256": "dbefbddff02a22c9354547e57bfc7be0fa3ef0ff9e4452fb97f7874f2e596788"
+          },
+          {
+            "measurement_id": "c4e25b989eca1cd5",
+            "paper_id": "P0341",
+            "row_sha256": "90b4aefd47878b08aa1e1a81f3b605726e08e25bb3cd86388f3d4fb636a3d87c"
+          },
+          {
+            "measurement_id": "c5f5d9d23a19a868",
+            "paper_id": "P0166",
+            "row_sha256": "1425c1e72ee9328d6044162e0e0b1bfebbd92143869a9b9c2187bba34abc1d8f"
+          },
+          {
+            "measurement_id": "c6541c177a4065b4",
+            "paper_id": "P0362",
+            "row_sha256": "dbd313306546ad630bcb1823a995134c3a3de739b08f03bb6326a6e7dba1ac4c"
+          },
+          {
+            "measurement_id": "c65a9f31490d2969",
+            "paper_id": "P0162",
+            "row_sha256": "6f4e774cc9d6ea55c916146b3ad9418f344107fa542cb837565db2d36ff1495b"
+          },
+          {
+            "measurement_id": "c65f6714aff8b89b",
+            "paper_id": "P1403",
+            "row_sha256": "3f1916c8c9182340b05720f2c034494be6bf6fa6727a226655ada7eea923a6de"
+          },
+          {
+            "measurement_id": "c6959690202567d6",
+            "paper_id": "P1071",
+            "row_sha256": "279f5c9cc9abfa997bd628c54e553b57c5fb8bed9ff56b73aa79db2b97d0d7b8"
+          },
+          {
+            "measurement_id": "c6aa56d79feb0880",
+            "paper_id": "P0656",
+            "row_sha256": "2e98d5c5ee9b5285b50865b797124743cdf48c45fa4964657f1102c16c68c0f3"
+          },
+          {
+            "measurement_id": "c6d643d66eeca4a0",
+            "paper_id": "P1180",
+            "row_sha256": "d4726c369784083cf93f53355b31a0cba76323c526ef979e7c770aaf5c7096d0"
+          },
+          {
+            "measurement_id": "c6efafdf4fef3990",
+            "paper_id": "P0885",
+            "row_sha256": "6beb5813f36e754f3386903558c2bc371cd558a0a85b9d40947ca37c463053e4"
+          },
+          {
+            "measurement_id": "c71e240696266056",
+            "paper_id": "P1268",
+            "row_sha256": "b7896bf92e71470d9fb0456f8768dd8d64d231926990dfd1869814c322909288"
+          },
+          {
+            "measurement_id": "c7558081f1e7da10",
+            "paper_id": "P0362",
+            "row_sha256": "d8e54cbb16e96563ecee2bf99790216b9e80bfaa3d432bab5af772d59fccecb3"
+          },
+          {
+            "measurement_id": "c75ff8bb35715430",
+            "paper_id": "P0245",
+            "row_sha256": "d00e8ea0399f05fec553374229f9c6b9f3bf36a139177731d675cd4b4685aa4f"
+          },
+          {
+            "measurement_id": "c89d9cb114b5e099",
+            "paper_id": "P0332",
+            "row_sha256": "14929258aa6799377b7ba5d328f100b950392f1ae09afeeb916107c526ef87c1"
+          },
+          {
+            "measurement_id": "c906848a35f115dc",
+            "paper_id": "P0211",
+            "row_sha256": "d2be498c863081283406da06cddc28ddced304c3e888afd86819ad296e810605"
+          },
+          {
+            "measurement_id": "ca9c8df4a7d0f947",
+            "paper_id": "P0249",
+            "row_sha256": "001957f5e492b002f76bc6d5755bc2f04298bb8323c9642de28658e2de3eb30a"
+          },
+          {
+            "measurement_id": "cbbcbd70c498a8cb",
+            "paper_id": "P0169",
+            "row_sha256": "4164f3cd4bb49d4ac6d70e3ac47c14d0e2d3f5fd9ae366061a31fad6a23bf121"
+          },
+          {
+            "measurement_id": "cbd0f9c9a15b368e",
+            "paper_id": "P0736",
+            "row_sha256": "b8378ef91abe5b08816df832f3f0b4c49c4eb851aa2f711911748a4614e1d8d4"
+          },
+          {
+            "measurement_id": "cc1e4d19409c51d2",
+            "paper_id": "P0924",
+            "row_sha256": "aa1ee04fd45d4551ebded3f872786a4aa86d728b53cbf139bc25988cc2f8f31a"
+          },
+          {
+            "measurement_id": "cc265ab6b1abd2b8",
+            "paper_id": "P2063",
+            "row_sha256": "dbc80198e116fb570e845b68f06298b6fbcf86ea43872cf55add6d973b4145fc"
+          },
+          {
+            "measurement_id": "cd55e7943706d063",
+            "paper_id": "P1671",
+            "row_sha256": "d2c2b31f43b34e469bf797bf5f1624718384f95363dc009ef891b3a105fb9ecf"
+          },
+          {
+            "measurement_id": "cd6cebe88767744c",
+            "paper_id": "P0279",
+            "row_sha256": "dceb975cbc3c05160627e84b23000f9777b0f6f550ae469587047b244ec17c4b"
+          },
+          {
+            "measurement_id": "ce034e1d3d0ffd13",
+            "paper_id": "P0732",
+            "row_sha256": "4e28290806f56ee63a5959de8c5c947c932434830f6ccc0a0fe0f6e9ee76adf0"
+          },
+          {
+            "measurement_id": "ce3934755960ad24",
+            "paper_id": "P1085",
+            "row_sha256": "c0ec09d22f08f711ad916656b08d02ec85aeb279f2532b9973b39b1b8bf37edc"
+          },
+          {
+            "measurement_id": "ce9667f98b3ca8fa",
+            "paper_id": "P1268",
+            "row_sha256": "40838cad5d2a641e891436940e4bd642378293201efd8f6dd04ecf50a50bf648"
+          },
+          {
+            "measurement_id": "cedebec9e284f526",
+            "paper_id": "P0573",
+            "row_sha256": "2919f87d29d43161b2fc63b17b47b7cb1a1a0a95606ff734f7aa6543bd3cc714"
+          },
+          {
+            "measurement_id": "d029979154929f8e",
+            "paper_id": "P1657",
+            "row_sha256": "417b262351e72f1ba48159f78ccd9c03f5d74572f1373a79b69bb893c02ec3ef"
+          },
+          {
+            "measurement_id": "d04a059e309b3880",
+            "paper_id": "P0249",
+            "row_sha256": "c7550ba6ba2123dd67b7dc04dd3d1211695c0cd9abb847f6f70a073ab8829fd4"
+          },
+          {
+            "measurement_id": "d0dfc1a78b589cd9",
+            "paper_id": "P1250",
+            "row_sha256": "e8fb2918c4139ef59636d421a28d246cab9f5f1b02345fa682e0880849646223"
+          },
+          {
+            "measurement_id": "d11c9403aaa52e19",
+            "paper_id": "P0398",
+            "row_sha256": "4ddbba03221850762f7802160b75382c5a78e542bd2548d97e7befb768fc1cfa"
+          },
+          {
+            "measurement_id": "d125f92baf6b0f36",
+            "paper_id": "P0387",
+            "row_sha256": "e342c6d883c6d68f72278234fb8db52df6b4a54152d0828fa3377ad2b657dea3"
+          },
+          {
+            "measurement_id": "d143a604ea221103",
+            "paper_id": "P0885",
+            "row_sha256": "0b7416af2c9bef7d94cb42eb9f0a85a7bf233559d719e65c77022d948f5a89ed"
+          },
+          {
+            "measurement_id": "d14a284502b4d8bf",
+            "paper_id": "P0720",
+            "row_sha256": "2784b50b1b5ccb1c4fd8307e8f1acf4fee8f0dfb2926e8ad68350109bbb1686f"
+          },
+          {
+            "measurement_id": "d22eef3131b82453",
+            "paper_id": "P2025",
+            "row_sha256": "f81e5d26a97d911be97f53460cfa33c979c664cb361544e3b1693567b6316c74"
+          },
+          {
+            "measurement_id": "d261f2452b0f9529",
+            "paper_id": "P0902",
+            "row_sha256": "308806790c6a503f92bfef84ac54cf48b4ef04e6edfb49c9527ac7aa4a90c0df"
+          },
+          {
+            "measurement_id": "d2a83f5449ac9ae8",
+            "paper_id": "P1125",
+            "row_sha256": "c3e3c19ff0ae08eb296acc0ad36a8fecc7fbb7446d8e877d642e19f7ad5bbe9f"
+          },
+          {
+            "measurement_id": "d2b6b49a60f448d4",
+            "paper_id": "P1951",
+            "row_sha256": "4954d3171dec9217e693145e0a51bf9e233cab4b6405bfa954e536c4318df5a8"
+          },
+          {
+            "measurement_id": "d3d2b8f49de2548b",
+            "paper_id": "P0727",
+            "row_sha256": "4c88deb24a6602dde4d20aca781fc74021a93c3d4c08e7ca7955b2d57ea9ead5"
+          },
+          {
+            "measurement_id": "d409115ec2e46f08",
+            "paper_id": "P0584",
+            "row_sha256": "e60a1952c783db63f81a447ae5ddfaeaece6ca7c3e11f050a9c880581b0209c1"
+          },
+          {
+            "measurement_id": "d41cf77c01c19f08",
+            "paper_id": "P0321",
+            "row_sha256": "51ba8584d4f900a2b18956fb9eb0b56604659e1f4d1f5cce65f6918e4af58c20"
+          },
+          {
+            "measurement_id": "d4968e5be6c6bd04",
+            "paper_id": "P0720",
+            "row_sha256": "8604b438ed5fb6dabeca875b2d922cb3bdf25979fdf6a9d24e2bdd20121bb21b"
+          },
+          {
+            "measurement_id": "d4c2af0f24b427a8",
+            "paper_id": "P1886",
+            "row_sha256": "da58a54b662eaa6722dcaa28cf0a37e687ebe311b4225e9e360297ced1cf3ff1"
+          },
+          {
+            "measurement_id": "d4eb8310e4f95f1b",
+            "paper_id": "P0169",
+            "row_sha256": "2b928e289eb6878f80dec9b35028201905bab5790f1a66a6aa15daa7a8ebb8eb"
+          },
+          {
+            "measurement_id": "d51341f6491701a0",
+            "paper_id": "P1640",
+            "row_sha256": "14f40c21afa52efad5d263f9ebbc93bfe6f4c8886f7d56b20616600a547b3995"
+          },
+          {
+            "measurement_id": "d54581f7548886fe",
+            "paper_id": "P1370",
+            "row_sha256": "be2e937eff3573ee6e84a95052b08760d6bc3d18a8aaf52d5ccdeefabddc5ae0"
+          },
+          {
+            "measurement_id": "d5c7784976c64136",
+            "paper_id": "P0341",
+            "row_sha256": "5101fd085cf3252cf5fa43e66f785aa886e7228de4f24120d708225bc0b67681"
+          },
+          {
+            "measurement_id": "d5f2c449fdd05197",
+            "paper_id": "P1648",
+            "row_sha256": "f4ed1569e4501cba34561ff89d737883a0a13bb62d87b5cd5d6d7cdcba441674"
+          },
+          {
+            "measurement_id": "d6c49df26a205492",
+            "paper_id": "P0314",
+            "row_sha256": "6cf3cae4701094af8d938d36ead079f1aa7a31f029c63479a58a7c80235290d0"
+          },
+          {
+            "measurement_id": "d6eb61d6a6355385",
+            "paper_id": "P1229",
+            "row_sha256": "b3c46ff70c27ce2d4833bc6ba93a524c8a9cc8bb29bcd0f00e83d96364af1b3d"
+          },
+          {
+            "measurement_id": "d776df1edbd3297c",
+            "paper_id": "P1200",
+            "row_sha256": "c5b183d4eefb02dd64358697cf5caeb26cbdf50a6db1e7c9efc6941e375f3d8a"
+          },
+          {
+            "measurement_id": "d7801ae72aaf5e3a",
+            "paper_id": "P0420",
+            "row_sha256": "deb69e6c5395ded22eff2521f81c6f32d498028c2bf68dec28a48e87dd39beac"
+          },
+          {
+            "measurement_id": "d8dc4f51158c9509",
+            "paper_id": "P0660",
+            "row_sha256": "c9fc76893d59de26fe289f5efa5bd398a593b3340b0019ee601ec06fd931dc13"
+          },
+          {
+            "measurement_id": "d8f66129c418c021",
+            "paper_id": "P0362",
+            "row_sha256": "2d428a4b570b51c62592a99950a4a5dd89ebbd315b7099e4eb4d676e4ba83ce1"
+          },
+          {
+            "measurement_id": "d96dbe9fe59496a2",
+            "paper_id": "P0885",
+            "row_sha256": "1aeeb398ebbd411fef13ae0a68ff81a4b2d2a295d38386ac71f950edc01fd989"
+          },
+          {
+            "measurement_id": "da11d8e0c4fecbfb",
+            "paper_id": "P0221",
+            "row_sha256": "95a8d0f1cdbf9c68838cedd212554ed526f9f9092222c8628d010fc1acb7c0f9"
+          },
+          {
+            "measurement_id": "da377cb73ad023b5",
+            "paper_id": "P0833",
+            "row_sha256": "2924206de9221efa2b48ed5b67fdd5f72bc0a660c00bb27997935e9a9efebea0"
+          },
+          {
+            "measurement_id": "da41eb0a0abcbd93",
+            "paper_id": "P0381",
+            "row_sha256": "07b113695175cf2ffd0aedabc8a91f1b0fb437dcb670224f7aa3003d49651d6d"
+          },
+          {
+            "measurement_id": "dac85cbf6ea69a72",
+            "paper_id": "P1596",
+            "row_sha256": "a9f3a721a003621470d7eecaac17be9fcb92055ab939f14cd37a3a0d96e779c4"
+          },
+          {
+            "measurement_id": "dae66b824317cdc5",
+            "paper_id": "P1110",
+            "row_sha256": "5e6ae009194f8d10cf3afe38933be2e7895a2ec1ada3321af7a7ba2d39cada04"
+          },
+          {
+            "measurement_id": "dbc8e07734753fe5",
+            "paper_id": "P0962",
+            "row_sha256": "7573f0b80748bdb10022a646a12a591c6b3c3234356bce5543dd7adcdd7c7071"
+          },
+          {
+            "measurement_id": "dc1c88ffa956a121",
+            "paper_id": "P2045",
+            "row_sha256": "25a8feacc202244815a19d769237e06e5d1145542208b353d4488d555c46871c"
+          },
+          {
+            "measurement_id": "dc51bcab5f8dd763",
+            "paper_id": "P0109",
+            "row_sha256": "92d0d809189fe9059d897463755023283a7c5236513f95d0973c6d8503bf5665"
+          },
+          {
+            "measurement_id": "dcd14470bbea2365",
+            "paper_id": "P1540",
+            "row_sha256": "6fda54dca25b039a83b521584918144a4b3c40bc0a5f1433fffd8135e535c055"
+          },
+          {
+            "measurement_id": "dd21c26284eb07a7",
+            "paper_id": "P0660",
+            "row_sha256": "7b66d9fee676b2144fdae8f73d591821a7241b09d6df18eeeb1de881d5e78a57"
+          },
+          {
+            "measurement_id": "dd607c2da50ad57b",
+            "paper_id": "P0480",
+            "row_sha256": "cc146a856a80f8e730b0e8c3d8d9f3969c60a31e0ce7907dbe3c0e44a4d10bcb"
+          },
+          {
+            "measurement_id": "defcaaa4f638a669",
+            "paper_id": "P1110",
+            "row_sha256": "87cd603a3d900a53ac3f3d86706f7e114b3a5d18866a5fccfb2b07730b5ace62"
+          },
+          {
+            "measurement_id": "df99a812ef5f3fe5",
+            "paper_id": "P0160",
+            "row_sha256": "5b51fe5a46e9cf43a356ec78d00df1e4ad6618110a918ad017dc6b05aab47e1b"
+          },
+          {
+            "measurement_id": "e061ea5ac77edfbe",
+            "paper_id": "P1082",
+            "row_sha256": "0f699471380242ff17cc627711ab6bf96f3a8cc208e51804aa068ad9ce4c70df"
+          },
+          {
+            "measurement_id": "e0e7b53ffb332700",
+            "paper_id": "P1827",
+            "row_sha256": "010b378d6aa8545d9e601896e424db0502e8dea018ac777dab3fd215d4c0d67b"
+          },
+          {
+            "measurement_id": "e14a3be9172d28b8",
+            "paper_id": "P1640",
+            "row_sha256": "291519482cee65b4512b776ba11d6a747496ba61e5888da3477446e6bba89cf3"
+          },
+          {
+            "measurement_id": "e1719439df35c851",
+            "paper_id": "P1674",
+            "row_sha256": "8ed2bbbc6e7a69897636cad4227bcc42db6bf5233d022d016ef721189bdcfff7"
+          },
+          {
+            "measurement_id": "e195c36a776a341f",
+            "paper_id": "P1883",
+            "row_sha256": "9bdc9b1cc18e7bbf64b32695540410ae48b199824ab94f9a2e4cc6ebbc633aeb"
+          },
+          {
+            "measurement_id": "e19c15c093c90d67",
+            "paper_id": "P0892",
+            "row_sha256": "1c28ce15eb9901783d64fe0488fef2e4304a41b10cb15a6c2bbb211b65c79b38"
+          },
+          {
+            "measurement_id": "e1b62ea3645cace1",
+            "paper_id": "P1032",
+            "row_sha256": "bd3be9dae0040546b62d8b555ab15adf82d3c80a65cc1692a2ec5ba89afb25c0"
+          },
+          {
+            "measurement_id": "e1c7d4bb1fd194a8",
+            "paper_id": "P1441",
+            "row_sha256": "99468ee6f780e836cd78e056fedafcc8d3699c37de110f91994f86cac1ec1655"
+          },
+          {
+            "measurement_id": "e2e9b294b3602261",
+            "paper_id": "P1069",
+            "row_sha256": "4e6fbe1972fc46e292ef542ef401c9896491ee17e1b4b5ad027f528f66422479"
+          },
+          {
+            "measurement_id": "e2f61558d284e754",
+            "paper_id": "P1596",
+            "row_sha256": "61a3b332d1eccdb97e120bbc0968562e8c7cf36bad35302c3762940fcf19e9d8"
+          },
+          {
+            "measurement_id": "e3411601513349ce",
+            "paper_id": "P0381",
+            "row_sha256": "d25803aff6a11fe796386ffa30db0df5d9de4e9b5c2e75d69a26772d74089113"
+          },
+          {
+            "measurement_id": "e39b74d0e5b7ed77",
+            "paper_id": "P1878",
+            "row_sha256": "76a90ad8ff1bbca7e5360b21d6ee2153e6ef13ebbfb27ba8c92747db2161c9fa"
+          },
+          {
+            "measurement_id": "e3e9fb98ab143cbf",
+            "paper_id": "P0917",
+            "row_sha256": "22ef0b2104ad2a1540a55f72157191645c0b3b55d7fb99a3dce44946c01d063c"
+          },
+          {
+            "measurement_id": "e47b8ded7f5c4772",
+            "paper_id": "P1795",
+            "row_sha256": "2ac8de135358d6c42dc9e3c886f32ece970432bf16631f2aded4b8d8f91e5b37"
+          },
+          {
+            "measurement_id": "e4c435e44eb0d43c",
+            "paper_id": "P0537",
+            "row_sha256": "88e93a3b75fa2ccb6fd484939610add3027be590603e4acc70f3526f0ed1096b"
+          },
+          {
+            "measurement_id": "e4e654c4a2d52ddb",
+            "paper_id": "P1633",
+            "row_sha256": "ad512401e7c9342e720d20138d70dcae16762bd509284c999303978da8384c3b"
+          },
+          {
+            "measurement_id": "e50a22c01107ac2f",
+            "paper_id": "P0962",
+            "row_sha256": "4689cc5f0ddf5110675b0eaa898ed766b98dea55636c7fd23ce6456645e8d30a"
+          },
+          {
+            "measurement_id": "e53253774607ea43",
+            "paper_id": "P0341",
+            "row_sha256": "f4f6ca34d59bef4638f09a9b38aa43bc8946b74c34be5527247f8300e05246ea"
+          },
+          {
+            "measurement_id": "e6031fd31c32a380",
+            "paper_id": "P1230",
+            "row_sha256": "dabb7d36817b5f980b7cd906353ea97185da87b3bfd0faadb9a78e27cbe0f1ed"
+          },
+          {
+            "measurement_id": "e60c86101498ddbe",
+            "paper_id": "P1119",
+            "row_sha256": "818afab9bd79e9ff40f22370519992d0a24d2d4c82e4e145153269a513d8a015"
+          },
+          {
+            "measurement_id": "e6763ad3b1e989a5",
+            "paper_id": "P0866",
+            "row_sha256": "8f2e2ae8769f685c66fa0df7ccc8577f80714ace04780d5605604d6b275564ed"
+          },
+          {
+            "measurement_id": "e67b65eb7370a84a",
+            "paper_id": "P1827",
+            "row_sha256": "dda618f0a61c8ecbecae2ee3b826f89de57ffe05d14f2a31d0561feb911acc1f"
+          },
+          {
+            "measurement_id": "e6c235fa1d4ad12d",
+            "paper_id": "P0428",
+            "row_sha256": "33e00655fa5eac33549c6ccade0186d588edec02d322d39c0d14fe6dd774f964"
+          },
+          {
+            "measurement_id": "e7140835e6aef59c",
+            "paper_id": "P1822",
+            "row_sha256": "5db4d7c1673913f85304a1702435423f4ecf3b0bb8169f76c9faa3173bb922c6"
+          },
+          {
+            "measurement_id": "e72d7ab51006a001",
+            "paper_id": "P0362",
+            "row_sha256": "8397350ca74920a5c87a1f445434988e5514812ecd053b4d85637db48eab47b3"
+          },
+          {
+            "measurement_id": "e786d49fcff6b5e9",
+            "paper_id": "P0644",
+            "row_sha256": "58467a6b644e20c5952ffde41eb00a2066859dc6d4576fb486718bc0c652233f"
+          },
+          {
+            "measurement_id": "e8149e7a3929a7e5",
+            "paper_id": "P0985",
+            "row_sha256": "c7858a55cc4e1d236ddf93fe0e56bf9531d24bf2cfecc17c02451934dd66b4b3"
+          },
+          {
+            "measurement_id": "e817157fdfc9c2a9",
+            "paper_id": "P1725",
+            "row_sha256": "dfb2984d7cec03e8e6a61bcb09469b89f821a930504e9ecba0ae27bdeb3d9316"
+          },
+          {
+            "measurement_id": "e8219fd99fcf1122",
+            "paper_id": "P2045",
+            "row_sha256": "6fc93c4f2c8a02b184604f01c2f396392bb4f55a98d9b2baba0020805ef50bd7"
+          },
+          {
+            "measurement_id": "e82b9cd3d68872de",
+            "paper_id": "P1494",
+            "row_sha256": "12ede21ac1b1fbcf2ff9ab3ec9fd4135123c4d9d863de439fd8a4ae9fce3b9c2"
+          },
+          {
+            "measurement_id": "e8fbffd34a332b96",
+            "paper_id": "P1596",
+            "row_sha256": "5c9498023425b8483be79dca37421cd8faab5dff417a1ecf5e5792db0f53591b"
+          },
+          {
+            "measurement_id": "e90b5f2f92257c0e",
+            "paper_id": "P1913",
+            "row_sha256": "8e824e71a4f6ae316dd135b03b14a590419b3b6dd2aca57d6befa9d397be6297"
+          },
+          {
+            "measurement_id": "e96eb1c26d0f6bf0",
+            "paper_id": "P0702",
+            "row_sha256": "1496ea9401068c35ce13e0b3fb87e3464948de99bb78006b2527f12c448d9d1f"
+          },
+          {
+            "measurement_id": "e9acd83e863156b6",
+            "paper_id": "P0207",
+            "row_sha256": "380e6a81cc4eaf21e7d9f7226c62a86b8c5a785e6e821f97ae603b8c84cf18f8"
+          },
+          {
+            "measurement_id": "ea1758c9d7656c22",
+            "paper_id": "P1086",
+            "row_sha256": "daee6f95250b75b190834968142c7e0e6b931ba20ce579da66155d9db04764af"
+          },
+          {
+            "measurement_id": "ea7a83406b84e91f",
+            "paper_id": "P1094",
+            "row_sha256": "73f138cad072253814166238afa99a73a64f35615745388503165845f11ae9f5"
+          },
+          {
+            "measurement_id": "eaab329c35c94b8e",
+            "paper_id": "P0516",
+            "row_sha256": "fea64b43e7dcbb96d86b0900d8746150c4db3a91fb8b67d0f832c798f3f2bc91"
+          },
+          {
+            "measurement_id": "eaaf2fe8bb58087d",
+            "paper_id": "P0169",
+            "row_sha256": "a8bcfe80c38e1e577a37ede4e0b03865b26acbe92ae7cd753f8a6fc0af0343cb"
+          },
+          {
+            "measurement_id": "eb1d92fb4145c59e",
+            "paper_id": "P0856",
+            "row_sha256": "04e0aae89a02976c4f3b493129d3bb77ace2ad9fffa50bf0ccb8a12b208c516b"
+          },
+          {
+            "measurement_id": "ec0efff7c86f0fe2",
+            "paper_id": "P0245",
+            "row_sha256": "9a9d5b08ea56c5492dfe2ede1399e6a1b368afa417366124b87878d0e3d0f598"
+          },
+          {
+            "measurement_id": "ec239221b8d656dc",
+            "paper_id": "P1032",
+            "row_sha256": "f94e1c8581bf6b94081b011d2ded1080dad2d64fb141dbeb02091a2658bcab9a"
+          },
+          {
+            "measurement_id": "ec6a70a1f273669e",
+            "paper_id": "P0836",
+            "row_sha256": "6f9d609893a17b089751c9b70b587463e2742f8a4e437e1303cea939c0367be7"
+          },
+          {
+            "measurement_id": "ec7f4b6890bd3073",
+            "paper_id": "P1797",
+            "row_sha256": "4551a136c27d272022b360c0ba024926fb644785681a9ddb257b0dfdc31c7d47"
+          },
+          {
+            "measurement_id": "ed8794902bb03298",
+            "paper_id": "P0985",
+            "row_sha256": "555fb6b463503710561d4de8cc0871739d8028f6af8a66056f13c8bb13600c07"
+          },
+          {
+            "measurement_id": "eea2b1ca4f9b3dc3",
+            "paper_id": "P1441",
+            "row_sha256": "1d02e78c7ec26e2576db08640aabd9f13e1e6a6e513d04c202587ea7143158a4"
+          },
+          {
+            "measurement_id": "ef53073d4f465573",
+            "paper_id": "P0790",
+            "row_sha256": "aff635b4a315d459d41cc40ffff49bac1ad76753490cd4fb7ad2e60c9eb06380"
+          },
+          {
+            "measurement_id": "efce1c2adc154abe",
+            "paper_id": "P0159",
+            "row_sha256": "c2c9c84a32c73fa7e860f1fe332baea54a24e973aeaafab3969d4ff88a7bc9b7"
+          },
+          {
+            "measurement_id": "eff72a93e7c6399f",
+            "paper_id": "P0120",
+            "row_sha256": "57b71f236d9cd86f3dfe0c4a4a3470966502e64ef26c8716dc30fc3de16192f5"
+          },
+          {
+            "measurement_id": "f02267bac2df8751",
+            "paper_id": "P0660",
+            "row_sha256": "706f68181b1ba7e7fb582f86f596d435434726d79e860740c521b3b7dcb52ec8"
+          },
+          {
+            "measurement_id": "f08ae51d97f468e8",
+            "paper_id": "P1822",
+            "row_sha256": "3149b18720570b40dc11d2522d8306ea4377b3f245bac6987f0ece2c7baf2a03"
+          },
+          {
+            "measurement_id": "f17985a119be504d",
+            "paper_id": "P0362",
+            "row_sha256": "62b1bbdf9c832d0c4f185161883bdf868da5bb14695566ad0a89c280e07e66e2"
+          },
+          {
+            "measurement_id": "f213ac028d169839",
+            "paper_id": "P1612",
+            "row_sha256": "adb81d5467ca38edb436cd1c04099b856c5d2b4e33d517a6f94019611a482ade"
+          },
+          {
+            "measurement_id": "f2612975a622ee8e",
+            "paper_id": "P0660",
+            "row_sha256": "0a33e41e29d9059dc0289d44c224c90e80d235a297bdc769914eba308b0a9c48"
+          },
+          {
+            "measurement_id": "f2b5210f00869528",
+            "paper_id": "P0624",
+            "row_sha256": "82ca662d6b46a5743aa9ebc1cf347fd86ff6acfba509113fe7516c9f35f8f466"
+          },
+          {
+            "measurement_id": "f3b231be10d80d97",
+            "paper_id": "P1731",
+            "row_sha256": "bc702d18721fe3b1f4b0646094291281ef9b5e420ef9c1c1f4c40b56489afecd"
+          },
+          {
+            "measurement_id": "f3baf80dfa5611f9",
+            "paper_id": "P1401",
+            "row_sha256": "ccaa7519e8ac90f4e45ec7f0d74a77179686ba449d214f970d13319e9625270e"
+          },
+          {
+            "measurement_id": "f3c181ff02757e97",
+            "paper_id": "P1813",
+            "row_sha256": "2bb9b14d127a642eb69c0c54d7008effe5bbfc61188e9c7b866d2eb722368811"
+          },
+          {
+            "measurement_id": "f493562f5aec78cc",
+            "paper_id": "P1268",
+            "row_sha256": "93a3079ae19b6c80e858b2385ccad801bc2b59dfc271d5c20e7b4e9fe85fb72f"
+          },
+          {
+            "measurement_id": "f4a509ec48936ffd",
+            "paper_id": "P1951",
+            "row_sha256": "fb43cdddd2b2d2201e194701f1b21340df3c3622b493e42d99d9047a66349d4c"
+          },
+          {
+            "measurement_id": "f528fd35af20873e",
+            "paper_id": "P0270",
+            "row_sha256": "82f019a3e3c2a117a5a4e2481d0d42f157b1bd057c566026c208b183150f53e8"
+          },
+          {
+            "measurement_id": "f5ba73ecfed51245",
+            "paper_id": "P0245",
+            "row_sha256": "7758aa954149b0a9b684dc1300e396c21e861289c9a6b22f06970e4672cd71e4"
+          },
+          {
+            "measurement_id": "f614836093508783",
+            "paper_id": "P0885",
+            "row_sha256": "c16bcf80ae2f040dbedea8089649ae9753f1371ddd183ba19dc1d330b07367eb"
+          },
+          {
+            "measurement_id": "f65c254faaff6469",
+            "paper_id": "P1693",
+            "row_sha256": "295111c0c70abc8ea57d119b825f2e5eb6fabcf81a0de846dd5362509dce2f89"
+          },
+          {
+            "measurement_id": "f7054e2f6cf0e92b",
+            "paper_id": "P1961",
+            "row_sha256": "8e861ecbb6e79db5af1a3760ea06171e2ff7e0d268002d6b6a831096640bc8d6"
+          },
+          {
+            "measurement_id": "f7184105bbc3e52a",
+            "paper_id": "P0949",
+            "row_sha256": "64c3aa6dba7392070a1b0df5df3f81c5123a7578d9eb21db64b96859a14b999e"
+          },
+          {
+            "measurement_id": "f71874a0e73d00d5",
+            "paper_id": "P1540",
+            "row_sha256": "e550f52ec2188cf75f4015895295845625ebda306a5119b0461e14d6b5fe8c94"
+          },
+          {
+            "measurement_id": "f7a50bc79e5fde38",
+            "paper_id": "P1633",
+            "row_sha256": "087c6936a9225d4cb1930987e46f45857a12fd72493b201f52877efe29e2c571"
+          },
+          {
+            "measurement_id": "f7c6d602fbd790fe",
+            "paper_id": "P1633",
+            "row_sha256": "0621078dad9527ca9973ff1eb10c82a151625c90d527a085a1bd92740c7f594b"
+          },
+          {
+            "measurement_id": "f85e31e32f10fd5d",
+            "paper_id": "P0763",
+            "row_sha256": "595ba1bf9a92c81189e8cc002d8564143a436a5f1f6d841f49441490fa865cc5"
+          },
+          {
+            "measurement_id": "f87268823f31bfdc",
+            "paper_id": "P1048",
+            "row_sha256": "09de8a8b624798328a882f91350eadbc28a9bbe258d34c8ba3c934f7b2d698e5"
+          },
+          {
+            "measurement_id": "f90b8294b2acc92b",
+            "paper_id": "P0362",
+            "row_sha256": "df07140795da54742b1d451c2d7ccb6f939fa693ca798daf8bf6806878763e3c"
+          },
+          {
+            "measurement_id": "f97d121eca18b13f",
+            "paper_id": "P1797",
+            "row_sha256": "10864ee7bb5cdeb55b67d90ff936c96a6ceacd2f3a31c5ae8f2293eccae539c3"
+          },
+          {
+            "measurement_id": "f9c42fcde510989b",
+            "paper_id": "P0362",
+            "row_sha256": "235cffb7ec8f3928e2a42db56ce0ea8a12bba53bc50e7948c765fbbeb9c77a01"
+          },
+          {
+            "measurement_id": "fa04d5c1b6a4af3e",
+            "paper_id": "P0236",
+            "row_sha256": "380d16897965c4977697f0d69c5ddc4a22c73e8687874d88958f034fed86fa11"
+          },
+          {
+            "measurement_id": "fa33cc1cd350b4b8",
+            "paper_id": "P0362",
+            "row_sha256": "77a01abadaadb51a986bb31d360c64cdc31d3bf6e9fa242a3eea0218602d151f"
+          },
+          {
+            "measurement_id": "fa8d65f74d93a825",
+            "paper_id": "P0573",
+            "row_sha256": "43e906ae9a351e16c188cce91bbffb5732f2f6611162c05f446f17d60f56ef59"
+          },
+          {
+            "measurement_id": "faa7898a8860acd9",
+            "paper_id": "P1873",
+            "row_sha256": "fab5cf72f780573ab2e2fc58b230fc35cc925e75119bee7f8ac9ea2bd382db4a"
+          },
+          {
+            "measurement_id": "fb5d623793924be1",
+            "paper_id": "P0166",
+            "row_sha256": "2d8c500a8c0bf2e6298c3bfaf2c9ddef88d9d73212e540a8f728c2e6c0f057a2"
+          },
+          {
+            "measurement_id": "fc541ea0a0b7dd66",
+            "paper_id": "P1998",
+            "row_sha256": "ff2905d82efdc0d4c223020fa57920e2bea1b390e968f1df95250c753e1ef0b3"
+          },
+          {
+            "measurement_id": "fc6029b48ac599a3",
+            "paper_id": "P0345",
+            "row_sha256": "31c60047bde3ab48a450c741c47ea5c48b755c31aca5cb68bf83f395093be406"
+          },
+          {
+            "measurement_id": "fcb9d6026aea7fb9",
+            "paper_id": "P2063",
+            "row_sha256": "e1d2c1fdfbacee6eb5ac8decfdf9985db3b99614481be0436a6b2c446d38caa2"
+          },
+          {
+            "measurement_id": "fd1923c151f6e9ef",
+            "paper_id": "P1887",
+            "row_sha256": "e251701ce66f86495dd238d7c224807b4deddbcaeb2e0bd47b2868c0c669420f"
+          },
+          {
+            "measurement_id": "fdb4fee9bdae1ec3",
+            "paper_id": "P1032",
+            "row_sha256": "5b51b2e031a2e389c91f601e5f10f7a77bddabbc114de7036893cd9fda16c02c"
+          },
+          {
+            "measurement_id": "fe4a54bd6952514d",
+            "paper_id": "P0160",
+            "row_sha256": "f24cbd0ffdd830f660e04a455ded8bad8ad2e57bc51d92193f1ee1e3031ae44b"
+          },
+          {
+            "measurement_id": "feba02a2b90fbc45",
+            "paper_id": "P1648",
+            "row_sha256": "3710f92452416aacfbbe67ff1f90067dd96101dda94b61edb46068802ebe409f"
+          },
+          {
+            "measurement_id": "fed774a37902d1be",
+            "paper_id": "P0387",
+            "row_sha256": "8c434747c2b83bb503fcfee3f2750f42358c6028f3b84afb607f15b6ee26952a"
+          },
+          {
+            "measurement_id": "ff1592f5c5cfd6b6",
+            "paper_id": "P1523",
+            "row_sha256": "61cd331630296963bb6f970044f5622077ad3fa7caa1dc00f34368ad9655fb93"
+          },
+          {
+            "measurement_id": "ff1fbbf5c57e9d4d",
+            "paper_id": "P2016",
+            "row_sha256": "e1cefa81d13653f8b1b0a4d090ffc878cc760afa6eed6b27a08f50c5f33cb845"
+          }
+        ],
+        "grounding_counts": {
+          "pass": 681
+        },
+        "origin_counts": {
+          "unspecified": 681
+        },
+        "condition_profiles": 196,
+        "scope": "all_bound_measurements_of_one_property_grouped_by_family_and_unit",
+        "counting_unit": "measurement_records_including_repeat_reports",
+        "binding_level": "complete_bound_graph_snapshot",
+        "complete_source_snapshot_bound": true,
+        "claim_support": "not_assessed",
+        "scientific_quality_certified": false,
+        "aggregate_id": "7c1780c287d7651ebb300504170b29683a53a43965bc40bdd4840efe5c474527"
+      },
+      {
+        "aggregate_schema": "graph_family_statistics_v1",
+        "aggregate_snapshot_sha256": "41e145330f633053313072a410b9783dde90f98cb9414a4a8182bb627c1712ea",
+        "aggregate_members_sha256": "1bee5380ad5c4655d2a754bb1246fa83d3f140299c51a745b087aa7a6e73ca7e",
+        "family": "other",
+        "property": "average_voltage",
+        "unit": "V",
+        "n": 34,
+        "mean": 3.119479411764706,
+        "min": 1.1123,
+        "max": 4.1,
+        "paper_count": 20,
+        "members": [
+          {
+            "measurement_id": "065e531037cdf9c8",
+            "paper_id": "P2105",
+            "row_sha256": "d1ef34a46d6bb9806bfd29c320725014c68c384100342b77dc1106c7311d032b"
+          },
+          {
+            "measurement_id": "1dd3061b25fbd59b",
+            "paper_id": "P0801",
+            "row_sha256": "82491e4d08622c8e920c3bfe9fe804eb97c365d672455f2ffadab015400cadb3"
+          },
+          {
+            "measurement_id": "2cd39a0ccca43797",
+            "paper_id": "P2045",
+            "row_sha256": "0dd44efe85092a300c9b7a3d1e505791f9b6e998c17f33b5960f8539210a6fa5"
+          },
+          {
+            "measurement_id": "2ef36020cfbaf3f0",
+            "paper_id": "P1052",
+            "row_sha256": "e365989f4657afe6754efe210f0bdbc46a5251ff01578adfef9a6f6370484941"
+          },
+          {
+            "measurement_id": "3c91a9e1e5ec04a3",
+            "paper_id": "P1822",
+            "row_sha256": "b33481ccc1a133c6d79f2c010e04587c0abedb97e660b6bffc98b864ba9ce869"
+          },
+          {
+            "measurement_id": "3d3f78ae42a66133",
+            "paper_id": "P0178",
+            "row_sha256": "60258545b1d150c0d4a4d33c7f160bee7e5a095e3798539487d5203b92261292"
+          },
+          {
+            "measurement_id": "3e5b3f9f2bb16738",
+            "paper_id": "P0801",
+            "row_sha256": "611bf1deadd1568db8d8e0c2bda9880a8e3cb369432d1aad4b67cffbcd42f709"
+          },
+          {
+            "measurement_id": "3fc5c7fbcf7c780e",
+            "paper_id": "P1878",
+            "row_sha256": "85ae0c8500c31f5b4a9d08d4571572403b1538ec3ecdb483ced1f566217f18a4"
+          },
+          {
+            "measurement_id": "42a9b2f5f87660c6",
+            "paper_id": "P1878",
+            "row_sha256": "ba68c1b114d2e3bb7c03213c4ae209e08584cb2d30d84d72866d6942fb61335b"
+          },
+          {
+            "measurement_id": "4cc30c2eaddb1313",
+            "paper_id": "P2124",
+            "row_sha256": "42e6be0340b1edcae700d07dd63c5f827148d1df5930eab2c3a647d04d38fc70"
+          },
+          {
+            "measurement_id": "4fad8f96827b7c4d",
+            "paper_id": "P2133",
+            "row_sha256": "f0fa3993107495fa702f1f235b2a3119680a2bb15f0323b06a2592be9964e057"
+          },
+          {
+            "measurement_id": "52549937229a0a2d",
+            "paper_id": "P0440",
+            "row_sha256": "a27ef3813957791af3cb84057671b0c9b52aa0e886344aa65a29bab7c7350a58"
+          },
+          {
+            "measurement_id": "52bc5fa4b71f4ba9",
+            "paper_id": "P079",
+            "row_sha256": "07b83f8f11418d49bb125e87126e798f83292d3b23518dc8dea7d1b53617b8c2"
+          },
+          {
+            "measurement_id": "53e6758519d44578",
+            "paper_id": "P0537",
+            "row_sha256": "b7434efcb4b0b46f39e86754831bfdb3f70d8b4727b325b03b8f98418629f512"
+          },
+          {
+            "measurement_id": "5783983bcfb6648a",
+            "paper_id": "P1180",
+            "row_sha256": "80389479977d32309364fd6e88aa3319a2b19ed75035927ac447f573ab37129d"
+          },
+          {
+            "measurement_id": "64cbb4842779a332",
+            "paper_id": "P2133",
+            "row_sha256": "8e9b525079b8e5f9a42cff52401fc2ac9b56f82341c3b1f80ea3fc68ad806bdc"
+          },
+          {
+            "measurement_id": "6c07477b3ce6edfa",
+            "paper_id": "P1439",
+            "row_sha256": "266bf430ba369cdec1035b04834450f7f8ca65c7750e2c0393c4e4b8bfa8d599"
+          },
+          {
+            "measurement_id": "6e1799e96f5afa02",
+            "paper_id": "P079",
+            "row_sha256": "c7a82aaa93b16bea1322dd301591beee2fbcf8864fc811cf320911704b5b461e"
+          },
+          {
+            "measurement_id": "7a8a7d09e6619de8",
+            "paper_id": "P0801",
+            "row_sha256": "439ecbf93d8a44b5ba89ba02b80a1445d2d03c7553664b6183606bbde82fa408"
+          },
+          {
+            "measurement_id": "90ca46d49d10f642",
+            "paper_id": "P2124",
+            "row_sha256": "fb746e814ec82f53e6ffeb0ee5e22fef47b441496e99ae1ad96c8d95f8082908"
+          },
+          {
+            "measurement_id": "94a7b727e234acf7",
+            "paper_id": "P1822",
+            "row_sha256": "e6126a820de4a3d2edf46ce3829d0d4afc13e068558699a1044969a909f36cc0"
+          },
+          {
+            "measurement_id": "9d3f65605abe6b99",
+            "paper_id": "P2278",
+            "row_sha256": "6f179352d1b468e654b3ab03c918211420a205f7531db0ada0ab34518d1441fd"
+          },
+          {
+            "measurement_id": "a757bde713f54d6d",
+            "paper_id": "P1822",
+            "row_sha256": "0121a488a1584f5d0d2d0d8f8311b8bebbb53728a5b5e37dedf7eecfaca5b454"
+          },
+          {
+            "measurement_id": "af19d487bae8ffa6",
+            "paper_id": "P1842",
+            "row_sha256": "e4c8f9eeb9533cdd51ea705b5d26812e0a4da83302e257522d0a5e29ab672ad1"
+          },
+          {
+            "measurement_id": "b22533862da854a9",
+            "paper_id": "P1461",
+            "row_sha256": "95bf4002352af227d72839d084a3d227f5a957a50dafac95d5c0e7024efafab4"
+          },
+          {
+            "measurement_id": "b8789f95ea6458ef",
+            "paper_id": "P2105",
+            "row_sha256": "b03fe124b6e831950d1a62d01e18a4682bf8d102c53df1cea4bebfef6157ff6f"
+          },
+          {
+            "measurement_id": "be570b47b2f8dbf9",
+            "paper_id": "P2278",
+            "row_sha256": "fe3d0b6ef13aab681c10566ae78429645d5c98277a031b31f542faf6f314e8b5"
+          },
+          {
+            "measurement_id": "c4b1bf4960b83923",
+            "paper_id": "P1822",
+            "row_sha256": "e02e72a10c9dfb42ee5868dd07f50a17da19b160442c1c53e215924f237c3bb1"
+          },
+          {
+            "measurement_id": "cbc59cd4bebf045f",
+            "paper_id": "P0440",
+            "row_sha256": "eea6cc6b032525ed0edd3f862ef7ecc0369d057cc666af8be8ab49bb186d8fbd"
+          },
+          {
+            "measurement_id": "d5f334599466b09f",
+            "paper_id": "P1052",
+            "row_sha256": "7cd54a72728799f7f1305812ec45117af6e34f10fcd22e2cf3f61ad44ba0916c"
+          },
+          {
+            "measurement_id": "d9790fd7357756d8",
+            "paper_id": "P2105",
+            "row_sha256": "a13b0585d9be03251e797982c28fd19e9a319b667632c0862efb482d2d36a387"
+          },
+          {
+            "measurement_id": "e99ce4604ff88896",
+            "paper_id": "P2297",
+            "row_sha256": "caf51e650d5e73ad29c095936f2e95923874fe22e0d71fc0a27c5a79e5a05ace"
+          },
+          {
+            "measurement_id": "f0d067a777f08b29",
+            "paper_id": "P1256",
+            "row_sha256": "5943f39b7d8cab820b0f52372239eea636e35f93afc58efeb176914c396e8115"
+          },
+          {
+            "measurement_id": "feb1052e544ab8f5",
+            "paper_id": "P0941",
+            "row_sha256": "41c703623e102a344da23ec67e840d918ca163defbb2151124c413f2aebda133"
+          }
+        ],
+        "grounding_counts": {
+          "pass": 34
+        },
+        "origin_counts": {
+          "unspecified": 34
+        },
+        "condition_profiles": 19,
+        "scope": "all_bound_measurements_of_one_property_grouped_by_family_and_unit",
+        "counting_unit": "measurement_records_including_repeat_reports",
+        "binding_level": "complete_bound_graph_snapshot",
+        "complete_source_snapshot_bound": true,
+        "claim_support": "not_assessed",
+        "scientific_quality_certified": false,
+        "aggregate_id": "2d13339fc2b5e2eb014542732acfdd204b64ccf186d9fc04c69da353ab0e6f41"
+      },
+      {
+        "aggregate_schema": "graph_family_statistics_v1",
+        "aggregate_snapshot_sha256": "41e145330f633053313072a410b9783dde90f98cb9414a4a8182bb627c1712ea",
+        "aggregate_members_sha256": "5885b88629eff163d5ed36f6e429b6fd613b81149d158b2febc48b48a0ed5acf",
+        "family": "other_oxide",
+        "property": "average_voltage",
+        "unit": "V",
+        "n": 12,
+        "mean": 3.2955833333333335,
+        "min": 2.67,
+        "max": 4.3,
+        "paper_count": 8,
+        "members": [
+          {
+            "measurement_id": "1313a3f1760e8cb4",
+            "paper_id": "P0308",
+            "row_sha256": "dbc0d14f9e58e0c97a0525fe4df011437f1d8969bb3da1caa7c5b1358d16ebe2"
+          },
+          {
+            "measurement_id": "18b69d6cad3ecd3a",
+            "paper_id": "P0628",
+            "row_sha256": "7802191735123151f73426f8a6afd7cc6d9ef84792efcb70f5a9d06e65cbcfa1"
+          },
+          {
+            "measurement_id": "5752fa9d5b43cd03",
+            "paper_id": "P1229",
+            "row_sha256": "ee2e34588f218ed6bb81b711981607d2dcab7f4beb6435300bb728ba42e35b7c"
+          },
+          {
+            "measurement_id": "5cdbf03fabb4036f",
+            "paper_id": "P1868",
+            "row_sha256": "f2c579327ee9ace4b4153903b715e5647a461b2b5c1676f794e1028f9f712cb8"
+          },
+          {
+            "measurement_id": "6733dcdeb6fa4d70",
+            "paper_id": "P1121",
+            "row_sha256": "4c36339b37435d758c20fbb646bebd595ec9973b4c42ee4cea4c38100aabffd8"
+          },
+          {
+            "measurement_id": "67bb6f3c727769f3",
+            "paper_id": "P0628",
+            "row_sha256": "7b6597bf74f0be8e7db9a3667455395ff06146b37ea750dbdce1022e957fd50c"
+          },
+          {
+            "measurement_id": "8c2c29a39365f8b6",
+            "paper_id": "P0112",
+            "row_sha256": "4b1b56163605fadf10b63e2b97db064625010affe603cb7c8b4bd5b28c60583b"
+          },
+          {
+            "measurement_id": "93acd10d887b247f",
+            "paper_id": "P1868",
+            "row_sha256": "5a43dcaa5b57111f6a37c62b83074137f45a020520fca7772d89aea515e35317"
+          },
+          {
+            "measurement_id": "95305129bdba17f2",
+            "paper_id": "P0461",
+            "row_sha256": "6ef559761af835114bb0a033970e7709e7b0922018a91c5ec2b96b0649908f9f"
+          },
+          {
+            "measurement_id": "a4281ea9eb4c3598",
+            "paper_id": "P0461",
+            "row_sha256": "8fcbf119973d25c818692e5c92c7020659f41c6f4b5035d845b36ed77c88cdba"
+          },
+          {
+            "measurement_id": "e2f038a5695d6f75",
+            "paper_id": "P1229",
+            "row_sha256": "e464f53bf9c0a5c7680dd50758ca641c99cd0f499b793b0c6fc3e4733b73d144"
+          },
+          {
+            "measurement_id": "f16933507ac4a231",
+            "paper_id": "P0933",
+            "row_sha256": "4da1044c3a85c4df8c407ff9e699ab4fea49fc55731184a9adc282a830b8de3f"
+          }
+        ],
+        "grounding_counts": {
+          "pass": 12
+        },
+        "origin_counts": {
+          "unspecified": 12
+        },
+        "condition_profiles": 5,
+        "scope": "all_bound_measurements_of_one_property_grouped_by_family_and_unit",
+        "counting_unit": "measurement_records_including_repeat_reports",
+        "binding_level": "complete_bound_graph_snapshot",
+        "complete_source_snapshot_bound": true,
+        "claim_support": "not_assessed",
+        "scientific_quality_certified": false,
+        "aggregate_id": "fb81f94aea209331cdc35ed63c91b6aa77798d53224c0dbf526d578bb66e879e"
+      },
+      {
+        "aggregate_schema": "graph_family_statistics_v1",
+        "aggregate_snapshot_sha256": "41e145330f633053313072a410b9783dde90f98cb9414a4a8182bb627c1712ea",
+        "aggregate_members_sha256": "735508c8b50b80586eeafe787e6d34784a5bd6010b092c706f9af542ecb584b7",
+        "family": "pba",
+        "property": "average_voltage",
+        "unit": "V",
+        "n": 31,
+        "mean": 2.824193548387097,
+        "min": 1.16,
+        "max": 3.61,
+        "paper_count": 8,
+        "members": [
+          {
+            "measurement_id": "099f9fa3214bae9a",
+            "paper_id": "P2238",
+            "row_sha256": "4aeb593342c84059e9b69290466e5bd550e8dba55aae78dbffde36f761c93309"
+          },
+          {
+            "measurement_id": "0b8bda4e1134e60c",
+            "paper_id": "P2237",
+            "row_sha256": "82a482bc972bbd628c1050702b662c9b35fb2adb9cf943713e0d8bb995d7b06b"
+          },
+          {
+            "measurement_id": "176ef701fe3159de",
+            "paper_id": "P086",
+            "row_sha256": "13c28bc9a9495d68e64f584e7c34d1be8fc8cb915f4194d810f09a37318508a3"
+          },
+          {
+            "measurement_id": "20f8a18215abab62",
+            "paper_id": "P2237",
+            "row_sha256": "8b6d81a20545d2077cf637ec22ab2074ad84d9d4d731d6f35aa471a274ccaa4f"
+          },
+          {
+            "measurement_id": "2d77d3f4d83bfe15",
+            "paper_id": "P2177",
+            "row_sha256": "b68c6207cd2450804e814bf8a58bba7ed8d27dc0c54375c32eedb091370c7334"
+          },
+          {
+            "measurement_id": "2f827d61dd3466df",
+            "paper_id": "P2237",
+            "row_sha256": "47dfeb1a0f4a35832b44f7b5162e128abad02ad2e8fcee3b6f3f2f516140e704"
+          },
+          {
+            "measurement_id": "38a6c1ad38aff2e8",
+            "paper_id": "P081",
+            "row_sha256": "5ee9da4cc79a25e72a1ad2a07bab8ece12a49a898f6562823b81b3795384dc9e"
+          },
+          {
+            "measurement_id": "3d7cc4a457ef9d9c",
+            "paper_id": "P2237",
+            "row_sha256": "0b34dfd51d55f9f2a6f12801cedf2e704e8ef000b83115028814f7e1c98b2b15"
+          },
+          {
+            "measurement_id": "5b33d1e77e514c80",
+            "paper_id": "P081",
+            "row_sha256": "f4c5a422615ed3e404b9b0491e5249598669cad0b82a964ebd68b5cdeefba1fd"
+          },
+          {
+            "measurement_id": "6ca457f029ae7cb9",
+            "paper_id": "P2237",
+            "row_sha256": "629750573459a61fad490ae477c9c05badc581b3e1bebb328dcffceef6be324d"
+          },
+          {
+            "measurement_id": "7413342939146efe",
+            "paper_id": "P2237",
+            "row_sha256": "0a72e11ef676b9ee01c3f5c4b3f63cd58b87d812b93aa443ab686171c43dced2"
+          },
+          {
+            "measurement_id": "76c33c54617d578a",
+            "paper_id": "P2203",
+            "row_sha256": "fd86987a8a9ced5f76370c84b010ee9c48906335df844396cf1c80cd4c18fd2c"
+          },
+          {
+            "measurement_id": "7b10a9a5ee4f4d15",
+            "paper_id": "P2237",
+            "row_sha256": "8fd956038918c79f82452ddedcc294e8f29e38f2a6c3ed087f8248c7a4ec3135"
+          },
+          {
+            "measurement_id": "830f46635904dec1",
+            "paper_id": "P081",
+            "row_sha256": "a75a44a5efd74e3760d246a278fbd1ec8dc7839199eafd215c2ea681efab2b23"
+          },
+          {
+            "measurement_id": "866e4ad80e9a8804",
+            "paper_id": "P085",
+            "row_sha256": "1d5c22cb312870277b042c65bef6368c4fb6ec99d18a21d2844fd2c663829b1b"
+          },
+          {
+            "measurement_id": "890528a171c1197f",
+            "paper_id": "P2237",
+            "row_sha256": "a37336bffc0363dff0ecc268629dfb31fb09b524c129c608485e4bacfb0da821"
+          },
+          {
+            "measurement_id": "981ecd397671f9e4",
+            "paper_id": "P2237",
+            "row_sha256": "98c638cfbd47e5c49e81d2da08a7914f387342ab6972659b5557ceca296b5043"
+          },
+          {
+            "measurement_id": "b4c56b98666d3ba0",
+            "paper_id": "P086",
+            "row_sha256": "6f82c0c47a8d4c7522ac1290580b37e36df8407d4d9451c34a8a7e23da2395d7"
+          },
+          {
+            "measurement_id": "be370a4fdea02961",
+            "paper_id": "P081",
+            "row_sha256": "4c468bd2456b96773f47e1aabbfd485edb4860a6ac474c2b6d7bcb07efb16c19"
+          },
+          {
+            "measurement_id": "c05a3c84f84eb9a5",
+            "paper_id": "P085",
+            "row_sha256": "46625774ad78e272a4e8ca311acbf07e1ecb92d4d3d2668fa703572daf17af31"
+          },
+          {
+            "measurement_id": "c4d97541668e9a03",
+            "paper_id": "P2203",
+            "row_sha256": "6a2d1f095dc0ff95f08e332e73529e8ac9043d26eea3478094dc75e225e7efcb"
+          },
+          {
+            "measurement_id": "c9659120288feb45",
+            "paper_id": "P081",
+            "row_sha256": "1bb8a46a96189b9144f4fea2b911e661f9d5f461acb482a8d20c3075bf39a572"
+          },
+          {
+            "measurement_id": "ccefd21bb0952797",
+            "paper_id": "P2237",
+            "row_sha256": "7e6f792932245ae5760bc77e8ebc8448a6f47c61d971d2986f93d761c05ae22f"
+          },
+          {
+            "measurement_id": "d1a296d863ac9b8d",
+            "paper_id": "P094",
+            "row_sha256": "cd26ce562e44c228a84e80654b90198f9a39d0c13ffda59152195e93c4467298"
+          },
+          {
+            "measurement_id": "dad6072f45af117a",
+            "paper_id": "P2237",
+            "row_sha256": "3fddeadb7209836d785cbf366677ca2483d1c0fb16d5409683e87f660518862d"
+          },
+          {
+            "measurement_id": "e55e927131dadcd8",
+            "paper_id": "P085",
+            "row_sha256": "34829d116d025a55700fc60761aedb074baca1c5681578ef40fa663bb59cd15a"
+          },
+          {
+            "measurement_id": "e58c65d75507c707",
+            "paper_id": "P081",
+            "row_sha256": "b3f44b512963f94d60759c845a93af0144bbb01ff7180becf32705d3bb461659"
+          },
+          {
+            "measurement_id": "ee04cc8b5d22159f",
+            "paper_id": "P2237",
+            "row_sha256": "3f2b5d831abc6740ab7c6767643e3667562e78a8b3cad4d1169e13688296c860"
+          },
+          {
+            "measurement_id": "f09e649192df9584",
+            "paper_id": "P2203",
+            "row_sha256": "bd888be9f6710dbe275832f2f331ed94612d38dba4152417d47cb7d312c7906a"
+          },
+          {
+            "measurement_id": "f90d28267705889c",
+            "paper_id": "P2237",
+            "row_sha256": "f194d6af49af5a22a1ccd82130e498919510a7ef24ea7d38a04adf724c7b33b8"
+          },
+          {
+            "measurement_id": "fc0bcc8eb6647537",
+            "paper_id": "P085",
+            "row_sha256": "2dea7c94d83a44e305a0772ade1062a32ec3d9a2fa5a810a7a3d6897fe43349b"
+          }
+        ],
+        "grounding_counts": {
+          "pass": 31
+        },
+        "origin_counts": {
+          "unspecified": 31
+        },
+        "condition_profiles": 10,
+        "scope": "all_bound_measurements_of_one_property_grouped_by_family_and_unit",
+        "counting_unit": "measurement_records_including_repeat_reports",
+        "binding_level": "complete_bound_graph_snapshot",
+        "complete_source_snapshot_bound": true,
+        "claim_support": "not_assessed",
+        "scientific_quality_certified": false,
+        "aggregate_id": "d3945aa5ace368d948e514149c8061d58f6c6a92c50a1827af49f3c8fc690fb4"
+      },
+      {
+        "aggregate_schema": "graph_family_statistics_v1",
+        "aggregate_snapshot_sha256": "41e145330f633053313072a410b9783dde90f98cb9414a4a8182bb627c1712ea",
+        "aggregate_members_sha256": "189465c180dbca017a1b3d3a2c165f6b4869c8ebff3382baecbdc5cde43de569",
+        "family": "polyanion",
+        "property": "average_voltage",
+        "unit": "V",
+        "n": 87,
+        "mean": 3.185329885057471,
+        "min": 0.66,
+        "max": 4.5,
+        "paper_count": 60,
+        "members": [
+          {
+            "measurement_id": "049900d76054f686",
+            "paper_id": "P2111",
+            "row_sha256": "3d01047262023e6bec330c7f76f88f8c2ba877e8ae5a09fecf7b9b43144ecef3"
+          },
+          {
+            "measurement_id": "09eb7cd8bdf044d4",
+            "paper_id": "P2168",
+            "row_sha256": "ff1c72b04dcefa6ddabae02a0856ea1cce7b94f92da8d31984fa1fa82b845a65"
+          },
+          {
+            "measurement_id": "0b1f725fe25f8451",
+            "paper_id": "P061",
+            "row_sha256": "01336f33895f70780aac2defb5f8f6e591c6eb06bc7fdab24f0bca5e930f55c1"
+          },
+          {
+            "measurement_id": "0dfb4ecbde1da2cb",
+            "paper_id": "P058",
+            "row_sha256": "9deaea7e72c8c8ac110815a97765d8bedd1c05934cfbdd1c81c1930f691c7773"
+          },
+          {
+            "measurement_id": "0f10eef39f1e9492",
+            "paper_id": "P1546",
+            "row_sha256": "e0ad545ff884dcbdd9e70022d9b94239c2bd0fbdc9d1e509eed09cb577f721ad"
+          },
+          {
+            "measurement_id": "0f552f29e938a853",
+            "paper_id": "P2096",
+            "row_sha256": "f1958f9ead8afd9f503e9105506766ff4cbcc54c3e4f9657b88641ba968ad79c"
+          },
+          {
+            "measurement_id": "147cac2c1d66d2bc",
+            "paper_id": "P2134",
+            "row_sha256": "ef281823aa10d314ac9e3f2973656ce692681f1e3d210acc00bbb47df976d0a1"
+          },
+          {
+            "measurement_id": "1791e4497a013cea",
+            "paper_id": "P063",
+            "row_sha256": "5d54da793bbb6412b02c3665e0771b7f5184f1f6d9dcc2bb01b0d63b005ead65"
+          },
+          {
+            "measurement_id": "19440d819d70df00",
+            "paper_id": "P072",
+            "row_sha256": "ac42dba29aa3d31bd9e95348e31f1f3b2d82d1fc399f5de7114380a3d173279c"
+          },
+          {
+            "measurement_id": "1b62251ac18753f5",
+            "paper_id": "P058",
+            "row_sha256": "1ecfd873e630dd5eb5797cda4b7bfef6f7b286fe243ed40890e64a3e3176e2e2"
+          },
+          {
+            "measurement_id": "1c7f3fa972a42e9b",
+            "paper_id": "P2121",
+            "row_sha256": "60866757543883ea6c38341e704bb798385259b1d32b8a2f9cf018dc37b964c9"
+          },
+          {
+            "measurement_id": "1cc6bc9feb5007da",
+            "paper_id": "P0899",
+            "row_sha256": "06e992a312066be1f26f8ded0decbbcf466d5d014f3b1a01b6e98bc0d5cae4f9"
+          },
+          {
+            "measurement_id": "1d6df4d0a591441e",
+            "paper_id": "P066",
+            "row_sha256": "0acb5f4d868ba403cdfd3f4eb1e3f0fc0b055c3f756b5def3440a07b2f2abc5d"
+          },
+          {
+            "measurement_id": "204ba1cfd33f5d51",
+            "paper_id": "P2146",
+            "row_sha256": "c11ff61668470f1cb18aa3a0a50e5cbc22e6de66ffae1071edbe0ad556fb4dc3"
+          },
+          {
+            "measurement_id": "228bd381798ed40c",
+            "paper_id": "P2302",
+            "row_sha256": "d2d494ee1cad4da65028dbfaab1fad2792320ed7601e61281260d268bae6ae75"
+          },
+          {
+            "measurement_id": "2808673531b3d436",
+            "paper_id": "P2136",
+            "row_sha256": "9c7b4981a9d4b627c202ba09f9a613008241646ca77e9667be7c81f07a1e056d"
+          },
+          {
+            "measurement_id": "2b2dce3ed5fa740e",
+            "paper_id": "P2254",
+            "row_sha256": "8a2c171c0f4b43ecf5304f4dea120fa54efd6b676c999d0c78756396bdbb9b7e"
+          },
+          {
+            "measurement_id": "2b330f82291755bb",
+            "paper_id": "P2136",
+            "row_sha256": "7c4296fcfbe030b9cbbe2dae86eb53217be9ee3f7fc7d2f541d55019dd7a8bc6"
+          },
+          {
+            "measurement_id": "2b8c762b369cca7e",
+            "paper_id": "P2241",
+            "row_sha256": "bdab6cd1df2f9839d0f9f9c3fc552434a9395fceafaf8493b0934c39066b04ec"
+          },
+          {
+            "measurement_id": "2efe8704a93bb54a",
+            "paper_id": "P2195",
+            "row_sha256": "160232f521c401f2aa09b3bb41926f4f75912f2b37e0d9cbca6f49172077b119"
+          },
+          {
+            "measurement_id": "2f3b7cd4d24f4371",
+            "paper_id": "P0218",
+            "row_sha256": "c19d165901814f9caefa64f58fa8da9173f1a3c8298a63ac21d3e406a8bf2a4a"
+          },
+          {
+            "measurement_id": "39ba90de3a73ec20",
+            "paper_id": "P047",
+            "row_sha256": "e61ca3058f56be643d1c89c663e1673fd14cf89d427e133ede54f7e032b9bd82"
+          },
+          {
+            "measurement_id": "3c6cada79f764af6",
+            "paper_id": "P2232",
+            "row_sha256": "ce5b26de6ac7962ddf18905e27742b190e1fafbdda7548fc75e6d2edd1fcd59e"
+          },
+          {
+            "measurement_id": "3db69e7264aa1230",
+            "paper_id": "P2301",
+            "row_sha256": "bdb607b9888c1e64e3536e4e65808ddeb143a1377434c9d3bcdb06d58f30a938"
+          },
+          {
+            "measurement_id": "3fb4d52eded9d327",
+            "paper_id": "P2100",
+            "row_sha256": "2fa49bb144533d8c5434bbeab6fdd95df18a1582227c14e29d97ff8624db30ff"
+          },
+          {
+            "measurement_id": "452134f6f3ba846b",
+            "paper_id": "P060",
+            "row_sha256": "a1bf633af64b1596865a52e9cad38e8bd01921a6b44a7806bbd34a1df6dba221"
+          },
+          {
+            "measurement_id": "4a6c68420c58f83e",
+            "paper_id": "P075",
+            "row_sha256": "227e189a61c677d775d2a6a8557013ef4a39df96dc1735fa59c89a12590a6657"
+          },
+          {
+            "measurement_id": "5093fe34894ae511",
+            "paper_id": "P2153",
+            "row_sha256": "14948dc356ebca8eddd574783c49bcffc22d4f3a3c042e01fa7a8776e5c0d6e4"
+          },
+          {
+            "measurement_id": "52f5171385e6b455",
+            "paper_id": "P2100",
+            "row_sha256": "c286a1c67d5d0e4f5f1185e746f48bec025d0a1f290b7218eb44a9d5886a0627"
+          },
+          {
+            "measurement_id": "5381743dafc28122",
+            "paper_id": "P2174",
+            "row_sha256": "97e98d24700b89fdbd3b10b3f388f2097785d19e4a2423c0cdf914a17f3840cb"
+          },
+          {
+            "measurement_id": "546ddeff04031a9a",
+            "paper_id": "P2124",
+            "row_sha256": "def7b7de3ccb1f2d1bb5eab6354984381f787f5cd0f12f64e6bb7049b9b35c62"
+          },
+          {
+            "measurement_id": "5d7f520a661ddf46",
+            "paper_id": "P2124",
+            "row_sha256": "0f92af8875f4c5329add2faede7fc507e7df8b0eebbb109cdd5d45b65db04442"
+          },
+          {
+            "measurement_id": "60bfdb65f98a7e3e",
+            "paper_id": "P2183",
+            "row_sha256": "5058220f6a1aff339977cc5a566f6a3ca65ef4b9de27672b57615328b82a9a8c"
+          },
+          {
+            "measurement_id": "635ee401dea01ed6",
+            "paper_id": "P050",
+            "row_sha256": "7fee24f160de55ea9f188b8924227ef8734bdb5674b49806c81e2274f50c2532"
+          },
+          {
+            "measurement_id": "6472a7236bb07681",
+            "paper_id": "P2143",
+            "row_sha256": "fcadbeba576ed77c27ded5b4985522cf232cea01876fd29ed970179264c7a012"
+          },
+          {
+            "measurement_id": "6880766c21f4d6e4",
+            "paper_id": "P2111",
+            "row_sha256": "4c09f3227a38a09127b26521be7d5aca317f8538ddfbf5c1c274233536daace7"
+          },
+          {
+            "measurement_id": "68c4b66146209683",
+            "paper_id": "P2105",
+            "row_sha256": "0aed0630467e28c17e0a4a154fc5a3d3f65c1d24d541b4a9a234654fbac71fdf"
+          },
+          {
+            "measurement_id": "6d54920771e73a8d",
+            "paper_id": "P1806",
+            "row_sha256": "6c2ecbc4ec6d463b80b146fff62d3fedd90d6acaf324548a08b786caac4648a7"
+          },
+          {
+            "measurement_id": "6f59cfbc7e01729a",
+            "paper_id": "P071",
+            "row_sha256": "5980492189c0f3cbfd32eab08aa33ff7cc3e3ff1977776b300b5e5e822e5646a"
+          },
+          {
+            "measurement_id": "6fec00096cf2d429",
+            "paper_id": "P048",
+            "row_sha256": "1e544b4b661d7db7e61e49fb8e629313d4736b6e373e2dfb9055efb7579ed732"
+          },
+          {
+            "measurement_id": "773a96cfbe644afd",
+            "paper_id": "P0351",
+            "row_sha256": "568234812d4cd618383afdbc39e1c0947e25f101dbc2b804464cad123eb76e9c"
+          },
+          {
+            "measurement_id": "77d75845af912180",
+            "paper_id": "P2256",
+            "row_sha256": "536c60dba16f54a541dd85567650d03d9be4631d2d6c20dbe38f006177f1b6f1"
+          },
+          {
+            "measurement_id": "80cb3efd22af15e5",
+            "paper_id": "P048",
+            "row_sha256": "cdbb15e38bb90f63e58bc601309b63c9848f85c6962b9b0bf6152d88ae4d0c77"
+          },
+          {
+            "measurement_id": "83836806b872b8dd",
+            "paper_id": "P2123",
+            "row_sha256": "4aeabe3fa6b5b712c73006b9cea3f094bf98edc9c09180393dfec2da1e12e394"
+          },
+          {
+            "measurement_id": "8714ff04766f0c5e",
+            "paper_id": "P2105",
+            "row_sha256": "3698b0fffe08caf940f7d7ab8dc5f2470fcce53823070c9eced8492ede5ab47d"
+          },
+          {
+            "measurement_id": "8bcc9b8470827a7c",
+            "paper_id": "P2111",
+            "row_sha256": "dc8a26fad93d02dc8318eb21b9f6b7aa9c9af44ba789b93b62ce1a44d0785f9e"
+          },
+          {
+            "measurement_id": "8f5347005395e0cd",
+            "paper_id": "P058",
+            "row_sha256": "399cfe8f4d6bc4ec9e3d548f010977df8e9da9560d926b890fc722b88a07b61d"
+          },
+          {
+            "measurement_id": "90de34ca8c9b0d03",
+            "paper_id": "P2220",
+            "row_sha256": "7cd603a25c8fe8ea6e880c00ea4a985a748d599e357256efe248e194c49caba4"
+          },
+          {
+            "measurement_id": "911d65fa8a470e7f",
+            "paper_id": "P2187",
+            "row_sha256": "95877039a3d026fab6d1e377ed466479117ccc81b316795d55ab5a4553c2cd9c"
+          },
+          {
+            "measurement_id": "9537956b58a17382",
+            "paper_id": "P064",
+            "row_sha256": "432fdf5174ed0b10082d2a74648c9273b3e79e35cb8d441c309bc63ffc3fef75"
+          },
+          {
+            "measurement_id": "99f3fa688fb4dcbc",
+            "paper_id": "P2302",
+            "row_sha256": "971c6bade9a0276991eae33b5a26700df8622c4eee9cf5933e58d89bf9b6435a"
+          },
+          {
+            "measurement_id": "9a8df22c0e05b133",
+            "paper_id": "P1546",
+            "row_sha256": "e66bbbd85c4c0eedd2a1b1af5d4bfcad23df75bf888a68e656a12d884742ac15"
+          },
+          {
+            "measurement_id": "9cede1c7ea0b4d62",
+            "paper_id": "P2126",
+            "row_sha256": "80e9f01874889435d2e5b5efab25dd54d63a41aea7bea4a2c0cbc6f3aced0b86"
+          },
+          {
+            "measurement_id": "a137952b6115495b",
+            "paper_id": "P063",
+            "row_sha256": "12847884c7ecd0c2f5110581a9cb2d612ce0fca1ad6d9bed332d6dc313877c02"
+          },
+          {
+            "measurement_id": "a22c7ece72e7b0ac",
+            "paper_id": "P048",
+            "row_sha256": "75ca0a80d19241e264c29ec15a4ff90fcb1c6cc408aa6c744ae69dba7d623a19"
+          },
+          {
+            "measurement_id": "a686dd26107f2a2d",
+            "paper_id": "P2187",
+            "row_sha256": "a536805ffbde00dfa18c95c8aac81532a96fe72c4cd967da168df753463db68f"
+          },
+          {
+            "measurement_id": "a9803a2be8880406",
+            "paper_id": "P0151",
+            "row_sha256": "766257eb9d0ebba02d882cee5e343e48b2ef86b2a2574203a62399c91bf7bdfa"
+          },
+          {
+            "measurement_id": "ab5dabe00cdac451",
+            "paper_id": "P0384",
+            "row_sha256": "13eb67b084ef42c5ca6d541505737e7bc5854cf62e14e30eea1411ce60be8260"
+          },
+          {
+            "measurement_id": "ad227be023accd5a",
+            "paper_id": "P2220",
+            "row_sha256": "54fb2a8b30d7cb8269d459fb47083532da3648ff2ce8ec6e55a52a4c836b3dc5"
+          },
+          {
+            "measurement_id": "b0ef336177f5d47e",
+            "paper_id": "P2105",
+            "row_sha256": "13fd6fe9a836220d5aefc03108608f4e0e0cfdf03c120f6eb8bb9589d48ed2f3"
+          },
+          {
+            "measurement_id": "b229f537a545abf9",
+            "paper_id": "P2115",
+            "row_sha256": "b74027342e4dba03429c8227f2f417e6da4597d99ccd23093495bdc553ff925e"
+          },
+          {
+            "measurement_id": "b2bef001869dc7d5",
+            "paper_id": "P0151",
+            "row_sha256": "cd523eb4e85b71885693fc5f5b3332c5159a173194b9b64b98b259aa77275ecd"
+          },
+          {
+            "measurement_id": "ba9d0074b181529f",
+            "paper_id": "P0339",
+            "row_sha256": "2d7f9f70e989cb7fb03a787df9843a35bf91778f3a4fe16c85f3e37aa5dd26f9"
+          },
+          {
+            "measurement_id": "bade85cdb2d1bd7c",
+            "paper_id": "P2141",
+            "row_sha256": "217b765676f75d139d2c9813ba704c3e29685a63003972313a0f48024165a0b0"
+          },
+          {
+            "measurement_id": "bdc18f470aed1d53",
+            "paper_id": "P2124",
+            "row_sha256": "d25dc6fe0a9dff44a54b815d55ab1cf87d9597f4912d70b1870f36d776b0b010"
+          },
+          {
+            "measurement_id": "c00238665d4a93a0",
+            "paper_id": "P2121",
+            "row_sha256": "d60ea642618b44b436d0f5bd7a862a413ff4f4bedf97018f1561009559372a0d"
+          },
+          {
+            "measurement_id": "c170350f7f764333",
+            "paper_id": "P2158",
+            "row_sha256": "d43119d4ad8d51076110a9bb8899f37901dab849d0a2baa46999f41b9c69ff18"
+          },
+          {
+            "measurement_id": "c5bf52bd3f9d4224",
+            "paper_id": "P075",
+            "row_sha256": "221580b827b6ba438f5385352166e1c6c46bc21250e914e0f8a230d64cd557cd"
+          },
+          {
+            "measurement_id": "c65ab2f95cd4f7ef",
+            "paper_id": "P054",
+            "row_sha256": "35a621aecd4dd68aea6dc021baacfc9fa12b2ef869d6a4983b935c914d0d2426"
+          },
+          {
+            "measurement_id": "ce442ba099318850",
+            "paper_id": "P2284",
+            "row_sha256": "8306a1946dddb8d3f6aa301e72b92761a58658991c2dcab4856c99259e898699"
+          },
+          {
+            "measurement_id": "cec80f42e369f716",
+            "paper_id": "P054",
+            "row_sha256": "16fc2fdd8b06c55e6e04af9fd00887573292f513ec319f5ccc482afc4c81f300"
+          },
+          {
+            "measurement_id": "cfe882f3d0e4728e",
+            "paper_id": "P2136",
+            "row_sha256": "d283fe970da7643c3f905ad972e3128e23f54ced6bbaf5942f14becba7ca75b5"
+          },
+          {
+            "measurement_id": "d11b5e12c20aa2af",
+            "paper_id": "P2224",
+            "row_sha256": "ae2ba55e2261f5b623606005a912390eff153d7ad4e36cd0609825eb10a18ca8"
+          },
+          {
+            "measurement_id": "d3e0ea455f120436",
+            "paper_id": "P2218",
+            "row_sha256": "45570bd201a78355726bc36e5664cbd6512c4a1e3f2343fc6640f19d9a3227c1"
+          },
+          {
+            "measurement_id": "d512b2efc65563c2",
+            "paper_id": "P2229",
+            "row_sha256": "d41bd03ed3a13dee41ad6579e2939a8451efc96d65fe7391439e50ab76d0b103"
+          },
+          {
+            "measurement_id": "da45a8413b4852d0",
+            "paper_id": "P2095",
+            "row_sha256": "9eb947c52598a7e43d02c100ed23cfc1d977660925f7ee08a0fc2af889d927a2"
+          },
+          {
+            "measurement_id": "de520e9ed18245e4",
+            "paper_id": "P2221",
+            "row_sha256": "7dc7523918545cadb13f018250e050767395e64c2715b80d2f775945d9db6d1f"
+          },
+          {
+            "measurement_id": "ecc0f9fff20813bd",
+            "paper_id": "P072",
+            "row_sha256": "d5fb792c40264402a776a5cd8c2887f8d461132689ff11a8766e430b70d4c636"
+          },
+          {
+            "measurement_id": "ed08356a1f53d81d",
+            "paper_id": "P2186",
+            "row_sha256": "34da7347e3596a054dd5e2a0659732da02d344192056dbbcada5674914f33351"
+          },
+          {
+            "measurement_id": "f3c1ecb070280109",
+            "paper_id": "P2186",
+            "row_sha256": "bf8fd74192f03e2d51a54170d7e68a4054095dd8988a15333031e91108417b19"
+          },
+          {
+            "measurement_id": "f503cdb82b17d769",
+            "paper_id": "P2258",
+            "row_sha256": "28b9d118ff3fc31e1c36af71150c0b241dff84f224db844bc139eb355d1b3900"
+          },
+          {
+            "measurement_id": "f5d09396152bee23",
+            "paper_id": "P2150",
+            "row_sha256": "624008d4b3f8db60aeeae57511a12c211e50e549627450a1bd264d3e858c4805"
+          },
+          {
+            "measurement_id": "f60bcf2efe5701dc",
+            "paper_id": "P048",
+            "row_sha256": "972bd1efca0872879e373a1174e0b0fcbdb7c02f1735ebdf141720bbcf29bbb9"
+          },
+          {
+            "measurement_id": "f7019266aeaebb95",
+            "paper_id": "P049",
+            "row_sha256": "1256ef0e651efd34fb92c39c7b8e4ccc24802ad833a28fe6618985a9cc6fde18"
+          },
+          {
+            "measurement_id": "fa3c9792dce38846",
+            "paper_id": "P2302",
+            "row_sha256": "10b487a655f492ae8d921e9cf62132a4ce32dd356839143648117dd042e31e79"
+          },
+          {
+            "measurement_id": "fc7d1fcebde10188",
+            "paper_id": "P2232",
+            "row_sha256": "a1c521245af297e04957b77890699c1623efa38f9275a2e1fa3860537f023bab"
+          },
+          {
+            "measurement_id": "ff194763e1e0a463",
+            "paper_id": "P2231",
+            "row_sha256": "3c55cc5f2cf2e1b7a6676c03712dc7dc477b40be20d1d6a51c8f59d176e9668a"
+          }
+        ],
+        "grounding_counts": {
+          "pass": 87
+        },
+        "origin_counts": {
+          "unspecified": 87
+        },
+        "condition_profiles": 32,
+        "scope": "all_bound_measurements_of_one_property_grouped_by_family_and_unit",
+        "counting_unit": "measurement_records_including_repeat_reports",
+        "binding_level": "complete_bound_graph_snapshot",
+        "complete_source_snapshot_bound": true,
+        "claim_support": "not_assessed",
+        "scientific_quality_certified": false,
+        "aggregate_id": "2a37dbc465b38a18651e41edb0bced16faced46b2958af230a48e1a4f2b45d29"
+      },
+      {
+        "aggregate_schema": "graph_family_statistics_v1",
+        "aggregate_snapshot_sha256": "41e145330f633053313072a410b9783dde90f98cb9414a4a8182bb627c1712ea",
+        "aggregate_members_sha256": "ec4cf4118c70707cc31f9102f848730e5d1320640037d019b9c5aa944e90b4bb",
+        "family": "unknown",
+        "property": "average_voltage",
+        "unit": "V",
+        "n": 36,
+        "mean": 3.0346944444444444,
+        "min": 1.62,
+        "max": 3.58,
+        "paper_count": 25,
+        "members": [
+          {
+            "measurement_id": "128590c0b536ac4e",
+            "paper_id": "P0859",
+            "row_sha256": "13c40e020d6d9b45dfd2c59e42d31c3fbd8f749c675c5dd30e1737e2ced112d1"
+          },
+          {
+            "measurement_id": "1534d637f61d53d6",
+            "paper_id": "P0486",
+            "row_sha256": "a8591c84e55422bc2b6f21c812e41fbb5be462650045b44550f0142947cb3f8e"
+          },
+          {
+            "measurement_id": "18886f0752dc07d0",
+            "paper_id": "P1951",
+            "row_sha256": "2709b8b1e6e915b2b1a9ea5cd1f7368f53a0fd8f3398549da936c69e6af81b21"
+          },
+          {
+            "measurement_id": "1be7ddd9d02b0097",
+            "paper_id": "P1636",
+            "row_sha256": "97dd082f2e79da6ef3bdf85b0f13be34b8f223e03f0eefae8957c84bf780b2ce"
+          },
+          {
+            "measurement_id": "2e6b7dd3d2cf812d",
+            "paper_id": "P0486",
+            "row_sha256": "cea10e59a84ce837d27268070a051cdef221a999101b9c5c3876efccb226af3a"
+          },
+          {
+            "measurement_id": "39f96670c6e2df62",
+            "paper_id": "P0712",
+            "row_sha256": "17e85339c60817e9164e56e679e73cd33a01249e9655a9657279f3667055e325"
+          },
+          {
+            "measurement_id": "3f811ed6fc01ab2d",
+            "paper_id": "P0299",
+            "row_sha256": "79faec6b7271c8e321e0f443f2f6648de6d2ddef0491a94c2260208684baf583"
+          },
+          {
+            "measurement_id": "49158cb2d419c5e9",
+            "paper_id": "P1086",
+            "row_sha256": "3221e90a210f4e67f9027e4bd4284b307e5f1d83a7b7643f629549f7282dd443"
+          },
+          {
+            "measurement_id": "495e884cec8cc9b2",
+            "paper_id": "P0582",
+            "row_sha256": "f6fd374b0e9e99b6ecb46fc1a4a16b01e23bc8e0869d5d6d441fb70f943593a2"
+          },
+          {
+            "measurement_id": "4abeba268936d4a0",
+            "paper_id": "P1633",
+            "row_sha256": "5e047d6d7902f5e97e8b1a497bf8c97f67923f5706494565e127c9310fda861f"
+          },
+          {
+            "measurement_id": "4d888c97078eedf7",
+            "paper_id": "P1636",
+            "row_sha256": "51fb11bcd3bae409b6cb11d7089673b52d59b5b1009165d0a6c9160a10e9fd10"
+          },
+          {
+            "measurement_id": "607b4bb2601e799a",
+            "paper_id": "P1827",
+            "row_sha256": "467ca42c4d11e23e234feffb228ac36ed0ce0bb0d3a39c0cb6ad104b4c4e2e31"
+          },
+          {
+            "measurement_id": "64b2aa2a4e6eb972",
+            "paper_id": "P1147",
+            "row_sha256": "f4713a92861b7637ee41795d0c81a1120045b61d660206b7bc21b320865facd4"
+          },
+          {
+            "measurement_id": "6577cb79a2550726",
+            "paper_id": "P0151",
+            "row_sha256": "5ecf9bbdeeb122d6757cbb26efcb885f3755cd2442cfae00a196b3fe3af4116b"
+          },
+          {
+            "measurement_id": "6a14e5257f9546d4",
+            "paper_id": "P1461",
+            "row_sha256": "4fbeec6b29018376c8539ce3984c4c9fdf77cf51128cc8e7f8bcd9e8ecdd2eef"
+          },
+          {
+            "measurement_id": "785170968af618c8",
+            "paper_id": "P1276",
+            "row_sha256": "2c677e448b0d8f81f1d44fc1039a6f99f2a8c4b3ac1e5180d4146ef9460b6ab6"
+          },
+          {
+            "measurement_id": "803af92633a4a205",
+            "paper_id": "P1852",
+            "row_sha256": "e6bb28a92848590e4c085135c0a03f95517c95634949330fe1162501943bf877"
+          },
+          {
+            "measurement_id": "80c0929c0d68cb23",
+            "paper_id": "P1727",
+            "row_sha256": "2fa227d7d9f62ef28e81e2d35677e482c92a848a91ca7ff981ffbeba2a06698a"
+          },
+          {
+            "measurement_id": "93acbd8681c36dd8",
+            "paper_id": "P2227",
+            "row_sha256": "6faea4dd031d988ac82d15309b551210afc2102c08fbe65993d7cb2a0c097d4a"
+          },
+          {
+            "measurement_id": "a170515437329069",
+            "paper_id": "P0486",
+            "row_sha256": "fb6250738d8e2182f1fef783c21c62cdfa28d815c273cb5c2a5dd217238ed8fa"
+          },
+          {
+            "measurement_id": "a43170fd5694bc0f",
+            "paper_id": "P1461",
+            "row_sha256": "c2ab0c7f103b81f07b291c127bd774c05adbed9183cddd61c1548f7155e61268"
+          },
+          {
+            "measurement_id": "a5543445eef66dc0",
+            "paper_id": "P0897",
+            "row_sha256": "71fa80deb7282fb57056c525a00cf483bb709322f2e9def46d593d3bae00320f"
+          },
+          {
+            "measurement_id": "a83ec7493008308e",
+            "paper_id": "P1827",
+            "row_sha256": "6df33e7df4e16ad1545523b223563b29405e8a3916f55bec31801f7d81a20fb5"
+          },
+          {
+            "measurement_id": "af158e63c9581db5",
+            "paper_id": "P0151",
+            "row_sha256": "183a178b5f0806f68b453b0533ac25ef3a865f38c42c0ad0213e4bd8ee8c0f38"
+          },
+          {
+            "measurement_id": "b2f269c24e2880f9",
+            "paper_id": "P0486",
+            "row_sha256": "0130c80ca60fa432a9d28861373c563dbcecd904209f276c598941ec242e5b99"
+          },
+          {
+            "measurement_id": "b86fb31feb018bfd",
+            "paper_id": "P2037",
+            "row_sha256": "4cecddc75a3accf53dca09b53e10bf79e4bf86464f65f2ea91306d51214308d1"
+          },
+          {
+            "measurement_id": "d3e7fb730c040824",
+            "paper_id": "P1636",
+            "row_sha256": "f444886aedc822e4eea3fae2bdb9e0edc6f3894ce555e19e326ae3a83b39a7db"
+          },
+          {
+            "measurement_id": "d6d2e95f695514c6",
+            "paper_id": "P2069",
+            "row_sha256": "9eabd6d0c0beb58bccbebd4d10539dec04d1c176527551bb964e24bba2db5373"
+          },
+          {
+            "measurement_id": "dc84e63c14de63a4",
+            "paper_id": "P0735",
+            "row_sha256": "97aa1547f33f9bbb0adc68f1e477e2a0a6c4791e997eeb99b500d1662d9b0186"
+          },
+          {
+            "measurement_id": "de71143b21a12585",
+            "paper_id": "P1276",
+            "row_sha256": "683478998ac145308eff50a9b0b63b69286b1eab2da73d039fd40db79cb2e4cc"
+          },
+          {
+            "measurement_id": "e2c820cdf8b2baed",
+            "paper_id": "P1913",
+            "row_sha256": "daca7c1767a3cac662dea48d44b812b354a07b25982a7516c6367d57f8777735"
+          },
+          {
+            "measurement_id": "e33e0ed7c89feb32",
+            "paper_id": "P0358",
+            "row_sha256": "ea0f8f278a43737ca00330412cb7cd139db134f43c4d42b4a0468cc6586295ef"
+          },
+          {
+            "measurement_id": "e736502cfd9fa447",
+            "paper_id": "P0486",
+            "row_sha256": "9c9c1417aba805982170ef4d89832e582cae8b9ac017634f2c0423fef3a09597"
+          },
+          {
+            "measurement_id": "f07e65f29f0a05bf",
+            "paper_id": "P1302",
+            "row_sha256": "1960d090eb69ca526476ce3ec61f2915bb8b8f44c12bec84ffcbb72463061aaa"
+          },
+          {
+            "measurement_id": "f3b4b5287a046ee4",
+            "paper_id": "P0486",
+            "row_sha256": "5b0fb46f97a7a274e42a2784a43c06a6fd7a7ba72c7936ad0ecda7d376777309"
+          },
+          {
+            "measurement_id": "f848dde3438d7bf0",
+            "paper_id": "P1065",
+            "row_sha256": "f5d5275d98200a3bacb5a8a25f4870423b31e3d8b07e477b31ea2be4a8d3f8c9"
+          }
+        ],
+        "grounding_counts": {
+          "pass": 36
+        },
+        "origin_counts": {
+          "unspecified": 36
+        },
+        "condition_profiles": 12,
+        "scope": "all_bound_measurements_of_one_property_grouped_by_family_and_unit",
+        "counting_unit": "measurement_records_including_repeat_reports",
+        "binding_level": "complete_bound_graph_snapshot",
+        "complete_source_snapshot_bound": true,
+        "claim_support": "not_assessed",
+        "scientific_quality_certified": false,
+        "aggregate_id": "609bc2f1a07e81631a2300939047b3d02c69632e72ee5d8b78c1f78f86787e2d"
+      }
+    ]
+  }
+}

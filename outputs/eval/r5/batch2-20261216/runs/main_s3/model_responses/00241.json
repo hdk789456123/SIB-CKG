@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: Not verifiable — no such value exists in the retrieved corpus\n\n**No evidence in the parsed corpus reports a specific capacity for \"Na₂XeFe(CN)₆\" at 0.1 C in a 1.5–4.5 V window.** Both the formula and the stated test conditions fail verification.\n\n### 1. Formula check (Prussian blue analogue family)\nIn Na₂M[Fe(CN)₆]-type Prussian blue analogues (PBAs), the N-coordinated site is occupied by a transition metal (Mn, Fe, Co, Ni, Cu, Zn) — not by xenon, a noble gas that does not form such coordination frameworks. \"Xe\" is therefore almost certainly an OCR/parsing corruption (plausibly of Mn, Fe, Ni, or Zn) or a fabricated formula. None of the PBA composition tables retrieved contain this entry [[paper:P087]] [[paper:P1287]].\n\n### 2. Voltage-window check\nThe 1.5–4.5 V window is not associated with any PBA entry in the retrieved evidence:\n- PBA entries in the Ni–Fe–Mn ternary review table are cycled at **0–1.2 V** or **2.0–4.0 V**, e.g. Na₂Ni₀.₄Fe₀.₂Mn₀.₂Co₀.₂[Fe(CN)₆]: 100–120 mAh/g at 0.1 A/g (0–1.2 V); Na₁.₈₅Ni₀.₄₀Co₀.₃₁Fe₀.₂₉[Fe(CN)₆]₀.₉₇·2.5H₂O: 120.4 mAh/g at 20 mA/g (2.0–4.0 V) [[paper:P1287]] (p. 22, table).\n- Wide windows near 4.5 V in the corpus belong to **layered oxides**, not PBAs — e.g. Na₀.₆Li₀.₁₅Ni₀.₁₅Mn₀.₅₅Cu₀.₁₅O₂ at 2.0–4.5 V [[paper:P0477]] (p. 10, table).\n\n### 3. Closest grounded PBA data (for reference only, different compositions/conditions)\n| Material (PBA family) | Capacity / rate | Source |\n|---|---|---|\n| Na₀.₆₁Fe[Fe(CN)₆]₀.₉₄·□₀.₀₆·2.79H₂O | 170 mAh g⁻¹ at 25 mA g⁻¹ | [[paper:P087]] p. 7, table |\n| Na₁.₆₃Fe[Fe(CN)₆]₀.₈₉·□₀.₁₁ | 150 mAh g⁻¹ at 25 mA g⁻¹ | [[paper:P087]] p. 7, table |\n| R-Na₁.₈₉Mn[Fe(CN)₆]₀.₉₇ | 150 mAh g⁻¹ at 15 mA g⁻¹ | [[paper:P087]] p. 7, table |\n| Na₁.₅₆FeFe(CN)₆·3.1H₂O | 103.6 mAh g⁻¹ at 20 mA g⁻¹ | [[paper:P087]] p. 7, table |\n\nNone of these are reported at 0.1 C over 1.5–4.5 V.\n\n### Recommendation\nPlease confirm the intended composition (e.g. Na₂Mn[Fe(CN)₆], Na₂Fe[Fe(CN)₆], Na₂Zn₃[Fe(CN)₆]₂) and the correct voltage window. With a corrected formula I can re-query the PBA tables; as written, any numeric capacity attributed to \"Na₂XeFe(CN)₆ at 0.1 C, 1.5–4.5 V\" would be unsupported.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

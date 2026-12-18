@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Identify publication reporting NFMZ capacity of 133.3 mAh/g at 0.1C (2-4V)\",\n    \"Locate specific figure or table with electrochemical data\"\n  ],\n  \"retrieval_focus\": [\n    \"NFMZ cathode material\",\n    \"specific capacity 133.3 mAh/g\",\n    \"0.1C rate performance\",\n    \"voltage window 2-4 V\"\n  ],\n  \"expected_output_format\": \"citation_with_evidence\",\n  \"entities\": [\n    \"NFMZ\",\n    \"133.3 mAh/g\",\n    \"0.1C\",\n    \"2-4 V\",\n    \"sodium-ion battery\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 192,
+      "prompt_tokens": 327,
+      "total_tokens": 519,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 192
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 327
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-870498b9-82c9-9030-ae15-6b348b8eafe7"
+  }
+}

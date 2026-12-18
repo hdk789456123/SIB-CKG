@@ -1,0 +1,315 @@
+{
+  "question_sha256": "254af9d21923d7ee14a86b37cd0b2a8259bd6b8de5bab584f1e10873e7e839f4",
+  "status": "completed",
+  "raw_answer_not_yet_scored": "## Answer\n\n**Absolute difference ≈ 79.1 mA h g⁻¹**\n\n| Condition (rate test, Fig. 2f) | Bare MnHCF specific capacity |\n|---|---|\n| 0.1C, after returning from 20C (recovery point) | 87.5 mA h g⁻¹ |\n| 20C | 8.4 mA h g⁻¹ |\n| **|Δ|** | **87.5 − 8.4 = 79.1 mA h g⁻¹** |\n\n## Material and context\n- **Cathode family:** Prussian blue analogue (PBA) / transition-metal hexacyanoferrate.\n- **Material:** uncoated (\"bare\") manganese hexacyanoferrate, MnHCF (NaₓMn[Fe(CN)₆]-type), used as the baseline against the PEDOT-coated composites in the same study [[paper:P089]].\n- **Key electrochemistry:** in the rate-capability sweep (0.1 → 0.2 → 0.5 → 1 → 2 → 5 → 10 → 20C), bare MnHCF \"decays rapidly with increasing current rate,\" retaining only **8.4 mA h g⁻¹ at 20C**, and recovers to only **87.5 mA h g⁻¹** when the rate returns to 0.1C — i.e., irreversible rate-induced loss, not just kinetic polarization. For contrast, MnHCF@PEDOT-20 gives 90.1 mA h g⁻¹ at 20C and recovers to 148.2 mA h g⁻¹ at 0.1C [[paper:P089]].\n- Baseline low-rate behavior of the same bare MnHCF: 162.5 mA h g⁻¹ charge / 130.2 mA h g⁻¹ discharge at 0.1C (1C = 150 mA g⁻¹), showing large first-cycle irreversibility [[paper:P089]].\n\n## Evidence trace\n- Values 87.5 and 8.4 mA h g⁻¹: \"Manganese hexacyanoferrate reinforced by PEDOT coating towards high-rate and long-life sodium-ion battery cathode,\" p. 4, discussion of **Fig. 2f** (rate capability) [[paper:P089]].\n- Supporting 0.1C baseline and C-rate definition: same paper, p. 3, Fig. 2a [[paper:P089]].\n\n**Caveat:** the retrieved passage reports the rate series and the two capacities but does not restate the 2–4 V window and 30 °C test conditions; those conditions are taken from your query as the Fig. 2f test protocol. The arithmetic difference (79.1 mA h g⁻¹) is computed here, not quoted verbatim from the paper.",
+  "answer_sha256": "886e023e0ded159322b92da28bfe6a57cc5a55a33321a723d694b2ad70cced00",
+  "cited_papers": [
+    "P089"
+  ],
+  "available_papers": [
+    "P089",
+    "P093",
+    "P2177",
+    "P2202",
+    "P2209"
+  ],
+  "cited_graph_aggregates": [],
+  "available_graph_aggregates": [],
+  "workflow_traces": [
+    {
+      "name": "planner",
+      "detail": "task_type=quantitative_query, focus=rate capability curves,specific capacity values,MnHCF/PEDOT performance data",
+      "status": "completed"
+    },
+    {
+      "name": "retrieve",
+      "detail": "mode=default, documents=10",
+      "status": "completed"
+    },
+    {
+      "name": "graph_query",
+      "detail": "status=unsupported, method=template:unsupported, rows=0",
+      "status": "completed"
+    },
+    {
+      "name": "evidence_gate",
+      "detail": "mode=local_grounded, local=sufficient, external=skipped, run_mcp=False",
+      "status": "completed"
+    },
+    {
+      "name": "mcp",
+      "detail": "skipped=policy, focus=rate capability curves,specific capacity values,MnHCF/PEDOT performance data, evidence_policy_run=False",
+      "status": "completed"
+    },
+    {
+      "name": "answer",
+      "detail": "result_keys=answer,evidence_policy",
+      "status": "completed"
+    },
+    {
+      "name": "verify",
+      "detail": "phase=initial, judge_mode=llm_judge, confidence=0.5",
+      "status": "completed"
+    }
+  ],
+  "elapsed_seconds": 30.398084416985512,
+  "degradations": [],
+  "retrievals": [
+    {
+      "query_sha256": "254af9d21923d7ee14a86b37cd0b2a8259bd6b8de5bab584f1e10873e7e839f4",
+      "documents": [
+        {
+          "chunk_id": "retrieval:2a6e131e89238c40d2a5bbca5b01461bb61a4dd70577901da1f6c7d9ce40c9b9",
+          "paper_id": "P089",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.935
+        },
+        {
+          "chunk_id": "retrieval:b80042805fea8943fe7dd1b601fb476def607e503f671d1a9cdbfe3cf6e14ee0",
+          "paper_id": "P2202",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.7147
+        },
+        {
+          "chunk_id": "retrieval:2bc5ed02cdbb9d61bcae499cfafda883b3f47e13646823a9a7e865583c2be287",
+          "paper_id": "P089",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.6674
+        },
+        {
+          "chunk_id": "retrieval:da06b06468834510ce0eda91d36dff1b86d738e45e586cb43265de2720e3fe5a",
+          "paper_id": "P2209",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.6353
+        },
+        {
+          "chunk_id": "retrieval:9d2da517a738db8f99e7926cb8faffeda0e4acfb9c6980ab5a1ed80c325f79a7",
+          "paper_id": "P089",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.6294
+        },
+        {
+          "chunk_id": "figure-description-4be6a0a2fc16c320d40b8ecf",
+          "paper_id": "P2177",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.4702
+        },
+        {
+          "chunk_id": "retrieval:86541bcd62bf441f16dd6ffa56500bdde3ec3b6415f4081ca65c180997f87563",
+          "paper_id": "P2177",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.469
+        },
+        {
+          "chunk_id": "retrieval:343d4269203985cba4c22c897cc5a7906e59081b6afb831c04ea4f5384bbc11a",
+          "paper_id": "P093",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.4027
+        },
+        {
+          "chunk_id": "figure-description-37d6f5a986d4c486dd44a245",
+          "paper_id": "P1157",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.2041
+        },
+        {
+          "chunk_id": "figure-description-3fc543377634e302c88ac512",
+          "paper_id": "P2074",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0375
+        }
+      ],
+      "graph_evidence": []
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "d40654223b100c0939219447d820ea327a1a86c8728f667f73a644727cfd0877",
+      "allowed_papers": [
+        "P089",
+        "P093",
+        "P2177",
+        "P2202",
+        "P2209"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P089]]",
+          "source_name": "Manganese hexacyanoferrate reinforced by PEDOT coating towards high-rate and long-life sodium-ion battery cathode",
+          "content_sha256": "8104bc59d5586487f104371f7f150de15d6ef93e4b659ea274cf8fa9bc202f0e"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P2202]]",
+          "source_name": "Mapping Heterogeneity of Pristine and Aged Li‐ and Na‐Mnhcf Cathode by Synchrotron‐Based Energy‐Dependent Full Field Transmission X‐ray Microscopy",
+          "content_sha256": "cb445dbc948000e6c670b819bcc90ffa041543221d58ebc8f0ec59680d56a378"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P089]]",
+          "source_name": "Manganese hexacyanoferrate reinforced by PEDOT coating towards high-rate and long-life sodium-ion battery cathode",
+          "content_sha256": "569cc4112a3b1528473cebf50be0b0f864002d5db3280cf1bd0bf75092d67263"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P2209]]",
+          "source_name": "Titanium Activation in Prussian Blue Based Electrodes for Na-ion Batteries: A Synthesis and Electrochemical Study",
+          "content_sha256": "5e5f4fb44f814316113096452d496398a1452bc73132537c69f9243c22870cb5"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P089]]",
+          "source_name": "Manganese hexacyanoferrate reinforced by PEDOT coating towards high-rate and long-life sodium-ion battery cathode",
+          "content_sha256": "78d2d0becd253c5acd2b6e81a332ca050b3a719451dac3f60f70d77c0bfec8ba"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P2177]]",
+          "source_name": "Improving Sodium Manganese Hexacyanoferrate with Optimized Synthesis Conditions, Effective Drying, and Small Amounts of Nickel",
+          "content_sha256": "78d971fdb651fd5aced211e9a696298eeedaf84cb5cf68bac0599d6c037face3"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P2177]]",
+          "source_name": "Improving Sodium Manganese Hexacyanoferrate with Optimized Synthesis Conditions, Effective Drying, and Small Amounts of Nickel",
+          "content_sha256": "99106f237efaba369db9db6beca4d4b7aec6ee97058b083974d33416cbb8ff7b"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 8,
+          "publication_marker": "[[paper:P093]]",
+          "source_name": "Cathode material for sodium-ion batteries based on manganese hexacyanoferrate: the role of the binder component",
+          "content_sha256": "4f60ac69df41167a784cb493ac83b9a180a6ed4a15fdfb1a87b5099973b2900e"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797348024.051522,
+      "messages_sha256": "8a7291b11da82f50b8439bb910470ed9c35f8ce045850b657b17d3910acb0bdb",
+      "input_tokens": 375,
+      "output_tokens": 160,
+      "total_tokens": 535,
+      "monetary_cost": null,
+      "output_text_chars": 498,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797348025.7904792,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "text2cypher",
+      "model": "qwen4-max",
+      "transport": "openai_async_create_sdk_retries_disabled",
+      "status": "returned",
+      "started_unix": 1797348042.507825,
+      "messages_sha256": "302f8cc14703a3bfc788d93ac157b126e0da612cbfcd2495e1dcc19d6c3b158d",
+      "input_tokens": 1896,
+      "output_tokens": 7,
+      "total_tokens": 1903,
+      "monetary_cost": null,
+      "output_text_chars": 16,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797348044.425954,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797348044.448503,
+      "messages_sha256": "032ab654d225d88ebcd842618ba9f522531a1fcfdd052003ec72ea63e2da6ea2",
+      "input_tokens": 5895,
+      "output_tokens": 839,
+      "total_tokens": 6734,
+      "monetary_cost": null,
+      "output_text_chars": 1835,
+      "finish_reason": "stop",
+      "reasoning_tokens": 173,
+      "error_chain_types": [],
+      "finished_unix": 1797348053.513345,
+      "error_type": null
+    },
+    {
+      "position": 4,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797348053.521107,
+      "messages_sha256": "b9a58e2ef40f3a877a8e76374404d4ab5128fbad245771a77eea372cf2feab64",
+      "input_tokens": 3097,
+      "output_tokens": 44,
+      "total_tokens": 3141,
+      "monetary_cost": null,
+      "output_text_chars": 108,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797348054.43489,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 4,
+    "blocked_before_invoke": 0,
+    "returned": 4,
+    "failed_or_pending": 0,
+    "known_usage_n": 4,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 12313,
+    "total_tokens": 12313,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": 12313,
+  "graph_query_rows": [
+    {
+      "question_sha256": "254af9d21923d7ee14a86b37cd0b2a8259bd6b8de5bab584f1e10873e7e839f4",
+      "status": "unsupported",
+      "query_status": "unsupported",
+      "graph_hit": false,
+      "method": "template:unsupported",
+      "measurement_ids": [],
+      "rows": 0,
+      "unique_measurements": 0,
+      "all_returned_rows_bound": true,
+      "source_semantics_certified": false
+    }
+  ],
+  "monetary_cost": null
+}

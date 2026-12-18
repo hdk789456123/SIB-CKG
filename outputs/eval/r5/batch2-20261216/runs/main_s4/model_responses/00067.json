@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Locate paper 'Accessing the O Vacancy...'\",\n    \"Find NLCR-Air||HC full cell data\",\n    \"Extract capacity retention at 200 cycles\"\n  ],\n  \"retrieval_focus\": [\n    \"full cell performance curves\",\n    \"capacity retention vs cycle number\",\n    \"NLCR-Air sample characterization\"\n  ],\n  \"expected_output_format\": \"json_record\",\n  \"entities\": [\n    \"NLCR-Air\",\n    \"HC\",\n    \"O3 type Na-ion oxide\",\n    \"anionic redox\",\n    \"O vacancy\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 165,
+      "prompt_tokens": 544,
+      "total_tokens": 709,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 165
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 544
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-0b875fcb-402b-9c63-8cfa-ec5b5547a8cc"
+  }
+}

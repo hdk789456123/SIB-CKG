@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: Not supported by the parsed corpus\n\n**No specific capacity value for Na₂PtMn(CN)₆ at 0.1 C in 1.5–4.5 V can be grounded in the retrieved evidence.** None of the eight retrieved passages reports a Pt-containing hexacyanometalate (Prussian blue analogue, PBA), and no passage pairs that formula with a 0.1 C rate or a 1.5–4.5 V window. The formula itself is also questionable for a Na-ion PBA cathode: charge-balanced Mn-based PBAs in the corpus are of the form NaₓMn[M(CN)₆]ᵧ·nH₂O with M = Fe or Mn, not Pt.\n\n### What the corpus actually contains (nearest neighbours)\n\n**Cathode family: Prussian blue analogues (hexacyanometalates), Mn-based** — from the PBA review table (p. 7) [[paper:P087]]:\n\n| Material | Redox / avg. V | Capacity (as reported) | Rate note |\n|---|---|---|---|\n| Na₁.₉₆Mn[Mn(CN)₆]₀.₉₉·2H₂O | 2.8 V / 3.6 V | 209 mAh g⁻¹ at 40 mA g⁻¹ | 156 mAh g⁻¹ at 5 C |\n| R-Na₁.₈₉Mn[Fe(CN)₆]₀.₉₇ | 3.5 V | 150 mAh g⁻¹ at 15 mA g⁻¹ | 121 mAh g⁻¹ at 20 C |\n| Na₁.₇₂Mn[Fe(CN)₆]₀.₉₉·2.0H₂O | 3.27 V / 3.57 V | 134 mAh g⁻¹ at 6 mA g⁻¹ | — |\n\nThese are reported at **specific currents (mA g⁻¹), not C-rates**, and without a 1.5–4.5 V window — so they cannot be substituted for the requested figure.\n\n**Where \"0.1 C, 1.5–4.5 V\" does appear:** layered oxide cathodes, a different family — e.g. 0.5%PMAA-AN@NLNM delivering 182.4 mAh g⁻¹ at 0.1 C over 1.5–4.5 V (p. 5, Fig. 4b) [[paper:P1192]]; NNCM at 157.8 mAh g⁻¹ at 0.1 C over 1.5–4.5 V (p. 3, Fig. 2f) [[paper:P1064]]; O3-NaFe₀.₅Mn₀.₅O₂ at 160.4 mAh g⁻¹, 0.1 C, 1.5–4.5 V (p. 27, summary table) [[paper:P1014]]. These values must **not** be attributed to Na₂PtMn(CN)₆.\n\n### Evidence trace\n- Query target (Na₂PtMn(CN)₆, 0.1 C, 1.5–4.5 V): **0 matching records** across retrieved text and tables.\n- PBA family coverage: [[paper:P087]] p. 7 table — Mn–Fe/Mn–Mn hexacyanoferrates/manganates only; no Pt analogue.\n- 0.1 C + 1.5–4.5 V coverage: layered oxides only [[paper:P1192]] [[paper:P1064]] [[paper:P1014]].\n\n### Suggested next step\nConfirm the intended formula (e.g. Na₂Mn[Mn(CN)₆] or Na₂Mn[Fe(CN)₆]) or supply the source publication; if a Pt-based hexacyanometalate is genuinely intended, it lies outside the current parsed corpus and would require new ingestion rather than inference from the layered-oxide or Mn-PBA data above.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: No supporting record found\n\n**The parsed corpus contains no entry for Na₄RuCr(PO₄)₃**, and therefore no specific capacity at 0.1 C in a 1.5–4.5 V window can be verified for that formula. None of the retrieved NASICON performance tables or text passages list a Ru-containing NaSICON phosphate; the query formula appears to be unsupported (possibly a mis-transcription of a Cr-based Na₄MM′(PO₄)₃ composition).\n\n**Cathode family:** NASICON-type polyanionic phosphates, NaₓMM′(PO₄)₃ — the family the queried formula would belong to.\n\n### Closest grounded analogues in the corpus (not the queried compound)\n\n| Material | Voltage window | Capacity / rate | Evidence |\n|---|---|---|---|\n| Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃ (high-entropy Cr-substituted NVP) | **1.5–4.5 V** | **178.3 mAh g⁻¹ at 0.1 C**; 69.48% retention after 5000 cycles at 5 C | [[paper:P2289]] p. 33, doping/performance table |\n| Na₃VCr(PO₄)₃ | (table window not shown in excerpt) | 81 mAh g⁻¹ at 0.1 C; 91.13% at 10 C, 1000th cycle | [[paper:P0659]] p. 17, high-entropy comparison table |\n| Na₄Cr^III Mn^II(PO₄)₃ | multi-electron, ~2.4/3.2/3.4/4.1 V vs Na/Na⁺ | 160 mAh g⁻¹ theoretical (566 Wh kg⁻¹); only ~40 mAh g⁻¹ reported below 1.6 V | [[paper:P2240]] p. 2, text |\n\nThe only retrieved composition matching **both** the 0.1 C rate and the exact 1.5–4.5 V window is the high-entropy Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃ at 178.3 mAh g⁻¹ [[paper:P2289]]. This should **not** be substituted for the queried Na₄RuCr(PO₄)₃ value.\n\n### Evidence trace / gap\n- Searched NASICON performance tables in [[paper:P2289]] (p. 33), [[paper:P0659]] (p. 17), [[paper:P0828]] (p. 20), [[paper:P1782]] (p. 16) and the NaSICON composition map [[paper:P2240]] (p. 2): no Ru-bearing Na₄MM′(PO₄)₃ record.\n- [[paper:P072]] (p. 9) covers Na₄VMn(PO₄)₃ (charged to 4.5 V) thermal stability, not a Ru–Cr phase.\n- **Recommendation:** confirm the intended formula (e.g., Na₄CrMn(PO₄)₃ or a Cr/Ti high-entropy NVP) or supply the primary source; the current corpus cannot ground a numeric capacity for Na₄RuCr(PO₄)₃.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

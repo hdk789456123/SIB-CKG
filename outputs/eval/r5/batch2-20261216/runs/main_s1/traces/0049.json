@@ -1,0 +1,114 @@
+{
+  "question_sha256": "363f72587e57304a5167492e95c2243e225365dbc5d1d650cbacac437525a503",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "4a56dc9117ce9a5c0afabd5ad12e804dd7fae751d0df883ba4427afe1d289772",
+      "total_tokens": 1661,
+      "status": "returned",
+      "raw_response_not_yet_scored": "I cannot answer this question from the provided excerpts.\n\nThe excerpts from the target paper include only the title [E1] and figure captions for Figure 7 (the NMFPPNb-2||HC full cell data) [E2] and Figure 4 [E3]. While [E2] confirms that rate performance and GCD plots for the NMFPPNb-2||HC full cell are reported, and that dQ/dV curves were measured at 0.2 C between 1.7 and 4.3 V, none of the excerpts state any numerical specific capacity values for that full cell at 0.1 C or at 5 C, nor any measurement temperature of 25 °C for those conditions. Without the two reported capacity values, the absolute difference cannot be computed.\n\nThe remaining excerpts [E4], [E5], [E6] concern different papers and different cell systems (HC//NLMT-8, NaMFNS, HC||NCMMT) and cannot supply the requested values."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "363f72587e57304a5167492e95c2243e225365dbc5d1d650cbacac437525a503",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:d98dc70a6bf0a5d69873ef3b7f2110af256b903d6dee09b720e98e6f5558c86d",
+          "paper_id": "P054",
+          "page": 1,
+          "text_sha256": "24b86393be089dcc80a1bddbf9f66cd885e037f5454c215a9f7c2c4ee4fe36da",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:dc67240182959875be688cd9009a73f12c76254d0a4d56cebfa4679082d3f5ed",
+          "paper_id": "P054",
+          "page": 10,
+          "text_sha256": "a1053ccaa628a4e724c7ed05789ca346d42c6c0c3f07deceb0e3bfaf30b13098",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:22952b8e71606291d97a71bc274f8aebd1f28d258fea4d83b5ee522abaa59f2d",
+          "paper_id": "P054",
+          "page": 6,
+          "text_sha256": "c4e60ee72157eaa19d5fe650a28ae7efd724a8b04dbae751cb1f7f5c96266990",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:88ab16689ee3feb8e740e7c5fc3bbf52f7378fac5dde2fcd0d044e62e8eeeced",
+          "paper_id": "P2042",
+          "page": 7,
+          "text_sha256": "b7af50574f31706848b86be4bd8e8a2c54d86a4ab725917ac37437e03124ba62",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:f125ca38ee7634baf2e44196cae73a63d23e51673126bafa9d75771c6c229368",
+          "paper_id": "P1560",
+          "page": 6,
+          "text_sha256": "cc264d525ab5be0d79d6b884af79c92d0603f1c8cc0a9cbd051a6a1fbd819a2c",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:378c34150fa1ead066ab3c1cf4cb646a2eb5c80a1c898edbfbeeeb76f073f6c5",
+          "paper_id": "P0674",
+          "page": 6,
+          "text_sha256": "96a5737e51b46b794e2705d27d700510f49fc1e5d60d9f489052aa7bb70611a5",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "96ce1ea299842baa75a56ee29d43c421903bd999d1dc6b1bc2350b4577926daa",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 1661,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "I cannot answer this question from the provided excerpts.\n\nThe excerpts from the target paper include only the title [E1] and figure captions for Figure 7 (the NMFPPNb-2||HC full cell data) [E2] and Figure 4 [E3]. While [E2] confirms that rate performance and GCD plots for the NMFPPNb-2||HC full cell are reported, and that dQ/dV curves were measured at 0.2 C between 1.7 and 4.3 V, none of the excerpts state any numerical specific capacity values for that full cell at 0.1 C or at 5 C, nor any measurement temperature of 25 °C for those conditions. Without the two reported capacity values, the absolute difference cannot be computed.\n\nThe remaining excerpts [E4], [E5], [E6] concern different papers and different cell systems (HC//NLMT-8, NaMFNS, HC||NCMMT) and cannot supply the requested values.",
+  "cited_papers": [
+    "P054",
+    "P2042",
+    "P1560",
+    "P0674"
+  ],
+  "elapsed_seconds": 6.999321916024201,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414602.3992121,
+      "messages_sha256": "d0b8eafe8d12623f0e91ea47d804e5f1717b1c2347b18f85627da9aff5bc1215",
+      "input_tokens": 1395,
+      "output_tokens": 266,
+      "total_tokens": 1661,
+      "monetary_cost": null,
+      "output_text_chars": 802,
+      "finish_reason": "stop",
+      "reasoning_tokens": 49,
+      "error_chain_types": [],
+      "finished_unix": 1797414606.923549,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 1661,
+    "total_tokens": 1661,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

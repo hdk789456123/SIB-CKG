@@ -1,0 +1,37 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"claims\": [\n    {\n      \"claim\": \"No entry for Na0.44ThO2 exists in the parsed corpus.\",\n      \"verdict\": \"partially_supported\",\n      \"evidence_ids\": [1, 5],\n      \"reasoning\": \"None of the provided evidence contains Na0.44ThO2; the retrieved records instead show Na0.44[Mn0.44Ti0.56]O2 and Na0.44MnO2-related materials. However, corpus-wide absence cannot be fully proven from the supplied snippets.\"\n    },\n    {\n      \"claim\": \"No Na0.44-type oxide is reported at 0.1 C in a 1.5–4.5 V window.\",\n      \"verdict\": \"partially_supported\",\n      \"evidence_ids\": [1, 5],\n      \"reasoning\": \"Evidence [1] reports a Na0.44[Mn0.44Ti0.56]O2 capacity at 0.1 C but over 1.5–3.8 V, not 1.5–4.5 V. Evidence [5] lists Na0.44MnO2-type capacities at higher rates. No supplied row shows 0.1 C with 1.5–4.5 V, but the negative cannot be conclusively verified from excerpts.\"\n    },\n    {\n      \"claim\": \"Th is not a reported transition-metal substituent in any retrieved SIB cathode record.\",\n      \"verdict\": \"partially_supported\",\n      \"evidence_ids\": [1, 2, 3, 4, 5, 6],\n      \"reasoning\": \"The supplied evidence does not mention thorium in SIB cathode compositions. This supports the absence within the provided excerpts, but it does not prove absence across the full corpus.\"\n    },\n    {\n      \"claim\": \"The formula is almost certainly a garbled rendering of the Ti-substituted tunnel oxide Na0.44[Mn0.44Ti0.56]O2.\",\n      \"verdict\": \"not_supported\",\n      \"evidence_ids\": [1],\n      \"reasoning\": \"Evidence [1] does contain Na0.44[Mn0.44Ti0.56]O2, but it does not establish that the original formula was garbled or that this is 'almost certainly' the intended compound. This is an inference rather than a directly evidenced fact.\"\n    },\n    {\n      \"claim\": \"The closest grounded match is Na0.44[Mn0.44Ti0.56]O2, a tunnel-type Na0.44MnO2-derived layered/tunnel oxide.\",\n      \"verdict\": \"partially_supported\",\n      \"evidence_ids\": [1, 5],\n      \"reasoning\": \"Evidence [1] directly supports Na0.44[Mn0.44Ti0.56]O2 as a matching formula. Evidence [5] includes Na0.44MnO2-type materials, but the supplied excerpts do not explicitly verify the 'tunnel-type' or 'layered/tunnel oxide' structural classification.\"\n    },\n    {\n      \"claim\": \"Na0.44[Mn0.44Ti0.56]O2 has a specific capacity of 110 mAh g-1 at 0.1 C.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [1],\n      \"reasoning\": \"Evidence [1] explicitly lists Na0.44[Mn0.44Ti0.56]O2 with 110 mAh g-1 @0.1C.\"\n    },\n    {\n      \"claim\": \"Na0.44[Mn0.44Ti0.56]O2 has an average voltage/window of approximately 2.6 V over 1.5–3.8 V, not 1.5–4.5 V.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [1],\n      \"reasoning\": \"Evidence [1] lists Na0.44[Mn0.44Ti0.56]O2 as ~2.6 V (1.5–3.8 V), which directly contradicts a 1.5–4.5 V window for this compound.\"\n    },\n    {\n      \"claim\": \"Na0.44[Mn0.44Ti0.56]O2 has an energy density of 286 Wh kg-1.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [1],\n      \"reasoning\": \"Evidence [1] explicitly lists 286 Wh kg-1 for Na0.44[Mn0.44Ti0.56]O2.\"\n    },\n    {\n      \"claim\": \"The evidence trace is a comparison table, p. 7, row 2, ref. [41].\",\n      \"verdict\": \"partially_supported\",\n      \"evidence_ids\": [1],\n      \"reasoning\": \"Evidence [1] shows a table row with ref. [41] and the cited Na0.44[Mn0.44Ti0.56]O2 values. The page and exact row number are not verifiable from the supplied snippet.\"\n    },\n    {\n      \"claim\": \"The only 1.5–4.5 V row in the same table is NaFePO4, with 135 mAh g-1 @0.2 C, 2.4 V, and 324 Wh kg-1.\",\n      \"verdict\": \"partially_supported\",\n      \"evidence_ids\": [1],\n      \"reasoning\": \"Evidence [1] does show a NaFePO4 row with 2.4 V (1.5–4.5 V), 135 mAh g-1 @0.2C, and 324 Wh kg-1. The word 'only' is not fully verifiable from the partial table excerpt.\"\n    },\n    {\n      \"claim\": \"Other Na0.44MnO2 records are aqueous Na2SO4 cells rated at 1 C–10 C, including ~45 mAh g-1 at 5 C, 70 mAh g-1 at 3 C, and Na0.44Mn0.95Cu0.05O2 at 33.1 mAh g-1 at 5 C.\",\n      \"verdict\": \"partially_supported\",\n      \"evidence_ids\": [5],\n      \"reasoning\": \"Evidence [5] supports the Na2SO4 electrolyte, the listed capacities/rates for Na0.44MnO2 and Na0.44Mn0.95Cu0.05O2, and rates including 3 C, 5 C, and 10 C. It does not fully establish all cells as aqueous full/half cells or verify a 1 C example.\"\n    },\n    {\n      \"claim\": \"No 0.1 C / 1.5–4.5 V measurement is reported for those Na0.44MnO2 records.\",\n      \"verdict\": \"partially_supported\",\n      \"evidence_ids\": [5],\n      \"reasoning\": \"The provided table in evidence [5] lists higher-rate measurements and does not show 0.1 C or 1.5–4.5 V windows. However, absence from the excerpt does not conclusively prove no such measurement exists in the broader corpus.\"\n    },\n    {\n      \"claim\": \"If the intended material is Na0.44[Mn0.44Ti0.56]O2, the corpus-supported value is 110 mAh g-1 at 0.1 C over 1.5–3.8 V.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [1],\n      \"reasoning\": \"Evidence [1] directly supports this capacity, rate, and voltage window for Na0.44[Mn0.44Ti0.56]O2.\"\n    },\n    {\n      \"claim\": \"No 1.5–4.5 V, 0.1 C datapoint is currently retrievable, and no value should be extrapolated.\",\n      \"verdict\": \"partially_supported\",\n      \"evidence_ids\": [1, 5],\n      \"reasoning\": \"The supplied evidence does not contain such a datapoint, and the closest match uses 1.5–3.8 V. The claim that none is retrievable from the full corpus is a negative statement not conclusively proven by the excerpts.\"\n    }\n  ],\n  \"overall_confidence\": 0.82\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 5351,
+      "prompt_tokens": 2740,
+      "total_tokens": 8091,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 3564,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 1786
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "image_tokens": 0,
+        "text_tokens": 2740
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "deepseek-v4.1-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-d9b4ac6c-26d3-9ec0-b208-037b293d5b9d"
+  }
+}

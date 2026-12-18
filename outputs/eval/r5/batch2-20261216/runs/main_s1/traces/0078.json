@@ -1,0 +1,114 @@
+{
+  "question_sha256": "f1091e6311a647e4b3d5d3fa5cc35cb130771f972fc549c4bdbafe1e9849fc14",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "3feea37e53e9edbea7286498e91807b1bb04fad52e61b49a2366a64b45b530b0",
+      "total_tokens": 1723,
+      "status": "returned",
+      "raw_response_not_yet_scored": "I cannot answer this question from the retrieved excerpts.\n\nNone of the provided sources mention Na₂XeFe(CN)₆ (or any Prussian-blue-type hexacyanoferrate cathode), and none report a specific capacity value for such a material at 0.1C in a 1.5–4.5 V window. The excerpts that do use the 1.5–4.5 V range concern entirely different compounds and give no capacity figure for the material in question:\n\n- [E1] describes NMCMO-x layered materials, with cycling between 1.5 and 4.5 V at 0.1C, but reports no capacity value.\n- [E4] concerns P2-NLCMO/P2-NCMO layered oxides tested between 1.5 and 4.5 V at 0.1C, again without a stated specific capacity.\n- [E6] covers O3-type NLFR/NFR cathodes between 1.5 and 4.5 V, but at specified currents (20, 100, 500, 1000 mA g⁻¹) rather than a 0.1C capacity value.\n\nThe only numeric capacity in the corpus, 202 mAh g⁻¹ at 17.3 mA g⁻¹ [E3], belongs to a different P2-type material measured over a 1.5–4.0 V solid-solution regime and cannot be attributed to Na₂XeFe(CN)₆. Providing a value would require inventing unsupported data."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "f1091e6311a647e4b3d5d3fa5cc35cb130771f972fc549c4bdbafe1e9849fc14",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:b345827bf54831b0843728508e612e078f6b7a568f22a6dcc180d4c22b5ce516",
+          "paper_id": "P1597",
+          "page": 5,
+          "text_sha256": "b07f68046b3d8c42798e1f1a86b2b7ccb6fe8fea3b5501af5963c692c331d086",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:3ff9b05382337cf905cefd0532c6cb85eca1bbcf34b07f5652dd20416de0dab5",
+          "paper_id": "P1873",
+          "page": 10,
+          "text_sha256": "22881e395a76532bd6b0da43f118d59c464e3966c0a26a7513a78b1c68b13c04",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:61d88d710f325cfd22c25ec0ce943701775d2ecd2457e3f8382ab2bf1f11916b",
+          "paper_id": "P1082",
+          "page": 15,
+          "text_sha256": "70622250dde520fb0b61aeff7871ccb0f98c8efee57d06c9c431abaf9040e5fb",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:e7dd87e3df1ae83383167f1b95b3c0aa214b2d201741b6cc08be6f362b645203",
+          "paper_id": "P0323",
+          "page": 4,
+          "text_sha256": "e8829010d54e0fbd7dd439c627860580d1bad80f9771e7c3df726f3dbd8b82bf",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:efef20db592438ff3d1f23c77293b930531743884c3fd9981f55190777e8b9a4",
+          "paper_id": "P0693",
+          "page": 5,
+          "text_sha256": "305670bcc853e9afcf194620b08ee858b7ae7fcb0a6e1afd9c9c6e1773f3b6ba",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:2c7b0de2ef41e28066da4fbbd88e097cbfbb3e01b0684a6410af1b53184f1b0c",
+          "paper_id": "P0788",
+          "page": 3,
+          "text_sha256": "c69094ff9d27f8bec0a42813dab78d419be27363eb1d528c066f1f4c5ef74e66",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "5d61c05aca3a7e870a246dff53498a2b941d61e0838b199a41dd36306a9f56af",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 1723,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "I cannot answer this question from the retrieved excerpts.\n\nNone of the provided sources mention Na₂XeFe(CN)₆ (or any Prussian-blue-type hexacyanoferrate cathode), and none report a specific capacity value for such a material at 0.1C in a 1.5–4.5 V window. The excerpts that do use the 1.5–4.5 V range concern entirely different compounds and give no capacity figure for the material in question:\n\n- [E1] describes NMCMO-x layered materials, with cycling between 1.5 and 4.5 V at 0.1C, but reports no capacity value.\n- [E4] concerns P2-NLCMO/P2-NCMO layered oxides tested between 1.5 and 4.5 V at 0.1C, again without a stated specific capacity.\n- [E6] covers O3-type NLFR/NFR cathodes between 1.5 and 4.5 V, but at specified currents (20, 100, 500, 1000 mA g⁻¹) rather than a 0.1C capacity value.\n\nThe only numeric capacity in the corpus, 202 mAh g⁻¹ at 17.3 mA g⁻¹ [E3], belongs to a different P2-type material measured over a 1.5–4.0 V solid-solution regime and cannot be attributed to Na₂XeFe(CN)₆. Providing a value would require inventing unsupported data.",
+  "cited_papers": [
+    "P1597",
+    "P0323",
+    "P0788",
+    "P1082"
+  ],
+  "elapsed_seconds": 6.522722374997102,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414787.748617,
+      "messages_sha256": "5b5fecf02cbac10f3875122c8f5dd4762c65a5cceba6bd8d83ef92589070f968",
+      "input_tokens": 1334,
+      "output_tokens": 389,
+      "total_tokens": 1723,
+      "monetary_cost": null,
+      "output_text_chars": 1061,
+      "finish_reason": "stop",
+      "reasoning_tokens": 48,
+      "error_chain_types": [],
+      "finished_unix": 1797414792.728991,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 1723,
+    "total_tokens": 1723,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

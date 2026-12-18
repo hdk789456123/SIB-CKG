@@ -1,0 +1,111 @@
+{
+  "question_sha256": "8e8da3de02a37cafca97bdb21c4bc881b06301339260aec72dcb83bfd7abbe72",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "a9a76bc84a11dc160d39fe923bd28f25923299db464d14b60833125e38c5232e",
+      "total_tokens": 2455,
+      "status": "returned",
+      "raw_response_not_yet_scored": "I cannot answer this. None of the retrieved excerpts report a capacity retention for NFML at 1 C, 2–4 V, after 300 cycles at 25 °C from the paper “A synergistic Li/Zr co-doping: An effective lattice modulation strategy for stable O3-type sodium-ion battery cathodes.” The only NFML data available [E4] comes from a different study and covers other conditions (e.g., 2.0–4.2 V at 150 mA g⁻¹ after 500 cycles, and 55 °C after 100 cycles), so the requested record cannot be established."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "8e8da3de02a37cafca97bdb21c4bc881b06301339260aec72dcb83bfd7abbe72",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:1894f770e635c9540edf7ce2fa4544985e5e0479b301a48c14f58a7512a43e28",
+          "paper_id": "P0593",
+          "page": 6,
+          "text_sha256": "2ec450d322e1e00b0ad55b7454523c8fbe0d5002e8b8ccbefbcfe725ab4d06d4",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:12bddb66f3bebf1f1ac49fd2eeb9eb05b01a539b39e6a63bfa1cecd8e125b02e",
+          "paper_id": "P0918",
+          "page": 6,
+          "text_sha256": "a5ed1d3ecc58d6453f882df2088d97b6f46070bb58ab7327205ecf9711de849d",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:6314f17e45d8f1e89e9e778625ae03da93403bc77cbd19550718e3a81f33ba47",
+          "paper_id": "P2030",
+          "page": 1,
+          "text_sha256": "3794866cf24b5fb03103155fa85171366760485627e23f186cbc464146d859db",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:4d79f1c371fbf6b53c3ed1076412ba1ebf42e42d565ca78975964a48e239a7a0",
+          "paper_id": "P0388",
+          "page": 11,
+          "text_sha256": "2b29cfc840978fb01b3e63c745d657bcd9c607aabe0cb39fd1c489746282cd96",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:612b548b00a82b97224fd197b7f479c32b96afe40c3df89f892f1be3706f6be7",
+          "paper_id": "P2004",
+          "page": 3,
+          "text_sha256": "f29690f7ad99577b853d9769df7251d5cb140a91c4dc22a2128d5d36d561f1ba",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:b23106729ba5cae2ce43aef452f9a977b177ff2053544fa499c07fa3def5c2a6",
+          "paper_id": "P0593",
+          "page": 6,
+          "text_sha256": "90480ee8e523a8adc4b0349724bd6e54dd790957859736faf6a8e5a7922f07c3",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "3c427181b021c5d326f57351caa493e4412d6421fc3e5e4173ebfb490123f251",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 2455,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "I cannot answer this. None of the retrieved excerpts report a capacity retention for NFML at 1 C, 2–4 V, after 300 cycles at 25 °C from the paper “A synergistic Li/Zr co-doping: An effective lattice modulation strategy for stable O3-type sodium-ion battery cathodes.” The only NFML data available [E4] comes from a different study and covers other conditions (e.g., 2.0–4.2 V at 150 mA g⁻¹ after 500 cycles, and 55 °C after 100 cycles), so the requested record cannot be established.",
+  "cited_papers": [
+    "P0388"
+  ],
+  "elapsed_seconds": 7.605117165949196,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414437.5366988,
+      "messages_sha256": "96b6022b160f2dc22a282fa9c83972289f1aa27f8ca6935d1fad783416b4566a",
+      "input_tokens": 2213,
+      "output_tokens": 242,
+      "total_tokens": 2455,
+      "monetary_cost": null,
+      "output_text_chars": 483,
+      "finish_reason": "stop",
+      "reasoning_tokens": 100,
+      "error_chain_types": [],
+      "finished_unix": 1797414440.927588,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 2455,
+    "total_tokens": 2455,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

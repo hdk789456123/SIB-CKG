@@ -1,0 +1,243 @@
+{
+  "question_sha256": "46374dd41f6e36aea76ff238c14755eb14754de13ab59e06e40756a30c16f154",
+  "status": "completed",
+  "raw_answer_not_yet_scored": "## Answer: Not found in the retrieved corpus\n\n**No specific capacity value for Na₂PtCo(CN)₆ at 0.1C (1.5–4.5 V) can be grounded in the available evidence.** None of the six retrieved passages mention this formula, or any hexacyanometallate/Prussian-blue-analogue (PBA) cathode at all.\n\n### Material family context (background only)\nNa₂PtCo(CN)₆ has the stoichiometry of a **Prussian blue analogue / hexacyanometallate** (Na₂M[M′(CN)₆] framework), which is a distinct cathode family from the layered oxides that dominate the retrieved evidence. Note also that \"Pt\" on the CN-coordinated B-site is atypical for reported SIB PBAs (Fe, Mn, Co, Ni are the usual occupants), so the formula may be a transcription variant worth verifying before retrieval is retried.\n\n### Evidence trace — what the corpus actually returned\nAll hits are **layered oxide cathodes**, not PBAs:\n\n| Evidence | Material / family | Reported condition | Marker |\n|---|---|---|---|\n| [1] p.3, Fig. 2f / Fig. S8 | P2-Na₀.₆₇Ni₀.₁₁Cu₀.₂₂Mn₀.₆₇O₂ (NNCM) | **157.8 mAh g⁻¹ at 0.1C, 1.5–4.5 V** | [[paper:P1064]] |\n| [2] p.4, Fig. 3a,b | Na-layer K⁺-pillared NMO / CeO₂-coated | 168.3–189.9 mAh g⁻¹ at 0.1C, **1.5–4.0 V** | [[paper:P1251]] |\n| [3] p.6, Fig. 3d | O3 NFM@P5 (Na₃PO₄/P3 dual coating) | 131.2 mAh g⁻¹ at 0.1C | [[paper:P0985]] |\n| [4] p.5, Fig. 3c | High-entropy NaNFCMTC-1 | 117.4 mAh g⁻¹ at 0.1C | [[paper:P0786]] |\n| [5] p.4, Fig. 3g | Compositionally graded P2 CG-NaNCMO | 150 mAh g⁻¹ at 0.2C (no 0.1C point) | [[paper:P0420]] |\n| [6] p.16, Fig. 6 | P2/O3 biphasic NMCF-0.85 | 130.1 mAh g⁻¹ at 0.2C, 2.0–4.2 V | [[paper:P1456]] |\n\nThe only passage matching the exact **0.1C / 1.5–4.5 V** test window is [1] (157.8 mAh g⁻¹), but that value belongs to **P2-Na₀.₆₇Ni₀.₁₁Cu₀.₂₂Mn₀.₆₇O₂**, not to Na₂PtCo(CN)₆, and must not be transferred to the queried compound [[paper:P1064]].\n\n### Recommended next step\nRe-query the corpus with PBA-specific terms — \"Prussian blue analogue\", \"hexacyanocobaltate\", \"Na₂MCo(CN)₆\", \"Fe(CN)₆\", or the corrected B-site metal — and confirm the intended formula. If no PBA records exist in the parsed corpus, this fact should be logged as an evidence gap rather than filled from layered-oxide data.",
+  "answer_sha256": "75631cbd038adb5c20b6c7c65c35c551462538c832679e2cc784d6bea62170c6",
+  "cited_papers": [
+    "P0420",
+    "P0786",
+    "P0985",
+    "P1064",
+    "P1251",
+    "P1456"
+  ],
+  "available_papers": [
+    "P0420",
+    "P0786",
+    "P0985",
+    "P1064",
+    "P1251",
+    "P1456"
+  ],
+  "cited_graph_aggregates": [],
+  "available_graph_aggregates": [],
+  "workflow_traces": [
+    {
+      "name": "planner",
+      "detail": "task_type=fact_qa, focus=specific capacity values,rate performance data,voltage window specifications",
+      "status": "completed"
+    },
+    {
+      "name": "retrieve",
+      "detail": "mode=default, documents=6",
+      "status": "completed"
+    },
+    {
+      "name": "evidence_gate",
+      "detail": "mode=local_grounded, local=sufficient, external=skipped, run_mcp=False",
+      "status": "completed"
+    },
+    {
+      "name": "mcp",
+      "detail": "skipped=policy, focus=specific capacity values,rate performance data,voltage window specifications, evidence_policy_run=False",
+      "status": "completed"
+    },
+    {
+      "name": "answer",
+      "detail": "result_keys=answer,evidence_policy",
+      "status": "completed"
+    },
+    {
+      "name": "verify",
+      "detail": "phase=initial, judge_mode=llm_judge, confidence=1.0",
+      "status": "completed"
+    }
+  ],
+  "elapsed_seconds": 28.636700375005603,
+  "degradations": [],
+  "retrievals": [
+    {
+      "query_sha256": "46374dd41f6e36aea76ff238c14755eb14754de13ab59e06e40756a30c16f154",
+      "documents": [
+        {
+          "chunk_id": "retrieval:a2063e08dbc165295d56e1c28787109bb8b25fb89d4095a1c2a39370d5752bfd",
+          "paper_id": "P1064",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.7712
+        },
+        {
+          "chunk_id": "retrieval:748cee514a72e3d1abccd35a9b437e6437f5c17ac4ea4c89ada54f389c871470",
+          "paper_id": "P1251",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.7447
+        },
+        {
+          "chunk_id": "retrieval:514c0b7708b2208aaef380c9ec776e2d97b1b48de1c114a742ba287627655a53",
+          "paper_id": "P0985",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.4707
+        },
+        {
+          "chunk_id": "retrieval:fda164132198b8a51104e002885946a8b791b27a9832cb72c65e539ca4f9e116",
+          "paper_id": "P0786",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.4149
+        },
+        {
+          "chunk_id": "retrieval:d04c7edbba738dd0ac6673e5aacb01571f617d82305251c66eddde6e99de2ac7",
+          "paper_id": "P0420",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.1455
+        },
+        {
+          "chunk_id": "retrieval:f521a14dfe12c2264f32b2ae999f7e473d2c257350b74ed287811e2f0a7ce0d8",
+          "paper_id": "P1456",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.0877
+        }
+      ],
+      "graph_evidence": []
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "d9213e4dc2f13912ac6d9f0bc9db151750d444d6b7d4ce7cd13a1f848cda1390",
+      "allowed_papers": [
+        "P0420",
+        "P0786",
+        "P0985",
+        "P1064",
+        "P1251",
+        "P1456"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P1064]]",
+          "source_name": "K‐Doping Suppresses Oxygen Redox in P2‐Na0.67Ni0.11Cu0.22Mn0.67O2 Cathode Materials for Sodium‐Ion Batteries",
+          "content_sha256": "53768fb13dbe02978a41f706e1820a267bd1e0753efd390004705924f5145853"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P1251]]",
+          "source_name": "Na-Layer K + Pillaring with CeO 2 Coating Enables High-Rate and",
+          "content_sha256": "67a8a6a5d643cb4b3a70eeb681076f37909415e97ccfd67062161b51362478d8"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P0985]]",
+          "source_name": "In situ surface engineering O3-layered oxide cathode via Na3PO4/P3-layered oxide dual coating layers",
+          "content_sha256": "10c0735c7091b05251b940cf6368d6a2df8aff75283e62c4852c5c3ee6f23321"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P0786]]",
+          "source_name": "Fast Na+ Kinetics and Suppressed Voltage Hysteresis Enabled by a High‐Entropy Strategy for Sodium Oxide Cathodes",
+          "content_sha256": "3d9fc6f72a08a4815d52afb592b9d79191db53387aecdf1efaa9ab2ffb02a362"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P0420]]",
+          "source_name": "Compositionally graded high-voltage P2-type cathode with",
+          "content_sha256": "6f3184f71c40940ea5aa62961c4cbfd0d03c8ba7a0321d22d0cb1d1a0cabe13d"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P1456]]",
+          "source_name": "Abstract: P2/O3 biphasic layered oxide cathode possesses both high Na + storage",
+          "content_sha256": "fbd4e33212ee92099f3438e1173ec8f2f167c73b88b2f8223d1307b521fb3c3c"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797518062.237644,
+      "messages_sha256": "0c6b6a2c9cf8363321213793dd08c54bb603ce2959446905e5f6ea68b04a3d27",
+      "input_tokens": 311,
+      "output_tokens": 158,
+      "total_tokens": 469,
+      "monetary_cost": null,
+      "output_text_chars": 408,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797518064.1175869,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797518077.029124,
+      "messages_sha256": "538a6e11c44169cf7209f862918d67bf55b3004cbcc502d1a560f61f8257ec6b",
+      "input_tokens": 3527,
+      "output_tokens": 1208,
+      "total_tokens": 4735,
+      "monetary_cost": null,
+      "output_text_chars": 2201,
+      "finish_reason": "stop",
+      "reasoning_tokens": 343,
+      "error_chain_types": [],
+      "finished_unix": 1797518090.079365,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797518090.094825,
+      "messages_sha256": "1a28a9899b2c9c4e4143d2a6a07b9c8cb0bfa60f10aac74813c076b659034370",
+      "input_tokens": 3155,
+      "output_tokens": 56,
+      "total_tokens": 3211,
+      "monetary_cost": null,
+      "output_text_chars": 111,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797518090.855344,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 3,
+    "blocked_before_invoke": 0,
+    "returned": 3,
+    "failed_or_pending": 0,
+    "known_usage_n": 3,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 8415,
+    "total_tokens": 8415,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": 8415,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

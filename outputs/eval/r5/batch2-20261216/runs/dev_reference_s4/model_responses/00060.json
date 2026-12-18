@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: Not supported by the retrieved corpus\n\n**No value for Na₂PtCo(CN)₆ at 0.1C (1.5–4.5 V) can be grounded in the evidence currently retrieved.** None of the six retrieved passages mention this compound, platinum, or any hexacyanometallate/cyanide framework.\n\n### Material and family context\n- **Requested material:** Na₂PtCo(CN)₆ — a Na-rich **Prussian blue analogue (PBA) / hexacyanometallate coordination framework** cathode, where Pt and Co are bridged by CN⁻ ligands. This is a structurally distinct family from the layered oxides that dominate the retrieved set.\n- **Retrieved corpus composition:** all six passages concern **layered oxide cathodes** (P2, O3, P2/O3 biphasic, high-entropy oxides) — e.g., P2-Na₀.₆₇Ni₀.₁₁Cu₀.₂₂Mn₀.₆₇O₂ [[paper:P1064]], K-pillared/CeO₂-coated NMO [[paper:P1251]], Na₃PO₄/P3 dual-coated O3 NFM [[paper:P0985]], high-entropy NaNFCMTC [[paper:P0786]], compositionally graded P2-NaNCMO [[paper:P0420]], and P2/O3 NMCF [[paper:P1456]]. No PBA entry is present.\n\n### Closest match on test conditions — but a different material (do not substitute)\n| Item | Evidence |\n|---|---|\n| Voltage window **1.5–4.5 V**, rate series starting at **0.1C** | Matches the protocol in the query, but for **NNCM (P2-Na₀.₆₇Ni₀.₁₁Cu₀.₂₂Mn₀.₆₇O₂)**: 157.8 mAh g⁻¹ at 0.1C (Fig. 2f / Fig. S8, p. 3) [[paper:P1064]] |\n| Other windows retrieved | 1.5–4.0 V for NMO/NMO-K/NMO-Ce/NMO-KCe at 0.1C (184.0 / 189.9 / 168.3 / 176.7 mAh g⁻¹, Figs. 3a,b, p. 4) [[paper:P1251]]; 2.0–4.2 V for NMCF-x (Fig. 6, p. 16) [[paper:P1456]] |\n\nThe 157.8 mAh g⁻¹ figure is **not** an answer for Na₂PtCo(CN)₆; the shared voltage window and C-rate are coincidental protocol overlap, not material identity.\n\n### Evidence trace / gap\n- Retrieval channels used: dense + hybrid; no figure/panel summaries, no GraphRAG context, no external evidence supplied.\n- **Gap:** the parsed corpus segment returned contains no PBA/hexacyanometallate records. To answer, a targeted re-retrieval is needed on terms such as \"Na₂PtCo(CN)₆\", \"hexacyanoplatinate\", \"Prussian blue analogue\", \"Pt–CN–Co\", or \"cyanide framework cathode\", ideally restricted to galvanostatic charge–discharge sections reporting 0.1C within 1.5–4.5 V.\n\n**Bottom line:** the specific capacity of Na₂PtCo(CN)₆ under these conditions is **undetermined from available evidence**; reporting a number here would require importing an unsupported value.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\"task_type\":\"fact_qa\",\"sub_tasks\":[\"Identify the paper and locate the electrochemical performance data for sample CoHCF at 25 °C\",\"Extract the reported capacity retention value and unit\",\"Return the result as a single JSON object under the key 'record'\"],\"retrieval_focus\":[\"paper:Enhanced all-climate sodium-ion batteries performance in a low-defect and Na-enriched Prussian blue analogue cathode by nickel substitution\",\"sample:CoHCF\",\"property:capacity_retention\",\"condition:25 °C\",\"figure/table:electrochemical performance\"],\"expected_output_format\":\"json\",\"entities\":[\"CoHCF\",\"capacity_retention\",\"25 °C\"]}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 5763,
+      "prompt_tokens": 648,
+      "total_tokens": 6411,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 5618,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 144
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 648
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-b12bc4f6-198e-9757-bb6b-533a62da9627"
+  }
+}

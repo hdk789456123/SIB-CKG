@@ -1,0 +1,113 @@
+{
+  "question_sha256": "18f91973312e8e0c342522d93b88d1c7d3d3ecbabdc749168f37cec877906046",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "3af26f6bf2bf0f09abc2e83bd70da883a90653d0c01e29fc65b25452607c46d4",
+      "total_tokens": 1879,
+      "status": "returned",
+      "raw_response_not_yet_scored": "I cannot answer this question from the provided excerpts. None of them report specific capacity values for Na₄MnV(PO₄)₃/C at 0.1C or at 5C within the 2.5–3.8 V window, so the absolute difference cannot be computed.\n\nWhat the excerpts do contain is only qualitative or unrelated information: the paper's title [E1], a summary stating the material shows \"a high capacity, good rate capability, and long cycle life\" along with its redox mechanisms, without numerical capacities [E2], figure captions for in-situ XRD at 0.1C and for structural/XANES characterization [E3][E4], a review mention of the compound as a high-performance cathode [E5], and a different study reporting ~100 mAh g⁻¹ initial capacity for Na₄MnV(PO₄)₃ (not the carbon-coated composite, and not tied to the specified rates/voltage window) [E6]. Substituting that value would be unsupported."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "18f91973312e8e0c342522d93b88d1c7d3d3ecbabdc749168f37cec877906046",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:615c1b28b815497dcadb705c15c02de8614d5e0a44f5bacbdc855dce1dd31129",
+          "paper_id": "P050",
+          "page": 1,
+          "text_sha256": "c824616493ccb91b8610b3a86c85d6936e620aee369b659a64a89b1ba53d7e33",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:762e8ac583d270824449b4467adbabd45675174c8a8473f12739654eb45bd8f9",
+          "paper_id": "P050",
+          "page": 5,
+          "text_sha256": "083eb51cee02abb358e86a169739d9dacd92f377b6271f787ef7bfd56d270078",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:0ab0453a0d8634effc5b87149eaf66d1497fefb21d252740308cdd7f0e4c3e6e",
+          "paper_id": "P050",
+          "page": 6,
+          "text_sha256": "7b72280a886b11845e95af1fba8282e1454a98cd01e12542481ef950c90cd4b3",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:2f284565a5bff064c7c0ceb5743469c5f2eb75a3bdc8d20a518b55b09720f2ab",
+          "paper_id": "P050",
+          "page": 3,
+          "text_sha256": "5e8fec5919311bb953fc117d6873677c851fc2ce4ffa027c5b096ba2389328eb",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:b67cf0df197ba5a7c47821dbca737038491f67ef46ae104f5ad3e3d74b8ed973",
+          "paper_id": "P0255",
+          "page": 11,
+          "text_sha256": "3cb707bf2f9851370e8ec230656c22a4a13e792b7faeaeb97a27e20d59a31c9a",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:ce9b1641e04c243f932a188701de59a8e804d139ac200e7bffc1c3913e5c1a2f",
+          "paper_id": "P2199",
+          "page": 2,
+          "text_sha256": "406125c0ecf89ae8bf9b04db5cedaeec991cf42539f9e0e10438989b5f522c7d",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "81149ebf66d64a450fbafecd210025c54a035e41544f5679f850ba5b5d1e7041",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 1879,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "I cannot answer this question from the provided excerpts. None of them report specific capacity values for Na₄MnV(PO₄)₃/C at 0.1C or at 5C within the 2.5–3.8 V window, so the absolute difference cannot be computed.\n\nWhat the excerpts do contain is only qualitative or unrelated information: the paper's title [E1], a summary stating the material shows \"a high capacity, good rate capability, and long cycle life\" along with its redox mechanisms, without numerical capacities [E2], figure captions for in-situ XRD at 0.1C and for structural/XANES characterization [E3][E4], a review mention of the compound as a high-performance cathode [E5], and a different study reporting ~100 mAh g⁻¹ initial capacity for Na₄MnV(PO₄)₃ (not the carbon-coated composite, and not tied to the specified rates/voltage window) [E6]. Substituting that value would be unsupported.",
+  "cited_papers": [
+    "P050",
+    "P0255",
+    "P2199"
+  ],
+  "elapsed_seconds": 5.79576620797161,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414584.209318,
+      "messages_sha256": "9a86c63b3804f26481516ca17b3e7e3c994a8fec05e52861bad14e943e23ae9b",
+      "input_tokens": 1619,
+      "output_tokens": 260,
+      "total_tokens": 1879,
+      "monetary_cost": null,
+      "output_text_chars": 858,
+      "finish_reason": "stop",
+      "reasoning_tokens": 33,
+      "error_chain_types": [],
+      "finished_unix": 1797414588.662967,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 1879,
+    "total_tokens": 1879,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

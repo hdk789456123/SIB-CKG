@@ -1,0 +1,116 @@
+{
+  "question_sha256": "d4217b2171157b9e266964318064078a26106d0826e1a36fb192258337c4bb9a",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "c1622b72a960577411199e6f0d92037ffef5b070fee1baf3ecfed73141ae670c",
+      "total_tokens": 1566,
+      "status": "returned",
+      "raw_response_not_yet_scored": "I cannot answer this question from the retrieved excerpts.\n\nThe only excerpt from the target paper, “NASICON-type air-stable and all-climate cathode for sodium-ion batteries with low cost and high-power density,” is its title page [E1], which contains no electrochemical data. No excerpt reports any specific capacity for NFPP-E at 0.05C or at 20C between 1.9 and 4.1 V, so the absolute difference cannot be computed.\n\nThe remaining excerpts concern different materials and systems — P2-type Na compounds [E2], SG-NFM/DES-NFM layered oxides [E3], NNMO/NNMO-OVs [E4], O3–Na0.75Fe0.5−xCuxMn0.5O2 [E5], and O3-type Na[Li1/3Fe1/3…] [E6] — and none provides NFPP-E capacity values. Substituting their conditions or figures would be unsupported."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "d4217b2171157b9e266964318064078a26106d0826e1a36fb192258337c4bb9a",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:310168c9d4e4d3b1323aed6cb0df512a32ba4f63eb1cf7b36c19f4d75a058c61",
+          "paper_id": "P073",
+          "page": 1,
+          "text_sha256": "d208fee91cd0dad92fd4579a0c254ecc13f261c1b0a5e863b62d53ea5de6db46",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:3ff9b05382337cf905cefd0532c6cb85eca1bbcf34b07f5652dd20416de0dab5",
+          "paper_id": "P1873",
+          "page": 10,
+          "text_sha256": "22881e395a76532bd6b0da43f118d59c464e3966c0a26a7513a78b1c68b13c04",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:3f9fdd3f017901ab02bf5ba9ff367dea88ffeb353aa38aa6c72b6a3fc4a5f926",
+          "paper_id": "P1153",
+          "page": 5,
+          "text_sha256": "f20fd20785d4cd682accbc8c49c37617ecc863843d6fd532ff42a46c392e085f",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:bfd071325c6695cfe1cd83859ced23d2f0be8c88cdaa38e54dffa3a8bd4505b1",
+          "paper_id": "P1791",
+          "page": 4,
+          "text_sha256": "e2a4295fa5c869942e076d6be2d0042ba8c8e032b91fa998c93b42ffc8d68f20",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:c7802523efa76351e9c36fd3d0db08429a935e43d282bcc1e5d71121ed13404f",
+          "paper_id": "P1592",
+          "page": 7,
+          "text_sha256": "ddd232dbff9ede8d3b112ee2bb93398e1bceadde8860e9eccde78afb0c0d15d5",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:3b1889898de02cc487c68bb2acf2c3506fe9ae0d3c6d0d105d968b82216fcfb8",
+          "paper_id": "P0475",
+          "page": 2,
+          "text_sha256": "7eb28d81c11806e1299d0b5f33b7fc612810f1a9b256b90337bf12fa41cf1ab7",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "f8d0f71b0e41d214f7c7e1df6aab59ace666f9fc2926f44a47e6fe850e34db63",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 1566,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "I cannot answer this question from the retrieved excerpts.\n\nThe only excerpt from the target paper, “NASICON-type air-stable and all-climate cathode for sodium-ion batteries with low cost and high-power density,” is its title page [E1], which contains no electrochemical data. No excerpt reports any specific capacity for NFPP-E at 0.05C or at 20C between 1.9 and 4.1 V, so the absolute difference cannot be computed.\n\nThe remaining excerpts concern different materials and systems — P2-type Na compounds [E2], SG-NFM/DES-NFM layered oxides [E3], NNMO/NNMO-OVs [E4], O3–Na0.75Fe0.5−xCuxMn0.5O2 [E5], and O3-type Na[Li1/3Fe1/3…] [E6] — and none provides NFPP-E capacity values. Substituting their conditions or figures would be unsupported.",
+  "cited_papers": [
+    "P073",
+    "P1873",
+    "P1153",
+    "P1791",
+    "P1592",
+    "P0475"
+  ],
+  "elapsed_seconds": 5.564547082991339,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414624.0347772,
+      "messages_sha256": "ee596990fef533ca583f06e892d5925ef4b784791665930d66d473dfaff90048",
+      "input_tokens": 1298,
+      "output_tokens": 268,
+      "total_tokens": 1566,
+      "monetary_cost": null,
+      "output_text_chars": 739,
+      "finish_reason": "stop",
+      "reasoning_tokens": 54,
+      "error_chain_types": [],
+      "finished_unix": 1797414628.260127,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 1566,
+    "total_tokens": 1566,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

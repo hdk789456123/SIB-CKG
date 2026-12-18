@@ -1,0 +1,23 @@
+{
+  "lint": {
+    "command": [
+      "make",
+      "lint",
+      "PY=/opt/anaconda3/envs/sib-rag-clean-20261218/bin/python"
+    ],
+    "returncode": 2,
+    "elapsed_seconds": 0.065,
+    "log": "outputs/eval/r6-20261218/clean_env_lint.log"
+  },
+  "test": {
+    "command": [
+      "/opt/anaconda3/envs/sib-rag-clean-20261218/bin/python",
+      "-m",
+      "pytest",
+      "-q"
+    ],
+    "returncode": 1,
+    "elapsed_seconds": 0.012,
+    "log": "outputs/eval/r6-20261218/clean_env_test.log"
+  }
+}

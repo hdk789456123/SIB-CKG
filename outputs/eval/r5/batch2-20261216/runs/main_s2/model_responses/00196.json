@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Identify publications reporting NaVOP as a sodium-ion battery cathode material\",\n    \"Locate the reported specific capacity value of 89 mAh/g\",\n    \"Verify the electrochemical testing conditions: voltage window 2-4.3 V and capacity measured after 1 cycle\",\n    \"Find the exact supporting evidence in the publication, such as a figure, table, caption, or text passage\",\n    \"Return the publication citation with traceable evidence details\"\n  ],\n  \"retrieval_focus\": [\n    \"NaVOP cathode material\",\n    \"specific capacity 89 mAh/g\",\n    \"voltage window 2-4.3 V\",\n    \"capacity after 1 cycle\",\n    \"electrochemical profile figures\",\n    \"capacity tables\",\n    \"figure captions\",\n    \"publication DOI\",\n    \"page number\",\n    \"source traceability\"\n  ],\n  \"expected_output_format\": \"answer with publication citation and supporting evidence\",\n  \"entities\": [\n    \"NaVOP\",\n    \"89 mAh/g\",\n    \"2-4.3 V\",\n    \"1 cycle\",\n    \"specific capacity\",\n    \"sodium-ion battery cathode\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 691,
+      "prompt_tokens": 423,
+      "total_tokens": 1114,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 396,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 294
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 423
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-9b716f9a-98d9-929b-8980-93cc6296941e"
+  }
+}

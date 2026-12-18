@@ -1,0 +1,53 @@
+{
+  "question_sha256": "4d19dc3720fd1390c3010b338d23f7e7aae72ff6d007440c308c67e60d7467c0",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "179ed6a2eca39373887726558063d2a8b83430750542eaaa5f71a43e4604a838",
+      "total_tokens": 349,
+      "status": "returned",
+      "raw_response_not_yet_scored": "{\"record\": {\"material\": \"NMCP 70:30:0 (AM:C)\", \"property\": \"specific_capacity\", \"value\": 125.0, \"unit\": \"mAh/g\", \"conditions\": {\"voltage_low_V\": 1.5, \"voltage_high_V\": 4.5}}}"
+    }
+  ],
+  "retrievals": [],
+  "total_tokens": 349,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "{\"record\": {\"material\": \"NMCP 70:30:0 (AM:C)\", \"property\": \"specific_capacity\", \"value\": 125.0, \"unit\": \"mAh/g\", \"conditions\": {\"voltage_low_V\": 1.5, \"voltage_high_V\": 4.5}}}",
+  "cited_papers": [],
+  "elapsed_seconds": 1.8104767500190064,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "direct_answer",
+      "model": "qwen-plus",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797413670.752786,
+      "messages_sha256": "81aa8fc42383e108119e709ffe3aee30054c4eec01c5a152b53d1d7db6e25306",
+      "input_tokens": 279,
+      "output_tokens": 70,
+      "total_tokens": 349,
+      "monetary_cost": null,
+      "output_text_chars": 174,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797413672.553282,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 349,
+    "total_tokens": 349,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

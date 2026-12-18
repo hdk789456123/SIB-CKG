@@ -1,0 +1,34 @@
+COMMAND: /usr/bin/sandbox-exec -f /Users/houdengke/Downloads/develop/sib_ckg/outputs/eval/r6-20261218/reproduce_readonly.sb make reproduce PY=/opt/anaconda3/envs/sib-rag-clean-20261218/bin/python LORA_INPUT_SNAPSHOT=/Users/houdengke/Downloads/develop/sib_ckg/outputs/overnight/20261213-182815-249867-r6-ledger-isolated/lora_data/input_snapshot.jsonl NIGHT_OUT=outputs/overnight/r6-clean-20261218-ai-r6-001
+Traceback (most recent call last):
+  File "/Users/houdengke/Downloads/develop/sib_ckg/scripts/run_research_night.py", line 482, in main
+    save_state(state, run_dir)
+  File "/Users/houdengke/Downloads/develop/sib_ckg/scripts/run_research_night.py", line 68, in save_state
+    (PROJECT_ROOT / "outputs/overnight/latest.json").write_text(
+  File "/opt/anaconda3/envs/sib-rag-clean-20261218/lib/python3.11/pathlib.py", line 1078, in write_text
+    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/sib-rag-clean-20261218/lib/python3.11/pathlib.py", line 1044, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 1] Operation not permitted: '/Users/houdengke/Downloads/develop/sib_ckg/outputs/overnight/latest.json'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/houdengke/Downloads/develop/sib_ckg/scripts/run_research_night.py", line 591, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/houdengke/Downloads/develop/sib_ckg/scripts/run_research_night.py", line 586, in main
+    save_state(state, run_dir)
+  File "/Users/houdengke/Downloads/develop/sib_ckg/scripts/run_research_night.py", line 68, in save_state
+    (PROJECT_ROOT / "outputs/overnight/latest.json").write_text(
+  File "/opt/anaconda3/envs/sib-rag-clean-20261218/lib/python3.11/pathlib.py", line 1078, in write_text
+    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/sib-rag-clean-20261218/lib/python3.11/pathlib.py", line 1044, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 1] Operation not permitted: '/Users/houdengke/Downloads/develop/sib_ckg/outputs/overnight/latest.json'
+make: *** [reproduce] Error 1
+
+R6_RETURN_CODE=2

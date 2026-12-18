@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Identify NFM sample capacity retention after 300 cycles\",\n    \"Verify voltage range 2-4V and temperature 25C\"\n  ],\n  \"retrieval_focus\": [\n    \"cycling performance data\",\n    \"capacity retention plots\",\n    \"experimental conditions table\"\n  ],\n  \"expected_output_format\": \"json_record\",\n  \"entities\": [\n    \"NaNi0.33Fe0.33Mn0.33O2\",\n    \"NFM\",\n    \"capacity_retention\",\n    \"300_cycles\",\n    \"25_C\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 164,
+      "prompt_tokens": 564,
+      "total_tokens": 728,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 164
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 564
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-5e453dd3-4aac-9ced-a20c-ab2e9f81ec9f"
+  }
+}

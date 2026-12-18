@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Locate paper 'A Rational Biphasic Tailoring Strategy...'\",\n    \"Find specific capacity of Com-NaNMFT at 5C after 500 cycles\"\n  ],\n  \"retrieval_focus\": [\n    \"specific_capacity\",\n    \"Com-NaNMFT\",\n    \"5C\",\n    \"cycle_number\"\n  ],\n  \"expected_output_format\": \"json_record\",\n  \"entities\": [\n    \"Com-NaNMFT\",\n    \"layered oxides\",\n    \"sodium-ion batteries\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 148,
+      "prompt_tokens": 539,
+      "total_tokens": 687,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 148
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 539
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-f4cc8614-0b6f-9ffb-96a9-e247ea83f7b8"
+  }
+}

@@ -1,0 +1,321 @@
+{
+  "question_sha256": "cb901a7d8307e59ed6a9efb5df4baf3f5a216c9c3f00deaed96531bdc9c283d0",
+  "status": "operational_error",
+  "raw_answer_not_yet_scored": "## Answer: not supported by the retrieved corpus\n\n**No value can be reported.** None of the retrieved passages contains a compound formulated as Na₂PtMn(CN)₆, nor any 0.1C capacity measured in a 1.5–4.5 V window for a hexacyanometalate (Prussian blue analogue, PBA). Reporting a number here would be fabrication.\n\n### Evidence trace (what was actually checked)\n\n| Check | Result |\n|---|---|\n| PBA family coverage | The PBA review table (p. 7) lists Na₁.₃₂Mn[Fe(CN)₆]₀.₈₃·3.5H₂O, Na₁.₇₂Mn[Fe(CN)₆]₀.₉₉·2.0H₂O, R-Na₁.₈₉Mn[Fe(CN)₆]₀.₉₇, Na₁.₉₆Mn[Mn(CN)₆]₀.₉₉·2H₂O, Na₁.₆₀Co[Fe(CN)₆]₀.₉₀ — **no Pt-containing framework**, and rates are quoted in mA g⁻¹ or ≥2C, not 0.1C/1.5–4.5 V [[paper:P087]] |\n| 0.1C @ 1.5–4.5 V hits | All belong to **layered oxides**, not PBAs (see below) |\n\n### Closest grounded data (different families — do not substitute)\n\n- **PBA, Mn–Mn hexacyanide:** Na₁.₉₆Mn[Mn(CN)₆]₀.₉₉·2H₂O — 209 mAh g⁻¹ at 40 mA g⁻¹, 156 mAh g⁻¹ at 5C, 75% retention after 100 cycles at 2C; plateaus 2.8/3.6 V (review table, p. 7) [[paper:P087]].\n- **Layered oxide, exact 0.1C / 1.5–4.5 V condition:** O3-NaFe₀.₅Mn₀.₅O₂ — 160.4 mAh g⁻¹ at 0.1C (summary table, p. 27) [[paper:P1014]]; P2-Na₀.₆₇Ni₀.₁₁Cu₀.₂₂Mn₀.₆₇O₂ (NNCM) — 157.8 mAh g⁻¹ at 0.1C, 1.5–4.5 V (Fig. 2f) [[paper:P1064]]; 0.5%PMAA-AN@NLNM coated layered oxide — 182.4 mAh g⁻¹ at 0.1C, 1.5–4.5 V (Fig. 4b, p. 5) [[paper:P1192]].\n\n### Two flags on the query itself\n\n1. **Formula plausibility:** Pt is not a standard C-coordinated metal in Na-ion PBA cathodes; the intended species is most likely Na₂Mn[Mn(CN)₆] / Na₂Mn[Fe(CN)₆]-type (Mn- or Fe-based PBA). Please confirm the formula.\n2. **Voltage-window mismatch:** 1.5–4.5 V vs Na⁺/Na is characteristic of layered-oxide testing; PBA data in this corpus are reported around 2.8–3.6 V plateaus with current-density-based rates [[paper:P087]]. The condition set may have been transposed from a layered-oxide record.\n\n**Next step:** re-query the corpus with the corrected formula (e.g., \"Na₂Mn[Fe(CN)₆]\", \"Na₂Mn[Mn(CN)₆]\") or supply the source paper so the 0.1C figure can be extracted verbatim.",
+  "error_type": "SystemOperationalError",
+  "failure_code": "required_component_degraded",
+  "elapsed_seconds": 37.4000121250283,
+  "degradations": [
+    {
+      "component": "hyde",
+      "code": "empty_generation",
+      "error_type": null
+    },
+    {
+      "component": "hyde",
+      "code": "empty_generation",
+      "error_type": null
+    },
+    {
+      "component": "hyde",
+      "code": "empty_generation",
+      "error_type": null
+    },
+    {
+      "component": "hyde",
+      "code": "empty_generation",
+      "error_type": null
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "cb901a7d8307e59ed6a9efb5df4baf3f5a216c9c3f00deaed96531bdc9c283d0",
+      "documents": [
+        {
+          "chunk_id": "retrieval:b6e3235e619d2b17d6aaf45b2d55987b6a80c9337c213b38486752cf92cec60b",
+          "paper_id": "P1192",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.8051
+        },
+        {
+          "chunk_id": "retrieval:a2063e08dbc165295d56e1c28787109bb8b25fb89d4095a1c2a39370d5752bfd",
+          "paper_id": "P1064",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.7169
+        },
+        {
+          "chunk_id": "retrieval:e46e6275fdbe0b2f4d2d4bc31d701433e39a6d3047e2c2df26b13f777ec77291",
+          "paper_id": "P1014",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.6283
+        },
+        {
+          "chunk_id": "retrieval:fda164132198b8a51104e002885946a8b791b27a9832cb72c65e539ca4f9e116",
+          "paper_id": "P0786",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.3235
+        },
+        {
+          "chunk_id": "retrieval:73e3145c4f0f3caf8cd2d81e4d8c84a7c1f0d771e954465c9ce1b63f83977f5c",
+          "paper_id": "P087",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.2511
+        },
+        {
+          "chunk_id": "retrieval:8454e5c8e2600b02986e7e8e7b5839c5a19b8ca001b7632c5aead404e0375b8b",
+          "paper_id": "P1650",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.1846
+        },
+        {
+          "chunk_id": "retrieval:56091860555901247d56fbecb5e0f7e98007d4f409877979a7c165a4059f4ea1",
+          "paper_id": "P1395",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.0452
+        },
+        {
+          "chunk_id": "retrieval:5bf9297c4d518afeaef4a56215eb7ab932baab292431514330cf2860aeb515af",
+          "paper_id": "P0627",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.0329
+        }
+      ],
+      "graph_evidence": []
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "a7265973a8d37eb61abdea23cff431bf3b80df846d8f78bedd6dfcaa11c6a079",
+      "allowed_papers": [
+        "P0627",
+        "P0786",
+        "P087",
+        "P1014",
+        "P1064",
+        "P1192",
+        "P1395",
+        "P1650"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P1192]]",
+          "source_name": "Mitigating interfacial instability of high-voltage sodium layered oxide cathodes with coordinative polymeric structure",
+          "content_sha256": "da47d266a92c33d895bb7cdddb45a9af74e83df4ad8053c4ee5118698027dc7f"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P1064]]",
+          "source_name": "K‐Doping Suppresses Oxygen Redox in P2‐Na0.67Ni0.11Cu0.22Mn0.67O2 Cathode Materials for Sodium‐Ion Batteries",
+          "content_sha256": "53768fb13dbe02978a41f706e1820a267bd1e0753efd390004705924f5145853"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P1014]]",
+          "source_name": "Insights into degradation mechanisms and engineering strategies of layered manganese-based oxide cathodes for sodium-ion battery",
+          "content_sha256": "6069dea45f950e65e0d15da67a7f5b4f1a92d9ce8c3573eb3371c70e7bca4105"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P0786]]",
+          "source_name": "Fast Na+ Kinetics and Suppressed Voltage Hysteresis Enabled by a High‐Entropy Strategy for Sodium Oxide Cathodes",
+          "content_sha256": "3d9fc6f72a08a4815d52afb592b9d79191db53387aecdf1efaa9ab2ffb02a362"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P087]]",
+          "source_name": "Prussian Blue Cathode Materials for Sodium‐Ion Batteries and Other Ion Batteries",
+          "content_sha256": "dfd3c6b0cd418edfb981939cfd9e1060d8fe13f8f96c292d953ae29c5b8a40a7"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P1650]]",
+          "source_name": "Stable electrochemical properties of Ca/Mg dual-doping layered P2-Type Na0.67Ni0.33Mn0.67O2 cathode material for sodium ion batteries",
+          "content_sha256": "9c5d9d43465a16d8a1bf50869d5daaa2747644081fdce1d6e0222f75700c929c"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P1395]]",
+          "source_name": "P2‐Type Na0.67Ni0.23Fe0.1Mn0.67O2 Cathode Material with Suppressed P2−O2 Phase Transition for Sodium‐Ion Batteries",
+          "content_sha256": "d1e47329adffec111affe62bcbf3df1c1305e1d2ed50dffb552a4bb96b42a4d8"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 8,
+          "publication_marker": "[[paper:P0627]]",
+          "source_name": "Electrochemical performance and structural evolution of layered oxide cathodes materials for sodium-ion batteries: A review",
+          "content_sha256": "41e717871320b5de2d5dc21aa38935f6916e3f8ac1a48ee59384e88489c1002f"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797515819.0751958,
+      "messages_sha256": "1c28c13f76915dee01c60a1a09598f68bc97449a2c1a6e4a0c11e1b1630af94d",
+      "input_tokens": 312,
+      "output_tokens": 160,
+      "total_tokens": 472,
+      "monetary_cost": null,
+      "output_text_chars": 408,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797515820.8237288,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "hyde",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797515820.831481,
+      "messages_sha256": "659ab9bcffb5e1faf67a33baf7434a21e96dfe3beee97d32f7298883d2a4d9b3",
+      "input_tokens": 131,
+      "output_tokens": 120,
+      "total_tokens": 251,
+      "monetary_cost": null,
+      "output_text_chars": 0,
+      "finish_reason": "length",
+      "reasoning_tokens": 120,
+      "error_chain_types": [],
+      "finished_unix": 1797515822.3841999,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "hyde",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797515826.623969,
+      "messages_sha256": "659ab9bcffb5e1faf67a33baf7434a21e96dfe3beee97d32f7298883d2a4d9b3",
+      "input_tokens": 131,
+      "output_tokens": 120,
+      "total_tokens": 251,
+      "monetary_cost": null,
+      "output_text_chars": 0,
+      "finish_reason": "length",
+      "reasoning_tokens": 120,
+      "error_chain_types": [],
+      "finished_unix": 1797515827.998097,
+      "error_type": null
+    },
+    {
+      "position": 4,
+      "component": "hyde",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797515828.6085608,
+      "messages_sha256": "659ab9bcffb5e1faf67a33baf7434a21e96dfe3beee97d32f7298883d2a4d9b3",
+      "input_tokens": 131,
+      "output_tokens": 120,
+      "total_tokens": 251,
+      "monetary_cost": null,
+      "output_text_chars": 0,
+      "finish_reason": "length",
+      "reasoning_tokens": 120,
+      "error_chain_types": [],
+      "finished_unix": 1797515829.9716392,
+      "error_type": null
+    },
+    {
+      "position": 5,
+      "component": "hyde",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797515830.658166,
+      "messages_sha256": "659ab9bcffb5e1faf67a33baf7434a21e96dfe3beee97d32f7298883d2a4d9b3",
+      "input_tokens": 131,
+      "output_tokens": 120,
+      "total_tokens": 251,
+      "monetary_cost": null,
+      "output_text_chars": 0,
+      "finish_reason": "length",
+      "reasoning_tokens": 120,
+      "error_chain_types": [],
+      "finished_unix": 1797515832.164153,
+      "error_type": null
+    },
+    {
+      "position": 6,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797515841.0089831,
+      "messages_sha256": "414dd7f5e0e0e72dcfc5e8b6c3cf3c5392dfbcb4289d110b69b2bd032e01e6f1",
+      "input_tokens": 5226,
+      "output_tokens": 1389,
+      "total_tokens": 6615,
+      "monetary_cost": null,
+      "output_text_chars": 2097,
+      "finish_reason": "stop",
+      "reasoning_tokens": 472,
+      "error_chain_types": [],
+      "finished_unix": 1797515855.688471,
+      "error_type": null
+    },
+    {
+      "position": 7,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797515855.706073,
+      "messages_sha256": "5a700bddf93def53d80ed654388a910c8a5acd84d4e9b2369844e14217840369",
+      "input_tokens": 3560,
+      "output_tokens": 38,
+      "total_tokens": 3598,
+      "monetary_cost": null,
+      "output_text_chars": 88,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797515856.456608,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 7,
+    "blocked_before_invoke": 0,
+    "returned": 7,
+    "failed_or_pending": 0,
+    "known_usage_n": 7,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 11689,
+    "total_tokens": 11689,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": 11689,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

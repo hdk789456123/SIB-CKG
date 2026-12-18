@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: not determinable from the retrieved evidence\n\nThe requested paper — **“A water-stable high-voltage P3-type cathode for sodium-ion batteries”** — is **not present in the retrieved evidence set**, and no retrieved passage reports an NCMT//hard-carbon full-cell rate series containing both a 2C point and a return-to-0.1C point. The absolute difference therefore **cannot be computed** without fabricating values.\n\n### What the evidence does and does not contain\n\n| Required data point | Status |\n|---|---|\n| NCMT//HC specific capacity at 0.1C **after returning** from high rate | Not found |\n| NCMT//HC specific capacity at 2C | Not found |\n| Absolute difference | Not computable |\n\n**Closest match (different publication, do not substitute):** a P2-type study reports full cells vs. hard carbon in which the **NCMT-based full cell delivers 85.2 mAh g⁻¹ initial discharge capacity at 0.1C**, versus 152.1 mAh g⁻¹ for the vacancy-engineered P2-NLCMT counterpart (1.9–4.4 V, anode:cathode mass ratio 1:1.2) [[paper:P1783]]. This is an **initial** 0.1C value, not a post-rate return point, and the excerpt gives **no 2C value** — so it cannot serve as either operand for your calculation. It is also a **P2-type** system, whereas your query targets a **P3-type** cathode.\n\n**Other NCMT-labelled evidence (also not the target paper):** an O3-type study reports NCMT half-cell rate data (<55 mAh g⁻¹ at 5C) and a return-to-0.1C value of 149.2 mAh g⁻¹ for the Sn-modified NCMTZSn₀.₀₂ composition — half-cell, O3-type, and a different material [[paper:P0301]]. Substituting these numbers would conflate phase family, cell configuration, and composition.\n\n### Evidence trace / gap\n- Retrieved set spans P0545, P0347, P0301, P0492, P2221, P0716, P0764, P1783; none matches the queried title.\n- Hard-carbon anode details above are retained as **background only** (cell-matching context), per scope.\n\n### To resolve\nRetrieve the **full-cell rate-capability figure/panel** (NCMT//hard carbon, capacity vs. cycle number with C-rate step labels) from the P3-type water-stable high-voltage paper, and read: (i) the 2C step plateau capacity and (ii) the final 0.1C recovery step capacity. The difference is then |C₀.₁C,recovery − C₂C| in mAh g⁻¹. Note that such rate plots typically require figure reading, which is flagged as non-validated observation and should not be treated as a measured value.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

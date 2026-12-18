@@ -1,0 +1,111 @@
+{
+  "question_sha256": "ea193c9f46c675224acfc589231087f46417f14d276de3d6a21964cffc36b147",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "c77a2a8f3deb119466685af6b4253cae45b8cac8b982bc9c3296b8c57cdc71d0",
+      "total_tokens": 1758,
+      "status": "returned",
+      "raw_response_not_yet_scored": "I cannot answer this from the retrieved excerpts.\n\nThe excerpts report a specific discharge capacity of 116.4 mA h g⁻¹ for NVP/NSC-75 when the current density returns to 0.5C [E2], but the corresponding numerical value at 100C is not contained in any excerpt — the passage in [E2] is cut off at \"…70C and 100C, respectively,\" with the preceding capacity values missing. The only other capacity figure given, 115.3 mA h g⁻¹ at 5C, refers to a different measurement/material context and cannot substitute for the 100C value [E5].\n\nWithout the reported 100C specific capacity, the absolute difference between the 0.5C and 100C measurements cannot be computed."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "ea193c9f46c675224acfc589231087f46417f14d276de3d6a21964cffc36b147",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:5de032f5f662e23664aaffe3ad7302fffb0c0320550388bea9e12f200700f836",
+          "paper_id": "P069",
+          "page": 1,
+          "text_sha256": "b02abe9379000d8d184d7f6897aa25e61ae64985da995980a57d7d1caf9b60f0",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:ca96f3fb53a0881982347aa122fd7610055053f19425078c317f204dfd2d49be",
+          "paper_id": "P069",
+          "page": 7,
+          "text_sha256": "89050c812dcc737bd3a9a3a7eb34b0173d999f80beac9b7a3c19aa510813c06c",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:15e2ca37cee81c03c36d839ab85eee8af19bb3de1d3a7053499b851989807ec2",
+          "paper_id": "P069",
+          "page": 13,
+          "text_sha256": "a3fcc3dd2f7db84b3705d59e565444ba5bd22408e925079187b011f35ccc392e",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:8eaacb0e4765d1c1b9ac83f317d6e4ca462683b19bdb804e5eab36d628754c2b",
+          "paper_id": "P069",
+          "page": 1,
+          "text_sha256": "52ae84c21c5303dee6dee43bb64165abe68c7d2146c9c8988cb7212dabf2beb3",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:0b6e7427bbc3564acee8416250a954adce005d873109c19c738d872ccd329262",
+          "paper_id": "P069",
+          "page": 3,
+          "text_sha256": "cc1edd6cd80ce7e071ac5392805904fb45c85412c1d282e9043ee1d3b9712a90",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:80ca88a7fa3495ac9d0719507ec277b72cb1b50f0fcba860400ee2375c043fe2",
+          "paper_id": "P2156",
+          "page": 4,
+          "text_sha256": "1d0b39211f9454c51f2e9fc2ae251548be004c1ea7dff6f0fb00c378d5e5b6b5",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "048d276a7304625910cb757c9a97e394b8e349eb4ab420bdf087d9da99300a17",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 1758,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "I cannot answer this from the retrieved excerpts.\n\nThe excerpts report a specific discharge capacity of 116.4 mA h g⁻¹ for NVP/NSC-75 when the current density returns to 0.5C [E2], but the corresponding numerical value at 100C is not contained in any excerpt — the passage in [E2] is cut off at \"…70C and 100C, respectively,\" with the preceding capacity values missing. The only other capacity figure given, 115.3 mA h g⁻¹ at 5C, refers to a different measurement/material context and cannot substitute for the 100C value [E5].\n\nWithout the reported 100C specific capacity, the absolute difference between the 0.5C and 100C measurements cannot be computed.",
+  "cited_papers": [
+    "P069"
+  ],
+  "elapsed_seconds": 7.002928041038103,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414614.299914,
+      "messages_sha256": "b031c5c4d8fd078d80e94a7e7b9c74ba489eab0450b57aa9cd651264fddfc95b",
+      "input_tokens": 1414,
+      "output_tokens": 344,
+      "total_tokens": 1758,
+      "monetary_cost": null,
+      "output_text_chars": 656,
+      "finish_reason": "stop",
+      "reasoning_tokens": 159,
+      "error_chain_types": [],
+      "finished_unix": 1797414618.9364421,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 1758,
+    "total_tokens": 1758,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

@@ -197,8 +197,13 @@ async def call_json(
     *,
     max_retries: int = 2,
     base_delay_s: float = 2.0,
+    retry_feedback: str = "Return one valid JSON object only.",
 ) -> tuple[dict[str, Any], str, dict[str, int]]:
-    """Generic JSON-object call with the same retry policy (used by corpus screening)."""
+    """Generic JSON-object call; defaults preserve screening/figure retry behavior.
+
+    ``max_retries=0`` makes exactly one backend call, including on transport errors,
+    so a caller with its own repair loop owns every attempt and its feedback.
+    """
     messages = [
         {"role": "system", "content": system_prompt},
         {"role": "user", "content": user_prompt},
@@ -212,7 +217,7 @@ async def call_json(
             raise
         except Exception:
             failures += 1
-            if failures > max_retries + 2:
+            if max_retries == 0 or failures > max_retries + 2:
                 raise
             await asyncio.sleep(base_delay_s * (2 ** (failures - 1)))
             continue
@@ -230,7 +235,7 @@ async def call_json(
         messages = [
             *messages,
             {"role": "assistant", "content": content},
-            {"role": "user", "content": "Return one valid JSON object only."},
+            {"role": "user", "content": retry_feedback},
         ]
 
 

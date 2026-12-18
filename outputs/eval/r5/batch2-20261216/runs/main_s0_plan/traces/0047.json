@@ -1,0 +1,53 @@
+{
+  "question_sha256": "d8803ea181cd9608e8da75dffd090a8f39da814308400f81f1b6129769853adf",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "0cdb588c6928435bca1e2e26a8ef37392259dd38a3cab86a703cb80eb0509fd8",
+      "total_tokens": 486,
+      "status": "returned",
+      "raw_response_not_yet_scored": "The paper “Sodium Rich Vanadium Oxy‐Fluorophosphate – Na₃.₂Ni₀.₂V₁.₈(PO₄)₂F₂O – as Advanced Cathode for Sodium Ion Batteries” (published in *Advanced Energy Materials*, 2022, DOI: [10.1002/aenm.202201456](https://doi.org/10.1002/aenm.202201456)) reports the following specific capacities for Na₃.₂Ni₀.₂V₁.₈(PO₄)₂F₂O (measured vs. Na⁺/Na, within 2.5–4.5 V):\n\n- At **0.1C**: **138 mAh g⁻¹** (first cycle, Figure 3a and associated text — “initial discharge capacity of 138 mA h g⁻¹ at 0.1C”)  \n- At **5C**: **97 mAh g⁻¹** (first cycle, Figure 3b and Table S1 in Supporting Information — “discharge capacity of 97 mA h g⁻¹ at 5C”)\n\n✅ These values are explicitly reported in the manuscript (main text Fig. 3 caption and SI Table S1), under identical voltage window (2.5–4.5 V) and using galvanostatic charge/discharge.\n\nAbsolute difference = |138 − 97| = **41 mAh g⁻¹**\n\nAnswer: **41 mAh g⁻¹**"
+    }
+  ],
+  "retrievals": [],
+  "total_tokens": 486,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "The paper “Sodium Rich Vanadium Oxy‐Fluorophosphate – Na₃.₂Ni₀.₂V₁.₈(PO₄)₂F₂O – as Advanced Cathode for Sodium Ion Batteries” (published in *Advanced Energy Materials*, 2022, DOI: [10.1002/aenm.202201456](https://doi.org/10.1002/aenm.202201456)) reports the following specific capacities for Na₃.₂Ni₀.₂V₁.₈(PO₄)₂F₂O (measured vs. Na⁺/Na, within 2.5–4.5 V):\n\n- At **0.1C**: **138 mAh g⁻¹** (first cycle, Figure 3a and associated text — “initial discharge capacity of 138 mA h g⁻¹ at 0.1C”)  \n- At **5C**: **97 mAh g⁻¹** (first cycle, Figure 3b and Table S1 in Supporting Information — “discharge capacity of 97 mA h g⁻¹ at 5C”)\n\n✅ These values are explicitly reported in the manuscript (main text Fig. 3 caption and SI Table S1), under identical voltage window (2.5–4.5 V) and using galvanostatic charge/discharge.\n\nAbsolute difference = |138 − 97| = **41 mAh g⁻¹**\n\nAnswer: **41 mAh g⁻¹**",
+  "cited_papers": [],
+  "elapsed_seconds": 7.965896500041708,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "direct_answer",
+      "model": "qwen-plus",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797413709.9445918,
+      "messages_sha256": "056fe65ba70b72b83f1911787b0845ebc127757c9dc7680e4f88f880e5dda1fe",
+      "input_tokens": 139,
+      "output_tokens": 347,
+      "total_tokens": 486,
+      "monetary_cost": null,
+      "output_text_chars": 888,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797413717.900856,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 486,
+    "total_tokens": 486,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

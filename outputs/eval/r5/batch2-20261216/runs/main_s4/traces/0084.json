@@ -1,0 +1,276 @@
+{
+  "question_sha256": "544d9e4dc2f573fae6e9832e46091a1a7fcd290c2ba41d1e24c4c5c7b801935a",
+  "status": "completed",
+  "raw_answer_not_yet_scored": "## Answer\n\n**Publication:** *Boosting the interfacial dynamics and thermodynamics in polyanion cathode by carbon dots for ultrafast-charging sodium ion batteries* — paper_id **P069**, DOI **10.1039/d3sc05593k** (Chemical Science) [[paper:P069]].\n\n### Supporting evidence (verbatim, p. 8)\n> \"The cycling performance of the NVP/NSC electrodes at the rate of 1C is displayed in Fig. S10,† and the specific discharge capacities of 106.5, 115.2 and 108.9 mA h g⁻¹ after 100 cycles are exhibited by NVP/NSC-50, NVP/NSC-75, and NVP/NSC-100, respectively.\" — retrieved evidence [1], P069, page 8 (data plotted in **Fig. S10**, ESI) [[paper:P069]]\n\nThe same passage defines the rate reference: **1C = 117 mA g⁻¹** [[paper:P069]].\n\n### Material and cathode family\n- **Family:** NASICON-type polyanion cathode, Na₃V₂(PO₄)₃ (NVP), surface-modified with carbon dots (paper title/theme).\n- **Sample:** NVP/NSC-100, one of three variants (NVP/NSC-50 / -75 / -100) compared in the same study; the retrieved text does not define the numeric suffix, so it is reported here only as a sample label.\n\n### Key electrochemical data for NVP/NSC-100 (same publication)\n| Condition | Value | Evidence |\n|---|---|---|\n| 1C, after 100 cycles | **108.9 mAh g⁻¹** (Fig. S10) | [1], p. 8 [[paper:P069]] |\n| 10C, after 2000 cycles | 96.5 mAh g⁻¹, 99.5% retention (Fig. S11) | [1]/[4], p. 8 [[paper:P069]] |\n| 20C, after 10 000 cycles | 81.1 mAh g⁻¹, 89.1% retention (Fig. 5d) | [4], p. 8 [[paper:P069]] |\n\nGraph trace for the 10C point: `Measurement:source:c444b7d5…`, source_row 5042, `Evidence:P069:273a3f48d97d97bd`, grounding_status = pass [[paper:P069]].\n\n### Disambiguation\nDo not confuse this with **NVP@NSC** in the review *Nanostructured coating strategies of cathode for improved sodium ion battery performance* (113.0 mAh g⁻¹ at 1C; 60.4 mAh g⁻¹ after 5000 cycles at 100C) — a differently labeled material in a different source, not the origin of the 108.9 mAh g⁻¹ value [[paper:P1278]].",
+  "answer_sha256": "86af3d833402d07c6c5f28c0d3aa3547cfc6d22d8d97d0ef369d4a5124e9083c",
+  "cited_papers": [
+    "P069",
+    "P1278"
+  ],
+  "available_papers": [
+    "P069",
+    "P097",
+    "P1157",
+    "P1278",
+    "P2159",
+    "P2218"
+  ],
+  "cited_graph_aggregates": [],
+  "available_graph_aggregates": [],
+  "workflow_traces": [
+    {
+      "name": "planner",
+      "detail": "task_type=fact_qa, focus=NVP/NSC-100 electrochemical performance,Specific capacity values and cycling stability,Source traceability for cited metrics",
+      "status": "completed"
+    },
+    {
+      "name": "retrieve",
+      "detail": "mode=default, documents=8",
+      "status": "completed"
+    },
+    {
+      "name": "evidence_gate",
+      "detail": "mode=local_grounded, local=sufficient, external=skipped, run_mcp=False",
+      "status": "completed"
+    },
+    {
+      "name": "mcp",
+      "detail": "skipped=policy, focus=NVP/NSC-100 electrochemical performance,Specific capacity values and cycling stability,Source traceability for cited metrics, evidence_policy_run=False",
+      "status": "completed"
+    },
+    {
+      "name": "answer",
+      "detail": "result_keys=answer,evidence_policy",
+      "status": "completed"
+    },
+    {
+      "name": "verify",
+      "detail": "phase=initial, judge_mode=llm_judge, confidence=0.5",
+      "status": "completed"
+    }
+  ],
+  "elapsed_seconds": 50.067268582992256,
+  "degradations": [],
+  "retrievals": [
+    {
+      "query_sha256": "544d9e4dc2f573fae6e9832e46091a1a7fcd290c2ba41d1e24c4c5c7b801935a",
+      "documents": [
+        {
+          "chunk_id": "retrieval:f9efcac2db6778ff74057ad926a4d1514a4885f446401b46c61f806c9b69cdb5",
+          "paper_id": "P069",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.9644
+        },
+        {
+          "chunk_id": "retrieval:866d95739a97c4ecc083cf72b773c4b076526952fcc3970a17284c35352248d3",
+          "paper_id": "P2159",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.8449
+        },
+        {
+          "chunk_id": "retrieval:4dfe048c57c6d053cc4d4df0aeab18caa689031079f4fd0b6072d4febdb0de6c",
+          "paper_id": "P1278",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.7508
+        },
+        {
+          "chunk_id": "retrieval:7252568fb58cc50faf2ea3d5eb9d280a7e4915f3229fa625c39c84d657c847d0",
+          "paper_id": "P069",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.5159
+        },
+        {
+          "chunk_id": "figure-description-945c3d033cf70e6b4a90633a",
+          "paper_id": "P2218",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.2699
+        },
+        {
+          "chunk_id": "figure-description-8ba914a291d620bc4952de2e",
+          "paper_id": "P097",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.1821
+        },
+        {
+          "chunk_id": "figure-description-c8e684c5506ea1b970b69d99",
+          "paper_id": "P1157",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0553
+        },
+        {
+          "chunk_id": "figure-description-37d6f5a986d4c486dd44a245",
+          "paper_id": "P1157",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.055
+        }
+      ],
+      "graph_evidence": [
+        "Evidence:P069:273a3f48d97d97bd"
+      ]
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "676111bf10151cd407f708eda1f3f230014b10d485c2e7f1065f70cb54eac722",
+      "allowed_papers": [
+        "P069",
+        "P097",
+        "P1157",
+        "P1278",
+        "P2159",
+        "P2218"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P069]]",
+          "source_name": "Boosting the interfacial dynamics and thermodynamics in polyanion cathode by carbon dots for ultrafast-charging sodium ion batteries",
+          "content_sha256": "d78ef88c085d7341678af957fcb5c4d4a5ba7ff6e2faac2f8a67cb6e22a6a6a9"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P2159]]",
+          "source_name": "Surface Crystal Modification of Na3V2(PO4)3 to Cast Intermediate Na2V2(PO4)3 Phase toward High‐Rate Sodium Storage",
+          "content_sha256": "461b44d49e46870e66448095c6866269a71232913b53da69d8934c88f3a3a8e9"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P1278]]",
+          "source_name": "Nanostructured coating strategies of cathode for improved sodium ion battery performance",
+          "content_sha256": "0c57ffb83f60edf52698d69f573afa8844b31abe03aacf15e892cd0e504d1deb"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P069]]",
+          "source_name": "Boosting the interfacial dynamics and thermodynamics in polyanion cathode by carbon dots for ultrafast-charging sodium ion batteries",
+          "content_sha256": "6f0f8326a151b933c27aa518a8632cfecc2433b2a4ed19a80b14e287f25ed8e6"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P2218]]",
+          "source_name": "A high rate and stable electrode consisting of a Na3V2O2X(PO4)2F3−2X–rGO composite with a cellulose binder for sodium-ion batteries",
+          "content_sha256": "331624c67364f79725476448fddafd20c9eb4bdc2b566314c55312e66f991672"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P097]]",
+          "source_name": "In operando Synchrotron XRD/XAS Investigation of Sodium Insertion into the Prussian Blue Analogue Cathode Material Na1.32Mn[Fe(CN)6]0.83Â·z H2O",
+          "content_sha256": "5a34ace553d503f5d31ca36c59863e33c86e6f86e38fece623af5004e82a7958"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P1157]]",
+          "source_name": "Mg doping enhances the structural stability and Na⁺ transport kinetics of P2-type transition-metal oxide cathode materials",
+          "content_sha256": "f02e4cc34ead09f9d3d40c62864ee8eb3850c3988a04bea2a291196170d3fd0c"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 8,
+          "publication_marker": "[[paper:P1157]]",
+          "source_name": "Mg doping enhances the structural stability and Na⁺ transport kinetics of P2-type transition-metal oxide cathode materials",
+          "content_sha256": "90eeecee79b6d0b841cf861a11b5bd4870a1a9e6d8c4fdc289ac577a7468024c"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P069]]",
+          "source_name": "Boosting the interfacial dynamics and thermodynamics in polyanion cathode by carbon dots for ultrafast-charging sodium ion batteries",
+          "content_sha256": "2e885465d1f64bef76674a3572597a6ba166e13b55b253989f31e3ffe4d28595"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797486215.909177,
+      "messages_sha256": "d376c5f99b1de975716fb3c337cc06591932d829f439511dd5d7313c6702ffdc",
+      "input_tokens": 318,
+      "output_tokens": 187,
+      "total_tokens": 505,
+      "monetary_cost": null,
+      "output_text_chars": 537,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797486226.108713,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797486250.633664,
+      "messages_sha256": "63e925ef453c78c297e389bf98f0528cdd6bdfb5553e7f734a8ccd2d9a7a99d1",
+      "input_tokens": 7845,
+      "output_tokens": 1034,
+      "total_tokens": 8879,
+      "monetary_cost": null,
+      "output_text_chars": 1966,
+      "finish_reason": "stop",
+      "reasoning_tokens": 284,
+      "error_chain_types": [],
+      "finished_unix": 1797486265.305037,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797486265.3195279,
+      "messages_sha256": "7d5cd80aacb1eaec5485d08a5740c178b20f4cb7300684e4a7bf1972da6e2bc1",
+      "input_tokens": 3391,
+      "output_tokens": 50,
+      "total_tokens": 3441,
+      "monetary_cost": null,
+      "output_text_chars": 117,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797486266.38587,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 3,
+    "blocked_before_invoke": 0,
+    "returned": 3,
+    "failed_or_pending": 0,
+    "known_usage_n": 3,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 12825,
+    "total_tokens": 12825,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": 12825,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

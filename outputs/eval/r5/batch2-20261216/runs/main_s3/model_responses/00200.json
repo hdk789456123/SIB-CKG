@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Identify Na2OsMn(CN)6 in corpus\",\n    \"Extract capacity at 0.1C (1.5-4.5V)\"\n  ],\n  \"retrieval_focus\": [\n    \"specific capacity values\",\n    \"rate performance data\",\n    \"voltage window specifications\"\n  ],\n  \"expected_output_format\": \"numeric_value_with_units\",\n  \"entities\": [\n    \"Na2OsMn(CN)6\",\n    \"0.1C\",\n    \"1.5-4.5 V\",\n    \"Prussian blue analogs\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 160,
+      "prompt_tokens": 312,
+      "total_tokens": 472,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 160
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 312
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-94a7f8be-c840-9246-ad85-da7c8dd31dc9"
+  }
+}

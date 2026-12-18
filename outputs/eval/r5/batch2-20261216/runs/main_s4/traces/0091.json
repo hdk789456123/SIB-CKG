@@ -1,0 +1,285 @@
+{
+  "question_sha256": "82a55bf6f20b988ade64b635adff5f6614d4c6234a8346c28b38d0a1995713e1",
+  "status": "operational_error",
+  "error_type": "APIConnectionError",
+  "failure_code": "uncaught_workflow_error",
+  "elapsed_seconds": 31.044329958967865,
+  "degradations": [
+    {
+      "component": "planner",
+      "code": "structured_planning_failed",
+      "error_type": "ValidationError"
+    },
+    {
+      "component": "answerer",
+      "code": "stream_failed",
+      "error_type": "APIConnectionError"
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "82a55bf6f20b988ade64b635adff5f6614d4c6234a8346c28b38d0a1995713e1",
+      "documents": [
+        {
+          "chunk_id": "retrieval:02407716c221f0eed0f2c9a81780d2005ce65e80922f4d805c28bec48c00076d",
+          "paper_id": "P1546",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.6627
+        },
+        {
+          "chunk_id": "retrieval:23e126bb4d3713431b6ee6c7428fbe2469a6ed55d2c85d88065fdecbeb4aa9f5",
+          "paper_id": "P0384",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.6432
+        },
+        {
+          "chunk_id": "retrieval:4442c6f6da541ec0e4b365ed876c4dbccc97a54e02295bfc5e097ca14abb8613",
+          "paper_id": "P1546",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.4008
+        },
+        {
+          "chunk_id": "retrieval:988139e509c6953479572611720aed537b78d476b231e4c35e28b054114c220a",
+          "paper_id": "P1546",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.2548
+        },
+        {
+          "chunk_id": "figure-description-37d6f5a986d4c486dd44a245",
+          "paper_id": "P1157",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.1561
+        },
+        {
+          "chunk_id": "figure-description-c8e684c5506ea1b970b69d99",
+          "paper_id": "P1157",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.1534
+        },
+        {
+          "chunk_id": "figure-description-3fc543377634e302c88ac512",
+          "paper_id": "P2074",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.1206
+        },
+        {
+          "chunk_id": "figure-description-f0b9fa7ad6a13f720262df9d",
+          "paper_id": "P0716",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.045
+        }
+      ],
+      "graph_evidence": [
+        "Evidence:P1806:569c1447ae05c03e",
+        "Evidence:P1546:020c68a35191f2f6",
+        "Evidence:P1546:07b34b4d279d1b14",
+        "Evidence:P1546:7e231bff6c9029be",
+        "Evidence:P1546:07b34b4d279d1b14"
+      ]
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "c1da465d6c8d7012768be5af03fa060287d1962c8cbc7be07404515c1a4c0398",
+      "allowed_papers": [
+        "P0384",
+        "P0716",
+        "P1157",
+        "P1546",
+        "P1806",
+        "P2074"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P1546]]",
+          "source_name": "Robust iron-based cathode for ultralong-lasting Na-ion battery with a wide operation-temperature",
+          "content_sha256": "946e0c1e74e64c5961786e841cdb167acdda318b75afbbb91ea76e53d373fbcf"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P0384]]",
+          "source_name": "Chemical Inertness Dominated Intrinsic Safety: Unraveling the “Dissolution–Catalysis–Runaway” Mechanism in Sodium-Ion Battery Cathode Materials",
+          "content_sha256": "dfbab27c2f56bfe3f149b3e6fc711e9c20446a07928b86dcefd6d2c092caa670"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P1546]]",
+          "source_name": "Robust iron-based cathode for ultralong-lasting Na-ion battery with a wide operation-temperature",
+          "content_sha256": "ffec8c9cdbf8ea5184c86274c690a670fdb716bffab7e39742cf5eb044b34f0c"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P1546]]",
+          "source_name": "Robust iron-based cathode for ultralong-lasting Na-ion battery with a wide operation-temperature",
+          "content_sha256": "c6673d91d9e1c3ba8eb0b2b19ffde1156f6c8b05694367501f538851dfd3c877"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P1157]]",
+          "source_name": "Mg doping enhances the structural stability and Na⁺ transport kinetics of P2-type transition-metal oxide cathode materials",
+          "content_sha256": "90eeecee79b6d0b841cf861a11b5bd4870a1a9e6d8c4fdc289ac577a7468024c"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P1157]]",
+          "source_name": "Mg doping enhances the structural stability and Na⁺ transport kinetics of P2-type transition-metal oxide cathode materials",
+          "content_sha256": "f02e4cc34ead09f9d3d40c62864ee8eb3850c3988a04bea2a291196170d3fd0c"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P2074]]",
+          "source_name": "Enhanced cycling stability and rate capability of Na0.75Ni0.33Mn0.67O2 cathode material by Zn/F co-doping for sodium-ion batteries",
+          "content_sha256": "7f68afad1aa4bac5903c7a6b9286608637f29eee3d62eeab73bc6bef9633d9b6"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 8,
+          "publication_marker": "[[paper:P0716]]",
+          "source_name": "Enhancing storage performance of P2-type Na2/3Fe1/2Mn1/2O2 cathode materials by Al2O3 coating",
+          "content_sha256": "d32627de7130e82d69d057e3912f3c6897f2840f2e28eb75a8ecfc19cea39878"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P1806]]",
+          "source_name": "Synergistic dual-metal modulation enables high-energy",
+          "content_sha256": "4991f046ce08a61d6b68211cb0fbd7d3d3bdfab7e8df29b3f9102949deb4c166"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P1546]]",
+          "source_name": "Robust iron-based cathode for ultralong-lasting Na-ion battery with a wide operation-temperature",
+          "content_sha256": "e05e9b3944f096d826947dbf8117d0e33cd4bac9e992f13736cca5e5010a48ff"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P1546]]",
+          "source_name": "Robust iron-based cathode for ultralong-lasting Na-ion battery with a wide operation-temperature",
+          "content_sha256": "238315edd9d921f099138018885cfd35ad73d0142f6900778d4dd3284eb88d00"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P1546]]",
+          "source_name": "Robust iron-based cathode for ultralong-lasting Na-ion battery with a wide operation-temperature",
+          "content_sha256": "c72aea8105b03d78123ab45717d098a2d6af2258ca993b83f58646b74a31ac16"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P1546]]",
+          "source_name": "Robust iron-based cathode for ultralong-lasting Na-ion battery with a wide operation-temperature",
+          "content_sha256": "8977468d7ba60caaed330d337183d1b726b147c65cc2a424034223974d7f1e3e"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "failed",
+      "started_unix": 1797486488.527798,
+      "messages_sha256": "75e8939db1ab256de6a7b436c7f2581fd5e93752a81382958077df75d9d91817",
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "monetary_cost": null,
+      "output_text_chars": null,
+      "finish_reason": null,
+      "reasoning_tokens": null,
+      "error_chain_types": [
+        "ValidationError"
+      ],
+      "finished_unix": 1797486497.962705,
+      "error_type": "ValidationError"
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "failed",
+      "started_unix": 1797486519.883778,
+      "messages_sha256": "12e7f96551c55e49096637f75412b5212b568512e413a5f122fae3dbdee673f9",
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "monetary_cost": null,
+      "output_text_chars": null,
+      "finish_reason": null,
+      "reasoning_tokens": null,
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "finished_unix": 1797486519.9017081,
+      "error_type": "APIConnectionError"
+    },
+    {
+      "position": 3,
+      "component": "answer_generation",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "failed",
+      "started_unix": 1797486519.9062662,
+      "messages_sha256": "12e7f96551c55e49096637f75412b5212b568512e413a5f122fae3dbdee673f9",
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "monetary_cost": null,
+      "output_text_chars": null,
+      "finish_reason": null,
+      "reasoning_tokens": null,
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "finished_unix": 1797486519.909941,
+      "error_type": "APIConnectionError"
+    }
+  ],
+  "usage_summary": {
+    "invocations": 3,
+    "blocked_before_invoke": 0,
+    "returned": 0,
+    "failed_or_pending": 3,
+    "known_usage_n": 0,
+    "unknown_usage_n": 3,
+    "known_total_tokens": 0,
+    "total_tokens": null,
+    "all_returned_usage_observed": false,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": null,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

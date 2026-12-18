@@ -1,0 +1,293 @@
+{
+  "question_sha256": "89cc94421192d23e37a230e654fa0e34fbb09f298f023ee301a36c76570a9bf8",
+  "status": "completed",
+  "raw_answer_not_yet_scored": "## Answer\n\n**Absolute difference ≈ 25.8 mAh g⁻¹** (126.8 − 101.0 = 25.8 mAh g⁻¹).\n\n### Material / cathode family\n- **Family:** Prussian blue / Prussian blue analogue (hexacyanoferrate framework), surface-modified with carboxyl functional groups via acid-assisted ball milling (Fe-based raw material (CH₃COO)₂Fe) [[paper:P092]].\n- **Sample:** Sample-S, tested as cathode in a **half coin cell** (Na-metal counter electrode; electrolyte/anode are background only) [[paper:P092]].\n\n### Reported measurements being compared (both 2.0–4.0 V)\n\n| Condition | Current density | Reported specific capacity |\n|---|---|---|\n| 0.2 C, 2–4 V | 34.0 mA g⁻¹ | 126.8 mAh g⁻¹ [[paper:P092]] |\n| 20 C, 2–4 V | 3400.0 mA g⁻¹ | 101.0 mAh g⁻¹ [[paper:P092]] |\n\n- **Difference:** |126.8 − 101.0| = **25.8 mAh g⁻¹**; the 20 C value corresponds to ~79.7% of the 0.2 C value (ratio computed from the two reported numbers).\n- Both values come from the same rate-series sentence: \"For Sample-S, the half coin cell delivered specific capacities of 126.8, 109.2, 104.4, 100.5, and 101 mAh g⁻¹ at 0.2, 1, 2, 5, and 20 C, respectively\" [[paper:P092]]. Rate basis in the paper: 1 C = 170 mA g⁻¹, consistent with the 34 / 3400 mA g⁻¹ condition labels [[paper:P092]].\n\n### Interpretation limits\n- This is a **descriptive comparison of two reported data points at different C-rates within the same voltage window**, not an estimated causal effect of rate, synthesis, or carboxyl modification on capacity.\n- Note the series is non-monotonic as reported (100.5 mAh g⁻¹ at 5 C vs 101 mAh g⁻¹ at 20 C); the values are reproduced as published, without smoothing or re-interpretation [[paper:P092]].\n- Sample-S values are distinct from the paper's Sample-A/Sample-O headline figures (e.g., 145.3 mAh g⁻¹ at 0.2 C and 95.3 mAh g⁻¹ at 20 C for Sample-A), which should not be substituted here [[paper:P092]].\n\n### Evidence trace\n- Retrieved evidence [1] (Sample-S, 0.2 C, 34.0 mA g⁻¹, 2.0–4.0 V → 126.8 mAh g⁻¹) and [2] (Sample-S, 20 C, 3400.0 mA g⁻¹, 2.0–4.0 V → 101.0 mAh g⁻¹), both bound to [[paper:P092]] (Luo et al., *Nanomaterials* 2022, 12, 1290).\n- Arithmetic performed here: 126.8 − 101.0 = 25.8 mAh g⁻¹ (no graph aggregate marker supplied).\n- The retrieved Fig. 5 figure evidence belongs to a different NASICON aqueous symmetric-cell paper and was **not** used for this calculation.",
+  "answer_sha256": "ce7406b8f33d7fdd61dbeeca21fa8dba661ebb7063fe2c0dc9d5c0888f32418d",
+  "cited_papers": [
+    "P092"
+  ],
+  "available_papers": [
+    "P092",
+    "P2158"
+  ],
+  "cited_graph_aggregates": [],
+  "available_graph_aggregates": [],
+  "workflow_traces": [
+    {
+      "name": "planner",
+      "detail": "task_type=quantitative_query, focus=Sample-S electrochemical data,Rate performance table or figure,Specific capacity values in mAh/g",
+      "status": "completed"
+    },
+    {
+      "name": "retrieve",
+      "detail": "mode=default, documents=10",
+      "status": "completed"
+    },
+    {
+      "name": "graph_query",
+      "detail": "status=ok, method=template:source_record_lookup, rows=2",
+      "status": "completed"
+    },
+    {
+      "name": "evidence_gate",
+      "detail": "mode=local_grounded, local=sufficient, external=skipped, run_mcp=False",
+      "status": "completed"
+    },
+    {
+      "name": "mcp",
+      "detail": "skipped=policy, focus=Sample-S electrochemical data,Rate performance table or figure,Specific capacity values in mAh/g, evidence_policy_run=False",
+      "status": "completed"
+    },
+    {
+      "name": "answer",
+      "detail": "result_keys=answer,evidence_policy",
+      "status": "completed"
+    },
+    {
+      "name": "verify",
+      "detail": "phase=initial, judge_mode=llm_judge, confidence=1.0",
+      "status": "completed"
+    }
+  ],
+  "elapsed_seconds": 27.59299141704105,
+  "degradations": [],
+  "retrievals": [
+    {
+      "query_sha256": "89cc94421192d23e37a230e654fa0e34fbb09f298f023ee301a36c76570a9bf8",
+      "documents": [
+        {
+          "chunk_id": "retrieval:5c45c343b84f50a95fbc5c03cc16cd11df286f7beeac789abeb4add4da3bcdef",
+          "paper_id": "P092",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.9565
+        },
+        {
+          "chunk_id": "retrieval:8ba43d3e98d57d78d664f23b88f71eede960aef50074027933232524f4d31ab9",
+          "paper_id": "P092",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.8822
+        },
+        {
+          "chunk_id": "retrieval:0569be5e39724dcb87b09b9c9f2d1703775ec1a864272a9628ec6191bdb0a224",
+          "paper_id": "P092",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.8722
+        },
+        {
+          "chunk_id": "retrieval:3f6eca8499ee4d18a499eeeda48159e7adb10f2a77d9b383d30a8229071f28ab",
+          "paper_id": "P092",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.6988
+        },
+        {
+          "chunk_id": "retrieval:6cd1c67679336e8a35efdb54592ba08a2aeb516d7f38237178839e0878f7afb1",
+          "paper_id": "P092",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.2667
+        },
+        {
+          "chunk_id": "figure-description-4443d81c2ab31b3df10b25f9",
+          "paper_id": "P2158",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.1825
+        },
+        {
+          "chunk_id": "retrieval:378e3859f3f0dc6d3b050ff91d575046731ae12638fca0d762c35a08bc10afea",
+          "paper_id": "P092",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.1066
+        },
+        {
+          "chunk_id": "figure-description-a014a7a81461d2486c267ca7",
+          "paper_id": "P2221",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0682
+        },
+        {
+          "chunk_id": "figure-description-51ae90e012864968a3195421",
+          "paper_id": "P097",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0682
+        },
+        {
+          "chunk_id": "figure-description-be478eed9d7079498eee5bbc",
+          "paper_id": "P0631",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0182
+        }
+      ],
+      "graph_evidence": []
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "5e8570f341a1b9b06e4d9347efca6812c9c82c967cbd8ebac00036f318938bf7",
+      "allowed_papers": [
+        "P092",
+        "P2158"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P092]]",
+          "source_name": "Acid-Assisted Ball Mill Synthesis of Carboxyl-Functional-Group-Modified Prussian Blue as Sodium-Ion Battery Cathode",
+          "content_sha256": "92bfc2e87e096f334299718b337488d15730c1f3574079232d665334ab88d041"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P092]]",
+          "source_name": "Acid-Assisted Ball Mill Synthesis of Carboxyl-Functional-Group-Modified Prussian Blue as Sodium-Ion Battery Cathode",
+          "content_sha256": "96bd833a2c168af5a714e5227cba4062df755450b1900fdc9d15927016b28e5d"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P092]]",
+          "source_name": "Acid-Assisted Ball Mill Synthesis of Carboxyl-Functional-Group-Modified Prussian Blue as Sodium-Ion Battery Cathode",
+          "content_sha256": "e8decce811f6433f2cbb719f646d7b38169273af16d2e30a0344d1cde03c908b"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P092]]",
+          "source_name": "Acid-Assisted Ball Mill Synthesis of Carboxyl-Functional-Group-Modified Prussian Blue as Sodium-Ion Battery Cathode",
+          "content_sha256": "7d06e97af2280a68c8a2b8c168610cb3454e0b264800c9d7be30dced8384998a"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P092]]",
+          "source_name": "Acid-Assisted Ball Mill Synthesis of Carboxyl-Functional-Group-Modified Prussian Blue as Sodium-Ion Battery Cathode",
+          "content_sha256": "4de85508db38f9937f120b2d25c99c3965056805a300c24e59d795b9cfa6f5e6"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P092]]",
+          "source_name": "Acid-Assisted Ball Mill Synthesis of Carboxyl-Functional-Group-Modified Prussian Blue as Sodium-Ion Battery Cathode",
+          "content_sha256": "d6567f8ee8cf1d5ef919c3e12b1cb5b283533f07a375a366ef01539ad99f9819"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P092]]",
+          "source_name": "Acid-Assisted Ball Mill Synthesis of Carboxyl-Functional-Group-Modified Prussian Blue as Sodium-Ion Battery Cathode",
+          "content_sha256": "9b7843690f0e0208066fd3cc8f01f040c5733742c56ca15063f23012b50700b3"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 8,
+          "publication_marker": "[[paper:P2158]]",
+          "source_name": "An Aqueous Symmetric Sodium‐Ion Battery with NASICON‐Structured Na3MnTi(PO4)3",
+          "content_sha256": "85ec6c680a9ae734827267971657212dd42dca4d204bcb12993eea42b43486b5"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797485258.206487,
+      "messages_sha256": "aa27da98333b1ae09e487042082b9d110d09544d0a860db6b2aa70cc6f1fa930",
+      "input_tokens": 361,
+      "output_tokens": 166,
+      "total_tokens": 527,
+      "monetary_cost": null,
+      "output_text_chars": 525,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797485260.077636,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797485274.766415,
+      "messages_sha256": "7c942070053a7449e4555761fd45c6fff9093b18138fa5390be702c45285bcfe",
+      "input_tokens": 4541,
+      "output_tokens": 1049,
+      "total_tokens": 5590,
+      "monetary_cost": null,
+      "output_text_chars": 2347,
+      "finish_reason": "stop",
+      "reasoning_tokens": 179,
+      "error_chain_types": [],
+      "finished_unix": 1797485284.6948988,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797485284.709423,
+      "messages_sha256": "3e660242cde52c1d9294865f37208e4269a7afe164b1d36bd8284fbc8e461741",
+      "input_tokens": 3503,
+      "output_tokens": 32,
+      "total_tokens": 3535,
+      "monetary_cost": null,
+      "output_text_chars": 80,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797485285.78478,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 3,
+    "blocked_before_invoke": 0,
+    "returned": 3,
+    "failed_or_pending": 0,
+    "known_usage_n": 3,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 9652,
+    "total_tokens": 9652,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": 9652,
+  "graph_query_rows": [
+    {
+      "question_sha256": "89cc94421192d23e37a230e654fa0e34fbb09f298f023ee301a36c76570a9bf8",
+      "status": "verified",
+      "query_status": "ok",
+      "graph_hit": true,
+      "method": "template:source_record_lookup",
+      "measurement_ids": [
+        "source:32e206214ec3beacb5298930ebc324839596381a37b877e5dcbd0357b07454a5",
+        "source:a71e2fd14efa361cfbb451d92dfc1d4fdf9a32613d5c0ab69051bf5c00f7f469"
+      ],
+      "rows": 2,
+      "unique_measurements": 2,
+      "all_returned_rows_bound": true,
+      "source_semantics_certified": false
+    }
+  ],
+  "monetary_cost": null
+}

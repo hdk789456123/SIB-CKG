@@ -1,0 +1,304 @@
+{
+  "question_sha256": "4eef437039b99cac5ad5d52feb928ecfd3f03ec1c99a6c4ea0a786e92b87973e",
+  "status": "operational_error",
+  "raw_answer_not_yet_scored": "## Answer: No supporting record found — the queried formula is not in the corpus\n\n**Cathode family:** NASICON-type / polyanionic phosphate cathodes (Na₃M₂(PO₄)₃ framework).\n**Queried material:** Na₃Th₂(PO₄)₃ (thorium-based).\n\n**Finding:** None of the retrieved evidence contains Na₃Th₂(PO₄)₃, nor any Th-bearing NASICON composition. The parsed tables cover V-, Mn-, Ti-, Zr-, Cr-, Fe-, Mg-, Ni-, Y-, and high-entropy-substituted Na₃V₂(PO₄)₃ / Na₃M M′(PO₄)₃ systems only [[paper:P068]] [[paper:P2305]] [[paper:P2289]] [[paper:P1782]]. Therefore **no specific capacity at 0.1 C in 1.5–4.5 V can be reported for Na₃Th₂(PO₄)₃ from this corpus**, and no value should be inferred for it.\n\n### Closest evidenced entries (for reference only — not the queried compound)\n\n| Material | Redox couples | Window (V) | Capacity / rate | Evidence |\n|---|---|---|---|---|\n| Na₃MnTi(PO₄)₃ | Mn⁴⁺/³⁺/²⁺, Ti⁴⁺/³⁺ | 1.5–4.3 | 170 mAh g⁻¹ at 0.1 C (D_Na⁺ = 2.44×10⁻¹⁰ cm² s⁻¹, CV) | [[paper:P068]], p. 5, Mn-based polyanionic cathode summary table |\n| Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃ | Fe²⁺, Cr³⁺, Ti³⁺ | **1.5–4.5** | **178.3 mAh g⁻¹ at 0.1 C**; 69.48% retention after 5000 cycles at 5 C | [[paper:P2289]], p. 33, doped-NVP performance table |\n| Na₃Mn₀.₉₅V₀.₀₅Ti(PO₄)₃ | Mn⁴⁺/³⁺/²⁺, Ti⁴⁺/³⁺ | 1.5–4.3 | 133.6 mAh g⁻¹ at 0.1 C | [[paper:P068]], p. 5, same table |\n\nThe only entry matching the exact 1.5–4.5 V / 0.1 C condition is the high-entropy Fe–V–Cr–Ti composition (178.3 mAh g⁻¹) [[paper:P2289]]; it is chemically distinct from the queried Th compound and must not be substituted for it.\n\n### Evidence trace / caveat\n- Searched retrieved tables from four NASICON/polyanionic reviews plus one thermal-stability study [[paper:P072]]; zero hits for \"Th\" as a framework cation.\n- Thorium is radioactive and is not a reported SIB cathode redox center in this corpus; the formula may be a typo or an unsupported/hypothetical composition. If you intended **Na₃Ti₂(PO₄)₃**, **Na₃MnTi(PO₄)₃**, or **Na₃MnZr(PO₄)₃** (105 mAh g⁻¹ at 0.1 C, 2.5–4.3 V [[paper:P068]]), please confirm and I can extract the exact figure.",
+  "error_type": "SystemOperationalError",
+  "failure_code": "required_component_degraded",
+  "elapsed_seconds": 33.64626479195431,
+  "degradations": [
+    {
+      "component": "hyde",
+      "code": "empty_generation",
+      "error_type": null
+    },
+    {
+      "component": "hyde",
+      "code": "empty_generation",
+      "error_type": null
+    },
+    {
+      "component": "hyde",
+      "code": "empty_generation",
+      "error_type": null
+    },
+    {
+      "component": "hyde",
+      "code": "empty_generation",
+      "error_type": null
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "4eef437039b99cac5ad5d52feb928ecfd3f03ec1c99a6c4ea0a786e92b87973e",
+      "documents": [
+        {
+          "chunk_id": "retrieval:20ec2573a5ed42613e52067c56114b4e8440348f8cebf3ffb38e549dc5ae90d6",
+          "paper_id": "P068",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.7043
+        },
+        {
+          "chunk_id": "retrieval:a518373ec534dcddea1b916c956c1cc1adb20a49b77e188bed2ecf2e20460965",
+          "paper_id": "P2305",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.6645
+        },
+        {
+          "chunk_id": "retrieval:4fac81e02243e5a4f695070652112fb8a66fa723b7e759996856a381f915635b",
+          "paper_id": "P2289",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.6464
+        },
+        {
+          "chunk_id": "retrieval:cd8228226cd8cd11364a515ee51908757119d1ed81f892909c70d52fb4e5532b",
+          "paper_id": "P2289",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.5707
+        },
+        {
+          "chunk_id": "retrieval:a7dce0af14144e892b3d569484568f3e32537ded9b6420b13f0e2a98a2e3f72e",
+          "paper_id": "P1782",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.3959
+        },
+        {
+          "chunk_id": "retrieval:d2fb65ff35e6a9c3d9f9a6d4f33b3917db9d22323a080e86f055d7c7033abe94",
+          "paper_id": "P072",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.0246
+        },
+        {
+          "chunk_id": "retrieval:81c0715cef42bdc874f9eaf3f54b16b91144801f6836e53a3099134ea1aa001e",
+          "paper_id": "P072",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.0094
+        }
+      ],
+      "graph_evidence": []
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "a62d3eecdc0f5558eb352309a0284708d27e376b8321aba4c17f4e9da058db39",
+      "allowed_papers": [
+        "P068",
+        "P072",
+        "P1782",
+        "P2289",
+        "P2305"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P068]]",
+          "source_name": "Manganese‐based polyanionic cathodes for sodium‐ion batteries",
+          "content_sha256": "958cccef3d1eae8456fdd048204aadd269a4a6eb026a687d25917e61135efa28"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P2305]]",
+          "source_name": "The recent advances of NASICON-Na3V2(PO4)3 cathode materials for sodium-ion batteries",
+          "content_sha256": "c294607a30ea927030c37c5c1dacc891359adf2cd3e9fb940dae973a58f495cf"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P2289]]",
+          "source_name": "Optimization Strategies of Na3V2(PO4)3 Cathode Materials for Sodium-Ion Batteries",
+          "content_sha256": "3bff87a63efb91cc3e9c847a89c5ca47996e95f45e5319868137cd0daecf0154"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P2289]]",
+          "source_name": "Optimization Strategies of Na3V2(PO4)3 Cathode Materials for Sodium-Ion Batteries",
+          "content_sha256": "34fe6d000c3ba91ab43848bde80818433d60db978ff996829856f961c5660122"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P1782]]",
+          "source_name": "Symmetric sodium-ion batteries-materials, mechanisms, and prospects",
+          "content_sha256": "22613a30635f35803b74db3cba54b24b93a1d8676f185f2198d0d61ccd0f09f1"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P072]]",
+          "source_name": "Thermal Stability of NASICON-Type Na3V2(PO4)3 and Na4VMn(PO4)3 as Cathode Materials for Sodium-ion Batteries",
+          "content_sha256": "38a0de56305a977b472e881325c06279f8f93298813e3b193eaf1c5c05a4323e"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P072]]",
+          "source_name": "Thermal Stability of NASICON-Type Na3V2(PO4)3 and Na4VMn(PO4)3 as Cathode Materials for Sodium-ion Batteries",
+          "content_sha256": "5b63f8ce60988502e4797ea51996f905eb3fa306cd4593ba826732f3f7e279f7"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797515856.845149,
+      "messages_sha256": "d25586f7c4046f66df4fced1b32a6fcbd664d99ce6ec348bdb5e5b8683d1919a",
+      "input_tokens": 312,
+      "output_tokens": 147,
+      "total_tokens": 459,
+      "monetary_cost": null,
+      "output_text_chars": 344,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797515858.55174,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "hyde",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797515858.5582888,
+      "messages_sha256": "4245e0576d4f39ae78e0a8ed2c3705035c6676a74ae4779c738adfadd2cd583a",
+      "input_tokens": 131,
+      "output_tokens": 120,
+      "total_tokens": 251,
+      "monetary_cost": null,
+      "output_text_chars": 0,
+      "finish_reason": "length",
+      "reasoning_tokens": 120,
+      "error_chain_types": [],
+      "finished_unix": 1797515860.129054,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "hyde",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797515863.909801,
+      "messages_sha256": "4245e0576d4f39ae78e0a8ed2c3705035c6676a74ae4779c738adfadd2cd583a",
+      "input_tokens": 131,
+      "output_tokens": 120,
+      "total_tokens": 251,
+      "monetary_cost": null,
+      "output_text_chars": 0,
+      "finish_reason": "length",
+      "reasoning_tokens": 120,
+      "error_chain_types": [],
+      "finished_unix": 1797515865.637602,
+      "error_type": null
+    },
+    {
+      "position": 4,
+      "component": "hyde",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797515866.2264562,
+      "messages_sha256": "4245e0576d4f39ae78e0a8ed2c3705035c6676a74ae4779c738adfadd2cd583a",
+      "input_tokens": 131,
+      "output_tokens": 120,
+      "total_tokens": 251,
+      "monetary_cost": null,
+      "output_text_chars": 0,
+      "finish_reason": "length",
+      "reasoning_tokens": 120,
+      "error_chain_types": [],
+      "finished_unix": 1797515867.6654441,
+      "error_type": null
+    },
+    {
+      "position": 5,
+      "component": "hyde",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797515870.2440908,
+      "messages_sha256": "4245e0576d4f39ae78e0a8ed2c3705035c6676a74ae4779c738adfadd2cd583a",
+      "input_tokens": 131,
+      "output_tokens": 120,
+      "total_tokens": 251,
+      "monetary_cost": null,
+      "output_text_chars": 0,
+      "finish_reason": "length",
+      "reasoning_tokens": 120,
+      "error_chain_types": [],
+      "finished_unix": 1797515871.817594,
+      "error_type": null
+    },
+    {
+      "position": 6,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797515877.841869,
+      "messages_sha256": "5ed41b82f774555192b4089e3b53d951cf66ff117b7e02654060d011509c07d1",
+      "input_tokens": 4784,
+      "output_tokens": 1154,
+      "total_tokens": 5938,
+      "monetary_cost": null,
+      "output_text_chars": 2089,
+      "finish_reason": "stop",
+      "reasoning_tokens": 284,
+      "error_chain_types": [],
+      "finished_unix": 1797515889.6559942,
+      "error_type": null
+    },
+    {
+      "position": 7,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797515889.6711009,
+      "messages_sha256": "a2c20752c88cdf260864c9bc4351ec3ca409055cea6ccd0f1f91f8cf62377864",
+      "input_tokens": 3746,
+      "output_tokens": 40,
+      "total_tokens": 3786,
+      "monetary_cost": null,
+      "output_text_chars": 90,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797515890.4718878,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 7,
+    "blocked_before_invoke": 0,
+    "returned": 7,
+    "failed_or_pending": 0,
+    "known_usage_n": 7,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 11187,
+    "total_tokens": 11187,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": 11187,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

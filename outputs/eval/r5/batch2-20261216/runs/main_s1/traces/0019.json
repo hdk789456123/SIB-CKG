@@ -1,0 +1,109 @@
+{
+  "question_sha256": "a58d6f744a98f0e3dabcf8c5f1a837b0bbd83c96591d5a054e212589b8c57844",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "5d59abb337c5ebb64b839b6b7ddcec9ace9c6076598e32bd3fae761272a5e2e3",
+      "total_tokens": 2156,
+      "status": "returned",
+      "raw_response_not_yet_scored": "I cannot answer this question. None of the retrieved excerpts come from the paper “A High-Entropy Approach to Activate the Oxygen Redox Activity and Suppress the Phase Transition of P2-Type Layered Cathode for Sodium-Ion Batteries,” and none mention the sample LCT-667 or its capacity retention at 5C between 2 and 4.5 V after 500 cycles at 25 °C. The available evidence is therefore insufficient to establish the requested record."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "a58d6f744a98f0e3dabcf8c5f1a837b0bbd83c96591d5a054e212589b8c57844",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:1894f770e635c9540edf7ce2fa4544985e5e0479b301a48c14f58a7512a43e28",
+          "paper_id": "P0593",
+          "page": 6,
+          "text_sha256": "2ec450d322e1e00b0ad55b7454523c8fbe0d5002e8b8ccbefbcfe725ab4d06d4",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:34fa41da25aeeadba34f358e5e75e9da1b94e1f5e715476bb8e97a55cd41cf6b",
+          "paper_id": "P0899",
+          "page": 6,
+          "text_sha256": "b80e00f8f21fd8fd344142933c87449241ea943fddfe9619f7e269bce826a7a6",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:8ad35ca6a3e74eb63161aa08332c8469f83cdec981ff3e2f82b3d693704893e3",
+          "paper_id": "P1582",
+          "page": 7,
+          "text_sha256": "e72c011695fa7ce968a24fffa345ab9bc0c404743cb7c10527ccdd2356471717",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:749b648faf81497390fda838de5471c13358be8ec022997cafc07a89711655fe",
+          "paper_id": "P1267",
+          "page": 6,
+          "text_sha256": "bedc694c210e72922d42c3c4b84b3e538fab75ee5269c206093db09489cb44a1",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:6314f17e45d8f1e89e9e778625ae03da93403bc77cbd19550718e3a81f33ba47",
+          "paper_id": "P2030",
+          "page": 1,
+          "text_sha256": "3794866cf24b5fb03103155fa85171366760485627e23f186cbc464146d859db",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:12bddb66f3bebf1f1ac49fd2eeb9eb05b01a539b39e6a63bfa1cecd8e125b02e",
+          "paper_id": "P0918",
+          "page": 6,
+          "text_sha256": "a5ed1d3ecc58d6453f882df2088d97b6f46070bb58ab7327205ecf9711de849d",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "8795019260f8c159c62292bee1b159831004bd242a3e20bfa171a85093d0fd37",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 2156,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "I cannot answer this question. None of the retrieved excerpts come from the paper “A High-Entropy Approach to Activate the Oxygen Redox Activity and Suppress the Phase Transition of P2-Type Layered Cathode for Sodium-Ion Batteries,” and none mention the sample LCT-667 or its capacity retention at 5C between 2 and 4.5 V after 500 cycles at 25 °C. The available evidence is therefore insufficient to establish the requested record.",
+  "cited_papers": [],
+  "elapsed_seconds": 5.055221582995728,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414417.6896188,
+      "messages_sha256": "e3a212d02659bbe5f89dbd1070a8085f6a53f21c7d6f278308a527ff7ac2eecb",
+      "input_tokens": 2035,
+      "output_tokens": 121,
+      "total_tokens": 2156,
+      "monetary_cost": null,
+      "output_text_chars": 431,
+      "finish_reason": "stop",
+      "reasoning_tokens": 18,
+      "error_chain_types": [],
+      "finished_unix": 1797414419.5024981,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 2156,
+    "total_tokens": 2156,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

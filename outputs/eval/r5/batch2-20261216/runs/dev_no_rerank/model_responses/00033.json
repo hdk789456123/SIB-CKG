@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: not determinable from the retrieved evidence\n\n**The target paper is not in the retrieved set.** None of the eight retrieved sources is “A water-stable high-voltage P3-type cathode for sodium-ion batteries,” and none reports an NCMT//hard carbon **full-cell** rate series containing both a 2C point and a return-to-0.1C point. The absolute difference therefore cannot be computed without fabricating values.\n\n### Target system (as specified by the query)\n- **Cathode family:** P3-type layered transition-metal oxide, water-stable / high-voltage\n- **Material:** NCMT (Na–Ni–Cu–Mn–Ti oxide)\n- **Configuration:** NCMT cathode ‖ hard carbon full cell (hard carbon is background only)\n- **Requested metric:** |capacity at 0.1C (return point) − capacity at 2C|, mAh g⁻¹\n\n### Why the near-matching evidence cannot be substituted\n\n| Evidence | What it actually reports | Why it does not answer the query |\n|---|---|---|\n| NCMT vs. NCMTZSn₀.₀₂ rate test: <55 mAh g⁻¹ at 5C for NCMT; 149.2 mAh g⁻¹ (94.1% of initial) on return to 0.1C for the Sn-modified sample [[paper:P0301]] | **O3-type** cathode study, Sn-doping comparison; the 149.2 mAh g⁻¹ return value belongs to NCMTZSn₀.₀₂, not NCMT, and no 2C NCMT value is given | Wrong paper/phase; wrong material for the return point; 2C value absent |\n| NCMT-based full cell vs. hard carbon: 85.2 mAh g⁻¹ at 0.1C (vs. 152.1 mAh g⁻¹ for P2-NLCMT) [[paper:P1783]] | **P2-type** NLCMT vacancy-engineering study; this is an **initial** 0.1C discharge capacity, not the post-rate return point, and no 2C value is quoted | Different paper and phase; wrong 0.1C point; 2C value absent |\n\nBoth entries share the \"NCMT\" label but belong to different publications and different polymorph systems (O3 and P2), so neither can be used as a proxy for the P3-type water-stable cathode paper.\n\n### What is needed to close the query\nThe rate-capability figure/panel (or accompanying text) of the P3-type water-stable NCMT paper showing the NCMT//hard carbon full-cell discharge capacities at each C-rate — specifically the **2C step** and the **final 0.1C recovery step**. Once those two numbers are retrieved, the answer is simply their absolute difference in mAh g⁻¹.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

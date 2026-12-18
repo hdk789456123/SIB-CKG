@@ -1,0 +1,47 @@
+{
+  "review_entry": "AI-R6-001",
+  "before_sha256": "bd971f3cef57a3bc851dc033b7611c083f0d9c4290a1838b4f8c2153cff0fdef",
+  "before_bytes": 1801273,
+  "before_rows": 4871,
+  "after_sha256": "e20d26e055fc7b5ba801722267087ca2733c7e41cf80c4e53df151e33f2337a1",
+  "added_rows": 3,
+  "historical_rows_changed": 0,
+  "numbers_csv_changed": false,
+  "source_file": "outputs/eval/r6-20261218/quality_gates.json",
+  "source_sha256": "d609d538254a72c6761c028790481b74e77032d3c9ce16fd35668f69377a711f",
+  "rows": [
+    {
+      "metric": "r6_step1_AI_R6_001_API_calls_20261218",
+      "value": "0",
+      "unit": "count",
+      "source_command": "/opt/anaconda3/bin/python outputs/eval/r6-20261218/run_clean_checks.py",
+      "source_file": "outputs/eval/r6-20261218/quality_gates.json",
+      "date": "2026-12-18",
+      "used_in": "R6 local environment gate",
+      "status": "local-step-only-installation-and-reproduce-failed",
+      "source_pointer": "/API_calls"
+    },
+    {
+      "metric": "r6_step1_AI_R6_001_GPU_20261218",
+      "value": "0",
+      "unit": "count",
+      "source_command": "/opt/anaconda3/bin/python outputs/eval/r6-20261218/run_clean_checks.py",
+      "source_file": "outputs/eval/r6-20261218/quality_gates.json",
+      "date": "2026-12-18",
+      "used_in": "R6 local environment gate",
+      "status": "local-step-only-installation-and-reproduce-failed",
+      "source_pointer": "/GPU"
+    },
+    {
+      "metric": "r6_step1_AI_R6_001_cost_CNY_20261218",
+      "value": "0",
+      "unit": "CNY",
+      "source_command": "/opt/anaconda3/bin/python outputs/eval/r6-20261218/run_clean_checks.py",
+      "source_file": "outputs/eval/r6-20261218/quality_gates.json",
+      "date": "2026-12-18",
+      "used_in": "R6 local environment gate",
+      "status": "local-step-only-installation-and-reproduce-failed",
+      "source_pointer": "/cost_CNY"
+    }
+  ]
+}

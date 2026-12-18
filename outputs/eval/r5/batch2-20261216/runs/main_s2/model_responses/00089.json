@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Locate the paper titled 'Dual-site reinforcement unlocks high-energy O3-type layered cathodes for sodium-ion batteries'.\",\n    \"Identify the specific role of Ca substitution at Na sites in the NNFM-CaTi cathode.\",\n    \"Identify the specific role of Ti substitution at transition-metal sites in the NNFM-CaTi cathode.\",\n    \"Compare how Ca and Ti contribute differently to structural and electrochemical stabilization.\",\n    \"Summarize the dual-site reinforcement mechanism and its impact on high-energy O3-type layered sodium-ion cathodes.\"\n  ],\n  \"retrieval_focus\": [\n    \"NNFM-CaTi cathode composition and doping strategy\",\n    \"Ca substitution at Na sites\",\n    \"Ti substitution at transition-metal sites\",\n    \"O3-type layered structure stabilization\",\n    \"Na-layer spacing, phase transition suppression, and structural integrity\",\n    \"transition-metal layer stability, redox behavior, and lattice oxygen stabilization\",\n    \"cycle life, rate performance, and high-voltage stability\",\n    \"figure/table evidence such as XRD, TEM/HAADF-STEM, Rietveld refinement, voltage-capacity profiles, and cycling curves\"\n  ],\n  \"expected_output_format\": \"answer\",\n  \"entities\": [\n    \"Dual-site reinforcement unlocks high-energy O3-type layered cathodes for sodium-ion batteries\",\n    \"NNFM-CaTi cathode\",\n    \"Ca\",\n    \"Na sites\",\n    \"Ti\",\n    \"transition-metal sites\",\n    \"O3-type layered cathodes\",\n    \"sodium-ion batteries\",\n    \"structural stabilization\",\n    \"electrochemical stabilization\",\n    \"high-energy cathode\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 719,
+      "prompt_tokens": 431,
+      "total_tokens": 1150,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 325,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 393
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 431
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-8e5699f2-f069-9b18-9cf3-fb76e253e493"
+  }
+}

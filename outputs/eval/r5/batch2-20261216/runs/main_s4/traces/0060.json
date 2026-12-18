@@ -1,0 +1,256 @@
+{
+  "question_sha256": "e0516f9539bc4184de9523f9464d3e51af7710a76eeccdab53476873a37ca49a",
+  "status": "completed",
+  "raw_answer_not_yet_scored": "## Answer (with a premise correction)\n\n**No thorium-containing cathode \"Na₀.₄₄ThO₂\" appears in the retrieved corpus, and no Na₀.₄₄-type oxide is reported at 0.1 C over 1.5–4.5 V.** The closest — and almost certainly intended — entry is the Ti-substituted tunnel-type oxide **Na₀.₄₄[Mn₀.₄₄Ti₀.₅₆]O₂** (\"Th\" appears to be a corruption of \"Ti\", with the Mn/Ti bracketed sublattice dropped).\n\n### Cathode family and material\n- **Family:** Na₀.₄₄MnO₂-type tunnel/layered Mn-based oxide cathodes (Ti-substituted derivative), benchmarked against olivine NaMPO₄ / NASICON Na₃V₂(PO₄)₃ in a comparison table.\n- **Formula:** Na₀.₄₄[Mn₀.₄₄Ti₀.₅₆]O₂\n\n### Key electrochemical properties (as tabulated)\n| Property | Value |\n|---|---|\n| Specific capacity | **110 mAh g⁻¹ @ 0.1 C** |\n| Voltage window | **1.5–3.8 V** (not 1.5–4.5 V) |\n| Average voltage | ~2.6 V |\n| Energy density | 286 Wh kg⁻¹ |\n\n### Evidence trace\n- Comparison table, p. 7, row \"Na₀.₄₄[Mn₀.₄₄Ti₀.₅₆]O₂ — ~2.6 (1.5–3.8 V) — 110 mAh g⁻¹ @0.1C; 286 Wh kg⁻¹\", citing ref. [41] within that paper [[paper:P2105]].\n- Related Na₀.₄₄MnO₂-family entries in the corpus are aqueous/full-cell data at high rates (e.g., Na₀.₄₄Mn₀.₉₅Cu₀.₀₅O₂: 33.1 mAh g⁻¹ at 5 C; Na₀.₄₄MnO₂: ~45 mAh g⁻¹ at 5 C), not 0.1 C in 1.5–4.5 V [[paper:P1867]].\n\n### Caveats\n1. **Voltage-window mismatch:** the 110 mAh g⁻¹ @0.1 C figure is explicitly bounded by **1.5–3.8 V**; extending to 4.5 V is not supported by any retrieved record and should not be assumed.\n2. **Formula mismatch:** if \"Na₀.₄₄ThO₂\" is meant literally (Th = thorium), there is **no supporting evidence** in the parsed corpus — no Th-bearing sodium cathode is reported.\n3. Other 0.1 C entries in the corpus (e.g., Na₀.₇₈Ni₀.₂₃Mn₀.₆₉O₂: 138 mAh g⁻¹ at 0.1 C, 2.0–4.5 V [[paper:P1729]]) belong to different compositions and must not be substituted for the queried material.",
+  "answer_sha256": "a4abcf442ca7314d57dd21203d91baa6fcf2c471e73f1c0a6397ab43d573103e",
+  "cited_papers": [
+    "P1729",
+    "P1867",
+    "P2105"
+  ],
+  "available_papers": [
+    "P0477",
+    "P0636",
+    "P1729",
+    "P1782",
+    "P1867",
+    "P2008",
+    "P2105"
+  ],
+  "cited_graph_aggregates": [],
+  "available_graph_aggregates": [],
+  "workflow_traces": [
+    {
+      "name": "planner",
+      "detail": "task_type=fact_qa, focus=specific capacity values,rate performance data,voltage window constraints",
+      "status": "completed"
+    },
+    {
+      "name": "retrieve",
+      "detail": "mode=default, documents=7",
+      "status": "completed"
+    },
+    {
+      "name": "evidence_gate",
+      "detail": "mode=local_grounded, local=sufficient, external=skipped, run_mcp=False",
+      "status": "completed"
+    },
+    {
+      "name": "mcp",
+      "detail": "skipped=policy, focus=specific capacity values,rate performance data,voltage window constraints, evidence_policy_run=False",
+      "status": "completed"
+    },
+    {
+      "name": "answer",
+      "detail": "result_keys=answer,evidence_policy",
+      "status": "completed"
+    },
+    {
+      "name": "verify",
+      "detail": "phase=initial, judge_mode=llm_judge, confidence=1.0",
+      "status": "completed"
+    }
+  ],
+  "elapsed_seconds": 24.17460216593463,
+  "degradations": [],
+  "retrievals": [
+    {
+      "query_sha256": "e0516f9539bc4184de9523f9464d3e51af7710a76eeccdab53476873a37ca49a",
+      "documents": [
+        {
+          "chunk_id": "retrieval:ca9202b0ab1508fd73006bb37f56682f0491a395e5fa57ec42413bb01d249c34",
+          "paper_id": "P2105",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.9703
+        },
+        {
+          "chunk_id": "retrieval:0dfe4ad9c5675a955968ec6cc1d44ccf1dc4d4d61c3a1a7c60bd678f37924b73",
+          "paper_id": "P0636",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.5093
+        },
+        {
+          "chunk_id": "retrieval:28b2723cb61bd60480ac473b30bc036f539ca26b5dda6e31413d590439113581",
+          "paper_id": "P0477",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.4062
+        },
+        {
+          "chunk_id": "retrieval:44ba032416c85d75761c94275999932f522ab9d201b675186864e1d29c7d6203",
+          "paper_id": "P1729",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.3006
+        },
+        {
+          "chunk_id": "retrieval:f1e166c446f041678cd9f124317a08c7c36bc3b3d86030965653d6eafae24351",
+          "paper_id": "P1867",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.2714
+        },
+        {
+          "chunk_id": "retrieval:125a41c0cd103d6df89bec6db8ccb21ff478323f5019b22612446bdb992c7be5",
+          "paper_id": "P1782",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.1937
+        },
+        {
+          "chunk_id": "retrieval:e015002db37e9e095421b81a1bbd5fdcbba5238b092a313874207b8ddef727e8",
+          "paper_id": "P2008",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.0003
+        }
+      ],
+      "graph_evidence": []
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "804058e5bbcb73ccc817e66350e008029b52f77785c172bf7fee80b8982ffd9e",
+      "allowed_papers": [
+        "P0477",
+        "P0636",
+        "P1729",
+        "P1782",
+        "P1867",
+        "P2008",
+        "P2105"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P2105]]",
+          "source_name": "LiMPO4 and derived NaMPO4 (M&nbsp;=&nbsp;Mn, Fe, Mg) with excellent electrochemical properties for lithium/sodium ion batteries",
+          "content_sha256": "5c02bea882880da411e6a5a75d3e3d4f6da5be0088f0311efc1555d1e0ffd279"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P0636]]",
+          "source_name": "Eliminating high-voltage phase transitions and oxygen loss in O3-type sodium layered cathodes via reversible solid-solution and anionic-redox chemistry",
+          "content_sha256": "e9297d8af23e46617ac868e8495d045c83f3f2d9893456ae2028c65db136fe2f"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P0477]]",
+          "source_name": "Critical review on cathode electrolyte interphase towards stabilization for sodium-ion batteries",
+          "content_sha256": "ce56ba402b046fed08b97f9e0f937681db2e46e5a88df983a93e2690a06d6195"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P1729]]",
+          "source_name": "Suppressing oxygen redox in layered oxide cathode of sodium-ion batteries with ribbon superstructure and solid-solution behavior",
+          "content_sha256": "c58a1450076cab24f819f96d111e901ad38ac9fafb818982987df625c9fdb2af"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P1867]]",
+          "source_name": "The electrochemical performance of Cu",
+          "content_sha256": "edbb93db21d76d8bc3d6bd4ac6bad4e4ede8a394f6e5d7c179f76fcac781ac75"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P1782]]",
+          "source_name": "Symmetric sodium-ion batteries-materials, mechanisms, and prospects",
+          "content_sha256": "b5b4e946f34346e7f1170b6ccaaaa36932f03ec7fdf2decbb14082b6802f35ab"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P2008]]",
+          "source_name": "Unravelling the structure-stability interplay of O3-type layered sodium cathode materials via precision spacing engineering",
+          "content_sha256": "e6a0906112938b7fc0ba4d3686c0151abe4695210a0fbeeb2e4375cd3cc0fae6"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797485473.735754,
+      "messages_sha256": "84e663a14d6e4fd1ed712a1beaa61c8ecf2d839cd8fb54bd7358d61549744681",
+      "input_tokens": 311,
+      "output_tokens": 149,
+      "total_tokens": 460,
+      "monetary_cost": null,
+      "output_text_chars": 374,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797485475.4251368,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797485487.239368,
+      "messages_sha256": "2fda448ab1807aa828c5111373fa78cc74bbe7cd79d910a61b79452f3a140890",
+      "input_tokens": 4602,
+      "output_tokens": 997,
+      "total_tokens": 5599,
+      "monetary_cost": null,
+      "output_text_chars": 1854,
+      "finish_reason": "stop",
+      "reasoning_tokens": 243,
+      "error_chain_types": [],
+      "finished_unix": 1797485497.0528488,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797485497.064955,
+      "messages_sha256": "d672fa55e5e2e82b0ee91f01723c37bcb83c1ff3b0441a7e808af8b6f0ade8ef",
+      "input_tokens": 3611,
+      "output_tokens": 44,
+      "total_tokens": 3655,
+      "monetary_cost": null,
+      "output_text_chars": 96,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797485497.898356,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 3,
+    "blocked_before_invoke": 0,
+    "returned": 3,
+    "failed_or_pending": 0,
+    "known_usage_n": 3,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 9714,
+    "total_tokens": 9714,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": 9714,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

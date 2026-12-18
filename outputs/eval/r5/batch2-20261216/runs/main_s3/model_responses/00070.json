@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Locate paper 'A synergistic Li/Zr co-doping...'\",\n    \"Find NFML sample capacity at 1C, 2-4V, 300 cycles, 25°C\"\n  ],\n  \"retrieval_focus\": [\n    \"specific_capacity\",\n    \"cycle_number\",\n    \"c_rate\",\n    \"voltage_range\"\n  ],\n  \"expected_output_format\": \"json_record\",\n  \"entities\": [\n    \"NFML\",\n    \"Li/Zr co-doping\",\n    \"O3-type cathode\",\n    \"sodium-ion battery\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 162,
+      "prompt_tokens": 553,
+      "total_tokens": 715,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 162
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 553
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-e81e82ab-e3ff-9ab1-a464-9e1fa9a1af57"
+  }
+}

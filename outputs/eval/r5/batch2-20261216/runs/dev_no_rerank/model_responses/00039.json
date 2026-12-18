@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: Not supported by the retrieved corpus\n\n**No value can be reported.** None of the retrieved passages contains a record for **Na₂PtMn(CN)₆**, and no Pt-containing hexacyanometallate appears anywhere in the evidence set. The requested number (specific capacity at 0.1 C, 1.5–4.5 V) therefore cannot be grounded.\n\n### Evidence trace\n\n| Check | What the corpus actually shows |\n|---|---|\n| Pt-based Prussian blue analogue (PBA) | The PBA summary table lists only Mn/Co/Fe hexacyanometallates — e.g. Na₁.₃₂Mn[Fe(CN)₆]₀.₈₃·3.5H₂O (109 mAh g⁻¹), Na₁.₇₂Mn[Fe(CN)₆]₀.₉₉·2.0H₂O (134 mAh g⁻¹), R-Na₁.₈₉Mn[Fe(CN)₆]₀.₉₇ (150 mAh g⁻¹), Na₁.₉₆Mn[Mn(CN)₆]₀.₉₉·2H₂O (209 mAh g⁻¹ at 40 mA g⁻¹). No Pt analogue, and rates are given as specific currents/C-rates, not 0.1 C in a 1.5–4.5 V window [[paper:P087]] (p. 7, PBA performance table). |\n| \"0.1 C, 1.5–4.5 V\" test condition | This exact protocol appears in the corpus only for **layered oxide** cathodes, not PBAs: PMAA-AN-coated NLNM (182.4 mAh g⁻¹ at 0.1 C, 1.5–4.5 V) [[paper:P1192]] (p. 5, Fig. 4b); P2-Na₀.₆₇Ni₀.₁₁Cu₀.₂₂Mn₀.₆₇O₂ (157.8 mAh g⁻¹ at 0.1 C, 1.5–4.5 V) [[paper:P1064]] (p. 3, Fig. 2f). |\n\n### Caveats on the premise\n- **Formula plausibility:** a \"[Pt(CN)₆]\" building block would imply Pt(IV) (charge −2), which is not a documented PBA cathode motif in this corpus; the Na₂Mn[M(CN)₆] family here is built on Fe/Mn(CN)₆. The formula as written should be treated as unverified.\n- **Voltage-window mismatch:** 1.5–4.5 V is a layered-oxide protocol; PBA entries in the corpus are characterized in narrower windows around their 2.8–3.6 V plateaus [[paper:P087]]. Attributing a 1.5–4.5 V/0.1 C figure to a PBA would likely be a cross-family conflation.\n\n### Suggested next step\nConfirm the intended composition (e.g. Na₂Mn[Mn(CN)₆] or Na₂Mn[Fe(CN)₆]) or supply the source reporting the Pt analogue. If the target is Na₁.₉₆Mn[Mn(CN)₆]₀.₉₉·2H₂O, the corpus supports **209 mAh g⁻¹ at 40 mA g⁻¹** and 156 mAh g⁻¹ at 5 C [[paper:P087]] — but that is a different rate and window from the one asked.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

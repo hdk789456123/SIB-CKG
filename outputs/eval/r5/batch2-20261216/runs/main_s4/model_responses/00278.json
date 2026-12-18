@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer\n\n**Publication:** *Multivalent Cation Incorporated into Manganese‐Iron Based NASICON Cathodes for High Voltage Sodium‐Ion Batteries* — Adv. Funct. Mater., DOI: 10.1002/adfm.202410992 (paper_id P054) [[paper:P054]].\n\n## Material and cathode family\n- **Family:** Mn–Fe-based NASICON-type polyanionic (phosphate/pyrophosphate) sodium-ion cathode, \"NMFPP\" series, modified by multivalent-cation (Nb) incorporation.\n- **Sample in question:** **NMFPPNb-3** (Nb-doped variant); exact stoichiometry is not stated in the retrieved excerpt.\n\n## Key electrochemical evidence (5 C, 1000 cycles)\nLong-term cycling of all samples at 5 C is reported in **Figure 4f** (discussion on **page 7**):\n\n> \"…all the samples were further investigated for long-term cyclability at a higher rate of 5 C. As illustrated in Figure 4f, an unstable cycle was characterized by visible capacity deterioration for NMFPP, merely 57.5% of the initial capacity was retained with a prolonged cycle life of up to 1000 cycles… In contrast, the capacity retention of Nb-doped cathodes has been effectively improved, which of NMFPPNb-1, NMFPPNb-2, and NMFPPNb-3 are **75.9%, 82.3%, and 77.1%** after 1000 cycles, respectively.\" [[paper:P054]]\n\n| Sample | Retention after 1000 cycles @ 5 C |\n|---|---|\n| NMFPP (pristine) | 57.5% |\n| NMFPPNb-1 | 75.9% |\n| NMFPPNb-2 | 82.3% |\n| **NMFPPNb-3** | **77.1%** |\n\nRelated data point from the same passage: NMFPPNb-2 delivers 81.7 mA h g⁻¹ with 90.3% retention after 300 cycles at 1 C [[paper:P054]].\n\n## Evidence trace\n- Text: P054, page 7, cycling discussion referencing **Fig. 4f** (retrieved evidence [2]).\n- Structured record: material `NMFPPNb-3`, `capacity_retention = 77.1 %`, conditions `c_rate = 5.0`, `cycle_number = 1000`; source_line 4949; chunk `f2698bfbf0dfb76a`; evidence_id `Evidence:P054:f2698bfbf0dfb76a`; grounding_status = pass [[paper:P054]].\n\n## Caveat on the stated test conditions\nThe retrieved text and graph record explicitly confirm **5 C** and **1000 cycles**. The **1.7–4.3 V window** and **25 °C** are part of the query's condition set but are **not verbatim in the retrieved excerpt**; they would need confirmation from the paper's experimental section or the Fig. 4f caption. No other retrieved source (P2170, P1278, P1221, P1164, P1157, P2074) reports NMFPPNb-3 or this 77.1% value.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

@@ -164,3 +164,23 @@ def test_score_computes_precision_and_writes_numbers(script, tmp_path, monkeypat
     assert "r3_triple_precision_ci_low_v_test" in by_key
     assert "r3_triple_judged_n_v_test" in by_key
     assert by_key["r3_triple_judged_n_v_test"]["unit"] == "rows"
+
+
+def test_partial_review_is_rejected_without_publishing_a_precision(script, tmp_path, monkeypatch):
+    sample = tmp_path / 'sample.csv'
+    sample.write_text('family,correct\npba,1\npba,\n')
+    ledger = tmp_path / 'numbers.csv'
+    monkeypatch.setattr(script, 'NUMBERS_CSV', ledger)
+    assert script._score(sample, 'fixture') == 1
+    assert not ledger.exists() and not (tmp_path / 'score.json').exists()
+
+
+def test_score_reports_family_subsets_and_disclosed_ai_method(script, tmp_path, monkeypatch):
+    sample = tmp_path / 'sample.csv'
+    sample.write_text('family,correct,review_method\npba,1,AI辅助审核\npba,0,AI辅助审核\nother,1,AI辅助审核\n')
+    monkeypatch.setattr(script, 'NUMBERS_CSV', tmp_path / 'numbers.csv')
+    assert script._score(sample, 'fixture') == 0
+    report = json.loads((tmp_path / 'score.json').read_text())
+    assert report['strata']['pba']['precision'] == .5
+    assert report['strata']['other']['n'] == 1
+    assert report['review_methods'] == {'AI辅助审核': 3}

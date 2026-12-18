@@ -27,7 +27,10 @@ def test_source_record_template_preserves_every_requested_condition(question, sa
     assert len(parameters['conditions']) == len(conditions)
     for actual, wanted in zip(parameters['conditions'], conditions, strict=True):
         assert {k: v for k, v in actual.items() if v is not None} == wanted
-    assert 'x.material_mention' in TEMPLATES[name].cypher
+    predicate = TEMPLATES[name].cypher.split('OPTIONAL MATCH', 1)[0]
+    assert 'x.material_mention' not in predicate
+    assert 'm.mentions' in predicate
+    assert '(m:Material)-[:HAS_MEASUREMENT]->(x:Measurement' in predicate
     assert 'x.temperature_C = condition.temperature_C' in TEMPLATES[name].cypher
 
 
@@ -35,7 +38,9 @@ def test_precise_lookup_precedes_llm_and_never_relabels_an_empty_result():
     def model_must_not_run(_):
         raise AssertionError('a supported precise lookup must use its parameterized contract')
 
-    reader = SimpleNamespace(read=lambda *a, **k: [])
+    reader = SimpleNamespace(read=lambda cypher, *a, **k:
+                             [{'paper_id': 'P1', 'material_id': 'M1'}]
+                             if 'RETURN DISTINCT' in cypher else [])
     model = SimpleNamespace(run=model_must_not_run)
     result = GraphQueryTool(model, reader).query(
         'In “Source study”, what capacity is reported for sample S2 at 1C?'

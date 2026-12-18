@@ -1,0 +1,109 @@
+{
+  "question_sha256": "4d19dc3720fd1390c3010b338d23f7e7aae72ff6d007440c308c67e60d7467c0",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "ba5066c810a7682be6d0ea12971398220c6616b03e81b469d9c3d8adf4afc737",
+      "total_tokens": 2300,
+      "status": "returned",
+      "raw_response_not_yet_scored": "I cannot answer this question. None of the retrieved excerpts come from the paper “A High‐Energy NASICON‐Type Cathode Material for Na‐Ion Batteries,” and none mention the sample NMCP 70:30:0 (AM:C) or its specific capacity between 1.5 and 4.5 V. The available evidence covers other cathode materials (P2‑type Na0.7Co0.1Fe0.1Mn0.8O2, Zn‑substituted P2 oxides, O3‑type layered oxides, Ni‑doped NaxMnO2, and P2‑NaxMn0.5Co0.5O2), so the requested record cannot be established without inventing unsupported data."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "4d19dc3720fd1390c3010b338d23f7e7aae72ff6d007440c308c67e60d7467c0",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:12bddb66f3bebf1f1ac49fd2eeb9eb05b01a539b39e6a63bfa1cecd8e125b02e",
+          "paper_id": "P0918",
+          "page": 6,
+          "text_sha256": "a5ed1d3ecc58d6453f882df2088d97b6f46070bb58ab7327205ecf9711de849d",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:6314f17e45d8f1e89e9e778625ae03da93403bc77cbd19550718e3a81f33ba47",
+          "paper_id": "P2030",
+          "page": 1,
+          "text_sha256": "3794866cf24b5fb03103155fa85171366760485627e23f186cbc464146d859db",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:1894f770e635c9540edf7ce2fa4544985e5e0479b301a48c14f58a7512a43e28",
+          "paper_id": "P0593",
+          "page": 6,
+          "text_sha256": "2ec450d322e1e00b0ad55b7454523c8fbe0d5002e8b8ccbefbcfe725ab4d06d4",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:eaa2ff19e46ce19fda6e31d68078c0847fba40e53789d77d78d1df6abf9d6132",
+          "paper_id": "P1674",
+          "page": 9,
+          "text_sha256": "051354711e01f690204a0a16ebbb0b8ba8759fb7d26e2ddaec15062cdc3564ac",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:dc23ec613683a21b8c7aa69c31f75edd84c41e7561c76e8b4089236bf5ed5314",
+          "paper_id": "P0491",
+          "page": 2,
+          "text_sha256": "2db07765de9fe21e0121969da345a2c9a60aedfa6fe4e7622bb52f89806b2fa1",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:b531503da50cac2759973051214e0351c48ff8a42990ef3342f35c2ddc6a1ed3",
+          "paper_id": "P0940",
+          "page": 6,
+          "text_sha256": "1151a728cf6508c792d9658280172d9b28ab1c675ffcbacfa8fbd512f61b8176",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "0ad5d2ecba008a2fec3a9a3df8fa11d8945d282b12e58a8952941696f3cc2a03",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 2300,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "I cannot answer this question. None of the retrieved excerpts come from the paper “A High‐Energy NASICON‐Type Cathode Material for Na‐Ion Batteries,” and none mention the sample NMCP 70:30:0 (AM:C) or its specific capacity between 1.5 and 4.5 V. The available evidence covers other cathode materials (P2‑type Na0.7Co0.1Fe0.1Mn0.8O2, Zn‑substituted P2 oxides, O3‑type layered oxides, Ni‑doped NaxMnO2, and P2‑NaxMn0.5Co0.5O2), so the requested record cannot be established without inventing unsupported data.",
+  "cited_papers": [],
+  "elapsed_seconds": 7.658127792063169,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414537.690124,
+      "messages_sha256": "f9d16417c24b9280cc072975e921c9bfbe3ef3de98b0657702eb792837855b7c",
+      "input_tokens": 2089,
+      "output_tokens": 211,
+      "total_tokens": 2300,
+      "monetary_cost": null,
+      "output_text_chars": 507,
+      "finish_reason": "stop",
+      "reasoning_tokens": 47,
+      "error_chain_types": [],
+      "finished_unix": 1797414541.426798,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 2300,
+    "total_tokens": 2300,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

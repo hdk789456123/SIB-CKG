@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: No supporting evidence — the value cannot be reported\n\n**Na₃Th₂(SO₄)₃ does not appear anywhere in the retrieved corpus**, so no specific capacity at 0.1 C (1.5–4.5 V) can be grounded for it. Reporting a number would be fabrication.\n\n### What the retrieved evidence actually covers\n\n| Evidence | Cathode family | Compounds present | Marker |\n|---|---|---|---|\n| [1] p.5, comparison table | Mn-based polyanionic (NASICON phosphates) | Na₃MnZr(PO₄)₃, Na₃MnTi(PO₄)₃, Na₃V₁.₈Mn₀.₂(PO₄)₃, Cr/V-doped Na₃MnTi(PO₄)₃ | [[paper:P068]] |\n| [2] p.33, doping table | NASICON Na₃V₂(PO₄)₃ derivatives | Y-, Mn-, Al₂O₃/GO-modified NVP | [[paper:P2289]] |\n| [3] p.4, table | Layered oxides | Na₀.₆₇[Li₀.₁(Mn,Ni,Co)₀.₉]O₂, Na₂/₃Ni₁/₃Mn₂/₃O₂, etc. | [[paper:P1729]] |\n| [4] p.13, table | NASICON NVP (Mg/K/Ni doping) | Na₃₊ₓV₂₋ₓMgₓ(PO₄)₃/C, etc. | [[paper:P2305]] |\n| [5] p.16, table | Symmetric-cell electrodes | Na₃TiV(PO₄)₃, NaVPO₄F, Na₃V₂(PO₄)₂F₃, pyrophosphates | [[paper:P1782]] |\n| [6] p.9 | NASICON thermal stability | Na₃V₂(PO₄)₃, Na₄VMn(PO₄)₃ | [[paper:P072]] |\n\nAll six sources are **phosphate/fluorophosphate/pyrophosphate NASICON or layered-oxide** systems. **No sulfate (SO₄) polyanion cathode and no thorium-containing phase is indexed in these passages.**\n\n### Nearest match — a *different* material, not a substitute\n\nThe only retrieved row combining a ~1.5 V lower cutoff with a 0.1 C rate is:\n\n- **Na₃MnTi(PO₄)₃** — Mn⁴⁺/³⁺/²⁺ + Ti⁴⁺/³⁺, **1.5–4.3 V, 170 mAh g⁻¹ at 0.1 C**, D_Na = 2.44×10⁻¹⁰ cm² s⁻¹ (CV) — Mn-based polyanionic NASICON table, p.5 [[paper:P068]]\n- Related: Na₃Mn₀.₉₅V₀.₀₅Ti(PO₄)₃, 1.5–4.3 V, 133.6 mAh g⁻¹ at 0.1 C [[paper:P068]]\n\nThese are **phosphates, not sulfates**, and the upper cutoff is 4.3 V, not 4.5 V. They must not be transferred to Na₃Th₂(SO₄)₃.\n\n### Plausibility note (background, not evidence)\n\nThorium is radioactive and has no accessible Th redox couple in the 1.5–4.5 V vs. Na⁺/Na window; a Th-based sulfate is not a credible Na-ion cathode. The formula may be a transcription error — please confirm whether the intended phase is a sulfate such as Na₂Fe(SO₄)₂ / Na₂₊₂ₓFe₂₋ₓ(SO₄)₃ (alluaudite) or a NASICON phosphate like Na₃MnTi(PO₄)₃.\n\n### Recommended next step\nRe-query the corpus with the corrected formula, or restrict to the sulfate-polyanion family; the current six retrieved documents cannot resolve this query.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

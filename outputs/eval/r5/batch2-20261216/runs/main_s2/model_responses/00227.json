@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Identify the publication that reports a specific capacity of 132.4 mAh/g for ZnFeHCF-0\",\n    \"Verify the reported testing conditions: 15 mA/g current density, 2 to 4.2 V voltage window, after 1 cycle\",\n    \"Locate the supporting evidence in the publication, prioritizing tables, figures, or captions that state the value\",\n    \"Return the publication citation and the exact supporting evidence location or quoted statement\"\n  ],\n  \"retrieval_focus\": [\n    \"ZnFeHCF-0\",\n    \"132.4 mAh/g\",\n    \"specific capacity\",\n    \"15 mA/g\",\n    \"2 to 4.2 V\",\n    \"after 1 cycle\",\n    \"Prussian blue analog\",\n    \"hexacyanoferrate\",\n    \"sodium-ion battery cathode\",\n    \"publication title\",\n    \"authors\",\n    \"journal\",\n    \"year\",\n    \"DOI\",\n    \"table\",\n    \"figure\",\n    \"page number\"\n  ],\n  \"expected_output_format\": \"answer\",\n  \"entities\": [\n    \"ZnFeHCF-0\",\n    \"132.4 mAh/g\",\n    \"15 mA/g\",\n    \"2 to 4.2 V\",\n    \"after 1 cycle\",\n    \"specific capacity\",\n    \"Prussian blue analog\",\n    \"hexacyanoferrate\",\n    \"sodium-ion battery cathode\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 648,
+      "prompt_tokens": 436,
+      "total_tokens": 1084,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 278,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 369
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 436
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-7244ef7f-9e8d-9751-861c-2410ee5b6fe3"
+  }
+}

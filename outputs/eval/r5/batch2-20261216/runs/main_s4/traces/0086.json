@@ -1,0 +1,271 @@
+{
+  "question_sha256": "d05a6a83e80bff44af306bbbbe9bfc8f8dd0905680673bda64afa3dd8d4147ef",
+  "status": "operational_error",
+  "error_type": "APIConnectionError",
+  "failure_code": "uncaught_workflow_error",
+  "elapsed_seconds": 27.63968624989502,
+  "degradations": [
+    {
+      "component": "answerer",
+      "code": "stream_failed",
+      "error_type": "APIConnectionError"
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "d05a6a83e80bff44af306bbbbe9bfc8f8dd0905680673bda64afa3dd8d4147ef",
+      "documents": [
+        {
+          "chunk_id": "retrieval:d73e1c374eacc272f22b9bda941d793cb10ec97fed71fc732538737246bb0420",
+          "paper_id": "P1287",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.4951
+        },
+        {
+          "chunk_id": "retrieval:b8ec73b8dcb5cd97332de3c4fda88945dbbedb92ad8841710419f6c59907c71e",
+          "paper_id": "P2271",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.3391
+        },
+        {
+          "chunk_id": "retrieval:a533ec75ef773f762741fa5156e4ded522fc7d96fe2a99fcd904c2fc5a4ce897",
+          "paper_id": "P1287",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.3015
+        },
+        {
+          "chunk_id": "retrieval:71c7f1643d2884fcfb5f4c772741605428e94bb948ba3412fd32fba3f6db661a",
+          "paper_id": "P1492",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.1103
+        },
+        {
+          "chunk_id": "figure-description-f245fb4bac34e0b520996806",
+          "paper_id": "P2218",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.1086
+        },
+        {
+          "chunk_id": "retrieval:1d09656d94459249735afa5912ad5f5c3b65cfda8a34cae3edd8f9c00ad4c24a",
+          "paper_id": "P1079",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.0713
+        },
+        {
+          "chunk_id": "figure-description-37d6f5a986d4c486dd44a245",
+          "paper_id": "P1157",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0653
+        },
+        {
+          "chunk_id": "figure-description-c8e684c5506ea1b970b69d99",
+          "paper_id": "P1157",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0651
+        }
+      ],
+      "graph_evidence": [
+        "Evidence:P079:c4b5782d023e9c64",
+        "Evidence:P079:c4b5782d023e9c64",
+        "Evidence:P079:7de894e39e4d8e36",
+        "Evidence:P079:7de894e39e4d8e36"
+      ]
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "d07de7dff4945acee517bc1115e30bc4440a0030ab9ea5b669cafab679544fda",
+      "allowed_papers": [
+        "P079",
+        "P1079",
+        "P1157",
+        "P1287",
+        "P1492",
+        "P2218",
+        "P2271"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P1287]]",
+          "source_name": "Ni-Fe-Mn ternary sodium-ion battery cathode materials: Research status, key challenges and industrialization prospects",
+          "content_sha256": "8ed3a8de20b3a9ff1e53a81b329e89c8f5a297df7502a2d9b0c1813a175e3803"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P2271]]",
+          "source_name": "Preparation of Nb5+ Doped Na3V2(PO4)3 Cathode Material for Sodium Ion Batteries",
+          "content_sha256": "0d03f6f168a0c93d216744fbf5bd5d4afea28a0898b840523fdcd805d7ff9d17"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P1287]]",
+          "source_name": "Ni-Fe-Mn ternary sodium-ion battery cathode materials: Research status, key challenges and industrialization prospects",
+          "content_sha256": "ca082ed9203218c9202866b94011ad813c754ae29eee6bc244b409636d0bd8cb"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P1492]]",
+          "source_name": "Recent Progress and Prospects of NASICON Framework Electrodes for Na-ion Batteries",
+          "content_sha256": "fbae46c35eedd11c5a06926b374e151371ce3887c099f41cdbbb94979e284e3d"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P2218]]",
+          "source_name": "A high rate and stable electrode consisting of a Na3V2O2X(PO4)2F3−2X–rGO composite with a cellulose binder for sodium-ion batteries",
+          "content_sha256": "fe1eb0765f98b46ab0efb8fb66d4bfe98f964725afa2ba53f3a94febd26a461b"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P1079]]",
+          "source_name": "Layered oxide cathodes for sodium‐ion batteries: From air stability, interface chemistry to phase transition",
+          "content_sha256": "70007dcc92ed9f26155608ccad8ff1f0fa5bd88a700a0838d321acd305cd5e05"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P1157]]",
+          "source_name": "Mg doping enhances the structural stability and Na⁺ transport kinetics of P2-type transition-metal oxide cathode materials",
+          "content_sha256": "90eeecee79b6d0b841cf861a11b5bd4870a1a9e6d8c4fdc289ac577a7468024c"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 8,
+          "publication_marker": "[[paper:P1157]]",
+          "source_name": "Mg doping enhances the structural stability and Na⁺ transport kinetics of P2-type transition-metal oxide cathode materials",
+          "content_sha256": "f02e4cc34ead09f9d3d40c62864ee8eb3850c3988a04bea2a291196170d3fd0c"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P079]]",
+          "source_name": "Enhancing reversible Na-ion intercalation by introducing K-ions into layered vanadyl phosphate for sodium-ion battery cathodes",
+          "content_sha256": "34d3121f2f3b9197f3ac3b911bdb5da207d266daac07cee172a9d04a88cd1844"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P079]]",
+          "source_name": "Enhancing reversible Na-ion intercalation by introducing K-ions into layered vanadyl phosphate for sodium-ion battery cathodes",
+          "content_sha256": "c5e938e9581a3dfa99e09d3e593467c00d43a2feda5f15df367c3ff13d34dada"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P079]]",
+          "source_name": "Enhancing reversible Na-ion intercalation by introducing K-ions into layered vanadyl phosphate for sodium-ion battery cathodes",
+          "content_sha256": "70c6cb4d0c2e56b00509c4253ff1b62be317968c861c5bf3635076ad6b10680c"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P079]]",
+          "source_name": "Enhancing reversible Na-ion intercalation by introducing K-ions into layered vanadyl phosphate for sodium-ion battery cathodes",
+          "content_sha256": "992ef8a7c3aa883dae1903ca459c61311376881a8c2ef8a786e0bacdfaf281da"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797486307.988214,
+      "messages_sha256": "3fa0388c9a0fcac472f3b393360943ef3960d915165263c3ae8fcd1a72d5c8fa",
+      "input_tokens": 312,
+      "output_tokens": 181,
+      "total_tokens": 493,
+      "monetary_cost": null,
+      "output_text_chars": 559,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797486314.448218,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "failed",
+      "started_unix": 1797486335.918436,
+      "messages_sha256": "fa54fd3c71afb8978cb41ed16bbdc51cbcf00f552f00073da95efd3ceaf564fd",
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "monetary_cost": null,
+      "output_text_chars": null,
+      "finish_reason": null,
+      "reasoning_tokens": null,
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "finished_unix": 1797486335.938733,
+      "error_type": "APIConnectionError"
+    },
+    {
+      "position": 3,
+      "component": "answer_generation",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "failed",
+      "started_unix": 1797486335.9440188,
+      "messages_sha256": "fa54fd3c71afb8978cb41ed16bbdc51cbcf00f552f00073da95efd3ceaf564fd",
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "monetary_cost": null,
+      "output_text_chars": null,
+      "finish_reason": null,
+      "reasoning_tokens": null,
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "finished_unix": 1797486335.9478679,
+      "error_type": "APIConnectionError"
+    }
+  ],
+  "usage_summary": {
+    "invocations": 3,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 2,
+    "known_usage_n": 1,
+    "unknown_usage_n": 2,
+    "known_total_tokens": 493,
+    "total_tokens": null,
+    "all_returned_usage_observed": false,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": null,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

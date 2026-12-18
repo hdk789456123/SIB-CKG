@@ -1,0 +1,84 @@
+{
+  "id": "A037",
+  "category": "numeric",
+  "question": "In the paper titled “Activating a Multielectron Reaction of NASICON-Structured Cathodes toward High Energy Density for Sodium-Ion Batteries”, what specific capacity is reported for the sample Na3V1.5Cr0.5(PO4)3 at 1C, between 1 and 4.2 V, at -20 °C?",
+  "cypher": "MATCH (m:Material)-[:HAS_MEASUREMENT]->(x:Measurement {property: 'specific_capacity'}) WHERE toLower(coalesce(m.label, '')) CONTAINS 'na3v1.5cr0.5(po4)3' OR toLower(coalesce(m.formula, '')) CONTAINS 'na3v1.5cr0.5(po4)3' OR toLower(coalesce(m.canonical, '')) CONTAINS 'na3v1.5cr0.5(po4)3' OR any(mention IN coalesce(m.mentions, []) WHERE toLower(mention) CONTAINS 'na3v1.5cr0.5(po4)3') MATCH (m)-[:REPORTED_IN]->(p:Publication) WHERE p.title = 'Activating a Multielectron Reaction of NASICON-Structured Cathodes toward High Energy Density for Sodium-Ion Batteries' AND x.c_rate = 1 AND x.voltage_low_V = 1 AND x.voltage_high_V = 4.2 AND x.temperature_C = -20 OPTIONAL MATCH (x)-[support:SUPPORTED_BY]->(e:Evidence) RETURN m.label AS material, m.formula AS formula, m.family AS family, m.material_id AS material_id, x.measurement_id AS measurement_id, x.property AS property, x.value AS value, x.unit AS unit, x.value_raw AS value_raw, x.current_density_mA_g AS current_density_mA_g, x.c_rate AS c_rate, x.voltage_low_V AS voltage_low_V, x.voltage_high_V AS voltage_high_V, x.cycle_number AS cycle_number, x.temperature_C AS temperature_C, coalesce(p.pub_id, x.paper_id) AS paper_id, p.pub_id AS publication_id, p.title AS paper_title, p.doi AS doi, p.year AS year, x.grounding_status AS grounding_status, x.confidence AS confidence, x.claim_support AS claim_support, x.data_origin AS data_origin, x.training_eligible AS training_eligible, x.measurement_identity AS measurement_identity, x.material_mention AS material_mention, x.sample_key AS sample_key, x.source_record_json AS source_record_json, x.source_input_sha256 AS source_input_sha256, x.source_line_number AS source_line_number, x.source_record_sha256 AS source_record_sha256, x.extraction_run_id AS extraction_run_id, x.graph_version AS graph_version, x.ontology AS ontology, CASE WHEN trim(coalesce(support.quote, '')) <> '' THEN support.quote WHEN size(e.quotes) = 1 THEN head(e.quotes) ELSE null END AS evidence, e.evidence_id AS evidence_id, e.chunk_id AS chunk_id, e.modality AS evidence_modality, e.page AS page, e.section AS section, e.table_id AS table_id, e.figure_id AS figure_id LIMIT 50",
+  "rows": [
+    {
+      "material": "Na3V1.5Cr0.5(PO4)3",
+      "formula": "Na3V1.5Cr0.5(PO4)3",
+      "family": "polyanion",
+      "material_id": "mat:Cr0.5Na3O12P3V1.5",
+      "measurement_id": "source:dffb8e102937fc070c7f9375da72d6af90e6755315303d56fef4ee00b2b4d4a3",
+      "property": "specific_capacity",
+      "value": 97.5,
+      "unit": "mAh/g",
+      "value_raw": "97.5 mAh/g",
+      "current_density_mA_g": null,
+      "c_rate": 1.0,
+      "voltage_low_V": 1.0,
+      "voltage_high_V": 4.2,
+      "cycle_number": null,
+      "temperature_C": -20.0,
+      "paper_id": "P056",
+      "publication_id": "P056",
+      "paper_title": "Activating a Multielectron Reaction of NASICON-Structured Cathodes toward High Energy Density for Sodium-Ion Batteries",
+      "doi": "10.1021/jacs.1c06727",
+      "year": 2021,
+      "grounding_status": "pass",
+      "confidence": 1.0,
+      "claim_support": "not_assessed",
+      "data_origin": null,
+      "training_eligible": null,
+      "measurement_identity": "source_row_measurement_v1",
+      "material_mention": "Na3V1.5Cr0.5(PO4)3",
+      "sample_key": "bf974839646f48da2b295274",
+      "source_record_json": "{\"c_rate\":1.0,\"chunk_id\":\"6420254d2a82cbf5\",\"current_density_mA_g\":null,\"cycle_number\":null,\"evidence_quote\":\"the capacity of 97.5 mAh/g can be obtained at 1 C under -20°C\",\"extraction_run_id\":\"20261212-191048_r2_full_corpus_cached_integrity\",\"formula\":\"Na3V1.5Cr0.5(PO4)3\",\"grounding_similarity\":1.0,\"grounding_status\":\"pass\",\"material_mention\":\"Na3V1.5Cr0.5(PO4)3\",\"modality\":\"text\",\"paper_id\":\"P056\",\"plausibility\":\"\",\"property\":\"specific_capacity\",\"source\":\"llm:qwen3.7-plus:extract_v2\",\"temperature_C\":-20.0,\"unit\":\"mAh/g\",\"value\":97.5,\"value_raw\":\"97.5 mAh/g\",\"voltage_high_V\":null,\"voltage_low_V\":null}",
+      "source_input_sha256": "0129ad51669e2c7685ef5d6efb2ae5db3e70570e164fe9b4ba92fd367f75cd3b",
+      "source_line_number": 4962,
+      "source_record_sha256": "6d8c596e897657f0d234364a0a79d686b71e313420150fb39e300cf56f6b2f9d",
+      "extraction_run_id": "20261212-191048_r2_full_corpus_cached_integrity",
+      "graph_version": "v2.2-source-measurements-20261213",
+      "ontology": "kg-source-measurements-v2.2",
+      "evidence": "the capacity of 97.5 mAh/g can be obtained at 1 C under -20°C",
+      "evidence_id": "P056:6420254d2a82cbf5",
+      "chunk_id": "6420254d2a82cbf5",
+      "evidence_modality": "text",
+      "page": null,
+      "section": null,
+      "table_id": null,
+      "figure_id": null
+    }
+  ],
+  "status": "ok",
+  "attempts": 1,
+  "errors": [],
+  "row_count": 1,
+  "latency_seconds": 5.664540249970742,
+  "API_calls": [
+    {
+      "item_id": "A037",
+      "started_unix": 1797571341.988427,
+      "input_token_ceiling_method": "UTF8_bytes_plus1024",
+      "request_ceiling_CNY": 0.20414,
+      "response_text": "{\"cypher\": \"MATCH (m:Material)-[:HAS_MEASUREMENT]->(x:Measurement {property: 'specific_capacity'}) WHERE toLower(coalesce(m.label, '')) CONTAINS 'na3v1.5cr0.5(po4)3' OR toLower(coalesce(m.formula, '')) CONTAINS 'na3v1.5cr0.5(po4)3' OR toLower(coalesce(m.canonical, '')) CONTAINS 'na3v1.5cr0.5(po4)3' OR any(mention IN coalesce(m.mentions, []) WHERE toLower(mention) CONTAINS 'na3v1.5cr0.5(po4)3') MATCH (m)-[:REPORTED_IN]->(p:Publication) WHERE p.title = 'Activating a Multielectron Reaction of NASICON-Structured Cathodes toward High Energy Density for Sodium-Ion Batteries' AND x.c_rate = 1 AND x.voltage_low_V = 1 AND x.voltage_high_V = 4.2 AND x.temperature_C = -20 OPTIONAL MATCH (x)-[support:SUPPORTED_BY]->(e:Evidence) RETURN m.label AS material, m.formula AS formula, m.family AS family, m.material_id AS material_id, x.measurement_id AS measurement_id, x.property AS property, x.value AS value, x.unit AS unit, x.value_raw AS value_raw, x.current_density_mA_g AS current_density_mA_g, x.c_rate AS c_rate, x.voltage_low_V AS voltage_low_V, x.voltage_high_V AS voltage_high_V, x.cycle_number AS cycle_number, x.temperature_C AS temperature_C, coalesce(p.pub_id, x.paper_id) AS paper_id, p.pub_id AS publication_id, p.title AS paper_title, p.doi AS doi, p.year AS year, x.grounding_status AS grounding_status, x.confidence AS confidence, x.claim_support AS claim_support, x.data_origin AS data_origin, x.training_eligible AS training_eligible, x.measurement_identity AS measurement_identity, x.material_mention AS material_mention, x.sample_key AS sample_key, x.source_record_json AS source_record_json, x.source_input_sha256 AS source_input_sha256, x.source_line_number AS source_line_number, x.source_record_sha256 AS source_record_sha256, x.extraction_run_id AS extraction_run_id, x.graph_version AS graph_version, x.ontology AS ontology, CASE WHEN trim(coalesce(support.quote, '')) <> '' THEN support.quote WHEN size(e.quotes) = 1 THEN head(e.quotes) ELSE null END AS evidence, e.evidence_id AS evidence_id, e.chunk_id AS chunk_id, e.modality AS evidence_modality, e.page AS page, e.section AS section, e.table_id AS table_id, e.figure_id AS figure_id LIMIT 50\"}",
+      "finish_reason": "stop",
+      "latency_seconds": 5.583873167051934
+    }
+  ],
+  "neo4j_reads": [
+    {
+      "cypher": "MATCH (m:Material)-[:HAS_MEASUREMENT]->(x:Measurement {property: 'specific_capacity'}) WHERE toLower(coalesce(m.label, '')) CONTAINS 'na3v1.5cr0.5(po4)3' OR toLower(coalesce(m.formula, '')) CONTAINS 'na3v1.5cr0.5(po4)3' OR toLower(coalesce(m.canonical, '')) CONTAINS 'na3v1.5cr0.5(po4)3' OR any(mention IN coalesce(m.mentions, []) WHERE toLower(mention) CONTAINS 'na3v1.5cr0.5(po4)3') MATCH (m)-[:REPORTED_IN]->(p:Publication) WHERE p.title = 'Activating a Multielectron Reaction of NASICON-Structured Cathodes toward High Energy Density for Sodium-Ion Batteries' AND x.c_rate = 1 AND x.voltage_low_V = 1 AND x.voltage_high_V = 4.2 AND x.temperature_C = -20 OPTIONAL MATCH (x)-[support:SUPPORTED_BY]->(e:Evidence) RETURN m.label AS material, m.formula AS formula, m.family AS family, m.material_id AS material_id, x.measurement_id AS measurement_id, x.property AS property, x.value AS value, x.unit AS unit, x.value_raw AS value_raw, x.current_density_mA_g AS current_density_mA_g, x.c_rate AS c_rate, x.voltage_low_V AS voltage_low_V, x.voltage_high_V AS voltage_high_V, x.cycle_number AS cycle_number, x.temperature_C AS temperature_C, coalesce(p.pub_id, x.paper_id) AS paper_id, p.pub_id AS publication_id, p.title AS paper_title, p.doi AS doi, p.year AS year, x.grounding_status AS grounding_status, x.confidence AS confidence, x.claim_support AS claim_support, x.data_origin AS data_origin, x.training_eligible AS training_eligible, x.measurement_identity AS measurement_identity, x.material_mention AS material_mention, x.sample_key AS sample_key, x.source_record_json AS source_record_json, x.source_input_sha256 AS source_input_sha256, x.source_line_number AS source_line_number, x.source_record_sha256 AS source_record_sha256, x.extraction_run_id AS extraction_run_id, x.graph_version AS graph_version, x.ontology AS ontology, CASE WHEN trim(coalesce(support.quote, '')) <> '' THEN support.quote WHEN size(e.quotes) = 1 THEN head(e.quotes) ELSE null END AS evidence, e.evidence_id AS evidence_id, e.chunk_id AS chunk_id, e.modality AS evidence_modality, e.page AS page, e.section AS section, e.table_id AS table_id, e.figure_id AS figure_id LIMIT 50",
+      "returned_rows": 1,
+      "latency_seconds": 0.08005762496031821
+    }
+  ],
+  "usage_positions": [
+    13
+  ],
+  "score": {
+    "correct": true,
+    "reason": "all_rows_match_record",
+    "matching_rows": 1
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "question_sha256": "8f19b58938d365af8c1dff06697e3baa6891f42aad865fb3c3d9de91a75b2022",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "ce74379b4da5a1a129b5a4a203c04cb8653503de6a746f53d79e95288dba6b94",
+      "total_tokens": 1685,
+      "status": "returned",
+      "raw_response_not_yet_scored": "I cannot answer this question from the provided excerpts.\n\nNone of the retrieved excerpts mention Na₃Au₂(SO₄)₃ or any gold/sulfate-based cathode compound, and none report a specific capacity value (mAh g⁻¹) for such a material at 0.1C in the 1.5–4.5 V window. The excerpts instead concern unrelated sodium layered-oxide cathodes:\n\n- [E1] describes NMCMO-x figure captions (0.1C, 1.5–4.5 V) but gives no capacity value and no such compound.\n- [E4] and [E6] cover P2-NLCMO/P2-NCMO and O3-type NLFR/NFR tested between 1.5 and 4.5 V, again without any Na₃Au₂(SO₄)₃ data.\n- [E2], [E3], and [E5] concern other P2-type materials and different voltage windows/rates; the only numeric capacity given (202 mAh g⁻¹ in [E3]) is at 17.3 mA g⁻¹ for a different material, not at 0.1C between 1.5 and 4.5 V.\n\nBecause no excerpt supports a capacity for Na₃Au₂(SO₄)₃ under the stated conditions, any value would be unsupported."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "8f19b58938d365af8c1dff06697e3baa6891f42aad865fb3c3d9de91a75b2022",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:b345827bf54831b0843728508e612e078f6b7a568f22a6dcc180d4c22b5ce516",
+          "paper_id": "P1597",
+          "page": 5,
+          "text_sha256": "b07f68046b3d8c42798e1f1a86b2b7ccb6fe8fea3b5501af5963c692c331d086",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:3ff9b05382337cf905cefd0532c6cb85eca1bbcf34b07f5652dd20416de0dab5",
+          "paper_id": "P1873",
+          "page": 10,
+          "text_sha256": "22881e395a76532bd6b0da43f118d59c464e3966c0a26a7513a78b1c68b13c04",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:61d88d710f325cfd22c25ec0ce943701775d2ecd2457e3f8382ab2bf1f11916b",
+          "paper_id": "P1082",
+          "page": 15,
+          "text_sha256": "70622250dde520fb0b61aeff7871ccb0f98c8efee57d06c9c431abaf9040e5fb",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:e7dd87e3df1ae83383167f1b95b3c0aa214b2d201741b6cc08be6f362b645203",
+          "paper_id": "P0323",
+          "page": 4,
+          "text_sha256": "e8829010d54e0fbd7dd439c627860580d1bad80f9771e7c3df726f3dbd8b82bf",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:efef20db592438ff3d1f23c77293b930531743884c3fd9981f55190777e8b9a4",
+          "paper_id": "P0693",
+          "page": 5,
+          "text_sha256": "305670bcc853e9afcf194620b08ee858b7ae7fcb0a6e1afd9c9c6e1773f3b6ba",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:2c7b0de2ef41e28066da4fbbd88e097cbfbb3e01b0684a6410af1b53184f1b0c",
+          "paper_id": "P0788",
+          "page": 3,
+          "text_sha256": "c69094ff9d27f8bec0a42813dab78d419be27363eb1d528c066f1f4c5ef74e66",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "16b434355d22a4d899df6425734ed030a4ba3c6d9c853f7e204c86b6a4b1a1b3",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 1685,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "I cannot answer this question from the provided excerpts.\n\nNone of the retrieved excerpts mention Na₃Au₂(SO₄)₃ or any gold/sulfate-based cathode compound, and none report a specific capacity value (mAh g⁻¹) for such a material at 0.1C in the 1.5–4.5 V window. The excerpts instead concern unrelated sodium layered-oxide cathodes:\n\n- [E1] describes NMCMO-x figure captions (0.1C, 1.5–4.5 V) but gives no capacity value and no such compound.\n- [E4] and [E6] cover P2-NLCMO/P2-NCMO and O3-type NLFR/NFR tested between 1.5 and 4.5 V, again without any Na₃Au₂(SO₄)₃ data.\n- [E2], [E3], and [E5] concern other P2-type materials and different voltage windows/rates; the only numeric capacity given (202 mAh g⁻¹ in [E3]) is at 17.3 mA g⁻¹ for a different material, not at 0.1C between 1.5 and 4.5 V.\n\nBecause no excerpt supports a capacity for Na₃Au₂(SO₄)₃ under the stated conditions, any value would be unsupported.",
+  "cited_papers": [
+    "P1597",
+    "P0323",
+    "P0788",
+    "P1873",
+    "P1082",
+    "P0693"
+  ],
+  "elapsed_seconds": 6.893253624904901,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414733.506804,
+      "messages_sha256": "bd5686a326dddd4745afbc8668ca3134d59990aa127d21acd052beac06402266",
+      "input_tokens": 1335,
+      "output_tokens": 350,
+      "total_tokens": 1685,
+      "monetary_cost": null,
+      "output_text_chars": 909,
+      "finish_reason": "stop",
+      "reasoning_tokens": 46,
+      "error_chain_types": [],
+      "finished_unix": 1797414738.080791,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 1685,
+    "total_tokens": 1685,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

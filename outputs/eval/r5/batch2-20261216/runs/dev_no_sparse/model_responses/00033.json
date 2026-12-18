@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: not determinable from the current evidence\n\nThe requested calculation (|capacity at 0.1 C after rate cycling − capacity at 2 C| for the **NCMT//hard carbon** full cell) **cannot be computed**, because the target paper — *\"A water-stable high-voltage P3-type cathode for sodium-ion batteries\"* — is **not present in the retrieved evidence set**, and no NCMT full-cell rate-capability data (text, figure, or table) were returned.\n\n### Evidence trace (what was actually retrieved)\n\n| Retrieved source | Cathode / full cell reported | Relevance to NCMT |\n|---|---|---|\n| NNMC-2%Ti‖HC, 114.34 vs 93.75 mAh g⁻¹ at 0.1 C, p.4 [[paper:P0545]] | Air-stable layered oxide, NNMC-based | Different material |\n| NCFMMT‖hard carbon, 103 mAh g⁻¹ at 1 C; 83.8 mAh g⁻¹ after 300 cycles, p.2/p.7 [[paper:P0240]] | O3-type high-entropy oxide | Different material; no 0.1 C/2 C pair |\n| Fe-doped P2 Mn-based, 193.14 mAh g⁻¹ at 0.1 C, 86.02 % retention on return to 0.1 C, p.1 [[paper:P0347]] | P2 half-cell | Half-cell, not NCMT full cell |\n| NMNC-1.00–hard carbon full-cell protocol (0.1–3 C), p.3 [[paper:P0492]] | P2/O3 biphasic | Methods only, no capacities |\n| NCM2//HC, 103 mAh g⁻¹ at 0.5 C after 200 cycles, p.8 [[paper:P0764]] | Co-doped P2-Na₀.₆₇MnO₂ | Different material |\n| SC//NCFM full cell, Fig. 8 [[paper:P0358]]; symmetric Na₃Co₀.₅Mn₀.₅Ti(PO₄)₃, Fig. 5 [[paper:P2221]] | Soft-carbon / NASICON systems | Unrelated to NCMT |\n\nNone of these report an **NCMT** cathode, and the one full-cell rate figure in the figure summary (NFM/NFMMT, 0.5 C and 1 C cycling) also does not correspond to NCMT//hard carbon at 0.1 C and 2 C. Substituting any of the above values would produce a fabricated difference.\n\n### What is needed to close the query\n- The NCMT//hard carbon **full-cell rate-capability panel** (typically the \"practicality/full cell\" figure) or its accompanying text, specifically:\n  1. the discharge specific capacity at the **final 0.1 C step** (after the rate sequence returns to 0.1 C), and\n  2. the discharge specific capacity at the **2 C step**,\n  both on the same mass basis (cathode mass) and voltage window.\n\nOnce that figure/text from the target P3-type paper is retrieved, the absolute difference is a direct subtraction (mAh g⁻¹). Until then, no numeric value should be reported.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

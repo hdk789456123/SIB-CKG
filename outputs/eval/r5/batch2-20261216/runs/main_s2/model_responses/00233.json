@@ -1,0 +1,37 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\"claims\":[{\"claim\":\"No supplied evidence reports 114.2 mAh g⁻¹ at 0.1 C for a freestanding composite cathode.\",\"verdict\":\"supported\",\"evidence_ids\":[1,2,3,4,5,6],\"reasoning\":\"None of the supplied excerpts contains 114.2 mAh g⁻¹; the only 0.1 C value is 107.5 mAh g⁻¹ in [2], and the only DRYtraec/dry-processed excerpt [4] reports 119 mAh g⁻¹.\"},{\"claim\":\"P1916 is the 'Towards Scalable Production of Sodium-Ion Batteries: Solvent-Free Layered-Oxide Cathodes and Aqueous-Processed Hard Carbon Anodes for Cost-Effective Full-Cell Manufacturing' paper and involves DRYtraec processing.\",\"verdict\":\"supported\",\"evidence_ids\":[4],\"reasoning\":\"Evidence [4] has the matching source title and explicitly mentions the DRYtraec process.\"},{\"claim\":\"P1916 is a freestanding composite-cathode/dry-processed film and is the only retrieved source in that domain.\",\"verdict\":\"partially_supported\",\"evidence_ids\":[4],\"reasoning\":\"Evidence [4] confirms solvent-free/dry-processed DRYtraec electrode work, but the excerpt does not explicitly state 'freestanding'; 'only' is true only with respect to the six supplied excerpts.\"},{\"claim\":\"P1916 reports a comparable cathode charging capacity of 119 mAh g⁻¹ during the first formation cycle between 2.0–4.1 V.\",\"verdict\":\"supported\",\"evidence_ids\":[4],\"reasoning\":\"Evidence [4] directly states this value and voltage window.\"},{\"claim\":\"P1916 assigns dQ/dV contributions to Mn³⁺/Mn⁴⁺ at 2.1/2.0 V and Ni²⁺/Ni³⁺ at 3.7/3.6 V.\",\"verdict\":\"not_supported\",\"evidence_ids\":[4],\"reasoning\":\"Evidence [4] mentions dQ/dV diagrams but does not provide those specific redox assignments or potentials in the supplied excerpt.\"},{\"claim\":\"The 0.1 C discharge value for P1916 would sit in a half-cell rate-capability section/figure not returned here.\",\"verdict\":\"not_supported\",\"evidence_ids\":[4],\"reasoning\":\"Evidence [4] does not indicate where a 0.1 C discharge value appears; this is a speculative locational inference.\"},{\"claim\":\"P0635 is a single-crystalline NaNi₁/₃Fe₁/₃Mn₁/₃O₂ chlorination-engineered layered oxide reporting 107.5 mAh g⁻¹ at 0.1 C versus 62.1 mAh g⁻¹ for pristine material.\",\"verdict\":\"supported\",\"evidence_ids\":[2],\"reasoning\":\"Evidence [2] gives 107.5 mAh/g at 0.1 C and 62.1 mAh/g for the pristine sample, matching the source title's single-crystalline/chlorination-engineering description.\"},{\"claim\":\"P0635 is not freestanding.\",\"verdict\":\"not_supported\",\"evidence_ids\":[2],\"reasoning\":\"Evidence [2] does not state whether the P0635 electrode is freestanding; absence of the term in the excerpt is insufficient to establish the negative claim.\"},{\"claim\":\"P2071 Table 4 reports 141 mAh g⁻¹ and 127.0 mAh g⁻¹ at 0.5 C for O3-NaNi₀.₅Mn₀.₅O₂-type literature comparisons.\",\"verdict\":\"supported\",\"evidence_ids\":[1],\"reasoning\":\"Evidence [1] explicitly cites 141 mAh g⁻¹ and 127.0 mAh g⁻¹ at 0.5 C in its comparative Table 4 discussion.\"},{\"claim\":\"P2071 Table 4 includes a value of 186.1 mAh g⁻¹.\",\"verdict\":\"not_supported\",\"evidence_ids\":[1],\"reasoning\":\"Evidence [1] does not contain 186.1 mAh g⁻¹ in the supplied excerpt.\"},{\"claim\":\"P1589 reports a biphasic NaₓMnO₂/Na₀.₆MnO₂ composite with 198.2 mAh g⁻¹ at 0.2 C (0.04 A g⁻¹) and 81 mAh g⁻¹ at 1 A g⁻¹.\",\"verdict\":\"supported\",\"evidence_ids\":[3],\"reasoning\":\"Evidence [3] directly states 198.2 mAh g⁻¹ at 0.2 C (0.04 A g⁻¹) and 81 mAh g⁻¹ at 1 A g⁻¹.\"},{\"claim\":\"P1185 reports a P′2 Mn-based K⁺/Zn²⁺ dual-pillared layered oxide with 180 mAh g⁻¹ at 10 mA g⁻¹.\",\"verdict\":\"supported\",\"evidence_ids\":[5],\"reasoning\":\"Evidence [5] matches the dual-pillaring description and reports 180 mAh g⁻¹ at 10 mA g⁻¹.\"},{\"claim\":\"P1570 reports O3-Na-Mn-Ni-Mg-O with a discharge capacity of 179 mAh g⁻¹.\",\"verdict\":\"supported\",\"evidence_ids\":[6],\"reasoning\":\"Evidence [6] directly states a discharge capacity of 179 mAh g⁻¹ for the O3-Na-Mn-Ni-Mg-O cathode.\"},{\"claim\":\"NaNMF442/P0101 graph context yields 140.5 mAh g⁻¹ at 24 mA g⁻¹, 118.8 mAh g⁻¹ at 240 mA g⁻¹, and 118.78 mAh g⁻¹ at 1 C, with no 114.2 mAh g⁻¹ node.\",\"verdict\":\"not_supported\",\"evidence_ids\":[],\"reasoning\":\"No supplied evidence includes P0101, NaNMF442, or the cited graph-context values.\"}],\"overall_confidence\":0.9}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 7516,
+      "prompt_tokens": 1986,
+      "total_tokens": 9502,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 6219,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 1296
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "image_tokens": 0,
+        "text_tokens": 1986
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "deepseek-v4.1-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-794b656c-9dd4-9884-95a2-f9f0327265bc"
+  }
+}

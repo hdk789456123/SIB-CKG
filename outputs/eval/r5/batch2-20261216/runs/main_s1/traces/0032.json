@@ -1,0 +1,109 @@
+{
+  "question_sha256": "cdac61dbd706a144c8de052f2f50b839ab63323acadc82ff5accaf61e744cd25",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "e18725dd3b9e9f8d98c8cd8b638c2d2a8d734aaa88269187b1e4b2863026bd2a",
+      "total_tokens": 2014,
+      "status": "returned",
+      "raw_response_not_yet_scored": "I cannot answer this question. None of the retrieved excerpts concern the paper “Enhancing reversible Na-ion intercalation by introducing K-ions into layered vanadyl phosphate for sodium-ion battery cathodes,” and no excerpt reports a specific capacity for a sample labeled KVOP at 50 mA/g between 2 and 4.3 V. The available evidence covers unrelated cathode materials (P2-type layered oxides and Prussian blue analogues), so the requested record cannot be established."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "cdac61dbd706a144c8de052f2f50b839ab63323acadc82ff5accaf61e744cd25",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:12bddb66f3bebf1f1ac49fd2eeb9eb05b01a539b39e6a63bfa1cecd8e125b02e",
+          "paper_id": "P0918",
+          "page": 6,
+          "text_sha256": "a5ed1d3ecc58d6453f882df2088d97b6f46070bb58ab7327205ecf9711de849d",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:6314f17e45d8f1e89e9e778625ae03da93403bc77cbd19550718e3a81f33ba47",
+          "paper_id": "P2030",
+          "page": 1,
+          "text_sha256": "3794866cf24b5fb03103155fa85171366760485627e23f186cbc464146d859db",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:8ad35ca6a3e74eb63161aa08332c8469f83cdec981ff3e2f82b3d693704893e3",
+          "paper_id": "P1582",
+          "page": 7,
+          "text_sha256": "e72c011695fa7ce968a24fffa345ab9bc0c404743cb7c10527ccdd2356471717",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:a2d96250646c731b207e6aca0f8eaf3f0cc6cb0332030a1d1803b7820a67b2d6",
+          "paper_id": "P1710",
+          "page": 7,
+          "text_sha256": "ba3e8912acf2be25e73b5d028066242c804828c24bcbc4ec371d5aecf53e8a27",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:9a5bee8a450b00d80523d8b03eb0e238de4d434886872bbcdd9ab8f782d90744",
+          "paper_id": "P1351",
+          "page": 8,
+          "text_sha256": "02014cd1aafd01020dced7aa41fd9d6aca5122aa5d843ee09d852256e303a098",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:d5392d9ed74344060d091b889b9749d04c7aea98404ed1d49c878b701405cfd9",
+          "paper_id": "P2261",
+          "page": 12,
+          "text_sha256": "ae6893dba2bc73ccc5a128ee9351d1a25900272f149896725369ab7341d47a33",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "4d3b4a30c91086947a2e29bbd3470afb063e0a58320a3163379cb5d9455ac244",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 2014,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "I cannot answer this question. None of the retrieved excerpts concern the paper “Enhancing reversible Na-ion intercalation by introducing K-ions into layered vanadyl phosphate for sodium-ion battery cathodes,” and no excerpt reports a specific capacity for a sample labeled KVOP at 50 mA/g between 2 and 4.3 V. The available evidence covers unrelated cathode materials (P2-type layered oxides and Prussian blue analogues), so the requested record cannot be established.",
+  "cited_papers": [],
+  "elapsed_seconds": 4.918525082990527,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414501.690433,
+      "messages_sha256": "be5b9a7f49c3d46146f160b1b2b9320d88d49c865757da1bbf68514964a3f1a9",
+      "input_tokens": 1896,
+      "output_tokens": 118,
+      "total_tokens": 2014,
+      "monetary_cost": null,
+      "output_text_chars": 469,
+      "finish_reason": "stop",
+      "reasoning_tokens": 16,
+      "error_chain_types": [],
+      "finished_unix": 1797414503.8473642,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 2014,
+    "total_tokens": 2014,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

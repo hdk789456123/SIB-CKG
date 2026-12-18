@@ -1,0 +1,50 @@
+{
+  "source_graph": "outputs/audit/20261213-r3-source-measurement-graph/graph_final",
+  "out_dir": "data/kg/v2.3-voltage-backfill-final",
+  "radius": 300,
+  "rules": [
+    "paper_unique",
+    "near_value"
+  ],
+  "stats": {
+    "measurements": 34942,
+    "no_safe_window": 14958,
+    "already_complete": 11115,
+    "filled_paper_unique": 8809,
+    "conflicts": 60
+  },
+  "coverage_after": {
+    "measurements": 34942,
+    "with_window": 19924,
+    "rate": 0.5702,
+    "by_property": {
+      "specific_capacity": {
+        "n": 20043,
+        "with_window": 11918,
+        "window_rate": 0.5946,
+        "joint_rate": 0.5227
+      },
+      "capacity_retention": {
+        "n": 10263,
+        "with_window": 5604,
+        "window_rate": 0.546,
+        "joint_rate": 0.4392
+      },
+      "average_voltage": {
+        "n": 899,
+        "with_window": 458,
+        "window_rate": 0.5095,
+        "joint_rate": 0.2992
+      },
+      "energy_density": {
+        "n": 750,
+        "with_window": 353,
+        "window_rate": 0.4707,
+        "joint_rate": 0.272
+      }
+    }
+  },
+  "nodes_sha256": "ab96c83c3714415df9b7cec4c45f2e544b2ed942c9da431912f0c1f994bf472e",
+  "edges_sha256": "3f3815a9c5ecac915871d2c05d329ff4bac23b215e5576c83c7f81f87298fad6",
+  "quality_certified": false
+}

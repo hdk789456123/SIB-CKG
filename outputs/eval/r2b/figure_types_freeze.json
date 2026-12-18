@@ -1,0 +1,28 @@
+{
+  "review_method": "AI辅助审核",
+  "review_entry": "AI-R2B-001",
+  "visually_viewed_original_images": 100,
+  "original_csv_sha256": "dd188b0b65e000325c3b589118a36879efb0676bbfe87adb89e7c4cdae1945cb",
+  "labeled_csv_sha256": "cab79e02df6b432a63d091a8143a3da43d15c0ce6edd2b21af692408f98cd52a",
+  "visual_decisions_sha256": "519b78479605aee42d834a80a6094dac7a53ff09f38bb14e7939ff67f9bca8e0",
+  "labels_frozen_before_scoring": true,
+  "pre_review_prediction_exposure": "F001 prediction schema inspected before original viewing; other 99 predictions not inspected before freeze; not fully blinded",
+  "classification_policy": "按可见原始裁图；多面板取主要可见内容；电压容量曲线即使多倍率仍为gcd；差分容量、扩散系数、红外、能垒及单元素分布图归other；独立等效电路为schematic；无认证结论。",
+  "quality_certified": false,
+  "plan_acceptance_claimed": false,
+  "label_counts": {
+    "cv": 6,
+    "cycling": 9,
+    "dsc_tga": 4,
+    "eis": 6,
+    "gcd": 15,
+    "other": 19,
+    "rate": 3,
+    "schematic": 10,
+    "sem": 9,
+    "tem": 2,
+    "xas": 2,
+    "xps": 3,
+    "xrd": 12
+  }
+}

@@ -1,0 +1,309 @@
+{
+  "question_sha256": "4d60fc796b7b164e54ea5c0a4f99f199a484d373cc72f1dbf8bb02a886cbcf10",
+  "status": "completed",
+  "raw_answer_not_yet_scored": "## Answer\n\n**Publication:** *\"A High‐Energy NASICON‐Type Cathode Material for Na‐Ion Batteries\"* [[paper:P061]] — page 3, main text describing **Figure 3a**.\n\n### Material / cathode family\n- **Cathode family:** NASICON‑type polyanion phosphate (Na‑superionic conductor framework), tested as positive electrode vs. Na metal half‑cell.\n- **Material:** abbreviated **NMCP** in the paper (Na–Mn–Cr–phosphate, i.e. Na₄MnCr(PO₄)₃‑type); the paper's own capacity normalization is consistent with a 3‑Na formula weight: \"1C = 110 mAh g⁻¹ (2Na) but not the theoretical capacity 166 mAh g⁻¹ (3Na)\" [[paper:P061]] (Fig. 3 caption, p. 4).\n\n### Key electrochemical evidence (matches all three query conditions)\n> \"Figure 3a presents the voltage versus capacity curve of NMCP for the first two cycles **between 1.5 and 4.5 V at C/20** (1C = 110 mAh g⁻¹). NMCP delivers a large first charge capacity of 141 mAh g⁻¹ and **discharge capacity of 130 mAh g⁻¹**, corresponding to 2.6 Na extraction and 2.35 Na reinsertion.\" — [[paper:P061]], p. 3\n\n| Item | Value | Evidence |\n|---|---|---|\n| 1st discharge specific capacity | **130 mAh/g** | [[paper:P061]] p. 3 (Fig. 3a text) |\n| Voltage window | **1.5–4.5 V** | same passage; Fig. 3a caption \"cycled a) between 1.5 and 4.5 V … at C/20\" [[paper:P061]] p. 4 |\n| Cycle number | **1st cycle** (first charge/discharge) | [[paper:P061]] p. 3 |\n| Rate | C/20 (1C = 110 mAh/g) | [[paper:P061]] p. 3–4 |\n| 1st charge capacity / Coulombic efficiency | 141 mAh/g; ~91% initially | [[paper:P061]] p. 3 |\n| Voltage plateaus (charge/discharge) | 3.6/3.5, 4.2/4.1, 4.4/4.35 V | [[paper:P061]] p. 3 |\n| Context: fading in same window | 90 mAh/g after 20 cycles, CE 91→97% | [[paper:P061]] p. 3 (Fig. 3c) |\n\n### Why other NMCP records do not match\n- **Na₃MnPO₄CO₃ (NMCP/rGO)** reports 155.1 mAh/g and 180.9 mAh/g at 0.01C (1C = 191 mAh/g), and 73 mAh/g after 5 cycles — different composition, rate definition and values [[paper:P059]] (p. 17).\n- **Na₄MnCr(PO₄)₃/rGO study:** pristine NMCP gives only 49.4–3.8 mAh/g over 0.01–1 A/g in a 1.4–4.3 V window, not 130 mAh/g at 1.5–4.5 V [[paper:P053]] (p. 8; graph records rows 4896–4900, evidence_id `Evidence:P053:011d9662678afbc6`).\n\n**Conclusion:** the 130 mAh/g first‑cycle discharge capacity of NMCP between 1.5 and 4.5 V is reported in [[paper:P061]] (p. 3, Figure 3a), at C/20 in a Na half‑cell.",
+  "answer_sha256": "c761b6302d86bf6b95d5eb40876efa906cffd50a5ec6a63ea63b36f726726ce6",
+  "cited_papers": [
+    "P053",
+    "P059",
+    "P061"
+  ],
+  "available_papers": [
+    "P053",
+    "P059",
+    "P061",
+    "P097",
+    "P1173",
+    "P2271"
+  ],
+  "cited_graph_aggregates": [],
+  "available_graph_aggregates": [],
+  "workflow_traces": [
+    {
+      "name": "planner",
+      "detail": "task_type=fact_qa, focus=NMCP specific capacity data,Voltage window 1.5-4.5 V,First cycle performance metrics,Source traceability (page/figure)",
+      "status": "completed"
+    },
+    {
+      "name": "retrieve",
+      "detail": "mode=default, documents=8",
+      "status": "completed"
+    },
+    {
+      "name": "evidence_gate",
+      "detail": "mode=local_grounded, local=sufficient, external=skipped, run_mcp=False",
+      "status": "completed"
+    },
+    {
+      "name": "mcp",
+      "detail": "skipped=policy, focus=NMCP specific capacity data,Voltage window 1.5-4.5 V,First cycle performance metrics,Source traceability (page/figure), evidence_policy_run=False",
+      "status": "completed"
+    },
+    {
+      "name": "answer",
+      "detail": "result_keys=answer,evidence_policy",
+      "status": "completed"
+    },
+    {
+      "name": "verify",
+      "detail": "phase=initial, judge_mode=llm_judge, confidence=1.0",
+      "status": "completed"
+    }
+  ],
+  "elapsed_seconds": 52.626378583023325,
+  "degradations": [],
+  "retrievals": [
+    {
+      "query_sha256": "4d60fc796b7b164e54ea5c0a4f99f199a484d373cc72f1dbf8bb02a886cbcf10",
+      "documents": [
+        {
+          "chunk_id": "retrieval:303c96ec52476e79131f22a939e2a08482b54d29ac5a385fadbc5aa9fdf5e0d2",
+          "paper_id": "P061",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.847
+        },
+        {
+          "chunk_id": "retrieval:afd3c2907805f2f03e19c656bb2daecdb948ec87f191597f094b495994596ee0",
+          "paper_id": "P059",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.5794
+        },
+        {
+          "chunk_id": "retrieval:c13cb00e82455ccfcc2f795210304b8929a46d3d38c9f9ab9027320cb6c5e86b",
+          "paper_id": "P061",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.5496
+        },
+        {
+          "chunk_id": "retrieval:153154281eff7060a92c8f824c6907e08db235b1c05ef3e850e0787ccda95d84",
+          "paper_id": "P061",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.4087
+        },
+        {
+          "chunk_id": "retrieval:fa5e7173d420f3f4bcbfc8095a57dd703483d144cd8af9699c162217d121c808",
+          "paper_id": "P053",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.2182
+        },
+        {
+          "chunk_id": "retrieval:b8ec73b8dcb5cd97332de3c4fda88945dbbedb92ad8841710419f6c59907c71e",
+          "paper_id": "P2271",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.1847
+        },
+        {
+          "chunk_id": "retrieval:00ed58c4396ee515ddc96eedae7c4d54e3f94fed04817ca0f4ec8f82f310c0b2",
+          "paper_id": "P1173",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.1359
+        },
+        {
+          "chunk_id": "figure-description-8ba914a291d620bc4952de2e",
+          "paper_id": "P097",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0609
+        }
+      ],
+      "graph_evidence": [
+        "Evidence:P053:011d9662678afbc6",
+        "Evidence:P053:011d9662678afbc6",
+        "Evidence:P053:011d9662678afbc6",
+        "Evidence:P053:011d9662678afbc6",
+        "Evidence:P053:011d9662678afbc6"
+      ]
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "73ebb35684a8f23427d4db983c634c38f376ebd57bbd09fbf40aec0bde791917",
+      "allowed_papers": [
+        "P053",
+        "P059",
+        "P061",
+        "P097",
+        "P1173",
+        "P2271"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P061]]",
+          "source_name": "A High‐Energy NASICON‐Type Cathode Material for Na‐Ion Batteries",
+          "content_sha256": "d96437ffd5b37e96ccd4620e35f29cab8ffb675c443280084def3a9ce49313e0"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P059]]",
+          "source_name": "Low‐Cost Polyanion‐Type Cathode Materials for Sodium‐Ion Battery",
+          "content_sha256": "9bef385ce886b5686c5756ba880f2aa971e41dd4a55cd73b0473d9924ed9ab3d"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P061]]",
+          "source_name": "A High‐Energy NASICON‐Type Cathode Material for Na‐Ion Batteries",
+          "content_sha256": "e63f1eb5f199247c594879401bd50e03ba8cd2678b0f6cb4d3cff5c1366722ec"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P061]]",
+          "source_name": "A High‐Energy NASICON‐Type Cathode Material for Na‐Ion Batteries",
+          "content_sha256": "6ae87249832ee6d3d2aba4707bcd0dddacfd8d6af9c114b8e1de8376afb2eaa9"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P053]]",
+          "source_name": "Synthesis and Characterizations of Na4MnCr(PO4)3/rGO as NASICON-Type Cathode Materials for Sodium-ion Batteries",
+          "content_sha256": "2ebd01b5cb6c82633191cdd90855c0fa241107cb55aaff11125cbaa2b80c06e9"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P2271]]",
+          "source_name": "Preparation of Nb5+ Doped Na3V2(PO4)3 Cathode Material for Sodium Ion Batteries",
+          "content_sha256": "0d03f6f168a0c93d216744fbf5bd5d4afea28a0898b840523fdcd805d7ff9d17"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P1173]]",
+          "source_name": "Micron-sized single-crystal cathodes for sodium-ion batteries",
+          "content_sha256": "7130f6ffa8d9d1ca04fe2b7946b8d1c25375d741210fa665c374978a2ca41c9a"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 8,
+          "publication_marker": "[[paper:P097]]",
+          "source_name": "In operando Synchrotron XRD/XAS Investigation of Sodium Insertion into the Prussian Blue Analogue Cathode Material Na1.32Mn[Fe(CN)6]0.83Â·z H2O",
+          "content_sha256": "5a34ace553d503f5d31ca36c59863e33c86e6f86e38fece623af5004e82a7958"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P053]]",
+          "source_name": "Synthesis and Characterizations of Na4MnCr(PO4)3/rGO as NASICON-Type Cathode Materials for Sodium-ion Batteries",
+          "content_sha256": "e6f3c2560f26ce00a0a1a90353993de4e5c70447b50ab4b8782478abb52d4d33"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P053]]",
+          "source_name": "Synthesis and Characterizations of Na4MnCr(PO4)3/rGO as NASICON-Type Cathode Materials for Sodium-ion Batteries",
+          "content_sha256": "c290cad08bbb86e5b0d0f9d900d2d6ea1c81422d03cd41b1ca251303bbf71858"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P053]]",
+          "source_name": "Synthesis and Characterizations of Na4MnCr(PO4)3/rGO as NASICON-Type Cathode Materials for Sodium-ion Batteries",
+          "content_sha256": "7d11743b10197597bdc54865bb343f1b4f6fe03727ffef654499c0c2f4f253bb"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P053]]",
+          "source_name": "Synthesis and Characterizations of Na4MnCr(PO4)3/rGO as NASICON-Type Cathode Materials for Sodium-ion Batteries",
+          "content_sha256": "182cd9b5149a379091b3e9a24fbeaeccaf9d0eee82251ab9a9b27878c8d5d8c3"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P053]]",
+          "source_name": "Synthesis and Characterizations of Na4MnCr(PO4)3/rGO as NASICON-Type Cathode Materials for Sodium-ion Batteries",
+          "content_sha256": "dcd5e16d44aeaac8e8cda15625e1111c98b7b62a83430bebb7a610860eb76dcb"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797486162.524147,
+      "messages_sha256": "e8b47177eb16a49b4a3bc1e648d274d8fe91e0e9780190db2ff603465fdd36fe",
+      "input_tokens": 314,
+      "output_tokens": 186,
+      "total_tokens": 500,
+      "monetary_cost": null,
+      "output_text_chars": 554,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797486165.052086,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797486187.1205618,
+      "messages_sha256": "c0ebd8bf7492fd843b84165d7787f04d8329bfda45c684dd4aa8485b87193537",
+      "input_tokens": 10974,
+      "output_tokens": 2488,
+      "total_tokens": 13462,
+      "monetary_cost": null,
+      "output_text_chars": 2362,
+      "finish_reason": "stop",
+      "reasoning_tokens": 1550,
+      "error_chain_types": [],
+      "finished_unix": 1797486214.3865678,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797486214.400985,
+      "messages_sha256": "6b358fc887b1fe192bbfed98b56470ff4856bac92acff3e1e488278f3e7ccfbc",
+      "input_tokens": 3275,
+      "output_tokens": 49,
+      "total_tokens": 3324,
+      "monetary_cost": null,
+      "output_text_chars": 102,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797486215.623772,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 3,
+    "blocked_before_invoke": 0,
+    "returned": 3,
+    "failed_or_pending": 0,
+    "known_usage_n": 3,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 17286,
+    "total_tokens": 17286,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": 17286,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

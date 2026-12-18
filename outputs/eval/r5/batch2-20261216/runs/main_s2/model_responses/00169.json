@@ -1,0 +1,35 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: No supporting evidence — the value cannot be reported\n\n**Material queried:** Na₄NiTh(PO₄)₃ (nominally a Na‑rich NASICON‑type phosphate, Na₄M M′(PO₄)₃ family).\n\n**Finding:** The parsed corpus contains **no record of Na₄NiTh(PO₄)₃** — no synthesis, no redox couple assignment, no voltage window, and no capacity at 0.1 C. None of the retrieved NASICON performance tables (Mn‑based polyanionic cathodes [[paper:P068]]; Na₃V₂(PO₄)₃ optimization tables [[paper:P2289]]; multi‑electron vanadium phosphate review [[paper:P2308]]; symmetric‑cell survey [[paper:P1782]]; Na₃V₂(PO₄)₃/Na₄VMn(PO₄)₃ thermal‑stability study [[paper:P072]]) list a Th‑containing phosphate. The graph context likewise returns only layered‑oxide NaNMF442 records [[paper:P0101]], which are unrelated.\n\n**Caveat on the formula:** Thorium is not a reported constituent of Na‑ion NASICON cathodes in this corpus; the tetravalent site in Na₄MM′(PO₄)₃ is normally occupied by V, Cr, Mn, Ti, or Al. The formula may be a transcription error (e.g., for Na₄NiTi(PO₄)₃ / Na₄MnCr(PO₄)₃) or a fabricated entry — please verify the source string before any value is ingested into SIB‑CKG.\n\n### Closest verified analogues (for reference only, not a substitute value)\n\n| Family | Formula | Voltage window (V) | Capacity @ rate | Evidence |\n|---|---|---|---|---|\n| Na₄MM′(PO₄)₃ NASICON | Na₄MnCr(PO₄)₃ | 1.5–4.3 | 108.4 mAh g⁻¹ @ 0.1 C | Table, p.5 [[paper:P068]] |\n| Na₄MM′(PO₄)₃ NASICON | Na₄MnAl(PO₄)₃ | 1.5–4.3 | 90 mAh g⁻¹ @ 0.1 C | Table, p.5 [[paper:P068]] |\n| Na₄MM′(PO₄)₃ NASICON | Na₄Mn₀.₉Mg₀.₁Cr(PO₄)₃ | 1.4–4.6 | 154.6 mAh g⁻¹ @ 0.1 C | Table, p.5 [[paper:P068]] |\n| High‑entropy NASICON | Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃ | **1.5–4.5** | 178.3 mAh g⁻¹ @ 0.1 C | Table, p.33 [[paper:P2289]] |\n\nOnly the last row matches the exact 1.5–4.5 V / 0.1 C test condition in your query, but it is a **different composition** and must not be attributed to Na₄NiTh(PO₄)₃.\n\n### Recommended next step\nRe‑run retrieval on the corrected formula (e.g., Na₄NiTi(PO₄)₃ or Na₄NiV(PO₄)₃) or supply the DOI/page where the Th composition is claimed; until then the field should be recorded as **\"not reported / unverified\"** rather than populated with a proxy value.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 1283,
+      "prompt_tokens": 6536,
+      "total_tokens": 7819,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 418,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 6536
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen4-max",
+    "system_fingerprint": null,
+    "id": "chatcmpl-160962e7-58b3-9e03-ada8-72ad04cb4eff"
+  }
+}

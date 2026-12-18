@@ -1,0 +1,35 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: the requested difference cannot be computed from the retrieved evidence\n\n**Target material / family.** NFPP‑E is a NASICON‑type iron‑based phosphate/pyrophosphate polyanion cathode (Na₄Fe₃(PO₄)₂P₂O₇ family) reported in the named article [[paper:P073]]. The comparison requested is *within one material and one voltage window* (NFPP‑E, 1.9–4.1 V, 0.05 C vs 20 C) — a rate‑capability comparison, not a causal claim.\n\n**Why no number is given.** The only retrieved passage from the target paper (p. 6) covers the *all‑climate* test, not the room‑temperature rate series in the 1.9–4.1 V window:\n\n| Reported condition (NFPP‑E) | Specific capacity | Source |\n|---|---|---|\n| −20 °C, 0.1 C | 95.0 mAh g⁻¹ | [[paper:P073]], p. 6 |\n| −20 °C, 0.2 C | 84.7 mAh g⁻¹ | [[paper:P073]], p. 6 |\n| 50 °C vs room temperature | \"almost no difference\" (no values given) | [[paper:P073]], p. 6 |\n\nNeither the **0.05 C, 1.9–4.1 V** value nor the **20 C, 1.9–4.1 V** value appears in the supplied text, so the absolute difference is not determinable here.\n\n**Unverifiable leads (not used as an answer).** The knowledge‑graph community for NFPP‑E (#79) lists capacities of 113.0 and 95.0 mAh g⁻¹ and retentions of 85.0 % and 69.1 %, but these entries carry **no C‑rate or voltage‑window metadata** and no supplied aggregate marker; assigning 113.0 mAh g⁻¹ to 0.05 C or back‑calculating a 20 C value from 69.1 % would be inference, not a reported measurement.\n\n**Values that must not be substituted.** 20 C figures in the other retrieved sources belong to different materials/electrodes and windows — e.g., NP 57.9 mAh g⁻¹ at 20 C (1.7–4.3 V‑type half‑cell study) [[paper:P0621]], and pristine NFPP 86.0 mAh g⁻¹ at 20 C [[paper:P1962]] — none is NFPP‑E in the 1.9–4.1 V window.\n\n**What would resolve it.** The rate‑capability panel/table of [[paper:P073]] (room‑temperature discharge capacities vs C‑rate, explicitly stated 1.9–4.1 V cutoffs), or its Supplementary rate table. With those two reported values, the answer is simply |C₀.₀₅C − C₂₀C| in mAh g⁻¹, presented as a descriptive comparison of two measurements.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 1944,
+      "prompt_tokens": 5501,
+      "total_tokens": 7445,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 1234,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 5501
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen4-max",
+    "system_fingerprint": null,
+    "id": "chatcmpl-702242f8-2f05-9b80-a161-60015d4e4eba"
+  }
+}

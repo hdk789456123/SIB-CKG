@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: not supported by the retrieved corpus\n\n**No value for Na₀.₆₇IrO₂ can be grounded here.** None of the eight retrieved passages (all layered-oxide / phosphate cathode performance tables and text) contain an Ir-bearing composition, and none report a Na₀.₆₇IrO₂ entry at 0.1 C in a 1.5–4.5 V window. I therefore cannot state a specific capacity for this material without fabricating it.\n\n**Evidence trace (what was actually checked)**\n- Comparative performance tables for P2/O3 layered cathodes: [[paper:P1729]] (p. 4 table), [[paper:P1014]] (p. 27 table), [[paper:P1258]] (p. 20 table), [[paper:P1395]] (p. 5, Table 1) — compositions are Mn-, Ni-, Fe-, Co-, Li-, Mg-, Cu-, Ti-, V-based; no Ir.\n- CEI-focused table [[paper:P0477]] (p. 10) and text passages [[paper:P1450]] (p. 7), [[paper:P0753]] (p. 11), [[paper:P2312]] (p. 2) — no Ir-containing cathode, and the last is phosphate-based (Na₃V₂(PO₄)₃-type), a different cathode family.\n\n**Closest conditions available in the corpus (context only, not a substitute for Na₀.₆₇IrO₂)**\n\n| Cathode family | Formula | Voltage window | Rate | Capacity | Source |\n|---|---|---|---|---|---|\n| O3 layered | NaFe₀.₅Mn₀.₅O₂ | 1.5–4.5 V | 0.1 C | 160.4 mAh g⁻¹ (46.7% after 50 cycles at 1 C) | [[paper:P1014]] p. 27 table |\n| P2 layered | Na₀.₇₈Ni₀.₂₃Mn₀.₆₉O₂ | 2.0–4.5 V | 0.1 C | 138 mAh g⁻¹ (~120 at cycle 20, 86.9%) | [[paper:P1729]] p. 4 table |\n| P2 layered | Na₂/₃Ni₁/₃Mn₂/₃O₂ | 2.0–4.5 V | 5 mA g⁻¹ | 161 mAh g⁻¹ | [[paper:P1729]] p. 4 table |\n| O3 layered | NaNi₁/₃Fe₁/₃Mn₁/₃O₂ | 1.5–4.5 V | 100 mA g⁻¹ | 123 mAh g⁻¹ (43% after 150 cycles) | [[paper:P1395]] p. 5 Table 1 |\n\n**Next step to resolve the query:** retrieve the primary Ir-based layered-oxide study (or a review table listing 4d/5d transition-metal NaₓTMO₂ cathodes) and confirm both the C-rate definition (mA g⁻¹ used for 1 C) and the 1.5–4.5 V window before quoting a capacity. Until such a record is parsed, Na₀.₆₇IrO₂ should remain an unpopulated node for this property in SIB-CKG rather than being filled by analogy to Mn/Ni-based P2 materials.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

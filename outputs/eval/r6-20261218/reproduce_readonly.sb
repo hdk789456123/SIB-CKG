@@ -1,0 +1,4 @@
+(version 1)
+(allow default)
+(deny network*)
+(deny file-write* (require-all (subpath "/Users/houdengke/Downloads/develop/sib_ckg") (require-not (subpath "/Users/houdengke/Downloads/develop/sib_ckg/outputs/overnight/r6-clean-20261218-ai-r6-001"))))

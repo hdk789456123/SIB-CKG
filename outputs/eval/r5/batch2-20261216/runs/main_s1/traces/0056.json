@@ -1,0 +1,111 @@
+{
+  "question_sha256": "cf4c938a70de09929dab7bfb63f8676f31e776e3c1cf0a7d79b52a7ce97f14b7",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "d129243a47959a1e3dca6ef7078a3fe1b12d859868635993b9fe8c4b20002f41",
+      "total_tokens": 1451,
+      "status": "returned",
+      "raw_response_not_yet_scored": "I cannot answer this question. The retrieved excerpts contain only paper titles, citation information, and one abstract reporting capacities for \"as-prepared Prussian blue\" (145.3 mAh g⁻¹ at 0.2 C and 113.7 mAh g⁻¹ at 1 C) [E5]. None of the excerpts provide the specific-capacity values for MnHCF@PEDOT-20 at 0.1 C (2–4 V, 30 °C), for Sample-A at 0.2 C after 1 cycle (2–4 V), or for CoHCF at 0.2 C and 25 °C, so the requested ranking cannot be established from the available evidence."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "cf4c938a70de09929dab7bfb63f8676f31e776e3c1cf0a7d79b52a7ce97f14b7",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:1cd383d3de898f2ccbf2907acd840dd7eeeeb9aafdffef53343c7e75bd0df2b9",
+          "paper_id": "P083",
+          "page": 1,
+          "text_sha256": "216b01b433f8949f4daf791a875d4294c6abba9b61f90044d13a5887b2fc1263",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:0569be5e39724dcb87b09b9c9f2d1703775ec1a864272a9628ec6191bdb0a224",
+          "paper_id": "P092",
+          "page": 1,
+          "text_sha256": "4de85508db38f9937f120b2d25c99c3965056805a300c24e59d795b9cfa6f5e6",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:040d2929418a630d7ead5abb2ef043dc4d64242101a49881a2d04258fa079806",
+          "paper_id": "P089",
+          "page": 1,
+          "text_sha256": "48410b5f27932f7b0e37ad4e20f44a84e492bf79497631cf08053a68ed3e4fd5",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:d645ec2d2d30154fa67ab074c248889b32a84f0d5bd608913ba5794e2b49c20d",
+          "paper_id": "P083",
+          "page": 1,
+          "text_sha256": "d3d7b3a26692f42ac023131692d3fbd26f261bd31aba840d93a754af81920455",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:5c45c343b84f50a95fbc5c03cc16cd11df286f7beeac789abeb4add4da3bcdef",
+          "paper_id": "P092",
+          "page": 1,
+          "text_sha256": "e8decce811f6433f2cbb719f646d7b38169273af16d2e30a0344d1cde03c908b",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:6cd1c67679336e8a35efdb54592ba08a2aeb516d7f38237178839e0878f7afb1",
+          "paper_id": "P092",
+          "page": 1,
+          "text_sha256": "9b7843690f0e0208066fd3cc8f01f040c5733742c56ca15063f23012b50700b3",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "461462f4b19f63a48516952bc550ebc8a68535911b08fd0f817b6f7c52bf24aa",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 1451,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "I cannot answer this question. The retrieved excerpts contain only paper titles, citation information, and one abstract reporting capacities for \"as-prepared Prussian blue\" (145.3 mAh g⁻¹ at 0.2 C and 113.7 mAh g⁻¹ at 1 C) [E5]. None of the excerpts provide the specific-capacity values for MnHCF@PEDOT-20 at 0.1 C (2–4 V, 30 °C), for Sample-A at 0.2 C after 1 cycle (2–4 V), or for CoHCF at 0.2 C and 25 °C, so the requested ranking cannot be established from the available evidence.",
+  "cited_papers": [
+    "P092"
+  ],
+  "elapsed_seconds": 6.7866658749990165,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414643.2224362,
+      "messages_sha256": "6b897bcb652d81f8fa0ae6999347cb50ad011bc43733b07e442816dd86968e2d",
+      "input_tokens": 1192,
+      "output_tokens": 259,
+      "total_tokens": 1451,
+      "monetary_cost": null,
+      "output_text_chars": 484,
+      "finish_reason": "stop",
+      "reasoning_tokens": 101,
+      "error_chain_types": [],
+      "finished_unix": 1797414646.781738,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 1451,
+    "total_tokens": 1451,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer\n\n**Publication:** *Multivalent Cation Incorporated into Manganese–Iron Based NASICON Cathodes for High Voltage Sodium‑Ion Batteries* — paper_id **P054**, DOI **10.1002/adfm.202410992** [[paper:P054]].\n\n## Material and cathode family\n- **Family:** Mn–Fe‑based NASICON‑type polyanionic (phosphate/pyrophosphate) cathode for high‑voltage sodium‑ion batteries.\n- **Sample:** **NMFPPNb‑3**, an Nb‑doped variant of the pristine **NMFPP** baseline (series NMFPPNb‑1 / ‑2 / ‑3).\n\n## Key electrochemical data (long‑term cycling, 5 C, 1000 cycles)\n\n| Sample | Capacity retention after 1000 cycles at 5 C |\n|---|---|\n| NMFPP (pristine) | 57.5 % (with visible capacity **and voltage** decay) |\n| NMFPPNb‑1 | 75.9 % |\n| NMFPPNb‑2 | 82.3 % |\n| **NMFPPNb‑3** | **77.1 %** |\n\nRelated lower‑rate datum from the same paper: NMFPPNb‑2 retains 81.7 mA h g⁻¹ with 90.3 % retention after 300 cycles at 1 C [[paper:P054]].\n\n## Supporting evidence\n- **Text, p. 7 (Figure 4f discussion):** \"all the samples were further investigated for long-term cyclability at a higher rate of 5 C. As illustrated in **Figure 4f** … merely 57.5% of the initial capacity was retained … up to 1000 cycles … the capacity retention of Nb-doped cathodes has been effectively improved, which of NMFPPNb‑1, NMFPPNb‑2, and NMFPPNb‑3 are **75.9%, 82.3%, and 77.1% after 1000 cycles**, respectively.\" [[paper:P054]]\n- **Graph evidence trace:** material `NMFPPNb-3`; measurement `capacity_retention = 77.1 %`; conditions `c_rate = 5.0`, `cycle_number = 1000`; source_line 4949; chunk `f2698bfbf0dfb76a`; evidence_id `Evidence:P054:f2698bfbf0dfb76a`; measurement_id `Measurement:source:333e7932…53f`; grounding_status = pass [[paper:P054]].\n\n## Caveats on the stated test conditions\n- The **5 C rate and 1000‑cycle count are explicitly confirmed** in the retrieved text; the supporting panel is **Figure 4f**.\n- The **1.7–4.3 V window and 25 °C** are part of the query's condition set but are **not verbatim in the retrieved excerpt**; they would need confirmation from the paper's experimental section / Figure 4 caption. No other retrieved source reports 77.1 % for NMFPPNb‑3 (the other hits concern NVPF@C@CNTs, Ni/Mn layered oxides, and Mg‑doped P2 phases) [[paper:P2170]] [[paper:P1221]] [[paper:P1157]].",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

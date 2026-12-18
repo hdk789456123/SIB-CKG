@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: not determinable from the retrieved evidence\n\nThe target publication — **“A water-stable high-voltage P3-type cathode for sodium-ion batteries”** — is **not present in the retrieved evidence set**. None of the eight retrieved passages report an NCMT//hard-carbon full-cell rate series (0.1C → 2C → return to 0.1C) from that paper, so neither of the two required capacity values can be grounded, and the absolute difference cannot be computed.\n\n### What the retrieval actually returned (near-misses, not the target)\n\n| Evidence | Material / cell | Reported values | Why it does not answer the query |\n|---|---|---|---|\n| [3] p.20 | O3-type NCMTZSn₀.₀₂ vs NCMT, **half-cell** rate test | 96.8 mAh g⁻¹ at 5C (NCMTZSn₀.₀₂); NCMT <55 mAh g⁻¹; **149.2 mAh g⁻¹ on return to 0.1C** (94.1% of initial) [[paper:P0301]] | O3-type Sn-modified system, half-cell not NCMT//HC full cell; no 2C point given |\n| [8] p.9 | P2-NLCMT//HC vs **NCMT//HC full cell**, 1.9–4.4 V, anode:cathode 1:1.2 | NCMT//HC initial discharge **85.2 mAh g⁻¹ at 0.1C**; NLCMT//HC 152.1 mAh g⁻¹ [[paper:P1783]] | Different paper (P2-type vacancy-engineered system); this is the *initial* 0.1C point, not the return-to-0.1C point, and no 2C value is quoted in the excerpt |\n\nNote in particular that the 85.2 mAh g⁻¹ figure in [8] is an **initial** 0.1C capacity for a P2-type NCMT full cell — substituting it for the requested P3-type return-to-0.1C value would be an unsupported cross-paper transfer.\n\n### Target-paper context (for retrieval, not as evidence)\n- **Cathode family:** P3-type layered transition-metal oxide (NaₓTMO₂), positioned as water-stable / high-voltage.\n- **Material label in query:** NCMT (Na–Co–Mn–Ti-based layered oxide); the queried configuration is a **full cell** with hard carbon as background anode only.\n- **Missing data needed:** the full-cell rate-capability panel (typically the rate-performance figure of the NCMT//HC cell), specifically (i) the discharge capacity at the **0.1C step after the high-rate sequence**, and (ii) the discharge capacity at the **2C step**, both in mAh g⁻¹ (cathode-mass basis).\n\n### Recommended next step\nRe-query with the exact title plus terms such as “NCMT//HC full cell rate capability”, “0.1C 0.2C 0.5C 1C 2C”, and the full-cell figure caption, and retrieve the figure/table panel rather than body text — the two required points are usually only resolvable in the rate-performance plot. Once both values are grounded, the answer is simply |C₀.₁C,return − C₂C|.\n\n**No numerical difference is reported here, because no supporting values for the requested paper exist in the current evidence.**",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

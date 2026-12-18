@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: not supported by the retrieved corpus\n\n**No specific capacity for Na₄CoIr(PO₄)₃ at 0.1 C (1.5–4.5 V) can be grounded in the retrieved evidence.** None of the eight retrieved passages — including four NASICON/polyanion performance tables — list this composition, and no Ir-containing NASICON appears anywhere in the returned text. Reporting a numeric value here would be fabrication.\n\n### What was checked\n| Evidence | Coverage | Na₄CoIr(PO₄)₃ present? |\n|---|---|---|\n| Mn-based polyanionic cathode table, p. 5 [[paper:P068]] | Na₃MnZr/Ti(PO₄)₃, V/Mn-substituted NVP | No |\n| NVP optimization table, p. 33 [[paper:P2289]] | High-entropy / multi-substituted Na₃V₂(PO₄)₃ | No |\n| SIB fundamentals table, p. 20 [[paper:P0828]] | NASICON + pyrophosphate summary | No |\n| Symmetric-cell tables, pp. 16, 18 [[paper:P1782]] | Na₃TiV, Na₃V₁.₅Cr₀.₅(PO₄)₃, NaVPO₄F, etc. | No |\n| NaSICON chemical map, p. 2 [[paper:P2240]] | Na₄Cr^III Mn^II(PO₄)₃ redox/energy density | No |\n| Thermal-stability figure captions, p. 9 [[paper:P072]] | Na₃V₂(PO₄)₃-3.8 V; Na₄VMn(PO₄)₃-4.5 V | No |\n\n### Closest grounded context (background, not an answer to the query)\n- **Family:** NASICON-type Na₄MM′(PO₄)₃ / Na₃V₂(PO₄)₃ derivatives — the Na-rich 4-Na framework is the structural class the queried formula would belong to.\n- **Same voltage window and rate, different composition:** Na₃.₅Fe₀.₅V₀.₅Cr₀.₅Ti₀.₅(PO₄)₃ delivers **178.3 mAh g⁻¹ at 0.1 C over 1.5–4.5 V** (69.48% retention after 5000 cycles at 5 C) — p. 33 performance table [[paper:P2289]].\n- **Wide-window Na₃MnTi(PO₄)₃:** **170 mAh g⁻¹ at 0.1 C, 1.5–4.3 V** (Mn⁴⁺/³⁺/²⁺ + Ti⁴⁺/³⁺, D_Na ≈ 2.44×10⁻¹⁰ cm² s⁻¹ by CV) — p. 5 table [[paper:P068]].\n- **Na₄MM′ precedent:** Na₄Cr^IIIMn^II(PO₄)₃ has a theoretical gravimetric capacity of 160 mAh g⁻¹ (566 Wh kg⁻¹), but only ~40 mAh g⁻¹ was experimentally accessed below 1.6 V vs. Na/Na⁺ — p. 2 [[paper:P2240]]. This illustrates that Na₄-type NASICON capacities are strongly window-dependent, so a value cannot be transferred by analogy.\n\n### Evidence trace / next step\nQuery terms `Na4CoIr(PO4)3`, `Co Ir NASICON`, `0.1C 1.5–4.5 V` returned only V/Mn/Cr/Ti/Fe-based NASICON rows. Recommend (i) confirming the intended formula (Ir is not a reported SIB NASICON redox center in this corpus; possible confusion with Na₄Co₃(PO₄)₂P₂O₇, Na₄MnV(PO₄)₃, or Na₄CrMn(PO₄)₃), and (ii) a targeted re-retrieval on the exact string before any capacity is asserted.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

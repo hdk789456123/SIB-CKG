@@ -1,0 +1,111 @@
+{
+  "question_sha256": "3381bbe3974bd8659d55232e877870471b2d0710355143c6a01c2342ce5623d5",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "ddd02a0f5745238ddd7119b91b13ce540875c7d3944214f265c9eb5fe58df2ec",
+      "total_tokens": 2436,
+      "status": "returned",
+      "raw_response_not_yet_scored": "**Publication:** \"A synergistic Li/Zr co-doping: An effective lattice modulation strategy for stable O3-type sodium-ion battery cathodes\"\n\n**Supporting evidence:** This paper reports electrochemical tests performed at 25 °C with a cutoff voltage of 2.0–4.0 V (1 C = 140 mA g⁻¹), and gives the initial (first-cycle) charge–discharge profiles of NFM, NFML, NFMZ and NFMLZ at 0.1 C, with initial discharge capacities/coulombic efficiencies of 140.6 mAh g⁻¹ (94.07%), 135.9 mAh g⁻¹ (94.37%), **133.3 mAh g⁻¹ (95.76%) for NFMZ**, and 133.8 mAh g⁻¹ (96.86%) [E3]. The same publication's cycling data confirm the 2.0–4.0 V, 25 °C testing window for these four samples [E6]."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "3381bbe3974bd8659d55232e877870471b2d0710355143c6a01c2342ce5623d5",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:61d88d710f325cfd22c25ec0ce943701775d2ecd2457e3f8382ab2bf1f11916b",
+          "paper_id": "P1082",
+          "page": 15,
+          "text_sha256": "70622250dde520fb0b61aeff7871ccb0f98c8efee57d06c9c431abaf9040e5fb",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:afd07f48a880d6f908dd3e2e70ca851cf0eefee5dc51a0799e81890ce0dc284d",
+          "paper_id": "P0271",
+          "page": 5,
+          "text_sha256": "3e7bc597fccef7e393cfc2b6c208e0593f92d6f86cd1030c86e17db139f00db1",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:921b32a8cf12b8a0936f31c4f2f4714bb9471c86c5005548c6e2299ba9f0bb19",
+          "paper_id": "P0209",
+          "page": 17,
+          "text_sha256": "26414e37a26c863f661feb987ebcdcdfae6f9f491a5de6621d6b81fdd72f4f0a",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:1426b3091af390127af1065ef85d60d0504200bfc9db4f500a80e42a7ef7da13",
+          "paper_id": "P1676",
+          "page": 6,
+          "text_sha256": "23ce2cadb9f5de33b86f3030db93e34ae19803abd06b0339ba2073aa5284af85",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:b8c91944b99570c79d34dfd6f4c5ebb1946608fb8956fdbe57c48c4450ac0c2a",
+          "paper_id": "P0832",
+          "page": 6,
+          "text_sha256": "d1d4f20cd976e0bf65f4d294f71606dff5793073cab595479bd04712aef66610",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:482b3e40eaaa47f51dad7e3e3cf19bdccd51ad08d3c60b18cdd28e903eaeea7c",
+          "paper_id": "P0209",
+          "page": 17,
+          "text_sha256": "7c6f4a2bf004c50b73425fed645a4f86288bb69a5a39b167fc6bb7316a8a4ce1",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "d696bbdbb7922dabfc4e66763c2b7c1a3912667cc0ca2a87bbd9cd5b5d2bf4af",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 2436,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "**Publication:** \"A synergistic Li/Zr co-doping: An effective lattice modulation strategy for stable O3-type sodium-ion battery cathodes\"\n\n**Supporting evidence:** This paper reports electrochemical tests performed at 25 °C with a cutoff voltage of 2.0–4.0 V (1 C = 140 mA g⁻¹), and gives the initial (first-cycle) charge–discharge profiles of NFM, NFML, NFMZ and NFMLZ at 0.1 C, with initial discharge capacities/coulombic efficiencies of 140.6 mAh g⁻¹ (94.07%), 135.9 mAh g⁻¹ (94.37%), **133.3 mAh g⁻¹ (95.76%) for NFMZ**, and 133.8 mAh g⁻¹ (96.86%) [E3]. The same publication's cycling data confirm the 2.0–4.0 V, 25 °C testing window for these four samples [E6].",
+  "cited_papers": [
+    "P0209"
+  ],
+  "elapsed_seconds": 6.5407880410784855,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414846.798615,
+      "messages_sha256": "cdfd3251b8f9a8dd7aa73961acb0cce9dd62e3bfe7a54d03e354c15f71f6a363",
+      "input_tokens": 2108,
+      "output_tokens": 328,
+      "total_tokens": 2436,
+      "monetary_cost": null,
+      "output_text_chars": 666,
+      "finish_reason": "stop",
+      "reasoning_tokens": 90,
+      "error_chain_types": [],
+      "finished_unix": 1797414850.945617,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 2436,
+    "total_tokens": 2436,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "graphml_path": "/private/var/folders/nt/8ssvb6w968x4r1llv9r06kjc0000gn/T/pytest-of-houdengke/pytest-590/test_graphml_replaces_xml_ille0/graph.graphml",
+  "expected_quote_repr": "'Na cathode� delivers� 130� mAh/g� ��; 图🧪𠀀\\t\\n\\r'",
+  "actual_edge_quotes_repr": [
+    "'Na cathode� delivers� 130� mAh/g� ��; 图🧪𠀀\\t\\n\\n'"
+  ],
+  "expected_equals_any_actual": false,
+  "expected_last_codepoints": [
+    9,
+    10,
+    13
+  ],
+  "actual_last_codepoints": [
+    [
+      9,
+      10,
+      10
+    ]
+  ],
+  "raw_graphml_has_CR_byte": true,
+  "lxml_installed": false,
+  "diagnostic_scope": "read existing failed-test output only; no production changes and no test rerun"
+}

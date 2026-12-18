@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: not supported by the retrieved corpus\n\n**No capacity value for Na₂PtCo(CN)₆ at 0.1 C in 1.5–4.5 V can be grounded in the evidence supplied.** None of the six retrieved passages mentions Na₂PtCo(CN)₆, Pt-containing hexacyanometallates, or any Prussian-blue-analogue (PBA) framework. Reporting a number here would be fabrication.\n\n### What the retrieved evidence actually covers\n\nAll hits are **layered transition-metal oxide cathodes (P2 / O3 / P2-O3 biphasic)**, not cyanide-bridged open frameworks:\n\n| Evidence | Family / formula | Window & 0.1 C data reported | Marker |\n|---|---|---|---|\n| [1] p.3, Fig. 2f / Fig. S8 | P2-Na₀.₆₇Ni₀.₁₁Cu₀.₂₂Mn₀.₆₇O₂ (NNCM, K-doped NKNCM) | 1.5–4.5 V; **157.8 mAh g⁻¹ at 0.1 C** (NNCM) | [[paper:P1064]] |\n| [2] p.4, Fig. 3a,b | Na-layer K⁺-pillared NMO + CeO₂ coating (NMO-KCe) | 1.5–**4.0** V; 184.0 / 189.9 / 168.3 / 176.7 mAh g⁻¹ at 0.1 C (1 C = 160 mA g⁻¹) | [[paper:P1251]] |\n| [3] p.6, Fig. 3d | O3 NFM@P5, Na₃PO₄/P3 dual coating | 131.2 mAh g⁻¹ at 0.1 C (window not stated in passage) | [[paper:P0985]] |\n| [4] p.5, Fig. 3c | High-entropy NaNFCMTC-1 oxide | 117.4 mAh g⁻¹ at 0.1 C | [[paper:P0786]] |\n| [5] p.4, Fig. 3g | Compositionally graded P2 CG-NaNCMO | rate series starts at 0.2 C (150 mAh g⁻¹) | [[paper:P0420]] |\n| [6] p.16, Fig. 6a,b | P2/O3 biphasic NMCF-0.85 | 2.0–4.2 V; series starts at 0.2 C (130.1 mAh g⁻¹) | [[paper:P1456]] |\n\nThe only passage matching the **1.5–4.5 V / 0.1 C** condition is [1], but its material is a Ni/Cu/Mn layered oxide (157.8 mAh g⁻¹), **not** Na₂PtCo(CN)₆ — the two must not be conflated [[paper:P1064]].\n\n### Interpretation\n\n- **Cathode family requested:** Prussian blue analogue / hexacyanometallate (Na₂PtCo(CN)₆, Fe-free, [Co(CN)₆]³⁻-based framework). This family is absent from the current retrieval set, which is oxide-only.\n- **Likely cause:** dense/hybrid retrieval latched onto the shared test protocol tokens (\"0.1C\", \"1.5–4.5 V\", \"specific capacity\") rather than the formula, producing protocol-matched but composition-mismatched hits.\n\n### Suggested next retrieval step\n\nRe-query with framework-specific terms — \"Prussian blue analogue\", \"hexacyanocobaltate\", \"Na₂PtCo(CN)₆\", \"Pt–C≡N–Co\", \"cyanide-bridged framework cathode\" — and constrain to PBA-family records in SIB-CKG. If no PBA record exists in the parsed corpus, the correct response is a coverage gap, not an inferred capacity.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

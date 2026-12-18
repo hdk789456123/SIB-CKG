@@ -1,0 +1,53 @@
+{
+  "question_sha256": "a887a985fed893d95dbb9fff5ab5a0a2e5de148b6d63bcbc03a523eeee2da28f",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "e5631624e1bce2c42aa84224979836a922ba8bd1baf5bbcecf4cb18ce6f8c6a7",
+      "total_tokens": 367,
+      "status": "returned",
+      "raw_response_not_yet_scored": "{\"record\": {\"material\": \"NFM\", \"property\": \"capacity_retention\", \"value\": 85.2, \"unit\": \"%\", \"conditions\": {\"c_rate\": 1, \"voltage_low_V\": 2, \"voltage_high_V\": 4, \"cycle_number\": 300, \"temperature_C\": 25}}}"
+    }
+  ],
+  "retrievals": [],
+  "total_tokens": 367,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "{\"record\": {\"material\": \"NFM\", \"property\": \"capacity_retention\", \"value\": 85.2, \"unit\": \"%\", \"conditions\": {\"c_rate\": 1, \"voltage_low_V\": 2, \"voltage_high_V\": 4, \"cycle_number\": 300, \"temperature_C\": 25}}}",
+  "cited_papers": [],
+  "elapsed_seconds": 2.0022156659979373,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "direct_answer",
+      "model": "qwen-plus",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797413629.916693,
+      "messages_sha256": "fd134a6bbd92f8b672efb9ee8b217994a686a7e5fe0a58f468a8ac73908f0f2f",
+      "input_tokens": 290,
+      "output_tokens": 77,
+      "total_tokens": 367,
+      "monetary_cost": null,
+      "output_text_chars": 205,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797413631.9087832,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 367,
+    "total_tokens": 367,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

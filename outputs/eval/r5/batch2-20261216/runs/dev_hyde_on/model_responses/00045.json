@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: No supporting evidence — the premise cannot be verified\n\n**Na₂OsFe(CN)₆ is not present in the parsed corpus.** No retrieved passage reports an osmium-containing Prussian blue analogue (PBA), and therefore no specific capacity at 0.1 C in a 1.5–4.5 V window can be grounded for this formula. Any number offered would be fabricated.\n\n### Evidence trace (what was actually checked)\n\n| Check | Source | Result |\n|---|---|---|\n| PBA composition tables (Mn–Fe, Mn–Mn, Fe–Fe, Co–Fe hexacyanoferrates) | Prussian Blue Cathode Materials review, p. 7, performance tables [[paper:P087]] | Transition-metal site occupied only by Mn, Fe, Co; **no Os entry** |\n| Layered-oxide performance summary tables | Mn-based layered oxide review, p. 27 [[paper:P1014]]; P2-Na₀.₆₇Ni₀.₂₃Fe₀.₁Mn₀.₆₇O₂ Table 1, p. 5 [[paper:P1395]] | Oxide family only; no cyanide-framework Os phase |\n| Other retrieved hits | [[paper:P0477]], [[paper:P0985]], [[paper:P2087]], [[paper:P1456]] | CEI/interphase and layered-oxide rate data; not relevant to the queried formula |\n\n### Closest grounded analogues (Prussian blue family, for reference only)\n\nThese are **not** substitutes for the queried compound, and their test conditions differ (currents given in mA g⁻¹, not C-rate; voltage windows not stated as 1.5–4.5 V):\n\n- Rhombohedral Na₁.₈₉Mn[Fe(CN)₆]₀.₉₇ — 150 mAh g⁻¹ at 15 mA g⁻¹, ~3.5 V; 75 % after 500 cycles [[paper:P087]] (p. 7 table)\n- Na₁.₇₂Mn[Fe(CN)₆]₀.₉₉·2.0H₂O — 134 mAh g⁻¹; 3.27/3.57 V [[paper:P087]]\n- Na₀.₆₁Fe[Fe(CN)₆]₀.₉₄·□₀.₀₆·2.79H₂O — 170 mAh g⁻¹ at 25 mA g⁻¹; 3.4/2.7 V [[paper:P087]]\n- Na₁.₆₃Fe[Fe(CN)₆]₀.₈₉·□₀.₁₁ — 150 mAh g⁻¹ at 25 mA g⁻¹ [[paper:P087]]\n\n### Note on the stated test condition\n\nThe exact \"0.1 C, 1.5–4.5 V\" pairing in this corpus belongs to an **O3 layered oxide**, not a PBA: NaFe₀.₅Mn₀.₅O₂ delivers 160.4 mAh g⁻¹ at 0.1 C over 1.5–4.5 V (46.7 % retention after 50 cycles at 1 C) [[paper:P1014]] (p. 27 table). This should not be conflated with the queried hexacyanoferrate.\n\n**Recommendation:** verify the formula. If an Os-site PBA is intended, it is outside the current corpus coverage; if a Mn/Fe/Co PBA was meant, please supply the corrected stoichiometry so the correct table row can be cited.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}

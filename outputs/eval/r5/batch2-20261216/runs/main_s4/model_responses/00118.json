@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Locate paper 'Enhancing reversible Na-ion intercalation...'\",\n    \"Find specific capacity for KVOP at 50 mA/g (2-4.3 V)\"\n  ],\n  \"retrieval_focus\": [\n    \"KVOP sample label\",\n    \"Specific capacity value\",\n    \"Current density 50 mA/g\",\n    \"Voltage range 2-4.3 V\"\n  ],\n  \"expected_output_format\": \"JSON record\",\n  \"entities\": [\n    \"KVOP\",\n    \"vanadyl phosphate\",\n    \"sodium-ion battery cathode\",\n    \"specific capacity\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 165,
+      "prompt_tokens": 543,
+      "total_tokens": 708,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 165
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 543
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-8cd06161-e080-976d-91ef-8a53ab04881e"
+  }
+}

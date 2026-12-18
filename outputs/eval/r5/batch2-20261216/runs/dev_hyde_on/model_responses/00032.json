@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"quantitative_query\",\n  \"sub_tasks\": [\n    \"Extract capacity at 0.1C (return point) for NCMT//hard carbon\",\n    \"Extract capacity at 2C for NCMT//hard carbon\",\n    \"Calculate absolute difference between the two values\"\n  ],\n  \"retrieval_focus\": [\n    \"Figure showing rate capability of NCMT//hard carbon\",\n    \"Text describing specific capacities at 0.1C and 2C\",\n    \"Table summarizing electrochemical performance metrics\"\n  ],\n  \"expected_output_format\": \"numeric_value_with_units\",\n  \"entities\": [\n    \"NCMT\",\n    \"hard carbon\",\n    \"specific capacity\",\n    \"rate capability\",\n    \"P3-type cathode\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 183,
+      "prompt_tokens": 338,
+      "total_tokens": 521,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": null,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 183
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 338
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-e2192abe-7dc0-95b4-84da-72482ad98bf8"
+  }
+}

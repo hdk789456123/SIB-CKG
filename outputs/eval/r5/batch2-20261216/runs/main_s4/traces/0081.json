@@ -1,0 +1,234 @@
+{
+  "question_sha256": "3c7fdf2830a173a42bb520b4588b88702e352db4623ffaafb872ae900c8bd2da",
+  "status": "operational_error",
+  "raw_answer_not_yet_scored": "## Answer\n\n**Publication:** *A distinctive strategy of Sb doped quaternary oxide cathodes materials toward energy storage of electric equipment for sodium-ion batteries* [[paper:P0171]] (p. 6, discussion of Fig. S6(a–d)).\n\n## Material and cathode family\n- **Family:** layered transition-metal oxide cathode for sodium-ion batteries — Sb-doped Na–Ni–Mn–Ti **quaternary oxide** series, denoted **NMTSb_x** (x = 0.01, 0.02, 0.03, 0.07).\n- **Material in question:** **NMTSb₀.₀₁** (lowest Sb doping level reported in the series).\n\n## Key electrochemical claim\n| Material | Rate | Cycles | Capacity retention |\n|---|---|---|---|\n| **NMTSb₀.₀₁** | **8C** (1C = 240 mA g⁻¹) | **200** | **33.3 %** |\n| NMTSb₀.₀₂ | 8C | 200 | 45.5 % |\n| NMTSb₀.₀₃ | 8C | 200 | 66.7 % (best) |\n| NMTSb₀.₀₇ | 8C | 200 | 28.7 % |\n\n## Evidence trace\n- [[paper:P0171]], p. 6: \"the charge–discharge curves of the first five cycles for **NMTSb₀.₀₁** and NMTSb₀.₀₂ cathode materials at 1 C are showed in Fig. S6(a) and (b). The corresponding capacity retention of the 200 cycles are shown in **Fig. S6(c) and (d)**. It could maintain **33.3 %, 45.5 % at 8C (1C = 240 mA g⁻¹)** severally, which are both inferior to NMTSb cathode.\" → the first value (33.3 %) maps to NMTSb₀.₀₁, the second (45.5 %) to NMTSb₀.₀₂.\n- Same page, Fig. S5 context: \"The best capacity retention is seen in the NMTSb₀.₀₃ electrode, which has 66.7 % retention rate, while there is only 28.7 % for the NMTSb₀.₀₇\" — confirms the 8C/200-cycle test protocol for the series [[paper:P0171]].\n\n## Caveats\n- The source text is internally inconsistent about rate labeling: the Fig. S6(a,b) curves are described as \"at 1 C\" while the retention values are stated \"at 8C.\" The 33.3 % figure is explicitly tied to **8C, 200 cycles** in the sentence quoted [[paper:P0171]].\n- **Not to be confused with** the 33.3 % retention reported for undoped **NNMO** (P2-Na₀.₆₇Ni₀.₃₃Mn₀.₆₇O₂) after 200 cycles **at 1C** in the dual-pillar Na-site-substitution study — same number, different material and rate [[paper:P0582]].",
+  "error_type": "SystemOperationalError",
+  "failure_code": "required_component_degraded",
+  "elapsed_seconds": 44.38137129100505,
+  "degradations": [
+    {
+      "component": "planner",
+      "code": "structured_planning_failed",
+      "error_type": "APIConnectionError"
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "3c7fdf2830a173a42bb520b4588b88702e352db4623ffaafb872ae900c8bd2da",
+      "documents": [
+        {
+          "chunk_id": "retrieval:13b94e4c3d0ae1450133e9dbd3432dfe6d6ab8e4d84695d4c76f6e76484c28f8",
+          "paper_id": "P0171",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.9093
+        },
+        {
+          "chunk_id": "retrieval:fe5c2ed213d6ebc324d029274d7ba62957c5a1eb712ce4530b5c7f615d2997ed",
+          "paper_id": "P0391",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.5053
+        },
+        {
+          "chunk_id": "retrieval:3804b1df825b2306fe145cc4f5ad49bf5251c5a4e6712a8d960b5139ac286ce4",
+          "paper_id": "P0171",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.4618
+        },
+        {
+          "chunk_id": "figure-description-c8e684c5506ea1b970b69d99",
+          "paper_id": "P1157",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0623
+        },
+        {
+          "chunk_id": "retrieval:a48772fabf6ab4c8c193e96432f2c17a2693fd00c0f655006e3151ef65171161",
+          "paper_id": "P0582",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.0356
+        },
+        {
+          "chunk_id": "figure-description-3fc543377634e302c88ac512",
+          "paper_id": "P2074",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0183
+        },
+        {
+          "chunk_id": "figure-description-8ba914a291d620bc4952de2e",
+          "paper_id": "P097",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0155
+        },
+        {
+          "chunk_id": "figure-description-6523f3e8d38def6046fc08c5",
+          "paper_id": "P2234",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0049
+        }
+      ],
+      "graph_evidence": []
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "9fb9d810fd8a58acc73fa0164ef02faba2ab361aa1e3c25c852a12b72c1b9389",
+      "allowed_papers": [
+        "P0171",
+        "P0391",
+        "P0582",
+        "P097",
+        "P1157",
+        "P2074",
+        "P2234"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P0171]]",
+          "source_name": "A distinctive strategy of Sb doped quaternary oxide cathodes materials toward energy storage of electric equipment for sodium-ion batteries",
+          "content_sha256": "3d55161e6174abf396e8ac7c69e654ad30314acb5d3f91971cbb6b5bc2d5f591"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P0391]]",
+          "source_name": "Co-operative Interaction of Multiple Ions for P2-Type Sodium-Ion Battery Cathodes at High-Voltage Cyclability",
+          "content_sha256": "5b08225ffcf89b3a71824b18a6ed9bdc9b7ddfbbb4624edb4c3a287cedd55362"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P0171]]",
+          "source_name": "A distinctive strategy of Sb doped quaternary oxide cathodes materials toward energy storage of electric equipment for sodium-ion batteries",
+          "content_sha256": "595d6095245e56abc42c1aca99512beb676c4d1ced8ba9daf8b0d59dc28a4773"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P1157]]",
+          "source_name": "Mg doping enhances the structural stability and Na⁺ transport kinetics of P2-type transition-metal oxide cathode materials",
+          "content_sha256": "f02e4cc34ead09f9d3d40c62864ee8eb3850c3988a04bea2a291196170d3fd0c"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P0582]]",
+          "source_name": "Dual‐Pillar Effect in P2‐Type Na0.67Ni0.33Mn0.67O2 Through Na Site Substitution Achieve Superior Electrochemical and Air/Water Dual‐Stability as Cathode for Sodium‐Ion Batteries",
+          "content_sha256": "3e9824a496166d1da50bae84f9d74a549b224107118b68e49de1dfb7e3c87f27"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P2074]]",
+          "source_name": "Enhanced cycling stability and rate capability of Na0.75Ni0.33Mn0.67O2 cathode material by Zn/F co-doping for sodium-ion batteries",
+          "content_sha256": "7f68afad1aa4bac5903c7a6b9286608637f29eee3d62eeab73bc6bef9633d9b6"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P097]]",
+          "source_name": "In operando Synchrotron XRD/XAS Investigation of Sodium Insertion into the Prussian Blue Analogue Cathode Material Na1.32Mn[Fe(CN)6]0.83Â·z H2O",
+          "content_sha256": "5a34ace553d503f5d31ca36c59863e33c86e6f86e38fece623af5004e82a7958"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 8,
+          "publication_marker": "[[paper:P2234]]",
+          "source_name": "High voltage and superior cyclability of indium hexacyanoferrate cathodes for aqueous Na-ion batteries enabled by superconcentrated NaClO4 electrolytes",
+          "content_sha256": "bc3e1e5f95f05156eab92a0e95fe41a791f031447cda698ac7e5d2453a6c3fc9"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "failed",
+      "started_unix": 1797486077.162484,
+      "messages_sha256": "61a195938e3a47c24ff3ca9d800ce55b5f423248dcfdc78f58fc6e44dfa8fd1a",
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "monetary_cost": null,
+      "output_text_chars": null,
+      "finish_reason": null,
+      "reasoning_tokens": null,
+      "error_chain_types": [
+        "APIConnectionError",
+        "ConnectError",
+        "ConnectError",
+        "gaierror"
+      ],
+      "finished_unix": 1797486077.166062,
+      "error_type": "APIConnectionError"
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797486107.644764,
+      "messages_sha256": "bf77d6045d27fe1a1db84ebb9783ae5c2e08bd876192f269ce2cd732f7221ab7",
+      "input_tokens": 8453,
+      "output_tokens": 1128,
+      "total_tokens": 9581,
+      "monetary_cost": null,
+      "output_text_chars": 2037,
+      "finish_reason": "stop",
+      "reasoning_tokens": 362,
+      "error_chain_types": [],
+      "finished_unix": 1797486120.9951448,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797486121.009473,
+      "messages_sha256": "ea56da5a0bf12996fa124c4d8cd192294c8a9d9fa1f23aaa56e3af557d6a0742",
+      "input_tokens": 3858,
+      "output_tokens": 40,
+      "total_tokens": 3898,
+      "monetary_cost": null,
+      "output_text_chars": 91,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797486122.004701,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 3,
+    "blocked_before_invoke": 0,
+    "returned": 2,
+    "failed_or_pending": 1,
+    "known_usage_n": 2,
+    "unknown_usage_n": 1,
+    "known_total_tokens": 13479,
+    "total_tokens": null,
+    "all_returned_usage_observed": false,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": null,
+  "graph_query_rows": [],
+  "monetary_cost": null
+}

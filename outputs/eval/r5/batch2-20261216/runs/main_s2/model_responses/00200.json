@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Identify the publication reporting a specific capacity of 133.3 mAh/g for NFMZ\",\n    \"Verify the electrochemical conditions: 0.1C, voltage window 2-4 V, after 1 cycle, at 25 °C\",\n    \"Locate the supporting evidence in the source, such as text, table, figure caption, or electrochemical curve\",\n    \"Provide the publication citation and precise evidence traceability\"\n  ],\n  \"retrieval_focus\": [\n    \"NFMZ sodium-ion cathode material\",\n    \"specific capacity 133.3 mAh/g\",\n    \"0.1C rate\",\n    \"2 to 4 V voltage window\",\n    \"after 1 cycle\",\n    \"25 °C testing temperature\",\n    \"source publication title, authors, journal, year, DOI, page\",\n    \"figure, table, or caption containing the capacity value\",\n    \"electrochemical performance profile or cycling data\"\n  ],\n  \"expected_output_format\": \"answer\",\n  \"entities\": [\n    \"NFMZ\",\n    \"133.3 mAh/g\",\n    \"0.1C\",\n    \"2-4 V\",\n    \"after 1 cycle\",\n    \"25 °C\",\n    \"publication\",\n    \"specific capacity\",\n    \"sodium-ion battery cathode\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 624,
+      "prompt_tokens": 438,
+      "total_tokens": 1062,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 290,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 333
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 438
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-ec100e75-734b-9920-91e9-1ab41fc1df9e"
+  }
+}

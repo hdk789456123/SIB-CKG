@@ -1,0 +1,115 @@
+{
+  "question_sha256": "17ad36a61c1c5833da3633ee9ef29e1cb3fe26ea3e4d85336796f070a7f01d6e",
+  "status": "completed",
+  "generations": [
+    {
+      "messages_sha256": "712ebd7f3e6a0fd3c4825cfc11b5ec463eb01d3ecedda87ada360ffa693e9559",
+      "total_tokens": 1637,
+      "status": "returned",
+      "raw_response_not_yet_scored": "**Publication:** *Dual-site reinforcement unlocks high-energy O3-type layered cathodes for sodium-ion batteries* [E1].\n\n**Supporting evidence:** The excerpt states that \"NNFM-CaSn and NNFM-CaZr deliver an initial specific capacity of 141.60 and 137.54 mAh g⁻¹ at 0.1 C within the voltage range of 2.0–4.0 V,\" which matches the reported value of 137.54 mAh/g for NNFM-CaZr at 0.1 C between 2 and 4 V as an initial (first-cycle) capacity [E1]. The same passage notes the capacity rises to 159.09 mAh g⁻¹ for NNFM-CaZr when the charging cut-off is raised to 4.2 V [E1].\n\nNo other retrieved excerpt reports this value; the remaining sources concern different materials or contain only publication/DOI notices [E2][E3][E4][E5][E6]."
+    }
+  ],
+  "retrievals": [
+    {
+      "query_sha256": "17ad36a61c1c5833da3633ee9ef29e1cb3fe26ea3e4d85336796f070a7f01d6e",
+      "selected_chunks": [
+        {
+          "label": "E1",
+          "chunk_id": "retrieval:9fe3b79262c72e8d0a9c011c7af0e14642c96aa879bf12439ccc0701dc4bca38",
+          "paper_id": "P0131",
+          "page": 12,
+          "text_sha256": "794779246f34cc7943234cd9733dd5e02be699ef8ee0123534c055033b9a785b",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E2",
+          "chunk_id": "retrieval:61d88d710f325cfd22c25ec0ce943701775d2ecd2457e3f8382ab2bf1f11916b",
+          "paper_id": "P1082",
+          "page": 15,
+          "text_sha256": "70622250dde520fb0b61aeff7871ccb0f98c8efee57d06c9c431abaf9040e5fb",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E3",
+          "chunk_id": "retrieval:c95e80f8da2ec7451ba5ede4149212710154d8025590af0655ac45a0cbf15f7d",
+          "paper_id": "P1082",
+          "page": 9,
+          "text_sha256": "938d87e425e4d2b2b59a2958160bbecaa39563bcdfc0158b919917472567cbaf",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E4",
+          "chunk_id": "retrieval:d0c96342b8197c76c678b608018e24cc43e6ac33c80b318b8245316441f52d70",
+          "paper_id": "P0813",
+          "page": 1,
+          "text_sha256": "00c2545670855da55acc2602a46bf62f2558bb6f3e31931b17d1791e11d66036",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E5",
+          "chunk_id": "retrieval:0679ccb4528cccde065ffc3942b498bdb764d04a4e8a5fd7fce1fc3b4ff1b57f",
+          "paper_id": "P0934",
+          "page": 1,
+          "text_sha256": "1a91918ec47617f4425c0d708fdd35fb8a63198bf4baae7166a1c8d6f6cf300b",
+          "source_completeness": "not_independently_certified"
+        },
+        {
+          "label": "E6",
+          "chunk_id": "retrieval:0a46a12ff3157cd9693e3692a99b8f630caf3cb3808f557f36c1b01377268202",
+          "paper_id": "P0943",
+          "page": 1,
+          "text_sha256": "09de838ecf5d5709557f9ca9d9828e763d64dd387d0685b3871a73f8719e63f7",
+          "source_completeness": "not_independently_certified"
+        }
+      ],
+      "generation_prompt_sha256": "b9f5b8f3f554ef8d087af1c2ccfdd1260b0407ce34f11b6cca913d91c403c8ee",
+      "generator_called": true
+    }
+  ],
+  "total_tokens": 1637,
+  "monetary_cost": null,
+  "raw_answer_not_yet_scored": "**Publication:** *Dual-site reinforcement unlocks high-energy O3-type layered cathodes for sodium-ion batteries* [E1].\n\n**Supporting evidence:** The excerpt states that \"NNFM-CaSn and NNFM-CaZr deliver an initial specific capacity of 141.60 and 137.54 mAh g⁻¹ at 0.1 C within the voltage range of 2.0–4.0 V,\" which matches the reported value of 137.54 mAh/g for NNFM-CaZr at 0.1 C between 2 and 4 V as an initial (first-cycle) capacity [E1]. The same passage notes the capacity rises to 159.09 mAh g⁻¹ for NNFM-CaZr when the charging cut-off is raised to 4.2 V [E1].\n\nNo other retrieved excerpt reports this value; the remaining sources concern different materials or contain only publication/DOI notices [E2][E3][E4][E5][E6].",
+  "cited_papers": [
+    "P0131",
+    "P1082",
+    "P0813",
+    "P0934",
+    "P0943"
+  ],
+  "elapsed_seconds": 4.652804874931462,
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "bm25_answer",
+      "model": "qwen4-max",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797414851.993648,
+      "messages_sha256": "740a7a1caeb8e680cacca2e240cdca7acf4307541acb7ad2983ac64f0621e966",
+      "input_tokens": 1343,
+      "output_tokens": 294,
+      "total_tokens": 1637,
+      "monetary_cost": null,
+      "output_text_chars": 726,
+      "finish_reason": "stop",
+      "reasoning_tokens": 68,
+      "error_chain_types": [],
+      "finished_unix": 1797414855.638817,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 1,
+    "blocked_before_invoke": 0,
+    "returned": 1,
+    "failed_or_pending": 0,
+    "known_usage_n": 1,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 1637,
+    "total_tokens": 1637,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  }
+}

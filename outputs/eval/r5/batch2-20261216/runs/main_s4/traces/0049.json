@@ -1,0 +1,343 @@
+{
+  "question_sha256": "363f72587e57304a5167492e95c2243e225365dbc5d1d650cbacac437525a503",
+  "status": "completed",
+  "raw_answer_not_yet_scored": "## Answer\n\n**Absolute difference ≈ 31.6 mA h g⁻¹** (94.4 − 62.8).\n\n| Reported measurement (NMFPPNb‑2‖HC full cell) | Discharge specific capacity |\n|---|---|\n| 0.1 C | 94.4 mA h g⁻¹ |\n| 5 C | 62.8 mA h g⁻¹ |\n| **|Δ|** | **31.6 mA h g⁻¹** |\n\n## Material and context\n\n- **Cathode family:** Mn–Fe based NASICON-type phosphate/pyrophosphate (multivalent-cation, Nb-substituted).\n- **Material/formula:** NMFPPNb‑2, Na₄(Mn₀.₅Fe₀.₅)₂.₉₄Nb₀.₀₆(PO₄)₂P₂O₇ (graph record, paper P054).\n- **Full-cell rate series (as reported):** 94.4, 91.2, 86.5, 81.7, 75.6, 62.8 mA h g⁻¹ at 0.1, 0.2, 0.5, 1, 2, 5 C — Figure 7d,e, p. 10 [[paper:P054]].\n- **Normalization:** the paper states full-cell capacity is calculated **on cathode mass**, so both values share the same basis and are directly subtractable [[paper:P054]].\n- **Background only:** hard carbon (HC) serves as the counter electrode; the reported cycling test at 1 C retained 87.2% after 150 cycles (Figure 7f,g) [[paper:P054]].\n\n## Comparison notes (no causal inference)\n\n- This is a **descriptive difference between two reported rate points** in the same rate-capability sequence; it is not an estimate of a rate-induced capacity loss, since the two measurements are separate test conditions (and rate tests are typically sequential, with possible history effects).\n- **Condition caveat:** the retrieved passage (p. 10) reports the rate series but does not restate the 1.7–4.3 V window or 25 °C in the extracted text; those conditions are taken from the query's specification of the full-cell test. The numeric values themselves are directly grounded [[paper:P054]].\n- Do not confuse with the **half-cell** series for the same material (101.1 mA h g⁻¹ at 0.1 C; 78.8 at 5 C), which is a different cell configuration and would give a different difference (22.3 mA h g⁻¹) [[paper:P054]].\n\n**Evidence trace:** paper_id=P054, DOI 10.1002/adfm.202410992; retrieved text p. 10, Figure 7d,e (full-cell rate performance); graph measurement records rows 4934–4938 (half-cell series, used only to disambiguate) [[paper:P054]].",
+  "answer_sha256": "e1bb5b770d357bbff696f3063a399add034a339c5170ef6d3765ec8948983a25",
+  "cited_papers": [
+    "P054"
+  ],
+  "available_papers": [
+    "P0170",
+    "P054",
+    "P0631",
+    "P0712",
+    "P1494",
+    "P2177",
+    "P2181",
+    "P2244"
+  ],
+  "cited_graph_aggregates": [],
+  "available_graph_aggregates": [],
+  "workflow_traces": [
+    {
+      "name": "planner",
+      "detail": "task_type=quantitative_query, focus=full cell performance data,rate capability curves,specific capacity tables,NMFPPNb-2||HC electrochemical profiles",
+      "status": "completed"
+    },
+    {
+      "name": "retrieve",
+      "detail": "mode=default, documents=10",
+      "status": "completed"
+    },
+    {
+      "name": "graph_query",
+      "detail": "status=unsupported, method=template:unsupported_material_missing, rows=0",
+      "status": "completed"
+    },
+    {
+      "name": "evidence_gate",
+      "detail": "mode=local_grounded, local=sufficient, external=skipped, run_mcp=False",
+      "status": "completed"
+    },
+    {
+      "name": "mcp",
+      "detail": "skipped=policy, focus=full cell performance data,rate capability curves,specific capacity tables,NMFPPNb-2||HC electrochemical profiles, evidence_policy_run=False",
+      "status": "completed"
+    },
+    {
+      "name": "answer",
+      "detail": "result_keys=answer,evidence_policy",
+      "status": "completed"
+    },
+    {
+      "name": "verify",
+      "detail": "phase=initial, judge_mode=llm_judge, confidence=1.0",
+      "status": "completed"
+    }
+  ],
+  "elapsed_seconds": 35.31651883397717,
+  "degradations": [],
+  "retrievals": [
+    {
+      "query_sha256": "363f72587e57304a5167492e95c2243e225365dbc5d1d650cbacac437525a503",
+      "documents": [
+        {
+          "chunk_id": "retrieval:50c903bd34bc90276f6985fc10ea164ad961708986dbf9d492cf99236fff41ea",
+          "paper_id": "P054",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.8884
+        },
+        {
+          "chunk_id": "retrieval:00e446ab2fb9161cd9b288d2e89851bf89e21339cc9e6c3b3e32728757abd3d2",
+          "paper_id": "P1494",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.8019
+        },
+        {
+          "chunk_id": "retrieval:220684adeebeaa7fdb58810297592f74dd205fc3991c2d4701e5604c54b41154",
+          "paper_id": "P2181",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.5375
+        },
+        {
+          "chunk_id": "retrieval:94f9202a876fc0808ea0fadcfa3bdd87e782b8283d4861617221bea06b603978",
+          "paper_id": "P0170",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.4779
+        },
+        {
+          "chunk_id": "retrieval:f1c54509636a22786aba6a1f78882a9e5ec512f2712874a458c937bed9cf5383",
+          "paper_id": "P0712",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.4479
+        },
+        {
+          "chunk_id": "retrieval:4c56da7f29667fc447868c9bebc48a0062ab8eac47605eeb15ae103768e11ac2",
+          "paper_id": "P2177",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "hybrid",
+          "reranker_score": 0.3203
+        },
+        {
+          "chunk_id": "retrieval:3cd4182d186daafad7914fca2c061ad1427b14293153463a9dbc129a6e6af95e",
+          "paper_id": "P2244",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.2114
+        },
+        {
+          "chunk_id": "figure-description-be478eed9d7079498eee5bbc",
+          "paper_id": "P0631",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.2095
+        },
+        {
+          "chunk_id": "retrieval:5dccce631c346857fb08fc055618585a8a34389efa7b10a313a9ff0d6018d61d",
+          "paper_id": "P2142",
+          "source_completeness": "not_independently_certified",
+          "retrieval_channel": "dense",
+          "reranker_score": 0.195
+        },
+        {
+          "chunk_id": "figure-description-49a5d4a72addb55c1c73bfa9",
+          "paper_id": "P2134",
+          "source_completeness": null,
+          "retrieval_channel": "figure_index_hybrid",
+          "reranker_score": 0.0566
+        }
+      ],
+      "graph_evidence": [
+        "Evidence:P054:e1c5342a7e7ca79a",
+        "Evidence:P054:e1c5342a7e7ca79a",
+        "Evidence:P054:e1c5342a7e7ca79a",
+        "Evidence:P054:e1c5342a7e7ca79a",
+        "Evidence:P054:e1c5342a7e7ca79a"
+      ]
+    }
+  ],
+  "generations": [
+    {
+      "actual_messages_sha256": "3ba4ec3da8fadde1330f0f6c961e8cf16eaca4679c6712b9f42de68d454fde86",
+      "allowed_papers": [
+        "P0170",
+        "P054",
+        "P0631",
+        "P0712",
+        "P1494",
+        "P2177",
+        "P2181",
+        "P2244"
+      ],
+      "allowed_graph_aggregates": [],
+      "evidence_bindings": [
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P054]]",
+          "source_name": "Multivalent Cation Incorporated into Manganese‐Iron Based NASICON Cathodes for High Voltage Sodium‐Ion Batteries",
+          "content_sha256": "32108eb64be61bc63cdabd59caca1d3e93f3cbb4505184c8b99f7b44a2de6cf6"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P1494]]",
+          "source_name": "Regulating Na Occupation in P2‐Type Layered Oxide Cathode for All‐Climate Sodium‐Ion Batteries",
+          "content_sha256": "7efa4f2089a73384515dd7875545bceeaba928858fedd28bdd79ebf21c3d5425"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P2181]]",
+          "source_name": "Reversing the Chemical and Structural Changes of Prussian White After Exposure to Humidity to Enable Aqueous Electrode Processing for Sodium-ion Batteries",
+          "content_sha256": "5086eb152e122821acc11885c27a65a93b6702f269e79ffc70ee9d1fec312845"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P0170]]",
+          "source_name": "scms-2021-0483_XML 1..9",
+          "content_sha256": "234e13ff2cd5d7b11a3d3e0f9616e101885c3f7bec9bca463f57ab740f064aa4"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P0712]]",
+          "source_name": "Enhancing electrochemical performance of O3-Type NaNi0.4Fe0.25Mn0.35O2 cathode materials in sodium-ion batteries via high-entropy strategy",
+          "content_sha256": "3320bf12488e92ef17f81e5a7df781e22f7ad4a9d3248394bc2c77521cb19970"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 6,
+          "publication_marker": "[[paper:P2177]]",
+          "source_name": "Improving Sodium Manganese Hexacyanoferrate with Optimized Synthesis Conditions, Effective Drying, and Small Amounts of Nickel",
+          "content_sha256": "70237944b13b4b3e8cc8442f4e84849d171314e67daec678e8da9be26274ec7b"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 7,
+          "publication_marker": "[[paper:P2244]]",
+          "source_name": "Synthesis and characterization of a crystalline Na4Fe3(PO4)2(P2O7) cathode material for sodium-ion batteries",
+          "content_sha256": "d43b9d6a964933ba46d81fbde7ef9792bb13e0af73d96a0c014c61921da5c5a2"
+        },
+        {
+          "evidence_section": "retrieved_evidence",
+          "evidence_number": 8,
+          "publication_marker": "[[paper:P0631]]",
+          "source_name": "Elucidating Highly Activated Transition Metal Redox Chemistry in Low‐Nickel O3‐Type Layered Oxide Cathodes for Sodium‐Ion Batteries",
+          "content_sha256": "0c39b1a1f8b4941ceb23b6161d9bd8c3615944b78553525332adb3e2f5d596dc"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 1,
+          "publication_marker": "[[paper:P054]]",
+          "source_name": "Multivalent Cation Incorporated into Manganese‐Iron Based NASICON Cathodes for High Voltage Sodium‐Ion Batteries",
+          "content_sha256": "e086acc1fefe32ded56278a102f85d70abd4a51dca1cf57c87de9a04d8b53179"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 2,
+          "publication_marker": "[[paper:P054]]",
+          "source_name": "Multivalent Cation Incorporated into Manganese‐Iron Based NASICON Cathodes for High Voltage Sodium‐Ion Batteries",
+          "content_sha256": "e36fbf11ddac44d929917dbfed0195455e84d42eab37c54576fe860e6062c990"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 3,
+          "publication_marker": "[[paper:P054]]",
+          "source_name": "Multivalent Cation Incorporated into Manganese‐Iron Based NASICON Cathodes for High Voltage Sodium‐Ion Batteries",
+          "content_sha256": "68121db983c4471bbe746dc186eeb1ea50d0ad4af0de51e8838ce6b51afacc50"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 4,
+          "publication_marker": "[[paper:P054]]",
+          "source_name": "Multivalent Cation Incorporated into Manganese‐Iron Based NASICON Cathodes for High Voltage Sodium‐Ion Batteries",
+          "content_sha256": "28491b85ca6ceacac26373e4938272f2288702779bddc242f1bec9c932950f8b"
+        },
+        {
+          "evidence_section": "traceable_graph_evidence",
+          "evidence_number": 5,
+          "publication_marker": "[[paper:P054]]",
+          "source_name": "Multivalent Cation Incorporated into Manganese‐Iron Based NASICON Cathodes for High Voltage Sodium‐Ion Batteries",
+          "content_sha256": "7625f3268c851accd3d1335c9d51277af9b9cba27143fd59a64ec16af226d5ab"
+        }
+      ],
+      "message_count": 4
+    }
+  ],
+  "model_calls": [
+    {
+      "position": 1,
+      "component": "planner",
+      "model": "qwen3.8-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797484926.6427898,
+      "messages_sha256": "6a4bfc3725f898609e7a21f29f98f5c68df7efad757847801f1abe81d59e32c8",
+      "input_tokens": 385,
+      "output_tokens": 215,
+      "total_tokens": 600,
+      "monetary_cost": null,
+      "output_text_chars": 603,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797484928.960026,
+      "error_type": null
+    },
+    {
+      "position": 2,
+      "component": "answer_generation_stream",
+      "model": "qwen4-max",
+      "transport": "langchain_stream",
+      "status": "returned",
+      "started_unix": 1797484945.069278,
+      "messages_sha256": "9613c0a165b8b88581b2e39708d4c37b91b1c1f66224df179d7d9647a3200716",
+      "input_tokens": 10576,
+      "output_tokens": 903,
+      "total_tokens": 11479,
+      "monetary_cost": null,
+      "output_text_chars": 2056,
+      "finish_reason": "stop",
+      "reasoning_tokens": 195,
+      "error_chain_types": [],
+      "finished_unix": 1797484961.040577,
+      "error_type": null
+    },
+    {
+      "position": 3,
+      "component": "independent_judge",
+      "model": "deepseek-v4.1-flash",
+      "transport": "langchain_invoke",
+      "status": "returned",
+      "started_unix": 1797484961.056237,
+      "messages_sha256": "bf3064dc3ced53a9bcfcc51de30a9075013137d0f91815dc3d0dd495fa413dd8",
+      "input_tokens": 2812,
+      "output_tokens": 33,
+      "total_tokens": 2845,
+      "monetary_cost": null,
+      "output_text_chars": 82,
+      "finish_reason": "stop",
+      "reasoning_tokens": null,
+      "error_chain_types": [],
+      "finished_unix": 1797484961.944111,
+      "error_type": null
+    }
+  ],
+  "usage_summary": {
+    "invocations": 3,
+    "blocked_before_invoke": 0,
+    "returned": 3,
+    "failed_or_pending": 0,
+    "known_usage_n": 3,
+    "unknown_usage_n": 0,
+    "known_total_tokens": 14924,
+    "total_tokens": 14924,
+    "all_returned_usage_observed": true,
+    "monetary_cost": null,
+    "underlying_http_requests": null,
+    "persistence_failed": false
+  },
+  "total_tokens": 14924,
+  "graph_query_rows": [
+    {
+      "question_sha256": "363f72587e57304a5167492e95c2243e225365dbc5d1d650cbacac437525a503",
+      "status": "unsupported",
+      "query_status": "unsupported",
+      "graph_hit": false,
+      "method": "template:unsupported_material_missing",
+      "measurement_ids": [],
+      "rows": 0,
+      "unique_measurements": 0,
+      "all_returned_rows_bound": true,
+      "source_semantics_certified": false
+    }
+  ],
+  "monetary_cost": null
+}

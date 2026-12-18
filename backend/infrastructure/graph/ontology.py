@@ -59,9 +59,12 @@ def schema_description() -> str:
         "  measurement_identity, source_input_sha256, source_line_number, source_record_sha256",
         "  material_mention, sample_key, source_record_json (raw source row; not a validated scientific claim)",
         "Material properties: label, formula, canonical, family (layered_oxide | polyanion | pba | ...),",
-        "  structure_type, resolution",
+        "  structure_type, resolution, mentions",
         "Evidence properties: quotes (aggregate list for a chunk), modality (text | table | caption), chunk_id",
         "SUPPORTED_BY relationship property: quote (the original quote for this measurement)",
+        "Material matching MUST JOIN (m:Material)-[:HAS_MEASUREMENT]->(x:Measurement).",
+        "Match m.label / m.formula / m.canonical / m.mentions, never x.material_mention.",
+        "material_mention is legacy source metadata only; absent in v2.0; not a query field.",
         "Publication properties: title, doi, year",
         "Relationships:",
     ]

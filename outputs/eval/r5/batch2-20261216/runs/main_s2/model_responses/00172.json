@@ -1,0 +1,36 @@
+{
+  "generations": [
+    [
+      {
+        "text": "{\n  \"task_type\": \"fact_qa\",\n  \"sub_tasks\": [\n    \"Identify literature evidence for Na2XeFe(CN)6 as a sodium-ion battery cathode material\",\n    \"Locate electrochemical capacity data measured at 0.1C\",\n    \"Confirm the voltage window is 1.5 to 4.5 V\",\n    \"Extract the reported specific capacity value and units\",\n    \"Report the answer with source traceability if available\"\n  ],\n  \"retrieval_focus\": [\n    \"Na2XeFe(CN)6\",\n    \"specific capacity\",\n    \"0.1C rate\",\n    \"1.5-4.5 V\",\n    \"Prussian blue analog cathode\",\n    \"charge-discharge curves\",\n    \"capacity tables or figures\"\n  ],\n  \"expected_output_format\": \"answer\",\n  \"entities\": [\n    \"Na2XeFe(CN)6\",\n    \"specific capacity\",\n    \"0.1C\",\n    \"1.5 V\",\n    \"4.5 V\",\n    \"sodium-ion battery cathode\",\n    \"Prussian blue analog\"\n  ]\n}",
+        "generation_info": {
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      }
+    ]
+  ],
+  "llm_output": {
+    "token_usage": {
+      "completion_tokens": 564,
+      "prompt_tokens": 422,
+      "total_tokens": 986,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 295,
+        "rejected_prediction_tokens": null,
+        "text_tokens": 268
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 422
+      }
+    },
+    "model_provider": "openai",
+    "model_name": "qwen3.8-flash",
+    "system_fingerprint": null,
+    "id": "chatcmpl-ceeb280e-2e35-9d04-b37d-b196cf33d1fd"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "generations": [
+    [
+      {
+        "text": "## Answer: not computable from the retrieved evidence\n\nThe retrieved passages from this paper report rate data only for **Sample‑A** and cycling data for **Sample‑O**; **no specific‑capacity values for Sample‑S at 0.2 C or at 20 C (2–4 V) appear in the supplied text**. The absolute difference therefore cannot be calculated without the Sample‑S rate‑performance figure/table (the 2–4 V rate curves), which was not retrieved.\n\n**What the evidence does contain (Sample‑A, not Sample‑S):**\n\n| Sample | Condition | Reported specific capacity |\n|---|---|---|\n| Sample‑A | 0.2 C | 145.3 mAh g⁻¹ [[paper:P092]] (p. 1 abstract; p. 7 conclusions) |\n| Sample‑A | 20 C | 95.3 mAh g⁻¹ [[paper:P092]] (p. 7 conclusions) |\n| Sample‑A | 1 C | 113.7 mAh g⁻¹; 54.5 % retention after 1000 cycles [[paper:P092]] |\n| Sample‑O | 1 C | 111.9 mAh g⁻¹; 57.2 % retention after 1000 cycles [[paper:P092]] |\n\nThese Sample‑A numbers are **not** a substitute for Sample‑S and should not be used to answer the question. (For reference only, the Sample‑A pair would differ by 50.0 mAh g⁻¹ — a descriptive comparison of two reported measurements, not a causal rate effect.)\n\n**Material / system context (SIB‑CKG):**\n- **Cathode family:** Prussian blue / Prussian blue analogue (hexacyanoferrate framework).\n- **Material:** carboxyl‑functional‑group‑surface‑modified Prussian blue, made by acid‑assisted ball milling from (CH₃COO)₂Fe; modification lowers interstitial water content and ball milling raises surface area [[paper:P092]] (p. 1 abstract).\n- **C‑rate definition:** 1 C = 170 mA g⁻¹ [[paper:P092]].\n- **Cell background (not the queried measurement):** liquid Na‑ion half/full cells; a solid‑state cell with Na‑metal anode gave 128.7 mAh g⁻¹ at 0.2 C for Sample‑A [[paper:P092]] (p. 1, p. 6).\n\n**Evidence trace:** [[paper:P092]] = Luo, Peng, Yin, Xue, Yan, *Nanomaterials* 2022, 12, 1290 (doi:10.3390/nano12081290), pages 1, 6, 7. The other retrieved items ([[paper:P2158]], [[paper:P2221]]) concern NASICON Na₃MnTi(PO₄)₃ / Na₃Co₀.₅Mn₀.₅Ti(PO₄)₃ symmetric cells and are irrelevant to this query.\n\n**To resolve:** retrieve the Sample‑S rate‑capability panel (capacity vs. cycle at 0.2 C → 20 C, 2–4 V window) or the accompanying rate table from this paper; then the difference is simply |C₀.₂C − C₂₀C| in mAh g⁻¹.",
+        "generation_info": {
+          "finish_reason": "stop",
+          "model_name": "qwen4-max"
+        }
+      }
+    ]
+  ],
+  "llm_output": null
+}
